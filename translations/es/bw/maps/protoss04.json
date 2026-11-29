@@ -1,0 +1,195 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Quest for Uraj",
+  "tr": "La búsqueda de Uraj",
+  "ref": "La búsqueda de Uraj"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Dominion Planetary Defense",
+  "tr": "Defensa planetaria del Dominio",
+  "ref": "Defensa planetaria del Dominio"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Protoss Expeditionary Force",
+  "tr": "Fuerza expedicionaria protoss",
+  "ref": "Fuerza expedicionaria protoss"
+ },
+ {
+  "id": 23,
+  "type": "briefing_objectives",
+  "en": "- Bring Kerrigan to the Uraj crystal.\n- Kerrigan must survive.",
+  "tr": "- Llevar a Kerrigan hasta el cristal Uraj.\n- Kerrigan debe sobrevivir.",
+  "ref": "- Llevar a Kerrigan hasta el cristal Uraj.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 41,
+  "type": "briefing_transmission",
+  "en": "Now then, Kerrigan. Perhaps you had best explain yourself. What is this news you've come to give?",
+  "tr": "Bien, Kerrigan. Tal vez sea mejor que te expliques. ¿Qué amenaza es esa de la que has venido a hablarnos?",
+  "ref": "Bien, Kerrigan. Tal vez sea mejor que te expliques. ¿Qué amenaza es esa de la que has venido a hablarnos?"
+ },
+ {
+  "id": 42,
+  "type": "briefing_transmission",
+  "en": "There is a new Overmind growing on Char.",
+  "tr": "Una nueva Supermente crece en Char.",
+  "ref": "Una nueva Supermente crece en Char."
+ },
+ {
+  "id": 43,
+  "type": "briefing_transmission",
+  "en": "What? Impossible! Why should we believe anything you have to say?",
+  "tr": "¿Cómo? ¡Imposible! ¿Por qué íbamos a creer nada de lo que nos digas?",
+  "ref": "¿Cómo? ¡Imposible! ¿Por qué íbamos a creer nada de lo que nos digas?"
+ },
+ {
+  "id": 44,
+  "type": "briefing_transmission",
+  "en": "Because, Zeratul, I'm no longer the mindless murderess whom you fought on Char. The Overmind is dead. Whatever warped control it once had over me is gone. I know that this is a lot to take in all at once, but you've got to believe me! There's more at stake here than-",
+  "tr": "Porque, Zeratul, ya no soy esa asesina inconsciente contra la que luchaste en Char. La Supermente está muerta y el malévolo control que ejercía sobre mí ha desaparecido. Sé que todo esto es difícil de asimilar, ¡pero debéis creerme! Hay mucho más en juego que...",
+  "ref": "Porque, Zeratul, ya no soy esa asesina inconsciente contra la que luchaste en Char. La Supermente está muerta y el malévolo control que ejercía sobre mí ha desaparecido. Sé que todo esto es difícil de asimilar, ¡pero debéis creerme! Hay mucho más en juego que..."
+ },
+ {
+  "id": 45,
+  "type": "briefing_transmission",
+  "en": "She lies! She is infested to the core! I for one will not listen to any of this-",
+  "tr": "¡Miente! ¡Está infestada hasta la médula! No estoy dispuesto a escuchar nada de esta...",
+  "ref": "¡Miente! ¡Está infestada hasta la médula! No estoy dispuesto a escuchar nada de esta..."
+ },
+ {
+  "id": 46,
+  "type": "briefing_transmission",
+  "en": "Silence, Judicator. Continue, Kerrigan.",
+  "tr": "Silencio, Judicator. Continúa, Kerrigan.",
+  "ref": "Silencio, Judicator. Continúa, Kerrigan."
+ },
+ {
+  "id": 47,
+  "type": "briefing_transmission",
+  "en": "Apparently, many of the renegade Cerebrates, commanded by Daggoth, have merged into a new Overmind. Fortunately, the creature is still in its infant stages. It can't control the Swarm yet, but Daggoth and the others still have control over most of the Broods. The two Cerebrates you killed here were part of Daggoth's forces.\n\nLook, I don't need to tell you all what might happen if that thing reaches maturity. I can guarantee you that should it awaken, it'll take full control of me just like it did before. I don't want that to happen, and I'm pretty sure you don't want it to happen either.",
+  "tr": "Al parecer, muchos de los cerebrados renegados dirigidos por Daggoth se han fusionado en una nueva Supermente. Por suerte, la criatura aún se está gestando, así que no puede controlar al Enjambre, pero Daggoth y los otros siguen dominando a la mayoría de las proles. Los dos cerebrados a los que habéis matado aquí eran parte de las fuerzas de Daggoth.\n\nMirad, no necesito deciros lo que podría pasar si esa cosa alcanza la madurez. Os aseguro que, si llega a despertar, se apoderará de mí por completo, como ya lo hizo antes. No quiero que eso ocurra, y seguro que vosotros tampoco.",
+  "ref": "Al parecer, muchos de los cerebrados renegados dirigidos por Daggoth se han fusionado en una nueva Supermente. Por suerte, la criatura aún se está gestando, así que no puede controlar al Enjambre, pero Daggoth y los otros siguen dominando a la mayoría de las proles. Los dos cerebrados a los que habéis matado aquí eran parte de las fuerzas de Daggoth.\n\nMirad, no necesito deciros lo que podría pasar si esa cosa alcanza la madurez. Os aseguro que, si llega a despertar, se apoderará de mí por completo, como ya lo hizo antes. No quiero que eso ocurra, y seguro que vosotros tampoco."
+ },
+ {
+  "id": 48,
+  "type": "briefing_transmission",
+  "en": "Even if what you say is true, our priority is to save this world, not assault the new Overmind! We must find the crystals Uraj and Khalis before we are all vanquished.",
+  "tr": "Incluso si lo que dices es cierto, nuestra prioridad es salvar este mundo, no atacar a la nueva Supermente. ¡Debemos encontrar los cristales Uraj y Khalis antes de que nos destruyan!",
+  "ref": "Incluso si lo que dices es cierto, nuestra prioridad es salvar este mundo, no atacar a la nueva Supermente. ¡Debemos encontrar los cristales Uraj y Khalis antes de que nos destruyan!"
+ },
+ {
+  "id": 49,
+  "type": "briefing_transmission",
+  "en": "Then I'll help you with your search. If you can defeat the renegade Zerg gathered here, it'll weaken the efforts of Daggoth and his ilk.",
+  "tr": "Entonces, os ayudaré a buscarlos. Si derrotáis a los zerg renegados que hay aquí, debilitaréis las fuerzas de Daggoth y a sus secuaces.",
+  "ref": "Entonces, os ayudaré a buscarlos. Si derrotáis a los zerg renegados que hay aquí, debilitaréis las fuerzas de Daggoth y a sus secuaces."
+ },
+ {
+  "id": 50,
+  "type": "briefing_transmission",
+  "en": "My children, you must put aside your fears and misgivings to accomplish what must be done. For the time being, Kerrigan will assist you in your endeavors. Though she has been your enemy, it is enough that we share the same agenda now. Allow her time enough to prove herself to you, and you may find her to be a valued ally. For now, you must focus on the task at hand. Search for the Uraj on the planet Braxis, and let nothing stop you from recovering it.",
+  "tr": "Hijos míos, debéis dejar de lado vuestros temores y disputas en aras de lo que debe hacerse. Kerrigan os ayudará con vuestro cometido. Aunque haya sido nuestra enemiga, ahora compartimos un mismo propósito. Permitid que pruebe su valía y puede que descubráis una valiosa aliada en ella. Ahora, concentraos en la tarea que tenemos entre manos. Buscad el cristal Uraj en el planeta Braxis y que nada os impida recuperarlo.",
+  "ref": "Hijos míos, debéis dejar de lado vuestros temores y disputas en aras de lo que debe hacerse. Kerrigan os ayudará con vuestro cometido. Aunque haya sido nuestra enemiga, ahora compartimos un mismo propósito. Permitid que pruebe su valía y puede que descubráis una valiosa aliada en ella. Ahora, concentraos en la tarea que tenemos entre manos. Buscad el cristal Uraj en el planeta Braxis y que nada os impida recuperarlo."
+ },
+ {
+  "id": 51,
+  "type": "briefing_transmission",
+  "en": "We will do what you ask, Matriarch. But you cannot expect us to forgive Kerrigan's crimes against our race! Executor, prepare our forces. We shall debark for the planet Braxis before the next moonrise.",
+  "tr": "Haremos lo que pides, Matriarca. ¡Pero no esperes que perdonemos los crímenes de Kerrigan contra nuestra raza! Ejecutor, prepara nuestras fuerzas. Pondremos rumbo al planeta Braxis antes de la próxima luna.",
+  "ref": "Haremos lo que pides, Matriarca. ¡Pero no esperes que perdonemos los crímenes de Kerrigan contra nuestra raza! Ejecutor, prepara nuestras fuerzas. Pondremos rumbo al planeta Braxis antes de la próxima luna."
+ },
+ {
+  "id": 53,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Executor, we have a problem. Our warp matrix was damaged\n               during transit. Because of the extensive damage, we will be\n               unable to warp-in stargates to this location!",
+  "tr": "ARTANIS\nEjecutor, tenemos un problema. Nuestra matriz de distorsión resultó dañada durante el tránsito. ¡Debido a la magnitud de los daños, no podremos invocar puertos estelares en esta zona!",
+  "ref": "ARTANIS\nEjecutor, tenemos un problema. Nuestra matriz de distorsión ha resultado dañada. ¡No podemos invocar portales estelares en la zona!"
+ },
+ {
+  "id": 83,
+  "type": "text",
+  "en": "          Kerrigan has been killed.",
+  "tr": "          Kerrigan ha muerto.",
+  "ref": "     Kerrigan ha muerto."
+ },
+ {
+  "id": 103,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               The Crystal's here, boys!  Send in a probe to gather\n               it up and our work here is done.",
+  "tr": "KERRIGAN\n¡El cristal está aquí, chicos! Enviad una sonda para recogerlo y habremos terminado nuestro trabajo.",
+  "ref": "KERRIGAN\n¡El cristal está aquí, chicos! Enviad una sonda para recogerlo y habremos terminado nuestro trabajo."
+ },
+ {
+  "id": 105,
+  "type": "transmission",
+  "en": "          ZERATUL\n               You have done well, Kerrigan.  There is more \n               to you than it seems.  Perhaps I have misjudged you.",
+  "tr": "ZERATUL\nLo has hecho bien, Kerrigan. Hay más en ti de lo que parece. Tal vez te haya juzgado mal.",
+  "ref": "ZERATUL\nLo has hecho bien, Kerrigan. Hay más en ti de lo que parece. Tal vez te haya juzgado mal."
+ },
+ {
+  "id": 106,
+  "type": "objectives",
+  "en": "PROTOSS 4:\"THE QUEST FOR URAJ\"\n- Bring Kerrigan to the Uraj crystal.\n- Kerrigan must survive.",
+  "tr": "PROTOSS 4: \"LA BÚSQUEDA DEL CRISTAL URAJ\"\n- Llevar a Kerrigan hasta el cristal Uraj.\n- Kerrigan debe sobrevivir.",
+  "ref": "PROTOSS 4: \"LA BÚSQUEDA DEL CRISTAL URAJ\"\n- Llevar a Kerrigan hasta el cristal Uraj.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 108,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Given our history, I can't say I blame ya'.  Let's\n               just get the job done.",
+  "tr": "KERRIGAN\nDados los antecedentes, no te culpo. Acabemos con esto.",
+  "ref": "KERRIGAN\nDados los antecedentes, no te culpo. Acabemos con esto."
+ },
+ {
+  "id": 111,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Explain something to me,  Zeratul. Why would your people leave\n               such a sacred crystal in the hands of these Terrans?",
+  "tr": "KERRIGAN\nDime una cosa, Zeratul. ¿Por qué tu pueblo dejó un cristal sagrado como ese en manos de los terran?",
+  "ref": "KERRIGAN\nDime una cosa, Zeratul. ¿Por qué tu pueblo dejó un cristal sagrado como ese en manos de los terran?"
+ },
+ {
+  "id": 114,
+  "type": "transmission",
+  "en": "          ZERATUL\n               We didn't. Long ago, this world was a Protoss colony called\n               Khyrador. When the strife between our tribes escalated, this\n               planet and the Uraj Crystal were abandoned. These Terrans\n               have come here only recently.",
+  "tr": "ZERATUL\nNo lo hicimos. Hace mucho tiempo, este mundo fue una colonia protoss llamada Khyrador. Cuando la lucha entre nuestras tribus se intensificó, abandonamos el planeta y el cristal Uraj. Los terran llegaron aquí no hace mucho.",
+  "ref": "ZERATUL\nNo lo hicimos. Hace mucho tiempo, este mundo fue una colonia protoss llamada Khyrador. Cuando la lucha entre nuestras tribus se intensificó, abandonamos el planeta y el cristal Uraj. Los terran llegaron aquí no hace mucho."
+ },
+ {
+  "id": 156,
+  "type": "map_name",
+  "en": "UEDAIP xP4",
+  "tr": ""
+ },
+ {
+  "id": 157,
+  "type": "text",
+  "en": "Secret Documents found!",
+  "tr": "¡Documentos secretos encontrados!"
+ },
+ {
+  "id": 161,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ }
+]

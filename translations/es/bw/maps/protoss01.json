@@ -1,0 +1,187 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Escape From Aiur",
+  "tr": "Huida de Aiur",
+  "ref": "Huida de Aiur"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Khalai Survivors",
+  "tr": "Supervivientes khalai",
+  "ref": "Supervivientes khalai"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm ",
+  "tr": "Enjambre zerg ",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 22,
+  "type": "map_name",
+  "en": "UEDAIP xP1\nKuuls was here",
+  "tr": "",
+  "ref": "- Llevar a Zeratul hasta el portal.\n- Zeratul debe sobrevivir."
+ },
+ {
+  "id": 37,
+  "type": "briefing_transmission",
+  "en": "Greetings, Executor. Though we all grieve for the loss of mighty Tassadar, we must find the resolve to carry on. He sacrificed himself to destroy the Overmind, but many Zerg still rage across our ruined homeworld. Without the Conclave to lead us, or the protection of our great fleets, it seems we must fend for ourselves.",
+  "tr": "Saludos, Ejecutor. Aunque todos lloramos la pérdida del poderoso Tassadar, debemos reunir fuerzas para seguir adelante. Se sacrificó para destruir a la Supermente, pero aún hay muchos zerg que causan estragos en nuestro arruinado mundo. Sin la guía del Cónclave ni la protección de nuestras grandes flotas, tendremos que valernos por nosotros mismos.",
+  "ref": "Saludos, Ejecutor. Aunque todos lloramos la pérdida del poderoso Tassadar, debemos reunir fuerzas para seguir adelante. Se sacrificó para destruir a la Supermente, pero aún hay muchos zerg que causan estragos en nuestro arruinado mundo. Sin la guía del Cónclave ni la protección de nuestras grandes flotas, tendremos que valernos por nosotros mismos."
+ },
+ {
+  "id": 38,
+  "type": "briefing_transmission",
+  "en": "Aldaris is correct, Executor. As we have both seen, the Zerg will not halt their rampage until every last one of us is dead. I suggest that we retreat to our last functional warp gate and travel to where the Zerg cannot follow us.",
+  "tr": "Aldaris tiene razón, Ejecutor. Está claro que los zerg no pararán hasta vernos muertos. Propongo que avancemos hacia el último de los portales de distorsión que aún queda en activo y lo usemos para ir adonde los zerg no puedan seguirnos.",
+  "ref": "Aldaris tiene razón, Ejecutor. Está claro que los zerg no pararán hasta vernos muertos. Propongo que avancemos hacia el último de los portales de distorsión que aún queda en activo y lo usemos para ir adonde los zerg no puedan seguirnos."
+ },
+ {
+  "id": 39,
+  "type": "briefing_transmission",
+  "en": "With all due respect, Zeratul, the Protoss do not run from their enemies. Aiur is our homeworld. It is here that we shall make our stand!",
+  "tr": "Con el debido respeto, Zeratul: los protoss no huyen de sus enemigos. Aiur es nuestro mundo, ¡es aquí donde debemos hacerles frente!",
+  "ref": "Con el debido respeto, Zeratul: los protoss no huyen de sus enemigos. Aiur es nuestro mundo, ¡es aquí donde debemos hacerles frente!"
+ },
+ {
+  "id": 40,
+  "type": "briefing_transmission",
+  "en": "Just as your Conclave did? They are dead now, Aldaris, dead because they allowed their pride to blind their reason. Only if we learn from their mistakes can we live to avenge them. Now, Executor, I know of a place where we can find solace. It is Shakuras, the secret homeworld of my people the Dark Templar.",
+  "tr": "¿Igual que hizo vuestro Cónclave? Ahora están muertos, Aldaris, porque dejaron que el orgullo cegara a la razón. Solo si aprendemos de sus errores podremos vivir para vengarlos. Bien, Ejecutor, conozco un lugar donde refugiarnos: Shakuras, el hogar secreto de mi pueblo, los templarios tétricos.",
+  "ref": "¿Igual que hizo vuestro Cónclave? Ahora están muertos, Aldaris, porque dejaron que el orgullo cegara a la razón. Solo si aprendemos de sus errores podremos vivir para vengarlos. Bien, Ejecutor, conozco un lugar donde refugiarnos: Shakuras, el hogar secreto de mi pueblo, los templarios tétricos."
+ },
+ {
+  "id": 41,
+  "type": "briefing_transmission",
+  "en": "Your people? We would be seen as tyrants to them! Why would they shelter us?",
+  "tr": "¿Tu pueblo? ¡Nos consideran opresores! ¿Por qué habrían de acogernos?",
+  "ref": "¿Tu pueblo? ¡Nos consideran opresores! ¿Por qué habrían de acogernos? "
+ },
+ {
+  "id": 42,
+  "type": "briefing_transmission",
+  "en": "Have I not pledged myself to your cause? Not all beings are as unforgiving as your lamented Conclave, Aldaris.",
+  "tr": "¿Acaso no he jurado defender vuestra causa? No todos somos tan inflexibles como tu bienamado Cónclave, Aldaris.",
+  "ref": "¿Acaso no he jurado defender vuestra causa? No todos somos tan inflexibles como tu bienamado Cónclave, Aldaris."
+ },
+ {
+  "id": 43,
+  "type": "briefing_transmission",
+  "en": "You are right, of course. Executor, Zeratul shall find us passage to the warp gate. After the gate has been secured, Fenix and the new Praetor Artanis shall lead our surviving brethren to Shakuras.",
+  "tr": "Tienes razón. Ejecutor, Zeratul encontrará la manera de que lleguemos al portal. Cuando el portal esté asegurado, Fénix y el nuevo pretor Artanis conducirán a nuestros hermanos supervivientes hasta Shakuras.",
+  "ref": "Tienes razón. Ejecutor, Zeratul encontrará la manera de que lleguemos al portal. Cuando el portal esté asegurado, Fénix y el nuevo pretor Artanis conducirán a nuestros hermanos supervivientes hasta Shakuras."
+ },
+ {
+  "id": 44,
+  "type": "briefing_transmission",
+  "en": "Executor, I am Artanis. Though I have only recently been appointed Praetor, you can trust that I will uphold the honor and traditions of the Templar.",
+  "tr": "Ejecutor, soy Artanis. Aunque mi nombramiento como Pretor es reciente, puedes confiar en que defenderé a ultranza el honor y las tradiciones de los templarios.",
+  "ref": "Ejecutor, soy Artanis. Aunque mi nombramiento como Pretor es reciente, puedes confiar en que defenderé a ultranza el honor y las tradiciones de los templarios."
+ },
+ {
+  "id": 45,
+  "type": "briefing_transmission",
+  "en": "We shall see. ",
+  "tr": "Ya lo veremos. ",
+  "ref": "Ya lo veremos."
+ },
+ {
+  "id": 46,
+  "type": "briefing_transmission",
+  "en": "Hey boys, mind if we tag along? I figure headin' anywhere's got to be better than stayin' here with the Zerg!",
+  "tr": "Eh, chicos, ¿os importa que me apunte? ¡Cualquier cosa es mejor que quedarse aquí con los zerg!",
+  "ref": "Eh, chicos, ¿os importa que me apunte? ¡Cualquier cosa es mejor que quedarse aquí con los zerg!"
+ },
+ {
+  "id": 47,
+  "type": "briefing_transmission",
+  "en": "Commander Raynor. \nAs ever, your assistance is appreciated. We would be honored if you joined us.",
+  "tr": "Comandante Raynor. \nComo siempre, agradecemos tu ayuda. Será un honor que te unas a nosotros.",
+  "ref": "Comandante Raynor, como siempre, agradecemos tu ayuda. Será un honor que te unas a nosotros."
+ },
+ {
+  "id": 48,
+  "type": "objectives",
+  "en": "PROTOSS 1: \"ESCAPE FROM AIUR\"\n- Bring Zeratul to the Warp Gate.\n- Zeratul must survive.\n- Transport units through the Warp Gate to get them on Shakuras.",
+  "tr": "PROTOSS 1: \"HUIDA DE AIUR\"\n- Llevar a Zeratul hasta el portal de distorsión.\n- Zeratul debe sobrevivir.\n- Transportar unidades a través del portal de distorsión para llevarlas a Shakuras.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 55,
+  "type": "transmission",
+  "en": "          ZERATUL\n               We should destroy these nydus canals so as\n               to stem the flow of Zerg reinforcements through\n               them.",
+  "tr": "ZERATUL\nDeberíamos destruir estas redes nydus para evitar que lleguen refuerzos zerg a través de ellas.",
+  "ref": "ZERATUL\nDeberíamos destruir estos canales nydus para evitar que lleguen refuerzos zerg a través de ellos."
+ },
+ {
+  "id": 57,
+  "type": "transmission",
+  "en": "          TEMPLAR\n               En Taro Adun, Zeratul! This is all that remains of our forces in this \n               province. We have found the location of the warp gate, but there\n               is a sizeable Zerg force blocking the way.",
+  "tr": "TEMPLARIO\n¡En Taro Adun, Zeratul! Esto es cuanto queda de nuestras fuerzas en esta provincia. Hemos descubierto la ubicación del portal, pero una considerable hueste zerg bloquea el acceso.",
+  "ref": "TEMPLARIO\n¡En Taro Adun, Zeratul! Esto es cuanto queda de nuestras fuerzas en esta provincia. Hemos descubierto la ubicación del portal, pero una considerable hueste zerg bloquea el acceso."
+ },
+ {
+  "id": 59,
+  "type": "text",
+  "en": "          Zeratul has been killed.",
+  "tr": "          Zeratul ha muerto.",
+  "ref": "     Zeratul ha muerto."
+ },
+ {
+  "id": 61,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Ah, it is good to see more of our brethren\n               on the battlefield.",
+  "tr": "ZERATUL\nAh, ¡qué gusto ver a tantos hermanos en el campo de batalla!",
+  "ref": "ZERATUL\nAh, ¡qué gusto ver a tantos hermanos en el campo de batalla!"
+ },
+ {
+  "id": 102,
+  "type": "transmission",
+  "en": "          ZEALOT\n               En Taro Adun! There is no time to waste. We\n               must join our brethren in battle.",
+  "tr": "FANÁTICO\n¡En Taro Adun! No hay tiempo que perder. Debemos unirnos a nuestros hermanos en la batalla.",
+  "ref": "FANÁTICO\n¡En Taro Adun! No hay tiempo que perder. Debemos unirnos a nuestros hermanos en la batalla."
+ },
+ {
+  "id": 202,
+  "type": "unit_name",
+  "en": "Jim Raynor",
+  "tr": "Jim Raynor"
+ },
+ {
+  "id": 321,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Executor, I have located the warp gate.  We\n               must hurry and evacuate the Khalai survivors\n               before the Zerg return!",
+  "tr": "ZERATUL\nEjecutor, he localizado el portal. ¡Debemos darnos prisa y evacuar a los supervivientes khalai antes de que regresen los zerg!",
+  "ref": "ZERATUL\nEjecutor, he localizado el portal. ¡Debemos darnos prisa y evacuar a los supervivientes khalai antes de que regresen los zerg!"
+ },
+ {
+  "id": 361,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Just worry about getting your people through the gate,  Executor.\n               Fenix and I will hang back and protect our flank until everyone is \n               through.",
+  "tr": "RAYNOR\nAsegúrate de que tu gente atraviesa el portal, Ejecutor. Fénix y yo nos quedaremos atrás y protegeremos nuestro flanco hasta que todos hayan cruzado.",
+  "ref": "RAYNOR\nAsegúrate de que tu gente atraviesa el portal, Ejecutor. Fénix y yo nos quedaremos atrás y protegeremos nuestro flanco hasta que todos hayan cruzado."
+ },
+ {
+  "id": 425,
+  "type": "briefing_objectives",
+  "en": "- Bring Zeratul to the Warp Gate.\n- Zeratul must survive.\n- Transport units through the Warp Gate to get them on Shakuras.",
+  "tr": "- Llevar a Zeratul hasta el portal de distorsión.\n- Zeratul debe sobrevivir.\n- Transportar unidades a través del portal de distorsión para llevarlas a Shakuras."
+ },
+ {
+  "id": 426,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 427,
+  "type": "transmission",
+  "en": "          BONUS OBJECTIVE\n              Move units through the Warp Gate to use them on Shakuras.",
+  "tr": "OBJETIVO ADICIONAL\nHacer pasar a las unidades por el portal de distorsión para usarlas en Shakuras."
+ }
+]

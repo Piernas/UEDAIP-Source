@@ -1,0 +1,136 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "UEDAIP xP5",
+  "tr": "",
+  "ref": "La batalla de Braxis"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "The Battle of Braxis",
+  "tr": "La batalla de Braxis"
+ },
+ {
+  "id": 11,
+  "type": "briefing_transmission",
+  "en": "Executor! Our sensors have just identified a large group of Terran vessels. However, their configuration profile is unlike any Terran group yet encountered. We are receiving a transmission from the fleet's command ship, identifying itself as the Aleksander.",
+  "tr": "¡Ejecutor! Nuestros sensores acaban de identificar un gran grupo de naves terran. Sin embargo, su configuración táctica no se parece a la de ningún grupo terran visto hasta ahora. Hemos recibido una transmisión de la nave al mando de la flota, que se identifica como el Aleksander.",
+  "ref": "¡Ejecutor! Nuestros sensores detectan un gran grupo de naves terran con una configuración táctica nunca antes vista. Hemos recibido una transmisión de la nave al mando de la flota, identificada como Aleksander."
+ },
+ {
+  "id": 12,
+  "type": "briefing_transmission",
+  "en": "Protoss Commander, I am Admiral Alexei Stukov of the United Earth Directorate. We are here to take control of the Terran Dominion and all of its outlying colonies. You are in direct violation of Terran space and have openly attacked Terran troops. Lower your shields and power down your weapons systems. The UED will be taking custody of your ships and whatever spoils you have garnered from this planet.",
+  "tr": "Comandante protoss, soy el almirante Alexei Stukov del Directorio de la Unión Terrestre. Venimos a asumir el control del Dominio terran y de todas sus colonias periféricas. Están violando nuestro territorio y han atacado abiertamente a tropas terran. Bajen los escudos y desactiven sus sistemas de armamento. Sus naves y cualquier botín que hayan obtenido de este planeta quedarán bajo custodia del DUT.",
+  "ref": "Comandante protoss, soy el almirante Alexei Stukov del Directorio de la Unión Terrestre. Venimos a asumir el control del Dominio terran y de todas sus colonias periféricas. Están violando nuestro territorio y han atacado abiertamente a tropas terran. Bajen los escudos y desactiven sus sistemas de armamento. Sus naves y cualquier botín que hayan obtenido de este planeta quedarán bajo custodia del DUT."
+ },
+ {
+  "id": 13,
+  "type": "briefing_transmission",
+  "en": "United Earth Directorate? Raynor spoke of the distant Terran homeworld called Earth. These humans have come a long way to make war on us. ",
+  "tr": "¿El Directorio de la Unión Terrestre? Raynor habló del lejano mundo terran llamado Tierra. ¡Estos humanos han recorrido mucho camino para declararnos la guerra!",
+  "ref": "¿El Directorio de la Unión Terrestre? Raynor habló del lejano mundo terran llamado Tierra. ¡Estos humanos han recorrido mucho camino para declararnos la guerra!"
+ },
+ {
+  "id": 14,
+  "type": "briefing_transmission",
+  "en": "Have faith, Zeratul! You almost sound as if you fear these humans. What are they to such as we? Was it not we who defeated the dreaded Overmind?",
+  "tr": "¡Coraje, Zeratul! Casi parece que temas a esos humanos. ¿Qué son para alguien como nosotros? ¿Acaso no hemos destruido a la Supermente?",
+  "ref": "¡Coraje, Zeratul! Casi parece que temas a esos humanos. ¿Qué son para alguien como nosotros? ¿Acaso no hemos destruido a la Supermente?"
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "Yes, Artanis. We did vanquish the Overmind. But we did so with the help of humans. Do not be so quick to underestimate them.",
+  "tr": "Sí, Artanis. Vencimos a la Supermente, pero lo conseguimos con la ayuda de los humanos. No te apresures a subestimarlos.",
+  "ref": "Sí, Artanis. Vencimos a la Supermente, pero lo conseguimos con la ayuda de los humanos. No te apresures a subestimarlos."
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "Of course. Executor, I shall test the mettle of these humans by scouting ahead of your ships, and finding a way through this blockade! \n\nEn Taro Tassadar!",
+  "tr": "Está bien. Ejecutor, pondré a prueba el temple de esos humanos con una incursión de exploración por delante de tus naves para encontrar una forma de romper el bloqueo.\n\n¡En Taro Tassadar!",
+  "ref": "Está bien. Ejecutor, pondré a prueba el temple de esos humanos con una incursión de exploración para encontrar una forma de romper el bloqueo.\n\n¡En Taro Tassadar!"
+ },
+ {
+  "id": 18,
+  "type": "force",
+  "en": "Comments",
+  "tr": "Comentarios",
+  "ref": "Comentarios"
+ },
+ {
+  "id": 19,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 20,
+  "type": "force",
+  "en": "UED Blockade",
+  "tr": "Bloqueo del DUT",
+  "ref": "Bloqueo del DUT"
+ },
+ {
+  "id": 21,
+  "type": "force",
+  "en": "Protoss Reconnaissance Force",
+  "tr": "Fuerza de reconocimiento protoss",
+  "ref": "Fuerza de reconocimiento protoss"
+ },
+ {
+  "id": 37,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Reinforements are on route now, young templar.",
+  "tr": "ZERATUL\nLos refuerzos están de camino, joven templario.",
+  "ref": "ZERATUL\nLos refuerzos están de camino, joven templario."
+ },
+ {
+  "id": 81,
+  "type": "text",
+  "en": "\tArtanis has been killed.",
+  "tr": "\tArtanis ha muerto.",
+  "ref": "\tArtanis ha muerto."
+ },
+ {
+  "id": 110,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Executor, with the power generator destroyed, the missile\n               turrets on this platform are no longer operational. However, we\n               will need reinforcements to finish the job.",
+  "tr": "ARTANIS\nEjecutor, al destruir el generador de energía, las torretas de misiles de esta plataforma han quedado deshabilitadas. Sin embargo, necesitamos refuerzos para completar nuestra misión.",
+  "ref": "ARTANIS\nEjecutor, al destruir el generador de energía, las torretas de misiles de esta plataforma han quedado deshabilitadas. Sin embargo, necesitamos refuerzos para completar nuestra misión."
+ },
+ {
+  "id": 290,
+  "type": "unit_name",
+  "en": "Unprocessed Ore",
+  "tr": "Mineral sin procesar"
+ },
+ {
+  "id": 336,
+  "type": "briefing_objectives",
+  "en": "- Destroy all power generators to pierce the UED blockade.\n- Artanis must survive.",
+  "tr": "- Destruir todos los generadores de energía para romper el bloqueo del DUT.\n- Artanis debe sobrevivir."
+ },
+ {
+  "id": 337,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 355,
+  "type": "objectives",
+  "en": "PROTOSS 5: \"THE BATTLE OF BRAXIS\"\n- Destroy all power generators to pierce the UED blockade.\n- Artanis must survive.\nBONUS:\n- Destroy Control Towers, Science Facilities, Barracks or Factories to weaken the UED",
+  "tr": "PROTOSS 5: \"LA BATALLA DE BRAXIS\"\n- Destruir todos los generadores de energía para romper el bloqueo del DUT.\n- Artanis debe sobrevivir.\nBONIFICACIÓN:\n- Destruir torres de control, instalaciones científicas, barracones o fábricas para debilitar al DUT"
+ },
+ {
+  "id": 356,
+  "type": "transmission",
+  "en": "          BONUS OBJECTIVE:\n              Destroy Control Towers, Science Facilities, Barracks or Factories to \n              weaken the UED when you next meet them.",
+  "tr": "OBJETIVO ADICIONAL DE LA MISIÓN:\nDestruir torres de control, instalaciones científicas, barracones o fábricas para debilitar al DUT cuando os enfrentéis de nuevo a él."
+ }
+]

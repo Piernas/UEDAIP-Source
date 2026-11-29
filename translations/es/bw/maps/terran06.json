@@ -1,0 +1,137 @@
+[
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Emperor's Flight",
+  "tr": "La huida del emperador"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "UED Strike Team",
+  "tr": "Unidad de asalto del DUT",
+  "ref": "Unidad de asalto del DUT"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Raynor's Alliance",
+  "tr": "Alianza de Raynor",
+  "ref": "Refugiados protoss"
+ },
+ {
+  "id": 14,
+  "type": "force",
+  "en": "Confederate Resistance/Zerg Swarm",
+  "tr": "Resistencia confederada/Enjambre zerg"
+ },
+ {
+  "id": 28,
+  "type": "transmission",
+  "en": "          STUKOV\n               Good work, Captain. The command center is \n               destroyed, but it looks like Mengsk and Raynor \n               will try to escape through the warp gate. Make \n               ready to move in and intercept their vessel before...\n\n               Wait, I've just picked up multiple Zerg signals coming \n               in from the northeast. That's Duran's position, but he \n               seems to have moved his forces out of place! \n               Lieutenant Duran, this is Stukov! Come in! I'm tracking \n               a massive Zerg swarm in your quadrant! Respond, damnit!",
+  "tr": "STUKOV\nBuen trabajo, Capitán. Hemos destruido el centro de mando, pero parece que Mengsk y Raynor intentarán escapar por el portal de distorsión. Prepárese para entrar e interceptar su nave antes de que...\n\nEspere, acabo de captar varias señales zerg procedentes del noreste. Esa es la posición de Duran, ¡pero parece haber movido sus tropas de sitio! ¡Teniente Duran, aquí Stukov! ¡Conteste! ¡Detecto un enjambre zerg inmenso en su cuadrante! ¡Responda, maldita sea!",
+  "ref": "STUKOV\nBuen trabajo, Capitán. Hemos destruido el centro de mando, pero parece que Mengsk y Raynor intentarán escapar por el portal. Prepárese para interceptar la nave antes de que huyan... Espere, acabo de captar varias señales zerg procedentes del noreste. Esa es la posición de Duran, ¡pero parece haber cambiado la ubicación de sus tropas! ¡Teniente Duran, aquí Stukov! ¡Conteste! ¡Detecto un enjambre zerg inmenso en su cuadrante! ¡Responda, maldita sea!"
+ },
+ {
+  "id": 29,
+  "type": "transmission",
+  "en": "          DURAN\n               That is strange, Vice Admiral. My scanners don't\n               show any Zerg at all. Maybe you have a technical\n               problem with your equipment?",
+  "tr": "DURAN\nQué extraño, Vicealmirante. Mis escáneres no muestran ni un solo zerg. ¿Es posible que tenga problemas técnicos con su equipo?",
+  "ref": "DURAN\nQué extraño, Vicealmirante. Mis escáneres no muestran ni un solo zerg. ¿Es posible que tenga problemas técnicos con su equipo?"
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          STUKOV\n               Lieutenant, if these Zerg get through, we'll never\n               be able to capture Mengsk! I'm giving you a direct\n               order to return to your position and reinforce my troops!",
+  "tr": "STUKOV\nTeniente, si esos zerg consiguen pasar, ¡jamás podremos capturar a Mengsk! ¡Le estoy dando una orden directa de que vuelva a su posición y refuerce mis tropas!",
+  "ref": "STUKOV\n¡Teniente, si esos zerg consiguen pasar, jamás podremos capturar a Mengsk! ¡Le estoy dando una orden directa de que vuelva a su posición y refuerce mis tropas!"
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          DURAN\n               Oh, I'm sorry sir, but it seems your signal's... fading\n               out. I couldn't... make out that last part. I'll try to...\n               reestablish contact later.",
+  "tr": "DURAN\nLo siento, señor, pero parece que estoy perdiendo... la señal. No he entendido... lo último. Intentaré... volver a establecer contacto más tarde.",
+  "ref": "DURAN\nLo siento, señor, pero parece que estoy perdiendo... la señal. No he entendido... lo último. Intentaré... volver a establecer contacto más tarde."
+ },
+ {
+  "id": 40,
+  "type": "transmission",
+  "en": "          STUKOV\n               Captain, the warp gate at the center of the \n               Protoss encampment has been activated! \n               Our sensors show that the gate's energies \n               are inciting the Zerg to attack. Be prepared \n               for anything, Captain.",
+  "tr": "STUKOV\nCapitán, han activado el portal de distorsión del centro del campamento protoss. Nuestros sensores indican que las energías del portal están incitando a los zerg a atacar. Prepárese para cualquier situación, Capitán.",
+  "ref": "STUKOV\n¡Capitán, han activado el portal de distorsión del centro del campamento protoss! Nuestros sensores indican que las energías del portal están incitando a los zerg a atacar. Prepárese para cualquier situación."
+ },
+ {
+  "id": 43,
+  "type": "transmission",
+  "en": "          STUKOV\n               Duran! Captain, your position will be overrun\n               by superior Zerg numbers within fifteen minutes.\n               I suggest you retreat back to the fleet immediately.\n               Inform Admiral DuGalle that I have a personal matter\n               to take care of...",
+  "tr": "STUKOV\n¡Duran! Capitán, los zerg, muy superiores en número, invadirán su posición en quince minutos. Le sugiero que se retire y regrese con la flota de inmediato. Informe al almirante DuGalle de que tengo que ocuparme de un asunto personal...",
+  "ref": "STUKOV\n¡Duran! Capitán, los zerg invadirán su posición en quince minutos. Le sugiero que se retire y regrese con la flota de inmediato. Informe al almirante DuGalle de que tengo que ocuparme de un asunto personal..."
+ },
+ {
+  "id": 50,
+  "type": "briefing_objectives",
+  "en": "- Destroy Raynor's command center.",
+  "tr": "- Destruir el centro de mando de Raynor.",
+  "ref": "- Destruir el centro de mando de Raynor."
+ },
+ {
+  "id": 55,
+  "type": "briefing_transmission",
+  "en": "Captain, we have tracked the fugitives Mengsk and Raynor to the devastated Protoss homeworld of Aiur. Apparently, these two have taken shelter within a fortified Protoss encampment that lies at the base of a fully functional warp gate...",
+  "tr": "Capitán, hemos rastreado a los fugitivos Mengsk y Raynor hasta Aiur, el planeta protoss devastado. Al parecer, se han refugiado en un campamento fortificado protoss que se sitúa en la base de un portal de distorsión totalmente operativo...",
+  "ref": "Capitán, hemos rastreado a los fugitivos Mengsk y Raynor hasta Aiur, el planeta protoss devastado. Al parecer, se han refugiado en un campamento fortificado protoss que se sitúa en la base de un portal de distorsión totalmente operativo..."
+ },
+ {
+  "id": 56,
+  "type": "briefing_transmission",
+  "en": "I don't understand this. Why would the Protoss harbor these men?",
+  "tr": "No lo entiendo. ¿Por qué iban los protoss a amparar a estos hombres?",
+  "ref": "No lo entiendo. ¿Por qué iban los protoss a amparar a estos hombres?"
+ },
+ {
+  "id": 57,
+  "type": "briefing_transmission",
+  "en": "I have no idea, Gerard, but the Protoss aren't our only problem. Our sensors have identified multiple Zerg broods surrounding the Protoss base. Presently, the broods seem to be passive, but there's no telling what might set them off.  Should the broods attack, we'd be hard pressed to hold them at bay.",
+  "tr": "No tengo ni idea, Gerard, pero los protoss no son nuestro único problema. Nuestros sensores han detectado varias proles de zerg alrededor de la base protoss. Por ahora, las proles parecen pasivas, pero no hay forma de saber qué podría activarlas.  Si las proles atacan, tendremos problemas para mantenerlas a raya.",
+  "ref": "No tengo ni idea, Gerard, pero los protoss no son nuestro único problema. Nuestros sensores han detectado varias proles de zerg alrededor de las bases protoss. Por ahora, las proles parecen pasivas, pero debemos proceder con cautela. Si las proles atacan, tendremos problemas para mantenerlas a raya."
+ },
+ {
+  "id": 58,
+  "type": "briefing_transmission",
+  "en": "I see. It is a risk we'll need to take. Mengsk represents a considerable threat to our agenda and must be eliminated. Captain, you will focus your attack against the rebel command center in the middle of the Protoss encampment.  That must be where Mengsk and Raynor are hiding. We will deploy our own Valkyrie frigates and tighten up our air defenses. Vice Admiral Stukov and Lieutenant Duran will provide cover for your forces, and insure that no external threats interfere with your mission.",
+  "tr": "Entiendo. Es un riesgo que tendremos que asumir. Mengsk representa una amenaza importante para nuestros planes y debe ser eliminado. Capitán, concentre su ataque contra el centro de mando rebelde que se encuentra en medio del campamento protoss.  Ahí se deben de ocultar Mengsk y Raynor. Desplegaremos nuestras propias fragatas valkiria y reforzaremos nuestras defensas aéreas. El vicealmirante Stukov y el teniente Duran cubrirán a sus tropas y garantizarán que ninguna amenaza externa interfiera con su misión.",
+  "ref": "Entiendo. Es un riesgo que tendremos que asumir. Mengsk representa una amenaza importante para nuestros planes y debe ser eliminado. Capitán, concentre su ataque contra el centro de mando rebelde que se encuentra en medio del campamento protoss. Ahí se deben de ocultar Mengsk y Raynor. Desplegaremos nuestras propias fragatas valkiria y reforzaremos nuestras defensas aéreas. El vicealmirante Stukov y el teniente Duran cubrirán a sus tropas y garantizarán que ninguna amenaza externa interfiera con su misión."
+ },
+ {
+  "id": 61,
+  "type": "objectives",
+  "en": "TERRAN 6: \"EMPEROR'S FLIGHT\"\n- Destroy Raynor's command center.",
+  "tr": "TERRAN 6: \"LA HUIDA DEL EMPERADOR\"\n- Destruir el centro de mando de Raynor.",
+  "ref": "TERRAN 6: \"LA HUIDA DEL EMPERADOR\"\n- Destruir el centro de mando de Raynor."
+ },
+ {
+  "id": 83,
+  "type": "unit_name",
+  "en": "Protoss Arbiter",
+  "tr": "Árbitro protoss"
+ },
+ {
+  "id": 209,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 269,
+  "type": "map_name",
+  "en": "UEDAIP xT6\n\nSpecial Credit - Connor5620, iquare, UEDCommander, Vorgozz",
+  "tr": "UEDAIP xT6\n\nMención especial - Connor5620, iquare, UEDCommander, Vorgozz"
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "The Drawing of the Web",
+  "tr": "El secuestro",
+  "ref": "El secuestro"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Telemantros Defenders",
+  "tr": "Defensores de Talematros",
+  "ref": "Defensores de Talematros"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          DURAN\n               My Queen, the last charge is set. Talematros will explode \n               on your command.",
+  "tr": "DURAN\nMi Reina, la última carga está colocada. Talematros explotará cuando lo ordenes."
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Very well. Cerebrate, send my minions down to the planet \n               and have them retrieve the Matriarch. Duran, ignite the \n               charges!",
+  "tr": "KERRIGAN\nMuy bien. Cerebrado, envía a mis esbirros al planeta para que recuperen a la Matriarca. ¡Duran, activa las cargas!"
+ },
+ {
+  "id": 34,
+  "type": "text",
+  "en": "          \u0004Duran's death is not something the Council would allow.\n                   Unexpectedly, you feel the urge to\u0006 CONTINUE\u0004...\n",
+  "tr": "          \u0004El Consejo no permitiría la muerte de Duran.\n                   Inesperadamente, sientes la necesidad de\u0006 CONTINUAR\u0004...\n",
+  "ref": "     Duran ha muerto"
+ },
+ {
+  "id": 38,
+  "type": "transmission",
+  "en": "          DURAN\n               This cluster is ready to overload.",
+  "tr": "DURAN\nEste grupo está listo para sobrecargarse."
+ },
+ {
+  "id": 43,
+  "type": "transmission",
+  "en": "          DURAN\n               Pylon cluster set to overload.",
+  "tr": "DURAN\nGrupo de pilones listo para la sobrecarga.",
+  "ref": "DURAN\nGrupo de pilones listo para la sobrecarga."
+ },
+ {
+  "id": 49,
+  "type": "transmission",
+  "en": "          DURAN\n               Charges set.",
+  "tr": "DURAN\nCargas colocadas.",
+  "ref": "DURAN\nCargas colocadas."
+ },
+ {
+  "id": 50,
+  "type": "transmission",
+  "en": "          DURAN\n               Ignition commencing.",
+  "tr": "DURAN\nIniciando la ignición."
+ },
+ {
+  "id": 51,
+  "type": "unit_name",
+  "en": "Protoss Scout",
+  "tr": "Explorador protoss",
+  "ref": "DURAN\nMi Reina, la última carga está colocada. Talematros explotará cuando lo ordenes."
+ },
+ {
+  "id": 94,
+  "type": "objectives",
+  "en": "ZERG 7: \"DRAWING OF THE WEB\"\n- Bring Duran to each beacon.\n- Duran must survive.",
+  "tr": "ZERG 7: \"EL SECUESTRO\"\n- Llevar a Duran a cada baliza.\n- Duran debe sobrevivir.",
+  "ref": "- Llevar a Duran a cada una de las\n  balizas zerg.\n- Duran debe sobrevivir."
+ },
+ {
+  "id": 95,
+  "type": "briefing_transmission",
+  "en": "Cerebrate, it's time we returned to Shakuras. I have some unfinished business with the Dark Templar Matriarch, Raszagal. I'll need to steal her from her tribe before we can finally assault the Overmind on Char. However, her defenders will not simply allow us to take her away.",
+  "tr": "Cerebrado, es hora de que regresemos a Shakuras. Tengo unos asuntos que tratar con Raszagal, la Matriarca de los templarios tétricos. Necesito apartarla de su tribu antes de poder atacar por fin a la Supermente de Char, pero sus defensores no se limitarán a dejar que me la lleve.",
+  "ref": "Cerebrado, es hora de que regresemos a Shakuras. Tengo unos asuntos que tratar con Raszagal, la Matriarca de los templarios tétricos. Necesito apartarla de su tribu antes de poder atacar a la Supermente de Char, pero sus defensores no me lo pondrán fácil para secuestrarla."
+ },
+ {
+  "id": 96,
+  "type": "briefing_transmission",
+  "en": "The pylon clusters are generating some sort of electromagnetic field that is preventing our flyers from maneuvering. We won't have any air support at all.",
+  "tr": "Los grupos de pilones generan una especie de campo electromagnético que impide maniobrar a nuestros zerg voladores. No tendremos apoyo aéreo.",
+  "ref": "Además, los grupos de pilones generan un campo electromagnético que impide maniobrar a nuestros zerg voladores. No tendremos apoyo aéreo."
+ },
+ {
+  "id": 97,
+  "type": "briefing_transmission",
+  "en": "Then we'll need some new strategy...",
+  "tr": "Entonces necesitamos una nueva estrategia...",
+  "ref": "Entonces necesitamos una nueva estrategia..."
+ },
+ {
+  "id": 98,
+  "type": "briefing_transmission",
+  "en": "Perhaps it would be best if we staged some kind of diversion, my Queen,  and claimed the Matriarch during the confusion.",
+  "tr": "Quizás deberíamos preparar una distracción, mi Reina; podríamos hacernos con la Matriarca aprovechando la confusión.",
+  "ref": "Quizás deberíamos preparar una distracción, mi Reina; podríamos hacernos con la Matriarca aprovechando la confusión."
+ },
+ {
+  "id": 99,
+  "type": "briefing_transmission",
+  "en": "What did you have in mind, Duran?",
+  "tr": "¿Qué se te ha ocurrido, Duran?",
+  "ref": "¿Qué se te ha ocurrido, Duran?"
+ },
+ {
+  "id": 100,
+  "type": "briefing_transmission",
+  "en": "The Protoss outpost of Talematros is built upon a large mesa and is essentially impregnable to ground attacks. However, Talematros is fueled and supported by a number of adjacent pylon clusters. I believe that if we can cause a surge within those pylon clusters, we can cause Talematros' power grids to overload. The resulting explosion will be the perfect cover for retrieving the Matriarch.",
+  "tr": "La avanzada protoss en Talematros se alza sobre una gran meseta, así que un asalto por tierra es inviable. Sin embargo, Talematros se sustenta de varios grupos de pilones contiguos. Si provocamos una subida de tensión en esos grupos, podríamos sobrecargar la red de energía de Talematros, y la consiguiente explosión será la tapadera perfecta para llevarnos a la Matriarca.",
+  "ref": "La avanzada protoss en Talematros se alza sobre una gran meseta, así que un asalto por tierra es inviable. Sin embargo, Talematros se sustenta de grupos de pilones. Si provocamos una subida de tensión en el radio de los pilones, podríamos sobrecargar la red de energía de Talematros y la consiguiente explosión nos servirá de distracción para secuestrar a la Matriarca."
+ },
+ {
+  "id": 101,
+  "type": "briefing_transmission",
+  "en": "Clean, simple, devious. I like it. Make it happen Duran. Cerebrate, you'll provide cover for Duran as he infiltrates the pylon clusters. Let nothing stand in our way!",
+  "tr": "Limpio, sencillo y retorcido: me gusta. Adelante, Duran. Cerebrado, darás cobertura a Duran mientras se infiltra en los grupos de pilones. ¡No os detengáis ante nada!",
+  "ref": "Limpio, sencillo y retorcido: me gusta. Adelante, Duran. Cerebrado, darás cobertura a Duran mientras se infiltra en los grupos de pilones. ¡No os detengáis ante nada!"
+ },
+ {
+  "id": 102,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 164,
+  "type": "unit_name",
+  "en": "Protoss Arbiter",
+  "tr": "Árbitro protoss"
+ },
+ {
+  "id": 165,
+  "type": "unit_name",
+  "en": "Protoss Reaver",
+  "tr": "Conceptor protoss"
+ },
+ {
+  "id": 173,
+  "type": "map_name",
+  "en": "UEDAIP xZ7\n\nSpecial Credit - Iquare, Connor5620, Vorgozz",
+  "tr": ""
+ },
+ {
+  "id": 179,
+  "type": "briefing_objectives",
+  "en": "- Bring Duran to each beacon.\n- Duran must survive.",
+  "tr": "- Llevar a Duran a cada baliza.\n- Duran debe sobrevivir."
+ },
+ {
+  "id": 180,
+  "type": "transmission",
+  "en": "          DURAN\n               Do you think they suspect anything?",
+  "tr": "DURAN\n¿Crees que sospechan algo?"
+ },
+ {
+  "id": 190,
+  "type": "text",
+  "en": "          \u0004Duran has been killed before his machinations could be unveiled.",
+  "tr": "          \u0004Duran ha muerto antes de que sus maquinaciones salieran a la luz."
+ },
+ {
+  "id": 191,
+  "type": "text",
+  "en": "          \u0004The Nerazim that slayed Duran was surprised to see a body that turned\n                    into something that resembled neither Zerg, nor Terran.",
+  "tr": "          \u0004El nerazim que mató a Duran se sorprendió al ver un cuerpo que se transformaba\n                    en algo que no era ni zerg ni terran."
+ },
+ {
+  "id": 193,
+  "type": "text",
+  "en": "          \u0004Having been born on the Red Planet, Duran lamented that he would forever\n                   rest on the azure world of Shakuras.",
+  "tr": "          \u0004Nacido en el Planeta Rojo, Duran lamentaba que fuera a descansar para siempre\n                   en el mundo azur de Shakuras."
+ }
+]

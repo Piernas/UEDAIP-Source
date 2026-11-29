@@ -1,0 +1,124 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Assault on Korhal",
+  "tr": "Asalto a Korhal",
+  "ref": "Asalto a Korhal"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Comments",
+  "tr": "Comentarios",
+  "ref": "Comentarios"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran",
+  "ref": "Dominio terran"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "UED Strike Team",
+  "tr": "Unidad de asalto del DUT",
+  "ref": "Unidad de asalto del DUT"
+ },
+ {
+  "id": 13,
+  "type": "objectives",
+  "en": "TERRAN 4: \"ASSAULT ON KORHAL\"\n- Destroy the enemy physics labs.\n                 -OR-\n- Destroy the enemy nuclear silos.",
+  "tr": "TERRAN 4: \"ASALTO A KORHAL\"\n- Destruir los laboratorios de física enemigos.\n                 - O -\n- Destruir los silos nucleares enemigos.",
+  "ref": "- Destruir los laboratorios de física\n  enemigos.\n     - O -\n- Destruir los silos nucleares enemigos."
+ },
+ {
+  "id": 36,
+  "type": "briefing_transmission",
+  "en": "Captain, once again your leadership has set a fine example to the rest of my officers. Vice Admiral Stukov has informed me that the Psi Disrupter has been accounted for, so we can now proceed with the next phase of our operation. The time has come to begin our primary invasion of the Dominion Throne-world of Korhal. Alexei, fill the Captain in on the current situation.",
+  "tr": "Capitán, su liderazgo ha vuelto a servir de ejemplo para los demás oficiales. El vicealmirante Stukov me ha informado de que ya se han ocupado del disruptor psiónico, por lo que ahora podemos pasar a la siguiente fase de nuestra operación. Ha llegado el momento de comenzar la invasión principal de Korhal, la sede del Dominio. Alexei, informa al Capitán de la situación actual.",
+  "ref": "Capitán, su liderazgo ha vuelto a servir de ejemplo para los demás oficiales. El vicealmirante Stukov me ha informado de que ya se han ocupado del disruptor psiónico, por lo que ahora podemos pasar a la siguiente fase de nuestra operación. Ha llegado el momento de comenzar la invasión principal de Korhal, la sede del Dominio. Alexei, informa al Capitán de la situación actual."
+ },
+ {
+  "id": 51,
+  "type": "briefing_transmission",
+  "en": "As you may know from your research, Captain, Korhal was a hotbed of anti-Confederate sentiment for years. The Confederacy hoped to contain Korhal's civil unrest by decimating it and its population with a massive nuclear barrage. Though the radiation levels on the planet are at an all time low, its surface is now nothing more than a smoldering desert.",
+  "tr": "Capitán, como ya debe saber gracias a sus investigaciones, Korhal fue un hervidero de opiniones anti-Confederación durante años. La Confederación tenía la esperanza de contener el descontento social destruyendo el planeta y a su población con un ataque nuclear a gran escala. Aunque los niveles de radiación del planeta son los más bajos de su historia, la superficie del planeta es un desierto humeante.",
+  "ref": "Capitán, como ya debe saber gracias a sus investigaciones, Korhal fue un hervidero de opiniones anti-Confederación durante años. La Confederación tenía la esperanza de contener el descontento social destruyendo el planeta y a su población con un ataque nuclear a gran escala. Aunque los niveles de radiación del planeta son los más bajos de su historia, la superficie del planeta es un desierto humeante."
+ },
+ {
+  "id": 52,
+  "type": "briefing_transmission",
+  "en": "The catch, Admiral, is that because this world has already been devastated by nuclear fire, Mengsk has no compunction against using Nukes on us. We have detected a large cluster of missile silos on the outskirts of Augustgrad. If those silos were destroyed, we believe that Mengsk would lose his core nuclear capabilities.",
+  "tr": "La trampa, Almirante, es que como el fuego nuclear ya ha devastado este planeta, Mengsk no tendrá reparos en lanzarnos unas cuantas bombas. Hemos detectado un gran número de silos en las afueras de Augustgrad. Si los destruyéramos, creemos que Mengsk perdería su principal arsenal nuclear.",
+  "ref": "La trampa, Almirante, es que como el fuego nuclear ya ha devastado este planeta, Mengsk no tendrá reparos en lanzarnos unas cuantas bombas. Hemos detectado un gran número de silos en las afueras de Augustgrad. Si los destruyéramos, creemos que Mengsk perdería su principal arsenal nuclear."
+ },
+ {
+  "id": 53,
+  "type": "briefing_transmission",
+  "en": "We also face a different obstacle, Captain. Intelligence has informed us that Mengsk employs multiple battlecruisers for his planetary defense. It is possible to nullify these battlecruisers by taking out strategic physics labs. Without these labs, Mengsk will be unable to power-up his ships' weapons systems.",
+  "tr": "Además, tenemos otro problema, Capitán. Nuestras fuentes nos han informado de que Mengsk dispone de varios cruceros de batalla asignados a la defensa planetaria. Podríamos neutralizarlos si destruyéramos algunos laboratorios de física estratégicos, así cortaríamos el suministro de energía de los sistemas de armamento de sus naves.",
+  "ref": "Además, tenemos otro problema, Capitán. Nuestras fuentes nos han informado de que Mengsk dispone de varios cruceros de batalla asignados a la defensa planetaria. Podríamos neutralizarlos si destruyéramos algunos laboratorios de física estratégicos, así cortaríamos el suministro de energía de los sistemas de armamento de sus naves."
+ },
+ {
+  "id": 54,
+  "type": "briefing_transmission",
+  "en": "Though we know how to compensate for Mengsk's defenses, we don't have enough time to follow through on them both. Therefore, Captain, you must choose to either counter his nuclear capabilities or his battlecruisers. Once you've taken care of this operation, we can begin to plan our final assault against Augustgrad.",
+  "tr": "Aunque sabemos cómo contrarrestar las defensas de Mengsk, no tenemos tiempo para ocuparnos de todo a la vez. Por lo tanto, Capitán, debe elegir entre neutralizar el arsenal nuclear o los cruceros de batalla. Una vez que se haya ocupado de esta operación, podremos empezar a planear el asalto final a Augustgrad.",
+  "ref": "Aunque sabemos cómo contrarrestar las defensas de Mengsk, no tenemos tiempo para ocuparnos de todo a la vez. Por lo tanto, Capitán, debe elegir entre neutralizar el arsenal nuclear o los cruceros de batalla. Una vez que se haya ocupado de esta operación, podremos empezar a planear el asalto final a Augustgrad."
+ },
+ {
+  "id": 55,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 61,
+  "type": "transmission",
+  "en": "          STUKOV\n               Superbly done, Captain. Mengsk's battlecruisers are \n               now effectively powerless. He won't be able to use \n               them against us when we assault his palace.",
+  "tr": "STUKOV\nExcelente trabajo, Capitán. Los cruceros de batalla de Mengsk ya no tienen suministro de energía. No podrá utilizarlos contra nosotros cuando asaltemos su palacio.",
+  "ref": "STUKOV\nExcelente trabajo, Capitán. Los cruceros de batalla de Mengsk ya no tienen suministros de energía. No podrá utilizarlos contra nosotros cuando asaltemos el palacio."
+ },
+ {
+  "id": 82,
+  "type": "transmission",
+  "en": "          STUKOV\n               Well done, Captain. We won't need to worry about \n               nukes when we siege Mengsk's palace.",
+  "tr": "STUKOV\nBien hecho, Capitán. No tendremos que preocuparnos de las bombas nucleares cuando sitiemos el palacio de Mengsk.",
+  "ref": "STUKOV\nBien hecho, Capitán. No tendremos que preocuparnos de las bombas nucleares cuando sitiemos el palacio de Mengsk."
+ },
+ {
+  "id": 154,
+  "type": "map_name",
+  "en": "UEDAIP xT4\n\nSpecial Credit - kuuls",
+  "tr": "UEDAIP xT4\n\nMención especial - kuuls"
+ },
+ {
+  "id": 163,
+  "type": "transmission",
+  "en": "          VASILI\n               Captain, we have managed to restore the Battlecruiser wreck you found\n               on Tarsonis. May it serve you well.",
+  "tr": "VASILI\nCapitán, hemos conseguido reparar los restos del crucero de batalla que encontró en Tarsonis. Que le sirva bien."
+ },
+ {
+  "id": 165,
+  "type": "briefing_objectives",
+  "en": "- Destroy the enemy physics labs.\n               -OR-\n- Destroy the enemy nuclear silos.",
+  "tr": "- Destruir los laboratorios de física enemigos.\n               - O -\n- Destruir los silos nucleares enemigos."
+ },
+ {
+  "id": 167,
+  "type": "unit_name",
+  "en": "FLEETWOOD???",
+  "tr": ""
+ }
+]

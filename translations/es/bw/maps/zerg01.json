@@ -1,0 +1,196 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Vile Disruption",
+  "tr": "Disrupción infame",
+  "ref": "Escenario sin título"
+ },
+ {
+  "id": 2,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Destruir todos los edificios enemigos.",
+  "ref": "Destruir todos los edificios enemigos."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Neutral Hive Clusters",
+  "tr": "Colmenas neutrales",
+  "ref": "Colmenas neutrales"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados",
+  "ref": "Zerg renegados"
+ },
+ {
+  "id": 7,
+  "type": "map_name",
+  "en": "UEDAIP xZ1",
+  "tr": "",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 10,
+  "type": "objectives",
+  "en": "ZERG 1: \"DISRUPTION\"\n- Rescue all hives from destruction.",
+  "tr": "ZERG 1: \"DISRUPCIÓN\"\n- Salvar todas las colmenas de su destrucción.",
+  "ref": "ZERG 1: \"DISRUPCIÓN INFAME\"\n- Salvar todas las colmenas de su destrucción."
+ },
+ {
+  "id": 27,
+  "type": "briefing_objectives",
+  "en": "- Rescue all hives from destruction.",
+  "tr": "- Salvar todas las colmenas de su destrucción.",
+  "ref": "- Salvar todas las colmenas de su\n  destrucción."
+ },
+ {
+  "id": 35,
+  "type": "briefing_transmission",
+  "en": "Greetings, Cerebrate. By now you've realized that I've severed your connection with the Overmind and your renegade brethren. Understand, it's nothing personal. I just can't risk you falling under their influence. You're mine now. Serve me unquestioningly, and I'll let you live.",
+  "tr": "Saludos, cerebrado. A estas alturas ya te habrás dado cuenta de que te he desvinculado de la Supermente y de tus hermanos renegados. No te lo tomes como algo personal, no puedo arriesgarme a que te influencien. Ahora me perteneces. Sírveme con lealtad y te dejaré vivir.",
+  "ref": "Saludos, cerebrado. A estas alturas ya te habrás dado cuenta de que te he desvinculado de la Supermente y de tus hermanos renegados. No te lo tomes como algo personal, no puedo arriesgarme a que te influencien. Ahora me perteneces. Sírveme con lealtad y te dejaré vivir."
+ },
+ {
+  "id": 38,
+  "type": "briefing_transmission",
+  "en": "My Queen, pardon me for interrupting, but the visitors you have been expecting have arrived.",
+  "tr": "Mi Reina, siento interrumpirte, pero ha llegado la visita que estabas esperando.",
+  "ref": "Mi Reina, siento interrumpirte, pero ha llegado la visita que estabas esperando."
+ },
+ {
+  "id": 60,
+  "type": "briefing_transmission",
+  "en": "Finally. They certainly took their time.",
+  "tr": "Por fin. Se lo han tomado con mucha calma.",
+  "ref": "Por fin. Se lo han tomado con mucha calma."
+ },
+ {
+  "id": 61,
+  "type": "briefing_transmission",
+  "en": "Yeah, well none of us were in any real hurry to get here, Sarah.",
+  "tr": "Sí, la verdad es que no teníamos ninguna prisa por llegar aquí, Sarah.",
+  "ref": "Sí, la verdad es que no teníamos ninguna prisa por llegar aquí, Sarah."
+ },
+ {
+  "id": 62,
+  "type": "briefing_transmission",
+  "en": "Still suspicious of my motives, Jimmy?",
+  "tr": "¿Todavía desconfías de mis intenciones, Jimmy?",
+  "ref": "¿Todavía desconfías de mis intenciones, Jimmy?"
+ },
+ {
+  "id": 63,
+  "type": "briefing_transmission",
+  "en": "Always.",
+  "tr": "Siempre.",
+  "ref": "Siempre."
+ },
+ {
+  "id": 64,
+  "type": "briefing_transmission",
+  "en": "Heh. When I contacted you both on Aiur, I told you about the new Overmind and about the UED that seeks to control it. Well, the UED has done it. They've tamed the Overmind and now control most of the Zerg broods in this sector. That's why I've asked for your help.",
+  "tr": "Je. Cuando me puse en contacto con vosotros en Aiur, os hablé de la nueva Supermente y de que el DUT quería hacerse con ella. Bueno, pues el DUT lo ha conseguido. Han sometido a la Supermente y ahora controlan a la mayoría de las proles zerg de este sector. Por eso os he pedido ayuda.",
+  "ref": "Je. Cuando me puse en contacto con vosotros en Aiur, os hablé de la nueva Supermente y de que el DUT quería hacerse con ella. Bueno, pues el DUT lo ha conseguido. Han sometido a la Supermente y ahora controlan a la mayoría de las proles zerg de este sector. Por eso os he pedido ayuda."
+ },
+ {
+  "id": 65,
+  "type": "briefing_transmission",
+  "en": "You want us to help you defeat the UED so that you alone will rule the Zerg!",
+  "tr": "¡Quieres que te ayudemos a derrotar al DUT para que tú misma puedas dominar a los zerg!",
+  "ref": "¡Quieres que te ayudemos a derrotar al DUT para que tú misma puedas dominar a los zerg!"
+ },
+ {
+  "id": 66,
+  "type": "briefing_transmission",
+  "en": "Wrong, Fenix. I want to defeat them because if we don't, they'll clamp down on this sector, and enslave us all! You know I'm right Jim. You've studied the history of Earth, you know what the UED's agenda is. Taking control of the Zerg is only the beginning for them.",
+  "tr": "Te equivocas, Fénix. ¡Quiero derrotarlos porque, si no lo hacemos, controlarán este sector y nos esclavizarán a todos! Sabes que tengo razón, Jim. Tú has estudiado la historia de la Tierra, sabes cuáles son los planes del DUT. Para ellos, controlar a los zerg no es más que el principio.",
+  "ref": "Te equivocas, Fénix. ¡Quiero derrotarlos porque, si no lo hacemos, controlarán este sector y nos esclavizarán a todos! Sabes que tengo razón, Jim. Tú has estudiado la historia de la Tierra, sabes cuáles son los planes del DUT. Para ellos, controlar a los zerg no es más que el principio."
+ },
+ {
+  "id": 67,
+  "type": "briefing_transmission",
+  "en": "Maybe... I don't know...",
+  "tr": "Puede ser... No lo sé...",
+  "ref": "Puede ser... No lo sé..."
+ },
+ {
+  "id": 68,
+  "type": "briefing_transmission",
+  "en": "My Queen, again I beg your pardon for this interruption, but we have a very serious problem!",
+  "tr": "Mi Reina, perdóname por volverte a interrumpir, pero tenemos un problema muy grave.",
+  "ref": "Mi Reina, perdóname por volverte a interrumpir, pero tenemos un problema muy grave."
+ },
+ {
+  "id": 69,
+  "type": "briefing_transmission",
+  "en": "Perfect timing... Gentlemen, we'll need to finish this conversation later... continue, Duran.",
+  "tr": "Qué oportuno... Caballeros, tendremos que terminar esta conversación más tarde. Continúa, Duran.",
+  "ref": "Qué oportuno... Caballeros, tendremos que terminar esta conversación más tarde. Continúa, Duran."
+ },
+ {
+  "id": 70,
+  "type": "briefing_transmission",
+  "en": "The Psi Disrupter's signal has reached us here on Tarsonis and shattered the unity of your broods! Within the past few hours, your minions have turned on each other and left their hive clusters to run out of control!",
+  "tr": "¡La señal del disruptor psiónico ha llegado a Tarsonis y ha dividido a las distintas proles! ¡En las últimas horas, tus esbirros se han vuelto los unos contra los otros y han abandonado sus colmenas en desbandada!",
+  "ref": "¡La señal del disruptor psiónico ha llegado a Tarsonis y ha dividido a las distintas proles! ¡En las últimas horas, tus esbirros se han vuelto los unos contra los otros y han abandonado sus colmenas en desbandada!"
+ },
+ {
+  "id": 71,
+  "type": "briefing_transmission",
+  "en": "This is just what I need. Cerebrate, take the few Zerg still under my control and do what you can to stem any further damage to the hive clusters. I can't afford to have them destroyed by my own minions!",
+  "tr": "Justo lo que me faltaba. Cerebrado, llévate a los pocos zerg que sigo controlando y evita que las colmenas sufran aún más daños. ¡No puedo permitirme que las destruyan mis propios esbirros!",
+  "ref": "Justo lo que me faltaba. Cerebrado, llévate a los pocos zerg que sigo controlando y evita que las colmenas sufran aún más daños. ¡No puedo permitirme que las destruyan mis propios esbirros!"
+ },
+ {
+  "id": 85,
+  "type": "transmission",
+  "en": "          DURAN\n               My Queen, the hive structures are not responding to the\n               Cerebrate's commands! There is no way to reinforce your\n               warriors!",
+  "tr": "DURAN\n¡Mi Reina, las colmenas no responden a las órdenes del cerebrado! ¡No hay forma de enviar refuerzos a tus guerreros!",
+  "ref": "DURAN\n¡Mi Reina, las colmenas no responden a las órdenes del cerebrado! ¡No hay forma de enviar refuerzos a tus guerreros!"
+ },
+ {
+  "id": 106,
+  "type": "leaderboard",
+  "en": "Hives to Rescue",
+  "tr": "Colmenas que rescatar",
+  "ref": "colmena(s) que rescatar"
+ },
+ {
+  "id": 315,
+  "type": "text",
+  "en": "          A Hive has been destroyed.",
+  "tr": "          Una colmena ha sido destruida.",
+  "ref": "     Una colmena ha sido destruida."
+ },
+ {
+  "id": 381,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Cerebrate, you'll have to make due with the warriors you have.  \n               Slaughter the dissident Zerg in my name!",
+  "tr": "KERRIGAN\nCerebrado, tendrás que arreglártelas con los guerreros que tienes. ¡Mata a los zerg disidentes en mi nombre!",
+  "ref": "KERRIGAN\nCerebrado, tendrás que arreglártelas con los guerreros que tienes. ¡Mata a los zerg disidentes en mi nombre!"
+ },
+ {
+  "id": 420,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 421,
+  "type": "unit_name",
+  "en": "Devours Babies",
+  "tr": "Devorabebés"
+ }
+]

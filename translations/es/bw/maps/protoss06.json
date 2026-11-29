@@ -1,0 +1,190 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Return to Char",
+  "tr": "Regreso a Char",
+  "ref": "Regreso a Char"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Khalai Remnants",
+  "tr": "Remanentes khalai"
+ },
+ {
+  "id": 18,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados"
+ },
+ {
+  "id": 25,
+  "type": "force",
+  "en": "UED Expeditionary Fleet",
+  "tr": "Flota expedicionaria del DUT",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 26,
+  "type": "force",
+  "en": "Fleet of the Matriarch",
+  "tr": "Flota de la Matriarca",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 29,
+  "type": "objectives",
+  "en": "PROTOSS 6: \"RETURN TO CHAR\"\n- Retrieve the Khalis crystal with a probe or drone.\n              - OR -\n- Do enough damage to the Overmind to send it into remission.",
+  "tr": "PROTOSS 6: \"REGRESO A CHAR\"\n- Recuperar el cristal Khalis con una sonda o un zángano.\n              - O -\n- Causar daño suficiente a la Supermente para que entre en recesión.",
+  "ref": "- Recuperar el cristal Khalis con una\n  sonda o un zángano.\n     - O -\n- Causar daño a la Supermente\n  para que entre en recesión."
+ },
+ {
+  "id": 40,
+  "type": "briefing_transmission",
+  "en": "Executor, the Uraj is secured and the UED has given up the chase. We are currently holding perimeter orbit over the planet Char. Zeratul, have you locked onto the location of the Khalis?",
+  "tr": "Ejecutor, el cristal Uraj está a salvo y el DUT ha desistido de la persecución. Ahora mismo orbitamos el perímetro del planeta Char. Zeratul, ¿has conseguido localizar el cristal Khalis?",
+  "ref": "Ejecutor, el cristal Uraj está a salvo y el DUT ha desistido. Ahora mismo orbitamos el perímetro del planeta Char. Zeratul, ¿has conseguido localizar el cristal Khalis?"
+ },
+ {
+  "id": 41,
+  "type": "briefing_transmission",
+  "en": "Yes. I remember sensing its power the last time I was on this world. However, our sensors indicate a massive, fluctuating energy signature at its location. I am, however, unable to identify the signature's source.",
+  "tr": "Así es. Percibí su poder la última vez que estuve en este planeta. Sin embargo, nuestros sensores detectan una inmensa fluctuación de energía en su ubicación, y soy incapaz de identificar su origen.",
+  "ref": "Así es. Percibí su poder la última vez que estuve en este planeta. Sin embargo, nuestros sensores detectan una inmensa fluctuación de energía en su ubicación, y soy incapaz de identificar su origen."
+ },
+ {
+  "id": 42,
+  "type": "briefing_transmission",
+  "en": "That should be obvious, gentlemen; the source is the Overmind itself. When the Cerebrates merged together, they must have locked onto the Khalis' energies and nested near it. It's probable that there'll be a number of Broods protecting that area. It's risky, but if we can strike hard and fast, we might be able to fight our way through their defenses and escape with the crystal.",
+  "tr": "Debería ser evidente, guerreros: el origen es la propia Supermente. Cuando los cerebrados se fusionaron, debieron hacerlo en las cercanías del cristal Khalis, de cuya energía ahora se alimentan. Seguramente haya varias proles protegiendo la zona. Es arriesgado, pero, si damos un golpe rápido y brutal, podríamos abrirnos paso a través de sus defensas y escapar con el cristal.",
+  "ref": "Debería ser evidente, guerreros: el origen es la propia Supermente. Cuando los cerebrados se fusionaron, debieron hacerlo en las cercanías del cristal Khalis, de cuya energía ahora se alimentan. Seguramente haya varias proles protegiendo la zona. Es arriesgado, pero, si damos un golpe rápido y brutal, podríamos abrirnos paso a través de sus defensas y escapar con el cristal."
+ },
+ {
+  "id": 43,
+  "type": "briefing_transmission",
+  "en": "Comrades, I may have an alternative. Seeing as how the Overmind is still in its infant stages, I wonder if we might be able to disrupt its control over those Broods. If we can do enough superficial damage to the creature, it might pacify the Zerg nearest to it, allowing us some time to retrieve the Khalis.",
+  "tr": "Camaradas, es posible que tenga una alternativa. Dado que la Supermente todavía se encuentra en sus primeras fases, tal vez podríamos interferir en su control sobre las proles. Si conseguimos dañar superficialmente a la criatura lo suficiente, los zerg cercanos podrían aletargarse, lo cual nos daría algo de tiempo para recuperar el cristal Khalis.",
+  "ref": "Camaradas, es posible que tenga una alternativa. Dado que la Supermente todavía se está gestando, tal vez podríamos interferir en su control sobre las proles. Si conseguimos dañarla lo suficiente, los zerg cercanos podrían aletargarse, lo cual nos daría algo de tiempo para recuperar el cristal Khalis."
+ },
+ {
+  "id": 44,
+  "type": "briefing_transmission",
+  "en": "A bold plan, young Artanis. Your courage rivals that of mighty Tassadar himself!",
+  "tr": "Un plan arriesgado, joven Artanis. ¡Tu valor es comparable al del poderoso Tassadar!",
+  "ref": "Un plan arriesgado, joven Artanis. ¡Tu valor es comparable al del poderoso Tassadar!"
+ },
+ {
+  "id": 45,
+  "type": "briefing_transmission",
+  "en": "You give me too much credit, noble Zeratul. I am not worthy enough to even speak 'His' name.",
+  "tr": "Me halagas en exceso, noble Zeratul. Apenas si soy digno de pronunciar su nombre.",
+  "ref": "Me halagas en exceso, noble Zeratul. Apenas si soy digno de pronunciar su nombre."
+ },
+ {
+  "id": 46,
+  "type": "briefing_transmission",
+  "en": "Touching. Look, boys, either of these plans will work, but let's not waste any time. I'll be able to exert limited control over a few of the Zerg here and provide you with some back-up. But the longer we stay, the more we risk losing both the crystals again.",
+  "tr": "¡Qué conmovedor! Mirad, cualquier plan podría funcionar, pero no podemos perder el tiempo. Puedo controlar a algunos zerg de la zona de forma limitada y daros algo de apoyo. Pero, cuanto más tardemos, más probabilidades tendremos de perder de nuevo los dos cristales.",
+  "ref": "¡Qué conmovedor! Mirad, cualquier plan podría funcionar, pero no podemos perder el tiempo. Puedo controlar a algunos zerg temporalmente y daros algo de apoyo. Pero, cuanto más tardemos, más probabilidades tendremos de perder de nuevo los dos cristales."
+ },
+ {
+  "id": 47,
+  "type": "briefing_transmission",
+  "en": "Agreed. Executor, deploy your forces. May Adun be with you!",
+  "tr": "De acuerdo. Ejecutor, despliega tus fuerzas. ¡Que Adun te acompañe!",
+  "ref": "De acuerdo. Ejecutor, despliega tus fuerzas. ¡Que Adun te acompañe!"
+ },
+ {
+  "id": 48,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 53,
+  "type": "transmission",
+  "en": "          TIP\n              This Khalai tribe lost many of its warriors on Aiur. Zealots will be unavailable\n              for this mission.",
+  "tr": "CONSEJO\nEsta tribu khalai perdió a muchos de sus guerreros en Aiur. Los fanáticos no estarán disponibles en esta misión."
+ },
+ {
+  "id": 59,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Executor, the Khalis is ours! Let us depart this wretched \n               world and return to Shakuras! ... Provided there is still a \n               Shakuras to return to...",
+  "tr": "ARTANIS\n¡Ejecutor, el cristal Khalis es nuestro! ¡Salgamos de este horrible planeta y regresemos a Shakuras! Si es que queda un Shakuras al que regresar...",
+  "ref": "ARTANIS\n¡Ejecutor, el cristal Khalis es nuestro! ¡Salgamos de este horrible planeta y regresemos a Shakuras! Si es que queda un Shakuras al que regresar..."
+ },
+ {
+  "id": 171,
+  "type": "map_name",
+  "en": "UEDAIP xP6\n\nSpecial Credit - UEDCommander",
+  "tr": "UEDAIP xP6\n\nMención especial - UEDCommander"
+ },
+ {
+  "id": 174,
+  "type": "unit_name",
+  "en": "UED Academy",
+  "tr": "Academia del DUT"
+ },
+ {
+  "id": 175,
+  "type": "unit_name",
+  "en": "UED Armory",
+  "tr": "Arsenal del DUT"
+ },
+ {
+  "id": 176,
+  "type": "unit_name",
+  "en": "UED Barracks",
+  "tr": "Barracón del DUT"
+ },
+ {
+  "id": 177,
+  "type": "unit_name",
+  "en": "UED Command Center",
+  "tr": "Centro de mando del DUT"
+ },
+ {
+  "id": 178,
+  "type": "unit_name",
+  "en": "UED Engineering Bay",
+  "tr": "Bahía de ingeniería del DUT"
+ },
+ {
+  "id": 179,
+  "type": "unit_name",
+  "en": "UED Factory",
+  "tr": "Fábrica del DUT"
+ },
+ {
+  "id": 180,
+  "type": "unit_name",
+  "en": "UED Refinery",
+  "tr": "Refinería del DUT"
+ },
+ {
+  "id": 181,
+  "type": "unit_name",
+  "en": "UED Science Facility",
+  "tr": "Instalaciones científicas del DUT"
+ },
+ {
+  "id": 182,
+  "type": "unit_name",
+  "en": "UED Starport",
+  "tr": "Puerto estelar del DUT"
+ },
+ {
+  "id": 193,
+  "type": "transmission",
+  "en": "          VASILI\n               You grey alien scum, did you think you can escape the infallible\n               might of the UED fleet? You thought we wouldn't manage an\n               atmospheric warp jump? Well, you were wrong. \n               And this time, I will make sure I get to dissect your slimy,\n               worthless, mouthless skulls myself.",
+  "tr": "VASILI\n¡Escoria alienígena gris! ¿Creíais que podríais escapar del infalible poder de la flota del DUT? ¿Pensabais que no lograríamos un salto de disformidad atmosférico? Pues os equivocabais. Y esta vez me aseguraré de disecar yo mismo vuestros cráneos viscosos, inútiles y sin boca."
+ },
+ {
+  "id": 197,
+  "type": "briefing_objectives",
+  "en": "- Retrieve the Khalis crystal with a probe or drone.\n            - OR -\n- Do enough damage to the Overmind to send it into remission.",
+  "tr": "- Recuperar el cristal Khalis con una sonda o un zángano.\n            - O -\n- Causar daño suficiente a la Supermente para que entre en recesión."
+ }
+]

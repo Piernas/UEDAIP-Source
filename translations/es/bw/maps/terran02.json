@@ -1,0 +1,411 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "UEDAIP xT2",
+  "tr": "",
+  "ref": "Asalto a los astilleros Dylarian"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Raid on the Dylarian Shipyards",
+  "tr": "Asalto a los astilleros Dylarian"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Comments",
+  "tr": "Comentarios",
+  "ref": "Comentarios"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "General Duke's Battle Fleet",
+  "tr": "Flota de combate del general Duke",
+  "ref": "Flota de combate del General "
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Dylarian Orbital Defense",
+  "tr": "Defensa orbital de Dylarian",
+  "ref": "Defensa orbital de Dylarian"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "UED Strike Team",
+  "tr": "Unidad de asalto del DUT",
+  "ref": "Unidad de asalto del DUT"
+ },
+ {
+  "id": 17,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 23,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 38,
+  "type": "transmission",
+  "en": "        MEDIC\n                Sir, permission to blind that tank with an Optical Flare.",
+  "tr": "MÉDICO\nSeñor, solicito permiso para cegar a ese tanque con una bengala óptica.",
+  "ref": "MÉDICO\nSolicito permiso para cegar a ese tanque con una bengala óptica."
+ },
+ {
+  "id": 59,
+  "type": "leaderboard",
+  "en": "Battlecruisers Acquired",
+  "tr": "crucero(s) de batalla adquirido(s)",
+  "ref": "crucero(s) de batalla adquirido(s)"
+ },
+ {
+  "id": 62,
+  "type": "unit_name",
+  "en": "Terran Pilot",
+  "tr": "Piloto terran",
+  "ref": "Piloto terran"
+ },
+ {
+  "id": 82,
+  "type": "transmission",
+  "en": "         ADJUTANT\n               Captain, we are being hailed by the Dominion flagship, \n               Norad III.",
+  "tr": "AYUDANTE\nCapitán, el buque insignia del Dominio, el Norad III, se está poniendo en contacto con nosotros.",
+  "ref": "AYUDANTE\nCapitán, el buque insignia del Dominio, el Norad III, se está poniendo en contacto con nosotros."
+ },
+ {
+  "id": 83,
+  "type": "transmission",
+  "en": "          DUKE\n               Well, now. I don't know which militia you all are from, \n               but I advise ya' to back down... NOW! I'm General \n               Edmund Duke of the Dominion armada. And in the \n               name of Emperor Mengsk, I order you to surrender your \n               forces immediately and unconditionally.",
+  "tr": "DUKE\nNo sé de qué milicia sois, pero os aconsejo que retrocedáis de inmediato... ¡YA! Soy el general Edmund Duke, de la armada del Dominio. En nombre del emperador Mengsk, os ordeno que os rindáis enseguida y sin oponer resistencia.",
+  "ref": "DUKE\nNo sé de qué milicia sois, pero os aconsejo que retrocedáis de inmediato. Soy el general Edmund Duke, de la armada del Dominio. En nombre del emperador Mengsk, os ordeno que os rindáis enseguida y sin oponer resistencia."
+ },
+ {
+  "id": 84,
+  "type": "transmission",
+  "en": "          STUKOV\n               Ah, General Duke. I expected your forces to arrive sooner. \n               You should know that we represent not one of your rag-tag \n               peasant Militias, but the combined might of the United Earth \n               Directorate.",
+  "tr": "STUKOV\nAh, general Duke. Creía que sus fuerzas iban a llegar antes. Debería saber que no representamos a ninguna de sus milicias de paletos, sino a las fuerzas unidas del Directorio de la Unión Terrestre.",
+  "ref": "STUKOV\nAh, general Duke. Creía que tus fuerzas iban a llegar antes. Deberías saber que no representamos a ninguna de tus milicias de paletos, sino a las fuerzas unidas del Directorio de la Unión Terrestre."
+ },
+ {
+  "id": 85,
+  "type": "transmission",
+  "en": "          DUKE\n               Earth Directorate? You mean to tell me you've come all \n               the way out here from Earth?",
+  "tr": "DUKE\n¿El Directorio de la Unión Terrestre? ¿Pretendes decirme que habéis venido hasta aquí desde la Tierra?",
+  "ref": "DUKE\n¿El Directorio de la Unión Terrestre? ¿Pretendes decirme que habéis venido hasta aquí desde la Tierra?"
+ },
+ {
+  "id": 86,
+  "type": "transmission",
+  "en": "          STUKOV\n               That is correct, General. We're here to take control over \n               this sector and its occupants for the betterment of mankind.",
+  "tr": "STUKOV\nAsí es, General. Hemos venido para hacernos con el control de este sector y de sus ocupantes por el progreso de la humanidad.",
+  "ref": "STUKOV\nAsí es, General. Hemos venido para hacernos con el control de este sector y de sus ocupantes por el progreso de la humanidad."
+ },
+ {
+  "id": 87,
+  "type": "transmission",
+  "en": "          DUKE\n               Over my dead body. I don't care where yer' from, son. \n               No one pushes around the Terran Dominion on my watch! \n               All units, fire at will!",
+  "tr": "DUKE\nPor encima de mi cadáver. No me importa de dónde seas, chico. ¡Nadie avasallará al Dominio terran mientras yo esté al cargo! ¡A todas las unidades, fuego a discreción!",
+  "ref": "DUKE\nPor encima de mi cadáver. No me importa de dónde seas, chico. ¡Nadie avasallará al Dominio terran mientras yo esté al cargo! A todas las unidades, ¡fuego a discreción!"
+ },
+ {
+  "id": 111,
+  "type": "transmission",
+  "en": "          STUKOV\n               Once your forces have landed, Captain, you'll need to escort our\n               pilots to the battlecruisers themselves. They will be able to\n               commandeer the ships and turn them over to our control.",
+  "tr": "STUKOV\nCapitán, cuando sus tropas hayan aterrizado, tendrán que escoltar a nuestros pilotos hasta los cruceros de batalla. Ellos podrán requisar las naves y hacerse con el mando.",
+  "ref": "STUKOV\nCapitán, cuando sus tropas hayan aterrizado, tendrán que escoltar a nuestros pilotos hasta los cruceros de batalla. Ellos podrán requisar las naves y hacerse con el mando."
+ },
+ {
+  "id": 124,
+  "type": "briefing_transmission",
+  "en": "Receiving incoming transmission.",
+  "tr": "Recibiendo transmisión.",
+  "ref": "Recibiendo transmisión."
+ },
+ {
+  "id": 125,
+  "type": "briefing_transmission",
+  "en": "Captain, Vice Admiral Stukov has informed me of your flawless sortie upon Braxis. I must commend you for beginning our campaign with such a decisive victory. Our Tac Teams have decrypted the Dominion's datalink and have gained access to Mengsk's most guarded files. However, our work is not yet complete. \n\nWe have ascertained the location of the Dylarian shipyards. These shipyards, serving as a fueling and repair station for the Dominion, house a number of functional Battlecruisers in dry-dock. To assure that our domination of this sector remains uncontested, you are to assault the shipyards and liberate as many of these capital ships as possible.",
+  "tr": "Capitán, el vicealmirante Stukov me ha informado de la impecable incursión que ha dirigido en Braxis. Debo felicitarle por empezar nuestra campaña con una victoria tan decisiva. Nuestros equipos tácticos han decodificado la red de transmisión de datos del Dominio y han conseguido acceder a los archivos más protegidos de Mengsk. Sin embargo, nuestro trabajo aún no ha terminado. \n\nHemos descubierto la posición de los astilleros de Dylarian. Estos astilleros, que sirven como estación de repostaje de combustible y reparaciones para el Dominio, tienen estacionados varios cruceros de batalla operativos. Para garantizar el dominio absoluto en este sector, deberá lanzar un ataque contra los astilleros y hacerse con tantos buques insignia como le sea posible.",
+  "ref": "Capitán, el vicealmirante Stukov me ha informado de la impecable incursión que ha dirigido en Braxis. Debo felicitarle por empezar nuestra campaña con una victoria tan decisiva. Nuestros equipos tácticos han decodificado la red de transmisión de datos del Dominio y han conseguido acceder a los archivos más protegidos de Mengsk. Sin embargo, nuestro trabajo aún no ha terminado.\n\nHemos descubierto la posición de los astilleros de Dylarian. Estos astilleros, que sirven como estación de repostaje de combustible y reparaciones para el Dominio, tienen estacionados varios cruceros de batalla operativos. Para garantizar el dominio absoluto en este sector, deberá lanzar un ataque contra los astilleros y hacerse con tantos buques insignia como le sea posible."
+ },
+ {
+  "id": 126,
+  "type": "briefing_transmission",
+  "en": "Gentlemen, I recommend that you launch this attack using the utmost caution. Dominion Command can typically reinforce its outlying bases within sixteen standard hours. You should expect some sort of reprisal from Emperor Mengsk shortly.",
+  "tr": "Caballeros, recomiendo que lancemos este ataque con la máxima cautela. El Dominio suele reforzar sus bases periféricas en un plazo de dieciséis horas estándar. Debéis prepararos para una posible represalia por parte del emperador Mengsk.",
+  "ref": "Caballeros, recomiendo que lancemos este ataque con la máxima cautela. El Dominio suele reforzar sus bases periféricas en un plazo de dieciséis horas estándar. Debéis prepararos para una posible represalia por parte del emperador Mengsk."
+ },
+ {
+  "id": 127,
+  "type": "briefing_transmission",
+  "en": "Ah, the turncoat. I suggest that you pay keen attention to rank when you address the Captain and myself, Lieutenant Duran. Is that understood?",
+  "tr": "Vaya con el chaquetero. Teniente Duran, le sugiero que preste mucha atención al rango cuando se dirija al Capitán y a mí. ¿Entendido?",
+  "ref": "Vaya con el chaquetero. Teniente Duran, le sugiero que preste mucha atención al rango cuando se dirija al Capitán y a mí. ¿Entendido?"
+ },
+ {
+  "id": 128,
+  "type": "briefing_transmission",
+  "en": "Of course, Admiral. ",
+  "tr": "Por supuesto, Almirante. ",
+  "ref": "Por supuesto, Almirante. "
+ },
+ {
+  "id": 129,
+  "type": "briefing_transmission",
+  "en": "Heh heh. You're beginning to show your age, Gerard. Give the boy some credit. He just tipped us off to a preeminent attack.",
+  "tr": "Je, je, se te empiezan a notar los años, Gerard. Confía un poco en el muchacho. Nos ha dado la clave para llevar a cabo un ataque perfecto.",
+  "ref": "Je, je, se te empiezan a notar los años, Gerard. Confía un poco en el muchacho. Nos ha dado la clave para llevar a cabo un ataque perfecto."
+ },
+ {
+  "id": 130,
+  "type": "briefing_transmission",
+  "en": "However useful he may prove to be, Alexei, he will always be a traitor in my eyes. And you know that I cannot abide a traitor.",
+  "tr": "Por muy útil que demuestre ser, Alexei, para mí siempre será un traidor. Y sabes que no trago a los traidores.",
+  "ref": "Por muy útil que demuestre ser, Alexei, para mí siempre será un traidor. Y sabes que no trago a los traidores."
+ },
+ {
+  "id": 131,
+  "type": "briefing_transmission",
+  "en": "Only too well, Gerard. Captain, when you are ready, you may commence with the operation. Once you have commandeered the enemy's battlecruisers, be prepared to repel the Dominion reinforcements when they arrive.",
+  "tr": "Lo sé muy bien, Gerard. Capitán, cuando esté dispuesto, puede comenzar la operación. Cuando hayan tomado los cruceros de batalla enemigos, prepárense para repeler los refuerzos del Dominio cuando lleguen.",
+  "ref": "Lo sé muy bien, Gerard. Capitán, cuando esté dispuesto, puede comenzar la operación. Cuando hayan tomado los cruceros de batalla enemigos, prepárense para repeler los refuerzos del Dominio cuando lleguen."
+ },
+ {
+  "id": 132,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 158,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 160,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 162,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 164,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 186,
+  "type": "objectives",
+  "en": "TERRAN 2: \"THE DYLARIAN SHIPYARDS\"\n- Steal battlecruisers.\n- Defeat the Dominion strike force.",
+  "tr": "TERRAN 2: \"LOS ASTILLEROS DYLARIAN\"\n- Robar cruceros de batalla.\n- Derrotar a la fuerza de asalto del Dominio.",
+  "ref": "TERRAN 2: \"LOS ASTILLEROS DYLARIAN\"\n- Robar cruceros de batalla.\n- Derrotar a la fuerza de asalto del Dominio."
+ },
+ {
+  "id": 194,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 200,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 215,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 218,
+  "type": "transmission",
+  "en": "        LEGIONNAIRE\n                Heads up, we got company!",
+  "tr": "LEGIONARIO\n¡Atención, tenemos compañía!",
+  "ref": "FANTASMA\nCapitán, hemos tomado los silos nucleares. Tenemos cuatro bombas preparadas y esperamos sus órdenes."
+ },
+ {
+  "id": 252,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 254,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 256,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 271,
+  "type": "briefing_objectives",
+  "en": "- Steal battlecruisers.\n- Defeat the Dominion strike force.",
+  "tr": "- Robar cruceros de batalla.\n- Derrotar a la fuerza de asalto del Dominio.",
+  "ref": "SOLDADO\n¡Atención, tenemos compañía!"
+ },
+ {
+  "id": 272,
+  "type": "unit_name",
+  "en": "Terran Science Vessel",
+  "tr": "Nave científica terran",
+  "ref": "TANQUE DE ASEDIO\nTenemos que acabar con este bloqueo de inmediato. ¡Médico, ayúdanos a recuperarnos!"
+ },
+ {
+  "id": 292,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 294,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 296,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 298,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 300,
+  "type": "transmission",
+  "en": "Battlecruiser Operational",
+  "tr": "Crucero de batalla operativo.",
+  "ref": "Crucero de batalla operativo."
+ },
+ {
+  "id": 302,
+  "type": "transmission",
+  "en": "          MEDIC\n               All right, troops, listen up! Each squad will have a Medic assigned\n               to it to patch up the wounded. But that doesn't mean you can get\n               careless! Stay frosty and get the job done!",
+  "tr": "MÉDICO\n¡Está bien, soldados, atención! Se ha asignado un médico por escuadrón para asistir a los heridos. ¡Pero eso no quiere decir que debáis ser negligentes! ¡Mucha calma y cumplid con vuestra misión!",
+  "ref": "MÉDICO\n¡Está bien, soldados, atención! Se ha asignado una médico por escuadrón para asistir a los heridos. ¡Pero eso no quiere decir que debáis ser negligentes! ¡Mucha calma y cumplid con vuestra misión!"
+ },
+ {
+  "id": 305,
+  "type": "transmission",
+  "en": "         DUGALLE\n               Your careless tactics are costing us valuable time and\n               resources, Captain. Several reserve pilots are on the way\n               to help you finish the job, and I expect results.",
+  "tr": "DUGALLE\nSus imprudentes tácticas nos están costando un tiempo y unos recursos muy valiosos, Capitán. Ahora se dirigen hacia allí varios pilotos de reserva para ayudarle a terminar el trabajo. Espero resultados.",
+  "ref": "DUGALLE\nSus imprudentes tácticas nos están costando un tiempo y unos recursos muy valiosos, Capitán. Ahora se dirigen hacia allí varios pilotos de reserva para ayudarle a terminar el trabajo. Espero resultados."
+ },
+ {
+  "id": 315,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Additional pilots are on route now to your location, Captain.\n               Try not to be so careless with them in the future.",
+  "tr": "DUGALLE\nHemos enviado más pilotos hacia su posición, Capitán. Intente tener más cuidado con ellos en lo sucesivo.",
+  "ref": "DUGALLE\nHemos enviado más pilotos hacia su posición, Capitán. Intente tener más cuidado en lo sucesivo."
+ },
+ {
+  "id": 319,
+  "type": "transmission",
+  "en": "          DUGALLE\n               I'm sending you a few backup pilots. Our pilots are a valued\n               resource, Captain. Watch over them carefully.",
+  "tr": "DUGALLE\nLe envío unos cuantos pilotos de refuerzo. Nuestros pilotos son un recurso muy valioso, Capitán. Cuídelos bien.",
+  "ref": "DUGALLE\nLe envío unos cuantos pilotos de refuerzo. Nuestros pilotos son muy valiosos. Cuídelos bien."
+ },
+ {
+  "id": 321,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Captain, if you cannot protect your pilots, I will find someone\n               who can. I am sending one last flight crew to your position.\n               Finish your mission; we will discuss your tactics when you return.",
+  "tr": "DUGALLE\nCapitán, si no puede proteger a los pilotos, encontraré a alguien que lo haga. Envío a su posición a una última tripulación de vuelo. Termine su misión; hablaremos de sus tácticas cuando regrese.",
+  "ref": "DUGALLE\nCapitán, si no puede proteger a los pilotos, encontraré a alguien que lo haga. Esta es la última tripulación que le envío. Termine su misión; hablaremos de sus tácticas cuando regrese."
+ },
+ {
+  "id": 346,
+  "type": "leaderboard",
+  "en": "Battlecruisers Acquired",
+  "tr": "crucero(s) de batalla adquirido(s)",
+  "ref": "crucero(s) de batalla adquirido(s)"
+ },
+ {
+  "id": 351,
+  "type": "transmission",
+  "en": "        ADJUTANT\n                Captain, we are tracking a large fleet of Dominion ships\n                in your vicinity.",
+  "tr": "AYUDANTE\nCapitán, detecto una gran flota de naves del Dominio en las inmediaciones.",
+  "ref": "AYUDANTE\nCapitán, detecto una gran flota de naves del Dominio en las inmediaciones."
+ },
+ {
+  "id": 373,
+  "type": "text",
+  "en": "You have rescued no Battlecruisers",
+  "tr": "No has rescatado ningún crucero de batalla",
+  "ref": "No has rescatado ningún crucero de batalla"
+ },
+ {
+  "id": 386,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Ahh, this must be the reinforcements that Lieutenant\n               Duran warned us about. Captain, prepare our newly\n               acquired fleet to battle the intruders!",
+  "tr": "DUGALLE\nAh, estos deben de ser los refuerzos sobre los que nos advirtió el teniente Duran. ¡Capitán, prepare la nueva flota para combatir a los intrusos!",
+  "ref": "DUGALLE\nAh, estos deben de ser los refuerzos sobre los que nos advirtió el teniente Duran. ¡Capitán, prepare la nueva flota para combatir a los intrusos!"
+ },
+ {
+  "id": 432,
+  "type": "text",
+  "en": "Too many pilots lost.",
+  "tr": "Se han perdido demasiados pilotos."
+ },
+ {
+  "id": 433,
+  "type": "transmission",
+  "en": "        PHANTOM\n                Sir, the nuke silos are secured. We've got four nukes on\n                standby, awaiting your orders.",
+  "tr": "PHANTOM\nSeñor, hemos tomado los silos nucleares. Tenemos cuatro bombas preparadas y esperamos sus órdenes."
+ },
+ {
+  "id": 434,
+  "type": "transmission",
+  "en": "        PANZER\n               We gotta shake this lockdown pronto!\n               Medic! Restore us!",
+  "tr": "PANZER\nTenemos que acabar con este bloqueo de inmediato. ¡Médico, ayúdanos a recuperarnos!"
+ }
+]

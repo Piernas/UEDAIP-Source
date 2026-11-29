@@ -1,0 +1,154 @@
+UEDAIP - how the Spanish translation is scripted
+================================================
+
+Everything is plain Python 3 (standard library only), working on the UEDAIP-Source
+repo (branch x64). The translated result lives in a separate branch; the scripts can
+rebuild it from scratch at any time.
+
+Pipeline:
+  1. extract  : read the visible text out of every file into JSON tables
+  2. translate: fill the "es" field of each table (official Blizzard text when possible)
+  3. apply    : restore each file from the git commit (original English) and inject
+                the tables. Deterministic, so it can run again after every update.
+
+
+1. MAP TEXT (campaign/**/staredit/scenario.chk)
+-----------------------------------------------
+scenario.chk is a list of sections: 4-byte name, int32 size, data. Text lives in the
+STR section (STRx if 32-bit offsets): u16 count, u16 offsets[count], then the
+null-terminated strings. Everything else refers to text by string ID (1-based).
+
+To find what the player actually sees, walk the triggers and collect the string IDs
+used by text-showing actions:
+
+  TRIG (2400 bytes per trigger: 16 conditions x 20 bytes, then 64 actions x 32 bytes)
+    action layout: u32 location, u32 string, u32 wav, u32 time, u32 player,
+                   u32 number, u16 unit, u8 action, u8 modifier, u8 flags, 3 pad
+    action  7 Transmission            -> string
+    action  9 Display Text Message    -> string
+    action 12 Set Mission Objectives  -> string
+    actions 17-21, 33-37 leaderboards -> string (label)
+    (action 41 Set Next Scenario also has a string, but it is a FILE NAME: skip it)
+  MBRF (same structure, briefing actions)
+    3 text message, 4 mission objectives, 8 transmission
+  SPRP  u16 scenario name, u16 description
+  FORC  4 x u16 force names at offset 8
+  UNIx  custom unit names (only units whose "use default" flag is 0)
+
+Locations, switch names, trigger comments, wav paths etc. are left untouched.
+
+Each mission gets a JSON table:
+  [{"id": 27, "type": "transmision", "en": "...", "es": "...", "ref": "..."}, ...]
+
+The injector rebuilds the STR section in UTF-8, keeping every string ID, so triggers
+are not modified at all. Before replacing a string it checks that "en" still equals
+the text currently in the map. If you changed a line in an update, that entry is skipped
+and reported, so translators know exactly what to redo.
+
+Transmissions ("          NAME\r\n               text...") are stored as "NAME\ntext" and
+re-wrapped by the injector with the same indentation and line width as your original.
+
+Notes:
+  - SC:R reads UTF-8 in map strings (Blizzard's own localized campaign maps are UTF-8),
+    so accents and Hangul are fine.
+  - The biggest translated STR section is ~24 KB, far from the 64 KB limit of STR.
+
+
+2. INTERFACE TEXT (rez/)
+------------------------
+  rez/stat_txt.xml, rez/tips_txt.xml : replace <value> by <id>
+  rez/RC3.json                       : replace "Value" by "Key" (raw text, keeping the
+                                       \\u0004-style escapes exactly as in the file)
+  rez/*.txt (ESTT01X, epilogX, ...)  : replace whole lines
+  staredit/briefing.ini              : replace the text after "name ="
+
+Hotkey/control characters are kept as they are (e.g. "u\x07\x03U\x01nburrow" ->
+"d\x07\x03D\x01esenterrarse").
+
+
+3. REUSING BLIZZARD'S OFFICIAL TRANSLATION (the CASC part)
+----------------------------------------------------------
+No CascLib needed. The local storage in <StarCraft>/Data can be read directly:
+
+  .build.info         -> active "Build Key"
+  Data/config/xx/yy/<build key>  -> "encoding = <ckey> <ekey>", "root = <ckey>"
+  Data/data/*.idx     -> ekey (first 9 bytes) -> data.### archive, offset, size
+  Data/data/data.###  -> 30-byte header + BLTE blob (chunks: N raw, Z zlib)
+  encoding file       -> ckey (= MD5 of the decoded file) -> ekey
+  root file           -> for SC:R it is PLAIN TEXT: "path|ckey" per line
+
+The root lists every locale, e.g.
+  locales/koKR/Assets/rez/stat_txt.json
+  locales/koKR/Assets/campaign/EXPTerran/Terran01/staredit/scenario.chk
+  locales/koKR/Assets/campaign/EXPTerran/Terran01/staredit/wav/t1m00dur.ogg
+
+Two things make this very useful for a translation:
+
+  a) Your maps kept Blizzard's original string IDs. So string N in Blizzard's localized
+     Terran01 is the official translation of string N in your Terran01, whenever you
+     kept that line. Each table entry carries it as "ref": copied as-is if your text is
+     unchanged, used as a base if you edited the line, ignored if you reused the ID for
+     something else.
+
+  b) stat_txt: about 1260 of the 1566 entries in your stat_txt.xml are still identical
+     to Blizzard's enUS text, so they get the official translation automatically.
+     Format notes: the official json uses "-N" ids where your xml uses "_N", and values
+     look like "Name\u0000*\u0000Category" (your xml keeps only the first part).
+     Converting json -> your xml format matches 1550 of 1551 English entries.
+
+Only the new or edited lines need a human (or model) translator. For Korean, the same
+pipeline works by swapping esES for koKR.
+
+
+4. LOCALE "LAYERS"
+------------------
+StarCraft.exe contains the path formats "locales/%s/%s" and "locales/%s/assets/%s",
+and as far as I can tell the game looks for the localized path first, which would be
+why your locales/NOLA/Assets/rez/stat_txt.json works.
+
+What I do now is a single-language build: the branch replaces the base files. In
+principle, shipping translated files under locales/koKR/Assets/... (and esES, etc.)
+inside the mod would give one build with several languages, since the game does the
+same lookup. I have NOT tested that for maps (scenario.chk) yet, only reasoned about it.
+
+
+5. VOICES (why non-English players hear English)
+------------------------------------------------
+Most mission folders ship copies of Blizzard's original voice lines in
+campaign/**/staredit/wav/*.wav. These copies take priority over the game's localized
+dubs (locales/xxXX/Assets/campaign/.../*.ogg), so Spanish/French/German/Korean...
+players hear English even for lines the game has dubbed.
+
+Brood War branch, counting the sounds referenced by triggers and briefings:
+  - 422 are byte-identical to the English SD files (SD/campaign/.../*.wav, same MD5
+    as the CASC ckey)
+  - 124 more have the original name and exactly the same duration as the original
+    (re-encoded copies)
+  - ~114 are genuinely new lines (no dub exists; they stay as they are)
+
+Deleting the copies that have a localized .ogg (536 files in total) makes the game fall
+back to its own localized audio. The mod also gets lighter. I can send the exact list.
+
+Separately, 57 hero responses under sound/ (Fenix, Tassadar, Archon, Duke tank,
+Duran) are different recordings from the originals, so I kept them on purpose.
+
+
+6. USING AN AI
+--------------
+An AI assistant did most of the heavy lifting: working out the binary formats (CHK
+sections, trigger layouts, the samase pack, the CASC storage), writing the scripts, and
+translating. For the translation itself, each mission table was filled with the official
+Blizzard line as "ref" next to every string, plus a glossary of official terms, so the
+model mostly adapts official text and only translates the new lines from scratch. A
+checker script then rejects broken formatting (control codes, indentation, transmission
+layout, objective line counts) before anything is injected. What's left is human
+review and testing in game.
+
+
+7. CI
+-----
+Since "apply" = "restore from commit + inject tables", a GitHub Action on pushes to x64
+can rebuild the translated branch and print the list of strings whose English changed
+(entries skipped by the injector). The only manual input is the translation tables.
+The official reference texts come from a local game install, so they would be
+extracted once and stored next to the tables.

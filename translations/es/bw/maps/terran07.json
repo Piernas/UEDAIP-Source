@@ -1,0 +1,543 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Patriot's Blood",
+  "tr": "La sangre de un patriota",
+  "ref": "La sangre de un patriota"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "UEDAIP xT7\n\nSpecial Credit - the guy who made 255 locations for this map",
+  "tr": "UEDAIP xT7\n\nMención especial - el tío que hizo 255 ubicaciones para este mapa",
+  "ref": "\n"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 10,
+  "type": "force",
+  "en": "UED Commando Force",
+  "tr": "Fuerzas especiales del DUT",
+  "ref": "Fuerzas especiales del DUT"
+ },
+ {
+  "id": 11,
+  "type": "force",
+  "en": "Stukov's Elite Guard",
+  "tr": "Guardia de élite de Stukov",
+  "ref": "Guardia de élite de Stukov"
+ },
+ {
+  "id": 12,
+  "type": "force",
+  "en": "UED Commando Force ",
+  "tr": "Fuerzas especiales del DUT ",
+  "ref": "Fuerzas especiales del DUT"
+ },
+ {
+  "id": 23,
+  "type": "briefing_objectives",
+  "en": "- Find and kill Admiral Stukov.\n- Duran must survive.",
+  "tr": "- Encontrar y matar al almirante Stukov.\n- Duran debe sobrevivir.",
+  "ref": "- Encontrar y matar al almirante Stukov.\n- Duran debe sobrevivir."
+ },
+ {
+  "id": 49,
+  "type": "briefing_transmission",
+  "en": "Admiral, the fugitives Mengsk and Raynor escaped through the warp gate due to the intervention of the Zerg. But shortly before our forces were overrun, Vice Admiral Stukov took control of a large contingent of troops and came here to the planet Braxis.",
+  "tr": "Almirante, los fugitivos Mengsk y Raynor han escapado a través del portal de distorsión tras la irrupción de los zerg. Pero poco antes de que nuestras fuerzas sufrieran la derrota, el vicealmirante Stukov tomó el mando de un gran contingente de tropas y vino al planeta Braxis.",
+  "ref": "Almirante, los fugitivos Mengsk y Raynor han escapado a través de un portal de distorsión tras la irrupción de los zerg. Pero poco antes de que nuestras fuerzas sufrieran la derrota, el vicealmirante Stukov tomó el mando de un gran contingente de tropas y vino al planeta Braxis."
+ },
+ {
+  "id": 50,
+  "type": "briefing_transmission",
+  "en": "Why would he abandon the battle on Aiur? \n\nWhy has he come back to Braxis?",
+  "tr": "¿Por qué abandonaría la batalla de Aiur? \n\n¿Por qué habrá vuelto a Braxis?",
+  "ref": "¿Por qué abandonaría la batalla de Aiur? \n¿Por qué habrá vuelto a Braxis?"
+ },
+ {
+  "id": 51,
+  "type": "briefing_transmission",
+  "en": "I mean no offense, Admiral. But perhaps Stukov's loyalties are not as strong as you once believed.",
+  "tr": "Sin ánimo de ofender, Almirante, pero tal vez Stukov no fuera tan leal como usted creía.",
+  "ref": "Sin ánimo de ofender, Almirante, pero tal vez Stukov no fuera tan leal como usted creía."
+ },
+ {
+  "id": 52,
+  "type": "briefing_transmission",
+  "en": "Because you are young and foolish, Lieutenant, I will pardon that insult. Alexei and I have been friends since long before you were born. However, he must be found. If Stukov is here, he will account for his actions.",
+  "tr": "Como es joven e inexperto, Teniente, pasaré por alto lo que acaba de decir. Alexei y yo somos amigos desde mucho antes de que usted naciera. Aun así, tenemos que encontrarlo. Si Stukov se encuentra aquí, tendrá que responder de sus acciones.",
+  "ref": "Como es joven e inexperto, Teniente, pasaré por alto lo que acaba de decir. Alexei y yo somos amigos desde mucho antes de que usted naciera. Aun así, tenemos que encontrarlo. Si Stukov se encuentra aquí, tendrá que responder de sus acciones."
+ },
+ {
+  "id": 53,
+  "type": "briefing_transmission",
+  "en": "Admiral, our sensors have detected a fully functional Psi Disrupter on the planet's surface directly below our position. It would appear that the Vice Admiral did not destroy the Psi Disrupter on Tarsonis as was ordered.",
+  "tr": "Almirante, nuestros sensores han detectado un disruptor psiónico operativo en la superficie del planeta, justo debajo de nuestra posición. Al parecer, el vicealmirante Stukov no destruyó el disruptor psiónico en Tarsonis como se le ordenó.",
+  "ref": "Almirante, nuestros sensores han detectado un disruptor psiónico operativo en la superficie del planeta, justo debajo de nuestra posición. Al parecer, el vicealmirante Stukov no destruyó el disruptor psiónico en Tarsonis como se le ordenó."
+ },
+ {
+  "id": 54,
+  "type": "briefing_transmission",
+  "en": "What? Impossible!",
+  "tr": "¿Cómo? ¡Es imposible!",
+  "ref": "¿Cómo? ¡Es imposible!"
+ },
+ {
+  "id": 55,
+  "type": "briefing_transmission",
+  "en": "I warned you Admiral! Stukov has betrayed you! He's reconstructed the Psi Disrupter in order to sabotage your mission in this sector!",
+  "tr": "¡Se lo advertí, Almirante! ¡Stukov le ha traicionado! ¡Ha reconstruido el disruptor psiónico para sabotear su misión en este sector!",
+  "ref": "¡Se lo advertí, Almirante! ¡Stukov le ha traicionado! ¡Ha reconstruido el disruptor psiónico para sabotear su misión en este sector!"
+ },
+ {
+  "id": 56,
+  "type": "briefing_transmission",
+  "en": "I can't believe it. Yet the evidence is incontrovertible. Alexei, what have you done?\n\nPerhaps you've been right all along, Lieutenant. On my authority, enter the Psi Disrupter... and... deal with the Vice Admiral appropriately...",
+  "tr": "No me lo puedo creer..., pero las pruebas son irrefutables. Alexei, ¿qué has hecho?\n\nTal vez tuviera razón desde el principio, Teniente. Le ordeno que se dirija al disruptor psiónico y... se ocupe del Vicealmirante...",
+  "ref": "No me lo puedo creer..., pero las pruebas son irrefutables. Alexei, ¿qué has hecho?\nTal vez tuviera razón desde el principio, Teniente. Le ordeno que se dirija al disruptor psiónico y... se ocupe del Vicealmirante..."
+ },
+ {
+  "id": 57,
+  "type": "briefing_transmission",
+  "en": "Of course, Admiral.",
+  "tr": "Por supuesto, Almirante.",
+  "ref": "Por supuesto, Almirante."
+ },
+ {
+  "id": 135,
+  "type": "objectives",
+  "en": "TERRAN 7: \"PATRIOT'S BLOOD\"\n- Find and kill Admiral Stukov.\n- Duran must survive.",
+  "tr": "TERRAN 7: \"LA SANGRE DE UN PATRIOTA\"\n- Encontrar y matar al almirante Stukov.\n- Duran debe sobrevivir."
+ },
+ {
+  "id": 136,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Lieutenant, hang tight for a sec' while we clear the entrance.",
+  "tr": "LEGIONARIO\nTeniente, aguante un momento mientras despejamos la entrada."
+ },
+ {
+  "id": 138,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               They've locked the door. Set the bomb!",
+  "tr": "LEGIONARIO\nHan cerrado la puerta. ¡A colocar la bomba!"
+ },
+ {
+  "id": 142,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Reactor Core shutdown sequence initiated.",
+  "tr": "AYUDANTE\nSecuencia de desactivación del núcleo del reactor iniciada."
+ },
+ {
+  "id": 146,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Good work, Captain. I want this Psi Disrupter kept on full power\n               around the clock. I'll leave a garrison here to protect it as well.\n               Prepare the fleet to move out. We are going to the planet Char\n               to claim that cursed Overmind!\n\n               And may heaven help Duran for what he has done this day.",
+  "tr": "DUGALLE\nBuen trabajo, Capitán. Quiero que este disruptor psiónico funcione a máxima potencia las veinticuatro horas del día. También dejaré aquí una guarnición para protegerlo. Preparen la flota para partir. ¡Nos dirigimos al planeta Char para hacernos con esa maldita Supermente!\n\nY que el cielo ayude a Duran por lo que ha hecho hoy.",
+  "ref": "AYUDANTE\nSecuencia de desactivación del núcleo del reactor iniciada."
+ },
+ {
+  "id": 157,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Unauthorized entry detected.",
+  "tr": "AYUDANTE\nEntrada no autorizada detectada."
+ },
+ {
+  "id": 177,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               We're in. This room's clear!",
+  "tr": "LEGIONARIO\nEstamos dentro. ¡Sala despejada!"
+ },
+ {
+  "id": 179,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Medic!",
+  "tr": "LEGIONARIO\n¡Médico!"
+ },
+ {
+  "id": 184,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               What's up?",
+  "tr": "CIVIL\n¿Qué pasa?"
+ },
+ {
+  "id": 186,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Where's Stukov?",
+  "tr": "LEGIONARIO\n¿Dónde está Stukov?"
+ },
+ {
+  "id": 190,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               Don't tell those traitors anything Harry!",
+  "tr": "CIVIL\n¡No les cuentes nada a esos traidores, Harry!"
+ },
+ {
+  "id": 192,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Wax'em boys!",
+  "tr": "LEGIONARIO\n¡Dadles caña, muchachos!"
+ },
+ {
+  "id": 197,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               Help!",
+  "tr": "CIVIL\n¡Socorro!"
+ },
+ {
+  "id": 219,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               I'm outta here!",
+  "tr": "CIVIL\n¡Me largo de aquí!"
+ },
+ {
+  "id": 253,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Uh, how do you work this damn thing?",
+  "tr": "LEGIONARIO\nEh, ¿cómo funciona esta maldita cosa?"
+ },
+ {
+  "id": 255,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Computer... locate Admiral Stukov.",
+  "tr": "LEGIONARIO\nOrdenador... localiza al almirante Stukov."
+ },
+ {
+  "id": 257,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Access code denied.",
+  "tr": "AYUDANTE\nCódigo de acceso denegado."
+ },
+ {
+  "id": 262,
+  "type": "text",
+  "en": "          Can only be operated by UED marines.",
+  "tr": "          Solo pueden manejarlo los soldados del DUT."
+ },
+ {
+  "id": 263,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Another computer. Says \"Hit any key?\"\n               Well... well... which ones the \"any key\"?",
+  "tr": "LEGIONARIO\nOtro ordenador. Dice: \"Pulse cualquier tecla\". Bueno... bueno... ¿cuál es la \"cualquier tecla\"?"
+ },
+ {
+  "id": 265,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Security cameras activated.",
+  "tr": "AYUDANTE\nCámaras de seguridad activadas."
+ },
+ {
+  "id": 267,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Goliath repair bay located in sector 4.",
+  "tr": "AYUDANTE\nTaller de reparación de goliats situado en el sector 4."
+ },
+ {
+  "id": 271,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               If we can get over there we might be able to hi-jack those Goliaths.",
+  "tr": "LEGIONARIO\nSi logramos llegar hasta allí, quizá podamos robar esos goliats."
+ },
+ {
+  "id": 276,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               Intruders!  Alert the Goliath Pilots!",
+  "tr": "CIVIL\n¡Intrusos! ¡Avisad a los pilotos de goliats!",
+  "ref": "DUGALLE\nNo."
+ },
+ {
+  "id": 334,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Hey boys we could sure use those Goliaths.\n               Get over there and commandeer them.",
+  "tr": "LEGIONARIO\nEh, muchachos, nos vendrían de perlas esos goliats. Id hasta allí y requisadlos."
+ },
+ {
+  "id": 343,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Hey you! Get over here with that SCV and \n               repair our Goliaths.",
+  "tr": "LEGIONARIO\n¡Eh, tú! ¡Ven aquí con ese VCE y repara nuestros goliats!"
+ },
+ {
+  "id": 346,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               Don't shoot! I'll do it!",
+  "tr": "CIVIL\n¡No disparen! ¡Lo haré!"
+ },
+ {
+  "id": 372,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Outer installation walls have been breached. Tracking multiple\n               Zerg signals throughout the Psi Disrupter's interior.",
+  "tr": "AYUDANTE\nSe han abierto brechas en los muros exteriores de la instalación. Detectadas varias señales zerg en el interior del disruptor psiónico."
+ },
+ {
+  "id": 374,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               What the hell? How did Zerg get in here? Captain we may have\n               a huge infestation problem.",
+  "tr": "LEGIONARIO\n¿Qué demonios...? ¿Cómo han entrado los zerg aquí? Capitán, puede que tengamos un grave problema de infestación."
+ },
+ {
+  "id": 376,
+  "type": "transmission",
+  "en": "          DUGALLE\n               This proves that Duran's working with the Zerg! Captain, don't let\n               a single Zerg stand in your way. We need this Disrupter now more\n               than ever!",
+  "tr": "DUGALLE\n¡Esto demuestra que Duran trabaja con los zerg! Capitán, no deje que ni un solo zerg se interponga en su camino. ¡Necesitamos este disruptor ahora más que nunca!"
+ },
+ {
+  "id": 471,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Sir, it looks like this corridor has been lined with defensive \n               autoguns. If we can lure the Zerg in here, they'll be cut to \n               shreds!",
+  "tr": "LEGIONARIO\nSeñor, este pasillo está lleno de torretas automáticas. Si logramos atraer a los zerg hasta aquí, ¡los harán trizas!"
+ },
+ {
+  "id": 482,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               hehe... I love the smell of toasted zerglin's in the morning.",
+  "tr": "LEGIONARIO\nJe, je... Me encanta el olor a zergling churruscado por la mañana."
+ },
+ {
+  "id": 486,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Ugh, oh man... poor Johnny.",
+  "tr": "LEGIONARIO\nUf, madre mía... pobre Johnny."
+ },
+ {
+  "id": 503,
+  "type": "text",
+  "en": "          Duran has been killed.",
+  "tr": "          Duran ha muerto."
+ },
+ {
+  "id": 505,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n                We'll need Duran to open this door.",
+  "tr": "LEGIONARIO\nNecesitaremos a Duran para que abra esta puerta."
+ },
+ {
+  "id": 509,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               Hey! Who's messing with the computers? Oh.",
+  "tr": "CIVIL\n¡Eh! ¿Quién anda toqueteando los ordenadores? Ah."
+ },
+ {
+  "id": 511,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Gimme the damn access codes before I blow an\n               agression inhibitor!",
+  "tr": "LEGIONARIO\n¡Dame los malditos códigos de acceso antes de que me estalle un inhibidor de agresividad!"
+ },
+ {
+  "id": 519,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               I ain't tell'n you nothing!",
+  "tr": "CIVIL\n¡No pienso decirte nada!",
+  "ref": "SOLDADO\nNecesitaremos a Duran para que abra esta puerta."
+ },
+ {
+  "id": 522,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               Wait! I'll tell you. It's ... \"Farnham.\"!",
+  "tr": "CIVIL\n¡Espera! Te lo diré. Es... \"Farnham\"."
+ },
+ {
+  "id": 526,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Access code accepted.",
+  "tr": "AYUDANTE\nCódigo de acceso aceptado.",
+  "ref": "SOLDADO\nGracias..."
+ },
+ {
+  "id": 528,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Thanks...",
+  "tr": "LEGIONARIO\nGracias...",
+  "ref": "AYUDANTE\nCámaras de seguridad activadas."
+ },
+ {
+  "id": 531,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Uh... oops... heh",
+  "tr": "LEGIONARIO\nEh... ups... je.",
+  "ref": "SOLDADO\n¡Dame los malditos códigos de acceso antes de que me estalle un inhibidor de agresividad!"
+ },
+ {
+  "id": 533,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Vice Admiral Stukov detected in sector 8.",
+  "tr": "AYUDANTE\nVicealmirante Stukov detectado en el sector 8."
+ },
+ {
+  "id": 540,
+  "type": "transmission",
+  "en": "         TESLA SOLDIER\n               Fully shielded.",
+  "tr": "SOLDADO TESLA\nTotalmente blindado.",
+  "ref": "SOLDADO\nMierda... La puerta está cerrada."
+ },
+ {
+  "id": 541,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 544,
+  "type": "objectives",
+  "en": "TERRAN 7: \"PATRIOT'S BLOOD\"\n- Get to the override terminal before time runs out.",
+  "tr": "TERRAN 7: \"LA SANGRE DE UN PATRIOTA\"\n- Llegar a la terminal de anulación antes de que se agote el tiempo."
+ },
+ {
+  "id": 550,
+  "type": "transmission",
+  "en": "          DURAN\n               Vice Admiral Stukov, I am here under orders to terminate your \n               command.",
+  "tr": "DURAN\nVicealmirante Stukov, estoy aquí por orden de poner fin a su mando."
+ },
+ {
+  "id": 552,
+  "type": "transmission",
+  "en": "          STUKOV\n               Lieutenant Duran. I'm not surprised. We both know exactly what it\n               is that you're here to terminate. Get on with it.",
+  "tr": "STUKOV\nTeniente Duran. No me sorprende. Ambos sabemos exactamente qué es lo que ha venido a liquidar. Acabe de una vez."
+ },
+ {
+  "id": 555,
+  "type": "transmission",
+  "en": "          DURAN\n               Say goodnight, Stukov.",
+  "tr": "DURAN\nDiga buenas noches, Stukov."
+ },
+ {
+  "id": 559,
+  "type": "transmission",
+  "en": "          STUKOV\n               To hell with y- <gunshot> <gasp>!",
+  "tr": "STUKOV\n¡Al infierno con us- <disparo> <jadeo>!"
+ },
+ {
+  "id": 573,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Lieutenant Duran, report your situation immediately!",
+  "tr": "DUGALLE\n¡Teniente Duran, informe de su situación de inmediato!",
+  "ref": "NUEVO OBJETIVO DE MISIÓN:\n- Llegar a la terminal de anulación antes de que se agote el tiempo."
+ },
+ {
+  "id": 575,
+  "type": "transmission",
+  "en": "STUKOV\n     Gerard... old friend. You do indeed have a traitor in your midst... but it's\n     not me. Duran. He has been playing us both from the start... He\n     convinced you to destroy the Psi Disrupter... even though it was our best\n     chance at defeating the Zerg. And then, on Aiur, ...he allowed the Zerg \n     to overrun us even as we had the fugitives in our grasp. I came here... \n     to activate the one hope we have of defeating them... And you killed me\n     for it. Heh, heh... Duran is your enemy Gerard. I suspect... that he may\n     even be infested as well... Use the Disrupter, Gerard... Finish our \n     operation... Let my death have at least some meaning.",
+  "tr": "STUKOV\nGerard... viejo amigo. Efectivamente, tienes un traidor entre los tuyos... pero no soy yo. Es Duran. Nos ha estado manipulando a ambos desde el principio... Te convenció de destruir el disruptor psiónico... aunque era nuestra mejor oportunidad de derrotar a los zerg. Y luego, en Aiur, ...permitió que los zerg nos arrollaran cuando teníamos a los fugitivos al alcance de la mano. Vine aquí... para activar la única esperanza que tenemos de derrotarlos... Y me has matado por ello. Je, je... Duran es tu enemigo, Gerard. Sospecho... que incluso podría estar infestado... Usa el disruptor, Gerard... Termina nuestra operación... Que mi muerte tenga al menos algún sentido."
+ },
+ {
+  "id": 578,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Alexei! No! What have I done? What have I done?  Computer,\n               where the hell is Lieutenant Duran?",
+  "tr": "DUGALLE\n¡Alexei! ¡No! ¿Qué he hecho? ¿Qué he hecho? Ordenador, ¿dónde demonios está el teniente Duran?"
+ },
+ {
+  "id": 580,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               The Lieutenant no longer registers on my sensors, Admiral.  He \n               appears to have vanished.",
+  "tr": "AYUDANTE\nEl teniente ya no aparece en mis sensores, Almirante. Parece haberse esfumado."
+ },
+ {
+  "id": 585,
+  "type": "transmission",
+  "en": "          DUGALLE\n               No.",
+  "tr": "DUGALLE\nNo."
+ },
+ {
+  "id": 591,
+  "type": "transmission",
+  "en": "          ADJUTANT\n              Self destruct sequence initiated.",
+  "tr": "AYUDANTE\nSecuencia de autodestrucción iniciada."
+ },
+ {
+  "id": 597,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Sir, the Disrupter's power core has just been set to overload. In\n               order to prevent meltdown, you will need to reach the manual\n               override terminal and shut the reactor core down.",
+  "tr": "AYUDANTE\nSeñor, el núcleo de energía del disruptor acaba de quedar en sobrecarga. Para evitar la fusión, deberá llegar a la terminal de anulación manual y apagar el núcleo del reactor.",
+  "ref": "SOLDADO\nMirad eso, ¡están atrapados!"
+ },
+ {
+  "id": 600,
+  "type": "transmission",
+  "en": "          DUGALLE\n               It must have been Duran. You men served the Vice Admiral loyally.\n               I ask that you continue to serve his memory by keeping this \n               Disrupter in one piece! Now get going and find that override \n               terminal!",
+  "tr": "DUGALLE\nHa tenido que ser Duran. Ustedes sirvieron lealmente al vicealmirante. Les pido que sigan sirviendo a su memoria manteniendo este disruptor de una pieza. ¡Ahora pónganse en marcha y encuentren esa terminal de anulación!"
+ },
+ {
+  "id": 602,
+  "type": "text",
+  "en": "          NEW MISSION OBJECTIVE:\n               - Get to the override terminal before time runs out.",
+  "tr": "          OBJETIVO ADICIONAL DE LA MISIÓN:\n               - Llegar a la terminal de anulación antes de que se agote el tiempo."
+ },
+ {
+  "id": 606,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               10 seconds to detonation.",
+  "tr": "AYUDANTE\nDetonación en 10 segundos."
+ },
+ {
+  "id": 609,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               5 seconds to detonation.",
+  "tr": "AYUDANTE\nDetonación en 5 segundos."
+ },
+ {
+  "id": 615,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               We gotta move.",
+  "tr": "LEGIONARIO\nTenemos que movernos."
+ },
+ {
+  "id": 631,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Heh, check that out.  They're trapped.",
+  "tr": "LEGIONARIO\nJe, mirad eso. Están atrapados."
+ },
+ {
+  "id": 636,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Lookout!",
+  "tr": "LEGIONARIO\n¡Cuidado!"
+ },
+ {
+  "id": 639,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Damn, door's locked.",
+  "tr": "LEGIONARIO\nMaldición, la puerta está cerrada."
+ },
+ {
+  "id": 643,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               Let's go!",
+  "tr": "LEGIONARIO\n¡Vamos!"
+ },
+ {
+  "id": 646,
+  "type": "transmission",
+  "en": "          MARINES\n \tOh man! How the hell are we going to get by all them zerglings?\n",
+  "tr": "          SOLDADOS\n \t¡Madre mía! ¿Cómo demonios vamos a pasar entre tantos zerglings?\n"
+ },
+ {
+  "id": 648,
+  "type": "transmission",
+  "en": "          MEDIC\n               Prepped and ready.",
+  "tr": "MÉDICO\nPreparado y listo."
+ },
+ {
+  "id": 651,
+  "type": "transmission",
+  "en": "          LEGIONNAIRE\n               I hate computers.",
+  "tr": "LEGIONARIO\nOdio los ordenadores."
+ },
+ {
+  "id": 656,
+  "type": "text",
+  "en": "          Override Terminal Located in sector 12.",
+  "tr": "          Terminal de anulación situada en el sector 12."
+ },
+ {
+  "id": 667,
+  "type": "transmission",
+  "en": "          TESLA SOLDIER\n               Charge!",
+  "tr": "SOLDADO TESLA\n¡Al ataque!"
+ }
+]

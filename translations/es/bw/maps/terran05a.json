@@ -1,0 +1,199 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Emperor's Fall (Ground Zero)",
+  "tr": "La caída del Emperador (Zona cero)",
+  "ref": "La caída del Emperador (Zona cero)"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "UED Atlas Wing",
+  "tr": "Ala Atlas del DUT",
+  "ref": "Comentarios"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Alpha Squadron",
+  "tr": "Escuadrón Alfa",
+  "ref": "Transportes"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "UED Strike Force",
+  "tr": "Fuerza de asalto del DUT",
+  "ref": "Fuerza de asalto del DUT"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran",
+  "ref": "Dominio terran"
+ },
+ {
+  "id": 24,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Captain, I'm tracking the Dominion flagship, Norad III, in low orbit.\n               Emperor Mengsk may be attempting an escape.  Recieving \n               incoming transmission.",
+  "tr": "AYUDANTE\nCapitán, detecto el buque insignia del Dominio, el Norad III, en órbita baja. Es posible que el emperador Mengsk esté intentando huir. Recibiendo transmisión.",
+  "ref": "AYUDANTE\nCapitán, detecto el buque insignia del Dominio, el Norad III, en órbita baja. Es posible que el emperador Mengsk esté intentando huir. Recibiendo transmisión."
+ },
+ {
+  "id": 25,
+  "type": "transmission",
+  "en": "          MENGSK\n               This is Emperor Mengsk of the Terran Dominion.  I wish to parlay\n               with your Executive Officer at once!",
+  "tr": "MENGSK\nAquí el emperador Mengsk del Dominio terran. ¡Deseo hablar con el oficial al mando inmediatamente!",
+  "ref": "MENGSK\nAquí el emperador Mengsk del Dominio terran. ¡Deseo hablar con el oficial al mando inmediatamente!"
+ },
+ {
+  "id": 26,
+  "type": "transmission",
+  "en": "          DUGALLE\n               So, the elusive Arcturus Mengsk at last. I was hoping to speak\n               with you before we finished our business here. I am Admiral Gerard \n               DuGalle, and I must commend you, Sir, for holding back our\n               advance for as long as you have. You are indeed a worthy \n               opponent.",
+  "tr": "DUGALLE\nVaya, por fin, el escurridizo Arcturus Mengsk. Tenía la esperanza de poder hablar contigo antes de que acabáramos nuestro trabajo aquí. Soy el almirante Gerard DuGalle y debo felicitarte por haber detenido nuestro avance durante tanto tiempo. Eres un adversario de lo más digno.",
+  "ref": "DUGALLE\nVaya, por fin, el escurridizo Arcturus Mengsk. Tenía la esperanza de poder hablar contigo antes de que acabáramos nuestro trabajo aquí. Soy el almirante Gerard DuGalle y debo felicitarte por haber detenido nuestro avance durante tanto tiempo. Eres un adversario de lo más digno."
+ },
+ {
+  "id": 27,
+  "type": "transmission",
+  "en": "          MENGSK\n               My thanks to you, Sir. But you must know that your victory here\n               means little to me. It might have taken me awhile, but I did over-\n               throw the Confederacy. I'll overthrow your rule as well.",
+  "tr": "MENGSK\nTe lo agradezco encarecidamente, pero debes saber que tu victoria no significa mucho para mí. Puede que tardara un poco, pero conseguí derrocar a la Confederación. Y lo mismo haré con vosotros.",
+  "ref": "MENGSK\nTe lo agradezco encarecidamente, pero debes saber que tu victoria no significa mucho para mí. Puede que tardara un poco, pero conseguí derrocar a la Confederación. Y lo mismo haré con vosotros."
+ },
+ {
+  "id": 28,
+  "type": "transmission",
+  "en": "          DUGALLE\n               That seems unlikely, Sir, seeing as how you'll be publicly executed\n               along with the rest of your ranking officers.",
+  "tr": "DUGALLE\nSinceramente, no lo creo, sobre todo porque te van a ejecutar en público junto con tus altos oficiales.",
+  "ref": "DUGALLE\nSinceramente, no lo creo, sobre todo porque te van a ejecutar en público junto con tus altos oficiales."
+ },
+ {
+  "id": 29,
+  "type": "transmission",
+  "en": "          MENGSK\n               You wouldn't dare!",
+  "tr": "MENGSK\n¡Qué atrevimiento!",
+  "ref": "MENGSK\n¡Qué atrevimiento!"
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Hah! The man who crowns himself 'Emperor' speaks to me of \n               daring? You have far outlived your reputation citizen Mengsk.\n               Captain, prepare to take the Emperor into custody.",
+  "tr": "DUGALLE\n¡Ja! ¿El hombre que se ha autoproclamado \"Emperador\" me habla de atrevimiento? Has superado con creces tu reputación, ciudadano Mengsk. Capitán, prepárese para detener al Emperador.",
+  "ref": "DUGALLE\n¡Ja! ¿El hombre que se ha autoproclamado \"Emperador\" me habla de atrevimiento? Has superado con creces tu reputación, ciudadano Mengsk. Capitán, prepárese para detener al Emperador."
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          RAYNOR\n               You'll have to postpone those plans, gentlemen.",
+  "tr": "RAYNOR\nMe temo que tendréis que aplazar vuestra cita, caballeros.",
+  "ref": "RAYNOR\nMe temo que tendréis que aplazar vuestra cita, caballeros."
+ },
+ {
+  "id": 32,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Sir, the rebel command ship, Hyperion, has just entered our\n               sensor range. It is accompanied by a small Protoss fleet.",
+  "tr": "AYUDANTE\nSeñor, acabamos de detectar al Hyperion, la nave de mando rebelde. Va acompañada de una pequeña flota protoss.",
+  "ref": "AYUDANTE\nSeñor, acabamos de detectar al Hyperion, la nave de mando rebelde. Va acompañada de una pequeña flota protoss."
+ },
+ {
+  "id": 33,
+  "type": "transmission",
+  "en": "          DUGALLE\n               What?  Who are these intruders!",
+  "tr": "DUGALLE\nPero ¿quiénes son estos intrusos?",
+  "ref": "DUGALLE\nPero ¿quiénes son estos intrusos?"
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          MENGSK\n               Jim Raynor... What the hell are you doing here?!",
+  "tr": "MENGSK\nJim Raynor... ¡¿Qué demonios estás haciendo aquí?!",
+  "ref": "MENGSK\nJim Raynor... ¡¿Qué demonios estás haciendo aquí?!"
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "          RAYNOR\n               I'm pullin' your ass out've the fire, Arcturus. So shut up and sit \n               tight. Make no mistake about it; we've got us a serious score to \n               settle, but right now a mutual acquaintance of ours wants you\n               alive. Prepare your ships for dimensional recall.",
+  "tr": "RAYNOR\nTe estoy sacando las castañas del fuego, Arcturus. Así que cállate y estate quietecito. No te equivoques; tú y yo tenemos una buena cuenta que saldar, pero ahora mismo un conocido nuestro te quiere con vida. Prepara tus naves para un salto dimensional.",
+  "ref": "RAYNOR\nTe estoy sacando las castañas del fuego, Arcturus. Así que cállate y estate quietecito. No te equivoques; tú y yo tenemos una buena cuenta que saldar, pero ahora mismo un conocido nuestro te quiere con vida. Prepara tus naves para un salto dimensional."
+ },
+ {
+  "id": 74,
+  "type": "briefing_transmission",
+  "en": "Captain, Admiral DuGalle has ordered a final tactical meeting before the siege of Augustgrad commences. I'll patch you through to his war room.",
+  "tr": "Capitán, el almirante DuGalle ha convocado una última reunión táctica antes de que comience el sitio a Augustgrad. Le conectaré con su sala de guerra.",
+  "ref": "Capitán, el almirante DuGalle ha convocado una última reunión táctica antes de que comience el sitio a Augustgrad. Le conectaré con su sala de guerra."
+ },
+ {
+  "id": 75,
+  "type": "briefing_transmission",
+  "en": "Ah, Captain, we've been expecting you. As you may have guessed, we are coordinating our final attack plans. You should know, that even though Mengsk cannot reinforce his numbers, his standing forces are substantial. Augustgrad is easily the most heavily fortified city in all of Dominion space. And remember that Mengsk is an accomplished tactician so you had best be wary of any counter attacks he may attempt.",
+  "tr": "Ah, Capitán, le estábamos esperando. Como ya se habrá imaginado, estamos coordinando nuestros planes para el ataque final. Debería saber que, aunque Mengsk no puede enviar refuerzos, aún le queda un número considerable de tropas. Augustgrad es posiblemente la ciudad mejor fortificada de todo el espacio del Dominio. Y recuerde que Mengsk es un experto estratega, de modo que será mejor que se prepare para un posible contraataque.",
+  "ref": "Ah, Capitán, le estábamos esperando. Como ya se habrá imaginado, estamos coordinando nuestros planes para el ataque final. Debería saber que, aunque Mengsk no puede enviar refuerzos, aún le queda un número considerable de tropas. Augustgrad es posiblemente la ciudad mejor fortificada de todo el espacio del Dominio. Y recuerde que Mengsk es un experto estratega, de modo que será mejor que se prepare para un posible contraataque."
+ },
+ {
+  "id": 76,
+  "type": "briefing_transmission",
+  "en": "Also, despite the fact that we have crippled his fleet of battlecruisers, we suspect that Mengsk will unload his nuclear silos whenever the opportunity presents itself. Keep security tight at all of your bases, and watch out for enemy Ghosts. ",
+  "tr": "En cualquier caso, a pesar de haber diezmado su flota de cruceros de batalla, sospechamos que Mengsk se valdrá de sus silos nucleares en cuanto tenga la más mínima oportunidad. Refuerce la seguridad de todas las bases y vigile la presencia de fantasmas enemigos. ",
+  "ref": "En cualquier caso, a pesar de haber diezmado su flota de cruceros de batalla, sospechamos que Mengsk se valdrá de sus silos nucleares en cuanto tenga la más mínima oportunidad. Refuerce la seguridad de todas las bases y vigile la presencia de fantasmas enemigos. "
+ },
+ {
+  "id": 77,
+  "type": "briefing_transmission",
+  "en": "That should cover it, Captain. Be careful and good luck. By the day's end, the Terran Dominion will be nothing more than a bad memory.  ",
+  "tr": "Eso es todo, Capitán. Tenga cuidado y buena suerte. Al final del día, el Dominio terran solo será un mal recuerdo.  ",
+  "ref": "Eso es todo, Capitán. Tenga cuidado y buena suerte. Al final del día, el Dominio terran solo será un mal recuerdo."
+ },
+ {
+  "id": 78,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 82,
+  "type": "map_name",
+  "en": "UEDAIP xT5a\n\nSpecial Credit - pierozki",
+  "tr": "UEDAIP xT5a\n\nMención especial - pierozki"
+ },
+ {
+  "id": 259,
+  "type": "transmission",
+  "en": "          DUGALLE\n               This is intolerable!  They're escaping right out from under us!  Track\n               them!  Track them!",
+  "tr": "DUGALLE\n¡Esto es intolerable! ¡Se están escapando en nuestras narices! ¡Rastreadlos! ¡Rastreadlos!",
+  "ref": "DUGALLE\n¡Esto es intolerable! ¡Se están escapando en nuestras narices! ¡Rastreadlos! ¡Rastreadlos!"
+ },
+ {
+  "id": 260,
+  "type": "transmission",
+  "en": "          DUGALLE\n               We will discuss your tactics when you return...",
+  "tr": "DUGALLE\nHablaremos de sus tácticas cuando regrese..."
+ },
+ {
+  "id": 270,
+  "type": "objectives",
+  "en": "TERRAN 5A: \"EMPEROR'S FALL (GROUND ZERO)\"\n- Destroy Mengsk's command center.\n- Allied UED forces must not be eliminated.",
+  "tr": "TERRAN 5A: \"LA CAÍDA DEL EMPERADOR (ZONA CERO)\"\n- Destruir el centro de mando de Mengsk.\n- Las fuerzas aliadas del DUT no deben ser eliminadas."
+ },
+ {
+  "id": 311,
+  "type": "briefing_objectives",
+  "en": "- Destroy Mengsk's command center.",
+  "tr": "- Destruir el centro de mando de Mengsk."
+ },
+ {
+  "id": 312,
+  "type": "transmission",
+  "en": "          HINT\n               With insufficient Dominion Battlecruiser numbers to set up a blockade, Confederate\n               Resistance Forces are able to drop in and support you during this mission.",
+  "tr": "CONSEJO\nAl no haber suficientes cruceros de batalla del Dominio para establecer un bloqueo, las fuerzas de la Resistencia confederada pueden desembarcar y apoyarle durante esta misión."
+ },
+ {
+  "id": 318,
+  "type": "transmission",
+  "en": "          APOLLONIS\n               Welcome again, Captain. I will oversee a part of our forces to the North,\n               to ensure that we are spread out enough as to avoid nuclear obliteration.",
+  "tr": "APOLLONIS\nBienvenido de nuevo, Capitán. Supervisaré una parte de nuestras fuerzas en el norte para asegurarnos de que estemos lo bastante dispersos como para evitar la aniquilación nuclear."
+ }
+]

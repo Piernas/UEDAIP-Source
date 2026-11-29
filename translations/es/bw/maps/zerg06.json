@@ -1,0 +1,293 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Fury of the Swarm",
+  "tr": "La furia del Enjambre",
+  "ref": "La furia del Enjambre"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "UED Slave Brood",
+  "tr": "Prole esclava del DUT",
+  "ref": "Prole esclava del DUT"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "UED Science Corps",
+  "tr": "Sección científica del DUT",
+  "ref": "Sección científica del DUT"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 9,
+  "type": "objectives",
+  "en": "ZERG 6: \"FURY OF THE SWARM\"\n- Destroy the renegade Zerg.\n- Kerrigan must survive.",
+  "tr": "ZERG 6: \"LA FURIA DEL ENJAMBRE\"\n- Destruir a los zerg renegados.\n- Kerrigan debe sobrevivir.",
+  "ref": "- Destruir a los zerg renegados."
+ },
+ {
+  "id": 12,
+  "type": "briefing_transmission",
+  "en": "My Queen, our scouts have just discovered a massive wave of Zerg in high orbit. Hundreds of Zerg have landed upon Tarsonis and are even now approaching our location! A number of our outposts are already under attack by the renegade Swarm!",
+  "tr": "Mi Reina, nuestros exploradores han detectado una inmensa oleada de zerg en órbita alta. ¡Cientos de zerg han aterrizado en Tarsonis y avanzan hacia nuestra posición! ¡Algunos de nuestros puestos avanzados están bajo ataque del Enjambre renegado!",
+  "ref": "Mi Reina, nuestros exploradores han detectado una inmensa oleada de zerg en órbita alta. ¡Cientos de zerg han aterrizado en Tarsonis y avanzan hacia nuestra posición! ¡Algunos de nuestros puestos avanzados están bajo ataque del Enjambre renegado!"
+ },
+ {
+  "id": 14,
+  "type": "unit_name",
+  "en": "UED Scientist",
+  "tr": "Científico del DUT",
+  "ref": "Científicos del DUT"
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "So, the UED is testing out their control of their pet Overmind. I had hoped to lay low after we razed Korhal, but it seems the UED is intent on forcing my hand.",
+  "tr": "Así que el DUT está poniendo a prueba su control sobre \"su\" Supermente. Quería desaparecer por un tiempo después de lo de Korhal, pero parece que el DUT se empeña en forzarme la mano.",
+  "ref": "Así que el DUT está experimentando con \"su\" Supermente. Quería desaparecer por un tiempo después de lo de Korhal, pero parece que no va a poder ser..."
+ },
+ {
+  "id": 18,
+  "type": "briefing_transmission",
+  "en": "Shall I rally your forces, my Queen?",
+  "tr": "¿Reúno a tus huestes, mi Reina?",
+  "ref": "¿Reúno a tus huestes, mi Reina?"
+ },
+ {
+  "id": 19,
+  "type": "briefing_transmission",
+  "en": "Yes. We've got to defend our remaining outposts and make sure that the renegades can't gain a foothold in our immediate vicinity. Once we've secured our perimeter, we'll begin to take the fight to their hive clusters.",
+  "tr": "Sí. Defendamos las avanzadas que nos quedan y evitemos que los renegados tomen posiciones cerca de nosotros. Cuando hayamos asegurado el perímetro, llevaremos la lucha a sus colmenas.",
+  "ref": "Sí. Defendamos las avanzadas que nos quedan y evitemos que los zerg renegados tomen posiciones cerca de nosotros. Cuando hayamos asegurado el perímetro, atacaremos sus colmenas."
+ },
+ {
+  "id": 22,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 103,
+  "type": "unit_name",
+  "en": "UED Marine",
+  "tr": "Soldado del DUT",
+  "ref": "Guardia de seguridad del DUT"
+ },
+ {
+  "id": 104,
+  "type": "unit_name",
+  "en": "UED Firebat",
+  "tr": "Murciélago de fuego del DUT",
+  "ref": "Ingeniero pirotécnico del DUT"
+ },
+ {
+  "id": 105,
+  "type": "unit_name",
+  "en": "UED Ghost",
+  "tr": "Fantasma del DUT",
+  "ref": "Ingeniero genetista del DUT"
+ },
+ {
+  "id": 107,
+  "type": "transmission",
+  "en": "          DURAN\n               My Queen, we have located a small Terran facility towards \n               the rear of the Renegades' landing zone. There appears to \n               be a number of UED scientists working within the compound, \n               but we are unable to determine the purpose of their \n               presence...",
+  "tr": "DURAN\nMi Reina, hemos localizado una pequeña instalación terran en la retaguardia de la zona de aterrizaje de los renegados. Parece que varios científicos del DUT trabajan en el recinto, pero no conseguimos averiguar con qué propósito...",
+  "ref": "DURAN\nMi Reina, hemos localizado una pequeña instalación terran en la retaguardia de la zona de aterrizaje de los renegados. Parece que unos científicos del DUT trabajan en el recinto, pero no conseguimos averiguar con qué propósito..."
+ },
+ {
+  "id": 108,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I know what they're up to. I suspected that the UED's \n               control of the Overmind was tenuous. Tarsonis is too \n               remote for them to maintain direct control over the Swarms, \n               so they've sent these 'scientists' to coordinate their attack.",
+  "tr": "KERRIGAN\nYo lo sé. Me imaginé que el control del DUT sobre la Supermente sería débil: Tarsonis está demasiado lejos como para mantener un control directo sobre los enjambres. Han enviado a esos \"científicos\" para coordinar el ataque.",
+  "ref": "KERRIGAN\nYo lo sé. Me imaginé que el control del DUT sobre la Supermente sería débil, ya que Tarsonis está demasiado lejos como para mantener un control directo sobre los enjambres. Esos \"científicos\" están coordinando el ataque."
+ },
+ {
+  "id": 110,
+  "type": "transmission",
+  "en": "          DURAN\n               Cerebrate, focus your attacks against the Terran facility. \n               All of the UED scientists must be killed. Only then will we \n               be able to finish off these Renegade Zerg.",
+  "tr": "DURAN\nCerebrado, ordena un ataque contra la instalación terran. Todos los científicos del DUT deben morir. Solo entonces podremos acabar con los zerg renegados.",
+  "ref": "DURAN\nCerebrado, ordena un ataque contra la instalación terran. Todos los científicos del DUT deben morir. Solo entonces podremos acabar con los zerg renegados."
+ },
+ {
+  "id": 112,
+  "type": "leaderboard",
+  "en": "UED Scientists",
+  "tr": "científico(s) del DUT",
+  "ref": "científico(s) del DUT"
+ },
+ {
+  "id": 114,
+  "type": "transmission",
+  "en": "Kerrigan has died.",
+  "tr": "Kerrigan ha muerto.",
+  "ref": "científico(s) del DUT"
+ },
+ {
+  "id": 130,
+  "type": "objectives",
+  "en": "ZERG 6: \"FURY OF THE SWARM\"\n- Kill all UED Scientists.",
+  "tr": "ZERG 6: \"LA FURIA DEL ENJAMBRE\"\n- Matar a todos los científicos del DUT.",
+  "ref": "ZERG 6: \"LA FURIA DEL ENJAMBRE\"\n- Matar a todos los científicos del DUT."
+ },
+ {
+  "id": 191,
+  "type": "unit_name",
+  "en": "UED Goliath",
+  "tr": "Goliat del DUT"
+ },
+ {
+  "id": 192,
+  "type": "map_name",
+  "en": "UEDAIP xZ6\n\nSpecial Credit - Neiv",
+  "tr": ""
+ },
+ {
+  "id": 194,
+  "type": "unit_name",
+  "en": "UED Siege Tank",
+  "tr": "Tanque de asedio del DUT"
+ },
+ {
+  "id": 195,
+  "type": "unit_name",
+  "en": "UED Vulture",
+  "tr": "Buitre del DUT"
+ },
+ {
+  "id": 196,
+  "type": "unit_name",
+  "en": "UED Battlecruiser",
+  "tr": "Crucero de batalla del DUT"
+ },
+ {
+  "id": 197,
+  "type": "unit_name",
+  "en": "UED Dropship",
+  "tr": "Nave de evacuación del DUT"
+ },
+ {
+  "id": 198,
+  "type": "unit_name",
+  "en": "UED Science Vessel",
+  "tr": "Nave científica del DUT"
+ },
+ {
+  "id": 199,
+  "type": "unit_name",
+  "en": "UED Valkyrie",
+  "tr": "Valkiria del DUT"
+ },
+ {
+  "id": 200,
+  "type": "unit_name",
+  "en": "UED Wraith",
+  "tr": "Espectro del DUT"
+ },
+ {
+  "id": 201,
+  "type": "unit_name",
+  "en": "UED Academy",
+  "tr": "Academia del DUT"
+ },
+ {
+  "id": 202,
+  "type": "unit_name",
+  "en": "UED Armory",
+  "tr": "Arsenal del DUT"
+ },
+ {
+  "id": 203,
+  "type": "unit_name",
+  "en": "UED Barracks",
+  "tr": "Barracón del DUT"
+ },
+ {
+  "id": 204,
+  "type": "unit_name",
+  "en": "UED Bunker",
+  "tr": "Búnker del DUT"
+ },
+ {
+  "id": 205,
+  "type": "unit_name",
+  "en": "UED Command Center",
+  "tr": "Centro de mando del DUT"
+ },
+ {
+  "id": 206,
+  "type": "unit_name",
+  "en": "UED Engineering Bay",
+  "tr": "Bahía de ingeniería del DUT"
+ },
+ {
+  "id": 207,
+  "type": "unit_name",
+  "en": "UED Factory",
+  "tr": "Fábrica del DUT"
+ },
+ {
+  "id": 208,
+  "type": "unit_name",
+  "en": "UED Missile Turret",
+  "tr": "Torreta de misiles del DUT"
+ },
+ {
+  "id": 209,
+  "type": "unit_name",
+  "en": "UED Refinery",
+  "tr": "Refinería del DUT"
+ },
+ {
+  "id": 210,
+  "type": "unit_name",
+  "en": "UED Science Facility",
+  "tr": "Instalaciones científicas del DUT"
+ },
+ {
+  "id": 211,
+  "type": "unit_name",
+  "en": "UED Starport",
+  "tr": "Puerto estelar del DUT"
+ },
+ {
+  "id": 212,
+  "type": "unit_name",
+  "en": "UED Supply Depot",
+  "tr": "Depósito de suministros del DUT"
+ },
+ {
+  "id": 242,
+  "type": "text",
+  "en": "              NEW MISSION OBJECTIVES\n               - Kill all UED Scientists.",
+  "tr": "              OBJETIVO ADICIONAL DE LA MISIÓN:\n               - Matar a todos los científicos del DUT."
+ },
+ {
+  "id": 244,
+  "type": "briefing_objectives",
+  "en": "- Destroy the renegade Zerg.\n- Kerrigan must survive.",
+  "tr": "- Destruir a los zerg renegados.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 246,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               What is it now?",
+  "tr": "KERRIGAN\n¿Qué pasa ahora?"
+ }
+]

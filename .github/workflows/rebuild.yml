@@ -1,0 +1,86 @@
+# Rebuilds the translated branches of UEDAIP on top of the latest upstream commit.
+#
+# Runs every day, by hand (Actions -> Rebuild translations -> Run workflow), and when the
+# translation tables change. For each entry of the matrix it:
+#   1. clones BoneHorror/UEDAIP-Source WITHOUT Git LFS content (only .wav/.anim/.grp are
+#      in LFS and the translation never needs their content, so no LFS bandwidth is used)
+#   2. runs tools/apply.py (restore English from the commit + inject the tables)
+#   3. commits the result to an output branch of this repo, only if it changed
+#   4. writes a summary with the strings whose English changed upstream (to retranslate)
+#
+# Things that need the game installed (official.py, voices.py) are run locally; their
+# results are committed under translations/.
+
+name: Rebuild translations
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [translation]
+    paths: ['translations/**', 'tools/**', '.github/workflows/rebuild.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-translations
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { lang: es, branch: bw, upstream_ref: x64, out_branch: es-bw }
+          # - { lang: es, branch: vanilla, upstream_ref: vanilla, out_branch: es-vanilla }
+          # - { lang: ko, branch: bw, upstream_ref: x64, out_branch: ko-bw }
+    env:
+      UPSTREAM: https://github.com/BoneHorror/UEDAIP-Source.git
+      GIT_LFS_SKIP_SMUDGE: '1'   # keep LFS files as pointers
+      GIT_LFS_SKIP_PUSH: '1'     # never upload LFS objects (we have none to upload)
+    steps:
+      - name: Checkout tools and tables
+        uses: actions/checkout@v4
+        with:
+          path: tools-repo
+
+      - name: Clone UEDAIP (${{ matrix.upstream_ref }}, no LFS content)
+        run: |
+          # full history but blobs on demand: needed to push a commit on top of upstream
+          git clone --filter=blob:none --branch "${{ matrix.upstream_ref }}" "$UPSTREAM" UEDAIP-Source
+          git -C UEDAIP-Source log -1 --format='upstream: %h %ci %s'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Apply translation
+        env:
+          UEDAIP_REPO: ${{ github.workspace }}/UEDAIP-Source
+        run: |
+          python -I tools-repo/tools/apply.py --lang "${{ matrix.lang }}" --branch "${{ matrix.branch }}" --report report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit to ${{ matrix.out_branch }} if changed
+        working-directory: UEDAIP-Source
+        run: |
+          set -e
+          up=$(git rev-parse --short HEAD)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -q -b "${{ matrix.out_branch }}"
+          git add -A
+          git commit -q -m "Translation ${{ matrix.lang }} (${{ matrix.branch }}) on top of upstream $up"
+          out="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git fetch -q "$out" "${{ matrix.out_branch }}" 2>/dev/null && \
+             [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$(git rev-parse 'HEAD^{tree}')" ] && \
+             [ "$(git rev-parse 'FETCH_HEAD^')" = "$(git rev-parse 'HEAD^')" ]; then
+            echo "No changes: ${{ matrix.out_branch }} is up to date." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git push -q --force "$out" "HEAD:${{ matrix.out_branch }}"
+          echo "Pushed ${{ matrix.out_branch }} (upstream $up)." | tee -a "$GITHUB_STEP_SUMMARY"

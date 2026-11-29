@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Countdown",
+  "tr": "Cuenta atrás",
+  "ref": "Cuenta atrás"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Khalai Remnants",
+  "tr": "Remanentes khalai",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados",
+  "ref": "Zerg renegados"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Matriarch",
+  "tr": "Flota de la Matriarca",
+  "ref": "Flota de la Matriarca"
+ },
+ {
+  "id": 15,
+  "type": "objectives",
+  "en": "PROTOSS 8: \"COUNTDOWN\"\n- Bring Artanis and Zeratul to the Temple.\n- Protect the Temple from the Zerg.\n- Artanis and Zeratul must survive.",
+  "tr": "PROTOSS 8: \"CUENTA ATRÁS\"\n- Llevar a Artanis y a Zeratul al templo.\n- Proteger el templo de los zerg.\n- Artanis y Zeratul deben sobrevivir.",
+  "ref": "PROTOSS 8: \"CUENTA ATRÁS\"\n- Llevar a Artanis y a Zeratul al templo.\n- Proteger el templo de los Zerg.\n- Artanis y Zeratul deben sobrevivir."
+ },
+ {
+  "id": 20,
+  "type": "transmission",
+  "en": "          RASZAGAL\n               When you bring the crystals to the Temple, the Zerg will surely \n               send all of their legions to destroy you. You must be prepared to \n               protect the Temple itself from the Swarm!",
+  "tr": "RASZAGAL\nCuando llevéis los cristales al templo, sin duda los zerg enviarán a todas sus legiones para destruiros. ¡Preparaos para defender el propio templo del ataque del Enjambre!",
+  "ref": "RASZAGAL\nCuando llevéis los cristales al templo, sin duda los zerg enviarán a sus hordas para destruiros. ¡Preparaos para defender el templo del ataque del Enjambre!"
+ },
+ {
+  "id": 22,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Executor, Zeratul and I will begin to channel the\n               Temple's energies. You must prevent the Zerg\n               from destroying the Temple while we work! Adun\n               be with you, Executor!",
+  "tr": "ARTANIS\nEjecutor, Zeratul y yo empezaremos a canalizar las energías del templo. ¡Evita que los zerg lo destruyan mientras trabajamos! ¡Que Adun te acompañe, Ejecutor!",
+  "ref": "ARTANIS\nEjecutor, Zeratul y yo empezaremos a canalizar las energías del templo. ¡Evita que los zerg lo destruyan mientras tanto! ¡Que Adun te acompañe, Ejecutor!"
+ },
+ {
+  "id": 25,
+  "type": "text",
+  "en": "          NEW MISSION OBJECTIVE:\n                Save the Temple from being destroyed.",
+  "tr": "          NUEVO OBJETIVO DE MISIÓN:\n                Evitar que el templo sea destruido.",
+  "ref": "NUEVO OBJETIVO DE MISIÓN:\nEvitar que el templo sea destruido."
+ },
+ {
+  "id": 40,
+  "type": "briefing_transmission",
+  "en": "This entire chain of events has been masterminded by Kerrigan, and we played right into her hands!",
+  "tr": "Todo cuanto ha acontecido fue orquestado por Kerrigan. ¡Hemos sido unas meras marionetas!",
+  "ref": "Todo cuanto ha acontecido fue orquestado por Kerrigan. ¡Hemos sido unas meras marionetas!"
+ },
+ {
+  "id": 41,
+  "type": "briefing_transmission",
+  "en": "Yes we did, Artanis. Yet our course is set nonetheless. Using the Temple's energies against the renegade Zerg may accomplish Kerrigan's aims, but it is still our only chance of survival.",
+  "tr": "Así es, Artanis. No obstante, el camino a seguir está claro. Puede que usar las energías del templo contra los zerg renegados sirva a los propósitos de Kerrigan, pero es nuestra única oportunidad de sobrevivir.",
+  "ref": "Así es, Artanis. No obstante, el camino a seguir está claro. Puede que usar las energías del templo contra los zerg renegados sirva a los propósitos de Kerrigan, pero es nuestra única oportunidad de sobrevivir."
+ },
+ {
+  "id": 42,
+  "type": "briefing_transmission",
+  "en": "And survive we will, my warriors. For too long have we labored in futile defense as our enemies push us further and further away from victory. The time has come to let loose the full fury of our powers! Never again shall Shakuras be despoiled by the foul touch of alien species! These Zerg shall be the first to fall before us!",
+  "tr": "Y sobreviviremos, guerreros míos. Durante demasiado tiempo hemos trabajado en una defensa fútil mientras nuestros enemigos nos alejaban más y más de la victoria. ¡Ha llegado el momento de desatar toda la furia de nuestro poder! ¡Ninguna raza alienígena volverá a mancillar Shakuras con su impuro contacto! ¡Y los zerg serán los primeros en caer ante nosotros!",
+  "ref": "Y sobreviviremos, guerreros míos. Hemos invertido de forma fútil en defensa y permitido que nuestros enemigos nos alejasen de la victoria. ¡Ahora desataremos toda la furia de nuestro poder! ¡Ninguna raza alienígena volverá a mancillar la faz de Shakuras! ¡Y los zerg serán los primeros en caer!"
+ },
+ {
+  "id": 43,
+  "type": "briefing_transmission",
+  "en": "Matriarch, I have served you for many millennia. I have always valued your wisdom and strength. Yet lately, in your mind, I have sensed something that clouds your true spirit. Though Kerrigan has gone, I wonder if her treachery still remains?",
+  "tr": "Matriarca, te he servido durante milenios y siempre he valorado tu sabiduría y tu fuerza. Pero, de un tiempo a esta parte, percibo en ti algo que empaña tu verdadero espíritu. Aunque Kerrigan se ha ido, me pregunto si su traición aún persiste...",
+  "ref": "Matriarca, te he servido durante milenios y siempre he valorado tu sabiduría y tu fuerza. Pero, de un tiempo a esta parte, percibo en ti algo que empaña tu espíritu. Aunque Kerrigan se ha ido, me pregunto si su influencia aún no persiste..."
+ },
+ {
+  "id": 44,
+  "type": "briefing_transmission",
+  "en": "Be at ease, Zeratul. I am still the same Raszagal you have always known. These recent events have weighed heavily upon me and I am wearied. But fear not; my warrior spirit will shine before you, and light your path to victory.",
+  "tr": "Tranquilo, Zeratul. Sigo siendo la Raszagal de siempre. Los acontecimientos recientes han hecho mella en mí, y me siento agotada. Pero puedes estar seguro de que mi espíritu guerrero brillará ante vosotros e iluminará vuestro camino hacia la victoria.",
+  "ref": "Tranquilo, Zeratul. Sigo siendo la Raszagal de siempre. Los acontecimientos recientes han hecho mella en mí, y me siento agotada. Pero puedes estar seguro de que mi espíritu guerrero será el faro que nos guíe hasta la victoria."
+ },
+ {
+  "id": 45,
+  "type": "briefing_transmission",
+  "en": "Indeed.",
+  "tr": "Así será.",
+  "ref": "Así será."
+ },
+ {
+  "id": 46,
+  "type": "briefing_transmission",
+  "en": "The time for action is upon us! The crystals must be taken to the Temple while the Zerg still muster their forces. I shall carry the Uraj myself, while Zeratul handles the Khalis.",
+  "tr": "¡Ha llegado el momento de pasar a la acción! Debemos llevar los cristales al templo mientras los zerg aún reúnen sus fuerzas. Yo mismo llevaré el Uraj; Zeratul se ocupará del Khalis.",
+  "ref": "¡Ha llegado el momento de pasar a la acción! Debemos llevar los cristales al templo mientras los zerg hacen acopio de fuerzas. Yo mismo llevaré el Uraj; Zeratul se ocupará del Khalis."
+ },
+ {
+  "id": 47,
+  "type": "briefing_transmission",
+  "en": "Executor, you shall provide escort for Artanis and Zeratul as they make their way to the Temple. Gods willing, we will channel the energies of the Xel'Naga, and scour this world clean of the Zerg! Go now, my children, and know that the survival of our entire race depends upon your actions!",
+  "tr": "Ejecutor, escoltarás a Artanis y a Zeratul hasta el templo. Con la ayuda de los dioses, ¡canalizaremos las energías Xel'Naga y erradicaremos a los zerg del planeta! Adelante, hijos míos, ¡sabed que la supervivencia de toda nuestra raza depende de lo que hagáis!",
+  "ref": "Ejecutor, escoltarás a Artanis y a Zeratul hasta el templo. Con la ayuda de los dioses, ¡canalizaremos las energías Xel'Naga y erradicaremos a los zerg del planeta! Adelante, hijos míos, ¡sabed que la supervivencia de nuestra raza depende de lo que hagáis hoy!"
+ },
+ {
+  "id": 48,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 75,
+  "type": "text",
+  "en": "          Artanis has been killed.",
+  "tr": "          Artanis ha muerto.",
+  "ref": "     Artanis ha muerto."
+ },
+ {
+  "id": 76,
+  "type": "text",
+  "en": "          The Temple has been destroyed.",
+  "tr": "          El templo ha sido destruido.",
+  "ref": "     El templo ha sido destruido."
+ },
+ {
+  "id": 77,
+  "type": "text",
+  "en": "          Zeratul has been killed.",
+  "tr": "          Zeratul ha muerto.",
+  "ref": "     Zeratul ha muerto."
+ },
+ {
+  "id": 80,
+  "type": "transmission",
+  "en": "          ARTANIS\n               The Uraj is secured!",
+  "tr": "ARTANIS\n¡Cristal Uraj a salvo!",
+  "ref": "ARTANIS\n¡Cristal Uraj a salvo!"
+ },
+ {
+  "id": 81,
+  "type": "transmission",
+  "en": "          ZERATUL\n               The Khalis is secured!",
+  "tr": "ZERATUL\n¡Cristal Khalis a salvo!",
+  "ref": "ZERATUL\n¡Cristal Khalis a salvo!"
+ },
+ {
+  "id": 82,
+  "type": "objectives",
+  "en": "PROTOSS 8: \"COUNTDOWN\"\n- Save the Temple from being destroyed.",
+  "tr": "PROTOSS 8: \"CUENTA ATRÁS\"\n- Evitar que el templo sea destruido.",
+  "ref": "PROTOSS 8: \"CUENTA ATRÁS\"\n- Evitar que el templo sea destruido."
+ },
+ {
+  "id": 83,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Executor, the channeling is complete! Withdraw our forces into the\n               Temple... And brace yourself!",
+  "tr": "ZERATUL\n¡Ejecutor, se ha completado la canalización! Que nuestras fuerzas se retiren al interior del templo... ¡Preparaos!",
+  "ref": "ZERATUL\n¡Ejecutor, se ha completado la canalización! Que nuestras fuerzas se retiren al interior del templo... ¡Preparaos!"
+ },
+ {
+  "id": 94,
+  "type": "transmission",
+  "en": "(Temple activates)",
+  "tr": "(Templo activado)",
+  "ref": "(Templo activado)"
+ },
+ {
+  "id": 152,
+  "type": "transmission",
+  "en": "          HIGH TEMPLAR\n               Executor! Our scouts have sighted Nydus Canals imbued with energies we\n               have never seen before. It seems that they are impervious to any of our\n               attacks! Our only hope of stopping the underground flow of Zerg might be\n               to raid their Hive and destroy the passageways into their Nydus systems.",
+  "tr": "ALTO TEMPLARIO\n¡Ejecutor! Nuestros exploradores han avistado redes nydus imbuidas de energías que jamás habíamos visto. ¡Parecen inmunes a todos nuestros ataques! Nuestra única esperanza de detener el flujo subterráneo de zerg podría ser asaltar su colmena y destruir los pasajes a sus sistemas nydus."
+ },
+ {
+  "id": 156,
+  "type": "transmission",
+  "en": "          HIGH TEMPLAR\n               May Tassadar watch over us in this hour of need.",
+  "tr": "ALTO TEMPLARIO\nQue Tassadar vele por nosotros en esta hora de necesidad."
+ },
+ {
+  "id": 157,
+  "type": "transmission",
+  "en": "          HIGH TEMPLAR\n               There... is... no... hope...",
+  "tr": "ALTO TEMPLARIO\nNo... hay... esperanza..."
+ },
+ {
+  "id": 158,
+  "type": "briefing_objectives",
+  "en": "- Bring Artanis and Zeratul to the Temple.\n- Protect the Temple from the Zerg.\n- Artanis and Zeratul must survive.",
+  "tr": "- Llevar a Artanis y a Zeratul al templo.\n- Proteger el templo de los zerg.\n- Artanis y Zeratul deben sobrevivir."
+ },
+ {
+  "id": 162,
+  "type": "transmission",
+  "en": "DRAGOONS REINFORCEMENTS ARRIVED",
+  "tr": "LLEGAN REFUERZOS DE DRAGONES"
+ },
+ {
+  "id": 163,
+  "type": "transmission",
+  "en": "                Dragoon reinforcements have arrived!",
+  "tr": "                ¡Han llegado refuerzos de dragones!"
+ },
+ {
+  "id": 164,
+  "type": "transmission",
+  "en": "               Scout reinforcements have arrived!",
+  "tr": "               ¡Han llegado refuerzos de exploradores!"
+ },
+ {
+  "id": 166,
+  "type": "transmission",
+  "en": "               Preserved Observatories allowed your Templar to immediately upgrade Observers.",
+  "tr": "               Los observatorios conservados han permitido a tus templarios mejorar los observadores de inmediato."
+ }
+]

@@ -1,0 +1,358 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Reign of Fire",
+  "tr": "El imperio de las llamas",
+  "ref": "Escenario sin título"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Raynor's Raiders",
+  "tr": "Asaltantes de Raynor",
+  "ref": "Asaltantes de Raynor"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados",
+  "ref": "Zerg renegados"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "UED Defense Garrison",
+  "tr": "Guarnición de defensa del DUT",
+  "ref": "Guarnición de defensa del DUT"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 132,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Psi Disrupter.",
+  "tr": "- Destruir el disruptor psiónico.",
+  "ref": "- Destruir el disruptor psiónico."
+ },
+ {
+  "id": 133,
+  "type": "briefing_transmission",
+  "en": "The Psi Disrupter is causing me some very serious problems. Although I've regained control of my forces here, it's taking more and more concentration just to keep them in line.",
+  "tr": "El disruptor psiónico me está dando serios problemas. Aunque he recuperado el control de mis fuerzas, cada vez necesito concentrarme más y más para mantenerlas a raya.",
+  "ref": "El disruptor psiónico me está dando serios problemas. Aunque he recuperado el control de mis fuerzas, cada vez necesito concentrarme más y más para mantenerlas a raya."
+ },
+ {
+  "id": 134,
+  "type": "briefing_transmission",
+  "en": "Aww... My heart's breaking for you, Kerrigan. Now exactly why was it that you asked Fenix and I to bring Mengsk to you?",
+  "tr": "Oh, me rompes el corazón, Kerrigan. Ahora dime, ¿por qué nos has pedido a Fénix y a mí que te trajéramos a Mengsk?",
+  "ref": "Oh, me rompes el corazón, Kerrigan. Ahora dime, ¿por qué nos has pedido a Fénix y a mí que te trajéramos a Mengsk?"
+ },
+ {
+  "id": 135,
+  "type": "briefing_transmission",
+  "en": "Are you still suspicious that I'll kill him for abandoning me to the Zerg? I've gotten over it, Jim. We can't afford to let petty hatreds jeopardize our plans for the UED.",
+  "tr": "¿Todavía crees que lo voy a matar por dejarme como merienda para los zerg? Eso es agua pasada, Jim. Los viejos rencores no deben interponerse en nuestros planes para el DUT.",
+  "ref": "¿Todavía crees que lo voy a matar por dejarme como merienda para los zerg? Eso es agua pasada, Jim. Los viejos rencores no deben interponerse en nuestros planes para el DUT."
+ },
+ {
+  "id": 136,
+  "type": "briefing_transmission",
+  "en": "That's reassuring.",
+  "tr": "Qué reconfortante...",
+  "ref": "Qué reconfortante..."
+ },
+ {
+  "id": 137,
+  "type": "briefing_transmission",
+  "en": "Arcturus... I presume you found your cold-sleep chamber... accommodating?",
+  "tr": "Arcturus... ¿Qué tal te va en tu cámara de criogenización?",
+  "ref": "Arcturus... ¿Qué tal te va en tu cámara de criogenización?"
+ },
+ {
+  "id": 138,
+  "type": "briefing_transmission",
+  "en": "What is the meaning of this, Kerrigan?",
+  "tr": "¿A qué viene todo esto, Kerrigan?",
+  "ref": "¿A qué viene todo esto, Kerrigan?"
+ },
+ {
+  "id": 139,
+  "type": "briefing_transmission",
+  "en": "Straight to the point, huh? I was hoping to chat. It's been awhile.",
+  "tr": "¡Qué directo! ¿No quieres charlar? Ha pasado mucho tiempo...",
+  "ref": "¡Qué directo! ¿No quieres charlar? Ha pasado mucho tiempo..."
+ },
+ {
+  "id": 140,
+  "type": "briefing_transmission",
+  "en": "Not long enough. Why have I been brought here?",
+  "tr": "No el suficiente. ¿Por qué me han traído aquí?",
+  "ref": "No el suficiente. ¿Por qué me han traído aquí?"
+ },
+ {
+  "id": 141,
+  "type": "briefing_transmission",
+  "en": "I need your Psi Emitters, Arcturus.",
+  "tr": "Necesito tus emisores psiónicos, Arcturus.",
+  "ref": "Necesito tus emisores psiónicos, Arcturus."
+ },
+ {
+  "id": 142,
+  "type": "briefing_transmission",
+  "en": "Why?",
+  "tr": "¿Por qué?",
+  "ref": "¿Por qué?"
+ },
+ {
+  "id": 143,
+  "type": "briefing_transmission",
+  "en": "Remember the Confederate Psi Disrupter that you could never find? Well, the UED found it. And it's preventing me from controlling my minions. With the help of your Psi Emitters, I can gather up enough Zerg to destroy the Disrupter and confront the UED.",
+  "tr": "¿Recuerdas el disruptor psiónico confederado que nunca encontraste? Pues el DUT lo ha encontrado, y me está impidiendo controlar a mis huestes. Con la ayuda de tus emisores psiónicos, podré reunir suficientes zerg para destruir el disruptor y enfrentarme al DUT.",
+  "ref": "¿Recuerdas el disruptor psiónico confederado que nunca encontraste? Pues el DUT lo hizo, y me están impidiendo controlar a mis huestes. Con tus emisores, podré reunir suficientes zerg para destruir el disruptor y enfrentarme al DUT."
+ },
+ {
+  "id": 144,
+  "type": "briefing_transmission",
+  "en": "And what are you offering me in return?",
+  "tr": "¿Y qué saco yo a cambio?",
+  "ref": "¿Y qué saco yo a cambio?"
+ },
+ {
+  "id": 145,
+  "type": "briefing_transmission",
+  "en": "Hah. Ever the politician. All right, 'Emperor', if you help me destroy the Disrupter, I'll help you retake Korhal from the UED.",
+  "tr": "¡Ja!, el viejo político de siempre. Muy bien, \"Emperador\": si me ayudas a destruir el disruptor, te ayudaré a echar al DUT de Korhal.",
+  "ref": "¡Ja!, el viejo político de siempre. Muy bien, \"Emperador\": si me ayudas a destruir el disruptor, te ayudaré a echar al DUT de Korhal."
+ },
+ {
+  "id": 146,
+  "type": "briefing_transmission",
+  "en": "Hmm... a tempting offer. What assurances do I have of you fulfilling your end of the bargain?",
+  "tr": "Una oferta tentadora. ¿Y qué garantía tengo de que cumplirás tu palabra?",
+  "ref": "Una oferta tentadora. ¿Y qué garantía tengo de que cumplirás tu palabra?"
+ },
+ {
+  "id": 147,
+  "type": "briefing_transmission",
+  "en": "The only thing I can assure you of, Arcturus, is that without my help, you'll be the Emperor of your own little eight by eight cell for the rest of your life.",
+  "tr": "Lo único que te puedo garantizar, Arcturus, es que, sin mi ayuda, serás el Emperador de cuatro metros cuadrados de celda durante el resto de tu vida.",
+  "ref": "Lo único que te puedo garantizar, Arcturus, es que serás el Emperador de cuatro metros cuadrados de celda durante el resto de tu vida a menos que yo te ayude."
+ },
+ {
+  "id": 148,
+  "type": "briefing_transmission",
+  "en": "I see that you're still a persuasive speaker. All right, Kerrigan. I'll lend you some Emitters, but this had better be worth it.",
+  "tr": "Veo que aún sabes ser persuasiva. Está bien, Kerrigan. Te dejaré algunos emisores; pero más vale que merezca la pena.",
+  "ref": "Veo que aún sabes ser persuasiva. Está bien, Kerrigan. Te dejaré algunos emisores; pero más vale que merezca la pena."
+ },
+ {
+  "id": 150,
+  "type": "transmission",
+  "en": "          MENGSK\n               The Psi Emitter will be carried by one of my SCV's. With the \n               Disrupter's power cut, the Emitter should be able to get the \n               attention of any renegade Zerg near it. The SCV will then be\n               able to lure the Zerg back to your base. Once the Zerg arrive\n               there, you'll be able to assert direct control over them.",
+  "tr": "MENGSK\nUno de mis VCE llevará el emisor. Ahora que el disruptor está sin energía, el emisor captará la atención de cualquier zerg renegado que ande cerca. El VCE puede atraerlos hasta tu base y, cuando los zerg estén allí, podrás someter sus mentes a tu control.",
+  "ref": "MENGSK\nUno de mis VCE llevará el emisor. Ahora que el disruptor está sin energía, el emisor captará la atención de cualquier zerg renegado que ande cerca. El VCE puede atraerlos hasta tu base y, cuando los zerg estén allí, podrás someter sus mentes a tu control."
+ },
+ {
+  "id": 151,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Kerrigan, the generator's off-line. You can send down the Psi \n               Emitter at any time.",
+  "tr": "RAYNOR\nKerrigan, el generador está desactivado. Manda el emisor psiónico cuando quieras.",
+  "ref": "RAYNOR\nKerrigan, el generador está desactivado. Manda el emisor psiónico cuando quieras."
+ },
+ {
+  "id": 152,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Good work, Jim.",
+  "tr": "KERRIGAN\nBuen trabajo, Jim.",
+  "ref": "KERRIGAN\nBuen trabajo, Jim."
+ },
+ {
+  "id": 170,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Excellent work! Although these Zerg are now under my control, I\n               sense that there are more Zerg out there. We must lure as many\n               of them here as possible!",
+  "tr": "KERRIGAN\n¡Buen trabajo! Aunque ahora estos zerg están bajo mi control, noto que hay más ahí fuera. ¡Debemos atraer a todos los que podamos!",
+  "ref": "KERRIGAN\n¡Buen trabajo! Aunque ahora estos zerg están bajo mi control, noto que hay más ahí fuera. ¡Debemos atraer a todos los que podamos!"
+ },
+ {
+  "id": 193,
+  "type": "transmission",
+  "en": "          RAYNOR\n               All right boys and girls, listen up! Our objective is\n               to locate and disable the Psi Disrupter's primary\n               power generator. Once we've done that, we'll \n               turn the mission over to Mengsk and Kerrigan.\n               Let's move out!",
+  "tr": "RAYNOR\n¡Muy bien, muchachos, escuchad! Nuestro objetivo es localizar y desactivar el generador principal de energía del disruptor psiónico. Cuando lo hagamos, pasaremos el mando de la misión a Mengsk y Kerrigan. ¡En marcha!",
+  "ref": "RAYNOR\n¡Muy bien, muchachos, escuchad! Nuestro objetivo es localizar y desactivar el generador principal de energía del disruptor psiónico. Cuando lo hagamos, pasaremos el mando de la misión a Mengsk y Kerrigan."
+ },
+ {
+  "id": 195,
+  "type": "transmission",
+  "en": "          GHOST\n               I'm gone...",
+  "tr": "FANTASMA\nAllá voy...",
+  "ref": "FANTASMA\nAllá voy..."
+ },
+ {
+  "id": 196,
+  "type": "transmission",
+  "en": "          MARINE\n               Go! Go! Go!",
+  "tr": "SOLDADO\n¡Vamos! ¡Vamos! ¡Vamos!",
+  "ref": "SOLDADO\n¡Vamos! ¡Vamos! ¡Vamos!"
+ },
+ {
+  "id": 208,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Perfect! With these Zerg I can construct a new hive cluster!  \n               Once my forces have grown strong enough, I can assault the \n               Psi Disrupter directly!",
+  "tr": "KERRIGAN\n¡Perfecto! ¡Con estos zerg puedo construir una nueva colmena! Cuando mis fuerzas crezcan, ¡ejecutaré un ataque frontal contra el disruptor psiónico!",
+  "ref": "KERRIGAN\n¡Perfecto! ¡Con estos zerg puedo construir una nueva colmena! Cuando mis fuerzas crezcan, ¡ejecutaré un ataque frontal contra el disruptor psiónico!"
+ },
+ {
+  "id": 210,
+  "type": "transmission",
+  "en": "          SCV\n               Um, with all due respect to Miss Kerrigan sir. These critters make\n               me nervous as hell. I sure would appreciate some immediate evac.",
+  "tr": "VCE\nMm, no es por faltar a la señorita Kerrigan, señor, pero estos bichejos me ponen los pelos de punta. Una evacuación no me vendría mal...",
+  "ref": "VCE\nMm, no es por faltar a la señorita Kerrigan, señor, pero estos bichejos me ponen los pelos de punta. Una evacuación no me vendría mal..."
+ },
+ {
+  "id": 244,
+  "type": "objectives",
+  "en": "ZERG 2: \"REIGN OF FIRE\"\n- Destroy the Psi Disrupter.",
+  "tr": "ZERG 2: \"EL IMPERIO DE LAS LLAMAS\"\n- Destruir el disruptor psiónico.",
+  "ref": "ZERG 2: \"EL IMPERIO DE LAS LLAMAS\"\n- Destruir el disruptor psiónico."
+ },
+ {
+  "id": 348,
+  "type": "unit_name",
+  "en": "Terran Science Vessel",
+  "tr": "Nave científica terran"
+ },
+ {
+  "id": 353,
+  "type": "map_name",
+  "en": "UEDAIP xZ2",
+  "tr": ""
+ },
+ {
+  "id": 358,
+  "type": "unit_name",
+  "en": "UED \"Mirage\" Sentry",
+  "tr": "Centinela \"Espejismo\" del DUT"
+ },
+ {
+  "id": 359,
+  "type": "unit_name",
+  "en": "UED \"Star Seraph\" Sentry",
+  "tr": "Centinela \"Serafín Estelar\" del DUT"
+ },
+ {
+  "id": 360,
+  "type": "unit_name",
+  "en": "UED \"Pacifier\" Sentry",
+  "tr": "Centinela \"Pacificador\" del DUT"
+ },
+ {
+  "id": 363,
+  "type": "transmission",
+  "en": "          VASILI\n               It's online. Go get her.",
+  "tr": "VASILI\nEstá en línea. Vayan a por ella."
+ },
+ {
+  "id": 367,
+  "type": "transmission",
+  "en": "          APOLLONIS\n               Dispatching anti-air frigates.",
+  "tr": "APOLLONIS\nEnviando fragatas antiaéreas."
+ },
+ {
+  "id": 376,
+  "type": "transmission",
+  "en": "          APOLLONIS\n               Generator online.",
+  "tr": "APOLLONIS\nGenerador en línea."
+ },
+ {
+  "id": 377,
+  "type": "transmission",
+  "en": "          APOLLONIS\n               Disruptor activation imminent.\n\u0004(LAST POWER GENERATOR SET ONLINE)",
+  "tr": "APOLLONIS\nActivación del disruptor inminente.\n\u0004(ÚLTIMO GENERADOR DE ENERGÍA EN LÍNEA)"
+ },
+ {
+  "id": 378,
+  "type": "transmission",
+  "en": "          VASILI\n               Blackout.",
+  "tr": "VASILI\nApagón."
+ },
+ {
+  "id": 379,
+  "type": "transmission",
+  "en": "          APOLLONIS\n               Warning! Voltage below acceptable levels.\n               Initialize the process of re-booting backup generators.\n\u0005(Power Generators will slowly come online and threaten to Power the Psi Disruptor)",
+  "tr": "APOLLONIS\n¡Advertencia! Tensión por debajo de los niveles aceptables. Inicien el proceso de reinicio de los generadores de reserva.\n\u0005(Los generadores de energía se reactivarán poco a poco y amenazarán con dar energía al disruptor psiónico)"
+ },
+ {
+  "id": 380,
+  "type": "transmission",
+  "en": "DISRUPTOR FULLY POWERED",
+  "tr": "DISRUPTOR A TODA POTENCIA"
+ },
+ {
+  "id": 381,
+  "type": "transmission",
+  "en": "          APOLLONIS\n               Generator maintenance successful.",
+  "tr": "APOLLONIS\nMantenimiento del generador completado con éxito."
+ },
+ {
+  "id": 382,
+  "type": "transmission",
+  "en": "           APOLLONIS\n              Procuring Behemoth-class vessels. Engage hostile organisms on sight.",
+  "tr": "APOLLONIS\nAdquiriendo naves de clase Behemoth. Ataquen a los organismos hostiles en cuanto los vean."
+ },
+ {
+  "id": 383,
+  "type": "leaderboard",
+  "en": "Disruptor Readiness Percentage",
+  "tr": "Porcentaje de preparación del disruptor"
+ },
+ {
+  "id": 389,
+  "type": "transmission",
+  "en": "          VASILI\n               In utter darkness.",
+  "tr": "VASILI\nEn la más absoluta oscuridad."
+ },
+ {
+  "id": 390,
+  "type": "transmission",
+  "en": "          APOLLONIS\n               Hostiles detected. Launching recon teams immediately.",
+  "tr": "APOLLONIS\nHostiles detectados. Lanzando equipos de reconocimiento de inmediato."
+ },
+ {
+  "id": 391,
+  "type": "transmission",
+  "en": "          VASILI\n               Power is at one hundred percent. Activate the Disruptor.",
+  "tr": "VASILI\nLa energía está al cien por cien. Activen el disruptor."
+ },
+ {
+  "id": 392,
+  "type": "transmission",
+  "en": "          VASILI\n               Finish working on these Zerg before Kerrigan can get to them!\n               We'll see how does she like turncoats in her own ranks...",
+  "tr": "VASILI\n¡Acaben con estos zerg antes de que Kerrigan llegue a ellos! Veremos qué le parece tener tránsfugas en sus propias filas..."
+ },
+ {
+  "id": 393,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 399,
+  "type": "transmission",
+  "en": "\u0004POWER GENERATOR ONLINE",
+  "tr": "\u0004GENERADOR DE ENERGÍA EN LÍNEA"
+ },
+ {
+  "id": 400,
+  "type": "transmission",
+  "en": "          \u0004(The UED dosed some of the remaining lethargic Zerg with neurostim drugs)",
+  "tr": "          \u0004(El DUT ha dosificado a algunos de los zerg letárgicos que quedaban con drogas neuroestimulantes)"
+ }
+]

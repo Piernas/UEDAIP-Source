@@ -1,0 +1,301 @@
+[
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Tiamat Brood",
+  "tr": "Prole Tiamat",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados",
+  "ref": "Zerg renegados"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "UED Strike Force",
+  "tr": "Fuerza de asalto del DUT",
+  "ref": "Fuerza de asalto del DUT"
+ },
+ {
+  "id": 28,
+  "type": "map_name",
+  "en": "To Chain the Beast",
+  "tr": "Encadenar a la bestia"
+ },
+ {
+  "id": 49,
+  "type": "briefing_transmission",
+  "en": "Captain, with the Psi Disrupter's signal hampering the Zergs' communications to one another, the Swarms over Char have scattered in disarray, allowing the fleet to penetrate to the planet's surface. However, there is still a considerable number of defenders nestled around the fledgling Overmind.",
+  "tr": "Capitán, la señal del disruptor psiónico ha causado interferencias entre los zerg y ha dispersado a los enjambres de Char sumiéndolos en la confusión, lo que ha permitido a nuestra flota llegar hasta la superficie del planeta. Sin embargo, todavía queda una cantidad considerable de defensores anidados alrededor de la nueva Supermente.",
+  "ref": "Capitán, la señal del disruptor psiónico ha causado interferencias entre los zerg y ha dispersado a los enjambres de Char sumiéndolos en la confusión, lo que ha permitido a nuestra flota llegar hasta la superficie del planeta. Sin embargo, todavía queda una cantidad considerable de defensores anidados alrededor de la nueva Supermente."
+ },
+ {
+  "id": 50,
+  "type": "briefing_transmission",
+  "en": "Alexei was right. The Disrupter is the key to victory here. If I had destroyed the machine as Duran suggested we would never have made it this far... Nevertheless, the time is upon us, Captain, to do what we came here for. We will claim the Overmind in the name of Humanity!",
+  "tr": "Alexei estaba en lo cierto. El disruptor es la clave para la victoria. Si lo hubiera destruido como proponía Duran, nunca habríamos llegado tan lejos... Aun así, Capitán, ha llegado el momento de que cumplamos nuestra misión. ¡Vamos a subyugar a la Supermente en nombre de la humanidad!",
+  "ref": "Alexei estaba en lo cierto. El disruptor es la clave para la victoria. Si lo hubiera destruido como proponía Duran, nunca habríamos llegado tan lejos... Capitán, ha llegado el momento de que cumplamos nuestra misión. ¡Vamos a subyugar a la Supermente en nombre de la humanidad!"
+ },
+ {
+  "id": 51,
+  "type": "briefing_transmission",
+  "en": "Be advised, Captain: our sensors have identified three cerebrates who constitute the core of the Overmind's defenses. Each cerebrate's distinct capabilities are still unknown, so proceed with extreme caution.",
+  "tr": "Atención, Capitán, nuestros sensores han identificado a tres cerebrados que forman el núcleo de las defensas de la Supermente. Todavía desconocemos las capacidades propias de cada cerebrado, de modo que extreme las precauciones.",
+  "ref": "Atención, Capitán, nuestros sensores han identificado a tres cerebrados que forman el núcleo de las defensas de la Supermente. Todavía desconocemos las capacidades propias de cada cerebrado, de modo que extreme las precauciones."
+ },
+ {
+  "id": 52,
+  "type": "briefing_transmission",
+  "en": "Launch your forces and let not a Zerg survive! Once you have reached the Overmind and crushed its defenders, you are to send in specially trained medics who will pacify the creature with potent Neurostim drugs. Only then will our victory be assured.\n\nAnd Captain, remember that Duran is still out there somewhere. I'd venture a guess that his treachery has only just begun. Be careful and good luck. I am sure that this will be our finest hour.",
+  "tr": "¡Despliegue las tropas y no permita que sobreviva ni un solo zerg! Cuando llegue hasta la Supermente y aplaste a sus defensores, envíe un equipo de médicos especialmente entrenado para apaciguar a la criatura con potentes sedantes neuronales. Solo así nos aseguraremos la victoria.\n\nY, Capitán, recuerde que Duran todavía anda por ahí suelto. Me atrevería a decir que su traición solo acaba de empezar. Tenga cuidado y buena suerte. Estoy seguro de que esta será nuestra mejor hora.",
+  "ref": "¡Despliegue las tropas y no permita que sobreviva ni un solo zerg! Cuando llegue hasta la Supermente y aplaste a sus defensores, envíe un equipo de médicos especialmente entrenado para apaciguar a la criatura con potentes sedantes neuronales. Solo así nos aseguraremos la victoria.\n\nY, Capitán, recuerde que Duran todavía anda por ahí suelto. Me atrevería a decir que su traición solo acaba de empezar. Tenga cuidado y buena suerte. Estoy seguro de que venceremos."
+ },
+ {
+  "id": 53,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 60,
+  "type": "unit_name",
+  "en": "UED \"Pacifier\" Sentry",
+  "tr": "Centinela \"Pacificador\" del DUT"
+ },
+ {
+  "id": 62,
+  "type": "objectives",
+  "en": "TERRAN 8: \"TO CHAIN THE BEAST\"\n- Bring a medic to each of the beacons surrounding the Overmind.\n- Pacify Zerg cerebrates to weaken the Overmind's defenses.\n- Do not let the Zerg destroy the Psi Disruptor or its power source.",
+  "tr": "TERRAN 8: \"ENCADENAR A LA BESTIA\"\n- Llevar un médico a cada una de las balizas que rodean a la Supermente.\n- Pacificar a los cerebrados zerg para debilitar las defensas de la Supermente.\n- No permitir que los zerg destruyan el disruptor psiónico ni su fuente de energía.",
+  "ref": "TERRAN 8: \"ENCADENAR A LA BESTIA\"\n- Llevar a una médico a cada una de las\n  balizas que rodean a la Supermente.\n- Matar a los cerebrados zerg para debilitar\n  las defensas de la Supermente."
+ },
+ {
+  "id": 67,
+  "type": "transmission",
+  "en": "          UED Phantom\n                Captain, the medics are in place and are administering \n                the Neurostim treatments to the Overmind.",
+  "tr": "PHANTOM DEL DUT\nCapitán, los médicos están en posición y están administrando los tratamientos neuroestimulantes a la Supermente.",
+  "ref": "SOLDADO\nSeñor, estas colonias hundidas resisten ante todo lo que les lanzamos. Seguro que uno de esos cerebrados les suministra energía desde algún emplazamiento cercano."
+ },
+ {
+  "id": 74,
+  "type": "transmission",
+  "en": "          MARINE\n               Sir, we've just had a whole cargo-ship full of whoop-ass \n               dumped on us! We ran into a new strain of ultralisk and it \n               took a lot o' pepper to bring it down. To top it all off, our \n               recon squad reports that the critter's been reincarnated \n               by a nearby cerebrate and is on its way back for more!",
+  "tr": "SOLDADO\n¡Señor, nos están dando la del pulpo! Nos hemos topado con una nueva cepa de ultralisco y nos ha costado sudor y sangre eliminarlo. Además, ¡nuestro escuadrón de reconocimiento informa de que la criatura se ha reencarnado en un cerebrado cercano y que vuelve a por más!",
+  "ref": "SOLDADO\n¡Señor, nos están dando la del pulpo! Nos hemos topado con una nueva cepa de ultralisco y nos ha costado sudor y sangre eliminarlo. Además, ¡nuestro escuadrón de reconocimiento informa de que la criatura se ha reencarnado en un cerebrado cercano y que vuelve a por más!"
+ },
+ {
+  "id": 79,
+  "type": "transmission",
+  "en": "          MARINE\n               Sir, we've eighty-sixed this cerebrate! We shouldn't run \n               up against  any smacked-up ultralisks anytime soon!",
+  "tr": "SOLDADO\n¡Señor, hemos liquidado a este cerebrado! ¡De momento no deberíamos encontrarnos a ningún otro ultralisco como este!",
+  "ref": "SOLDADO\n¡Señor, hemos liquidado a este cerebrado! ¡De momento no deberíamos encontrarnos a ningún otro ultralisco como este!"
+ },
+ {
+  "id": 81,
+  "type": "transmission",
+  "en": "          MARINE\n               Sir, this cerebrate's been whacked! We shouldn't have \n               anymore trouble with those sunken colonies!\n",
+  "tr": "SOLDADO\n¡Señor, hemos acabado con este cerebrado! ¡No deberíamos tener más problemas con esas colonias hundidas!",
+  "ref": "SOLDADO\n¡Señor, hemos acabado con el cerebrado! ¡No deberíamos tener más problemas con esas colonias hundidas!"
+ },
+ {
+  "id": 86,
+  "type": "transmission",
+  "en": "          GHOST\n               Captain, we've reached the perimeter of the Overmind's \n               nesting area. We can launch the Med Team at any time, Sir.",
+  "tr": "FANTASMA\nCapitán, hemos llegado al perímetro de anidación de la Supermente. Podemos enviar al equipo médico en cualquier momento, señor.",
+  "ref": "FANTASMA\nCapitán, hemos llegado al perímetro de anidación de la Supermente. Podemos enviar al equipo médico en cualquier momento."
+ },
+ {
+  "id": 107,
+  "type": "transmission",
+  "en": "          APOLLONIS\n              Pacification successful. Proceed with the next phase of Project Black Flag.",
+  "tr": "APOLLONIS\nPacificación completada con éxito. Proceda con la siguiente fase del Proyecto Bandera Negra."
+ },
+ {
+  "id": 142,
+  "type": "transmission",
+  "en": "          DURAN\n               Uh, excuse me Admiral. But I'd like to introduce someone to \n               you...",
+  "tr": "DURAN\nEstoo... Disculpe, Almirante, pero me gustaría presentarle a alguien...",
+  "ref": "DURAN\nEstoo... Disculpe, Almirante, pero me gustaría presentarle a alguien..."
+ },
+ {
+  "id": 143,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Duran? You son of a bitch, what's the meaning of this?",
+  "tr": "DUGALLE\n¿Duran? Pedazo de cabrón, ¿qué significa todo esto?",
+  "ref": "DUGALLE\n¿Duran? Pedazo de cabrón, ¿qué significa todo esto?"
+ },
+ {
+  "id": 144,
+  "type": "transmission",
+  "en": "         KERRIGAN\n               Admiral DuGalle. I've heard a lot about you. ",
+  "tr": "KERRIGAN\nAlmirante DuGalle, he oído hablar mucho de ti. ",
+  "ref": "KERRIGAN\nAlmirante DuGalle, he oído hablar mucho de ti."
+ },
+ {
+  "id": 145,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Who the... What the hell are you?",
+  "tr": "DUGALLE\n¿Quién...? ¿Qué demonios eres?",
+  "ref": "DUGALLE\n¿Quién...? ¿Qué demonios eres?"
+ },
+ {
+  "id": 146,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I am Kerrigan. The Zerg you've killed here and the Overmind \n               which you've come to collect... are mine. As is our mutual \n               friend Lieutenant Duran. You see, Admiral... there are a number \n               of groups in this sector who feel that your involvement here \n               causes certain complications. My associates and I intend to \n               make sure that your reign is short lived.",
+  "tr": "KERRIGAN\nSoy Kerrigan. Los zerg que habéis matado aquí y la Supermente que habéis venido a llevaros... me pertenecen. Igual que nuestro amigo en común, el teniente Duran. Escucha, Almirante... Hay una serie de grupos en este sector que piensan que tu intervención está causando ciertas complicaciones. Mis socios y yo pretendemos poner fin a tu mandato lo más pronto posible.",
+  "ref": "KERRIGAN\nSoy Kerrigan. Los zerg que habéis matado y la Supermente que habéis venido a llevaros... me pertenecen. Igual que nuestro amigo en común, el teniente Duran. Escucha, Almirante... Hay una serie de grupos en este sector que piensan que tu intervención está causando ciertas complicaciones. Mis socios y yo pretendemos poner fin a tu mandato lo más pronto posible."
+ },
+ {
+  "id": 147,
+  "type": "transmission",
+  "en": "          DUGALLE\n               You may find that difficult, you abomination, seeing as how I\n               possess the means to disrupt your control of the Zerg.",
+  "tr": "DUGALLE\nIgual no te resulta tan fácil, abominación. No olvides que cuento con los medios para interrumpir tu control sobre los zerg.",
+  "ref": "DUGALLE\nIgual no te resulta tan fácil, abominación. No olvides que cuento con los medios para interrumpir tu control sobre los zerg."
+ },
+ {
+  "id": 148,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Ah, you're referring to your vaunted Psi Disrupter. It won't last \n               you forever, Admiral. Sooner or later, I'll destroy it. Then I'll \n               show you what the Zerg are really capable of.\n\n               Oh, and by the way, Admiral: Your friend Stukov was twice \n               the man you are. I'm glad you saved me the trouble of having \n               to kill him...",
+  "tr": "KERRIGAN\nAh, te refieres a tu famoso disruptor psiónico. No te durará para siempre, Almirante. Tarde o temprano, lo destruiré. Entonces verás de lo que son realmente capaces los zerg.\n\nAh, por cierto, Almirante: tu amigo Stukov era mucho más hombre que tú. Me alegro de que me ahorraras la molestia de tener que matarlo...",
+  "ref": "KERRIGAN\nAh, te refieres a tu famoso disruptor psiónico. No te durará para siempre, Almirante. Tarde o temprano, lo destruiré. Entonces verás de lo que somos capaces los zerg. Ah, por cierto, Almirante: tu amigo Stukov era mucho más hombre que tú... Ja, ja, me alegro de que me ahorraras la molestia de tener que matarlo..."
+ },
+ {
+  "id": 178,
+  "type": "unit_name",
+  "en": "Admiral DuGalle",
+  "tr": "Almirante DuGalle",
+  "ref": "Almirante DuGalle"
+ },
+ {
+  "id": 181,
+  "type": "transmission",
+  "en": "(Tortured roar!)",
+  "tr": "(¡Rugido de dolor!)",
+  "ref": "(Rugido de dolor)."
+ },
+ {
+  "id": 244,
+  "type": "map_name",
+  "en": "UEDAIP xT8\n\nSpecial Credit - Connor5620, Vorgozz",
+  "tr": "UEDAIP xT8\n\nMención especial - Connor5620, Vorgozz"
+ },
+ {
+  "id": 245,
+  "type": "transmission",
+  "en": "          APOLLONIS\n             I regret to inform you, Captain, that our logistic constraints may have left\n             your Wing without access to Dropships. The Directorate is sorry for any\n             inconveniences that may be caused by this.",
+  "tr": "APOLLONIS\nLamentamos informarle, Capitán, de que nuestras limitaciones logísticas pueden haber dejado a su Escuadrón sin acceso a naves de evacuación. El Directorio lamenta las molestias que esto pueda causar."
+ },
+ {
+  "id": 252,
+  "type": "unit_name",
+  "en": "UED Scientist",
+  "tr": "Científico del DUT"
+ },
+ {
+  "id": 259,
+  "type": "briefing_objectives",
+  "en": "- Bring a medic to each of the beacons surrounding the Overmind.\n- Pacify Zerg cerebrates to weaken the Overmind's defenses.\n- Do not let the Zerg destroy the Psi Disruptor or its power source.",
+  "tr": "- Llevar un médico a cada una de las balizas que rodean a la Supermente.\n- Pacificar a los cerebrados zerg para debilitar las defensas de la Supermente.\n- No permitir que los zerg destruyan el disruptor psiónico ni su fuente de energía."
+ },
+ {
+  "id": 260,
+  "type": "unit_name",
+  "en": "UED \"Star Seraph\" Sentry",
+  "tr": "Centinela \"Serafín Estelar\" del DUT"
+ },
+ {
+  "id": 261,
+  "type": "unit_name",
+  "en": "UED \"Mirage\" Sentry",
+  "tr": "Centinela \"Espejismo\" del DUT"
+ },
+ {
+  "id": 262,
+  "type": "transmission",
+  "en": "                 \u0004The ground trembles beneath your feet...",
+  "tr": "                 \u0004El suelo tiembla bajo tus pies..."
+ },
+ {
+  "id": 263,
+  "type": "transmission",
+  "en": "                 \u0004Radar readings indicate a sizeable Ultralisk swarm approaching.",
+  "tr": "                 \u0004Las lecturas del radar indican que se aproxima un numeroso enjambre de ultraliscos."
+ },
+ {
+  "id": 267,
+  "type": "transmission",
+  "en": "          VASILI\n              Captain, we are working on getting the Psi Disruptor operational. \n              Once it is ready to use, you can send one of your men to activate it.\n              It will neutralize all Zerg in the immediate vicinity of our landing area.",
+  "tr": "VASILI\nCapitán, estamos trabajando para que el disruptor psiónico entre en funcionamiento. Cuando esté listo para usarse, puede enviar a uno de sus hombres a activarlo. Neutralizará a todos los zerg de las inmediaciones de nuestra zona de aterrizaje."
+ },
+ {
+  "id": 268,
+  "type": "unit_name",
+  "en": "Crashed Battlecruiser",
+  "tr": "Crucero de batalla estrellado"
+ },
+ {
+  "id": 269,
+  "type": "force",
+  "en": "UED Science Corps",
+  "tr": "Cuerpo científico del DUT"
+ },
+ {
+  "id": 275,
+  "type": "transmission",
+  "en": "          VASILI\n              I have consulted your gross mismanagement of our resources with \n              Admiral DuGalle, Captain, and as a result I will be confiscating...\n              some... of them.\n",
+  "tr": "VASILI\nHe consultado con el almirante DuGalle su pésima gestión de nuestros recursos, Capitán, y, como resultado, voy a confiscar... algunos... de ellos.\n"
+ },
+ {
+  "id": 276,
+  "type": "transmission",
+  "en": "          VASILI\n              Men, dare not fear the Zerg. We have the GODS OF THUNDER on OUR SIDE!",
+  "tr": "VASILI\nSoldados, no teman a los zerg. ¡Tenemos a los DIOSES DEL TRUENO de NUESTRO lado!"
+ },
+ {
+  "id": 277,
+  "type": "transmission",
+  "en": "          VASILI\n              DO YOU HAVE A DEATH WISH, CAPTAIN?\n              Use the Disruptor properly, or I will see to it that you land in an electric chair.",
+  "tr": "VASILI\n¿TIENE GANAS DE MORIR, CAPITÁN? Use el disruptor correctamente o me encargaré de que acabe en la silla eléctrica."
+ },
+ {
+  "id": 278,
+  "type": "transmission",
+  "en": "          UED Soldier\n               Sir, these sunken colonies aren't being effected by \n               anything we hit 'em with. I'll bet there's one of those\n               cerebrate critters pumpin' 'em full of energy nearby.",
+  "tr": "SOLDADO DEL DUT\nSeñor, estas colonias hundidas no se ven afectadas por nada de lo que les lanzamos. Apuesto a que hay cerca uno de esos cerebrados bombeándoles energía."
+ },
+ {
+  "id": 279,
+  "type": "transmission",
+  "en": "          HINT\n              All Dropships are taken by your allies for this operation.",
+  "tr": "CONSEJO\nTus aliados se han quedado con todas las naves de evacuación para esta operación."
+ },
+ {
+  "id": 281,
+  "type": "text",
+  "en": "                 \u0004The Tiamat Brood is now pacified and will only defend itself from other Zerg.",
+  "tr": "                 \u0004La Prole Tiamat está ahora pacificada y solo se defenderá de otros zerg."
+ },
+ {
+  "id": 282,
+  "type": "text",
+  "en": "                 \u0004The Grendel Brood is now pacified and will only defend itself from other Zerg.",
+  "tr": "                 \u0004La Prole Grendel está ahora pacificada y solo se defenderá de otros zerg."
+ },
+ {
+  "id": 283,
+  "type": "transmission",
+  "en": "                 \u0004The ground trembles beneath your feet...\n                 \u0004The Zerg are pouring in through Nydus Canals.",
+  "tr": "                 \u0004El suelo tiembla bajo tus pies...\n                 \u0004Los zerg llegan en masa por las redes nydus."
+ },
+ {
+  "id": 288,
+  "type": "text",
+  "en": "\u0004Psi Disruptor activated - all Zerg near the landing zone are pacified.",
+  "tr": "\u0004Disruptor psiónico activado: todos los zerg cercanos a la zona de aterrizaje quedan pacificados."
+ }
+]

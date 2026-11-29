@@ -1,0 +1,11 @@
+# Blizzard texts extracted from the local game install (official.py extract)
+official/
+# local analysis output, backups and old versions
+reports/
+tools_old/
+traducciones/
+*.zip
+__pycache__/
+*.pyc
+# local launchers (paths of this machine)
+probar_*.bat

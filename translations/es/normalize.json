@@ -1,0 +1,77 @@
+[
+ {
+  "if_en": "Phantom|PHANTOM",
+  "find": "FANTASMA DEL DUT",
+  "replace": "PHANTOM DEL DUT"
+ },
+ {
+  "if_en": "Phantom|PHANTOM",
+  "find": "FANTASMA\n",
+  "replace": "PHANTOM\n"
+ },
+ {
+  "if_en": "Skywing",
+  "find": "Alas Celestes",
+  "replace": "Skywings"
+ },
+ {
+  "if_en": "Revenant",
+  "find": "revenantes",
+  "replace": "renacidos"
+ },
+ {
+  "if_en": "Revenant",
+  "find": "Revenantes",
+  "replace": "Renacidos"
+ },
+ {
+  "if_en": "REVENANT",
+  "find": "REVENANT\n",
+  "replace": "RENACIDO\n"
+ },
+ {
+  "if_en": "PANZER",
+  "find": "TANQUE DE ASEDIO\n",
+  "replace": "PANZER\n"
+ },
+ {
+  "if_en": "Judicator",
+  "find": "judicator",
+  "replace": "Judicator"
+ },
+ {
+  "if_en": null,
+  "find": "Crédito especial",
+  "replace": "Mención especial"
+ },
+ {
+  "if_en": null,
+  "find": "Agradecimientos especiales: ",
+  "replace": "Mención especial - "
+ },
+ {
+  "if_en": null,
+  "find": "OBJETIVO OPCIONAL",
+  "replace": "OBJETIVO ADICIONAL"
+ },
+ {
+  "if_en": null,
+  "find": "«",
+  "replace": "\""
+ },
+ {
+  "if_en": null,
+  "find": "»",
+  "replace": "\""
+ },
+ {
+  "if_en": null,
+  "find": "Serafín estelar",
+  "replace": "Serafín Estelar"
+ },
+ {
+  "if_en": null,
+  "find": "EL ORIGEN OSCURO",
+  "replace": "EL ORIGEN DE ALGO OSCURO"
+ }
+]

@@ -1,0 +1,293 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "The Kel-Morian Combine",
+  "tr": "La Asociación Kel-Morian",
+  "ref": "La Asociación Kel-Morian"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Kel-Morian Combine",
+  "tr": "Asociación Kel-Morian",
+  "ref": "Asociación Kel-Morian"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 35,
+  "type": "briefing_objectives",
+  "en": "- Obtain 10,000 minerals.\n- Fenix must survive.\n\n",
+  "tr": "- Obtener 10 000 minerales.\n- Fénix debe sobrevivir.\n\n",
+  "ref": "- Obtener 10 000 minerales.\n- Fénix debe sobrevivir.\n\n"
+ },
+ {
+  "id": 55,
+  "type": "objectives",
+  "en": "ZERG 3: \"THE KEL-MORIAN COMBINE\"\n- Obtain 10,000 minerals.\n- Raynor must survive.",
+  "tr": "ZERG 3: \"LA ASOCIACIÓN KEL-MORIAN\"\n- Obtener 10 000 minerales.\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 63,
+  "type": "briefing_transmission",
+  "en": "Now that the Psi Disrupter has been destroyed and Kerrigan has regained control of her minions, I fear that she will forget our pact and turn on us.",
+  "tr": "Ya hemos destruido el disruptor psiónico y Kerrigan ha recuperado el control de sus esbirros. Me preocupa que se olvide de nuestro pacto y se vuelva contra nosotros.",
+  "ref": "Ya hemos destruido el disruptor psiónico y Kerrigan ha recuperado el control de sus esbirros. Me preocupa que se olvide de nuestro pacto y se vuelva contra nosotros."
+ },
+ {
+  "id": 64,
+  "type": "briefing_transmission",
+  "en": "I know what you mean, Fenix. I'd love to believe that she's on the level, but there's a part of me that just knows better. However, I do believe that she's serious about taking out the UED. The only real question left is what happens to us when she wins.",
+  "tr": "Te entiendo, Fénix. Me encantaría creer que va a cumplir con su parte del trato, pero en el fondo sé que es poco probable. Por otro lado, estoy seguro de que quiere acabar con el DUT. Lo único que me pregunto es qué hará con nosotros cuando tenga todo lo que quiere.",
+  "ref": "Te entiendo, Fénix. Me encantaría creer que va a cumplir con su parte del trato, pero en el fondo sé que es poco probable. Por otro lado, estoy seguro de que quiere acabar con el DUT. Lo único que me pregunto es qué hará con nosotros cuando tenga todo lo que quiere."
+ },
+ {
+  "id": 65,
+  "type": "briefing_transmission",
+  "en": "If you ask me, she's completely untrustworthy. But, so long as she'll help me retake Korhal, I'll work with her.",
+  "tr": "Si quieres saber mi opinión, no es de fiar. Pero, mientras me ayude a recuperar Korhal, colaboraré con ella.",
+  "ref": "Si quieres saber mi opinión, no es de fiar. Pero, mientras me ayude a recuperar Korhal, colaboraré con ella."
+ },
+ {
+  "id": 66,
+  "type": "briefing_transmission",
+  "en": "Shut up, Arcturus. If I wanted your damn opinion, I would've beaten it out of ya'. And in case you forgot, you're the reason she became what she is in the first place!",
+  "tr": "Cállate, Arcturus. Si quisiera tu opinión, te la habría sacado a hostias. Por si te falla la memoria, ¡tú tienes la culpa de que se haya convertido en esto!",
+  "ref": "Cállate, Arcturus. Si quisiera tu opinión, te la habría sacado a hostias. Por si te falla la memoria, ¡tú tienes la culpa de que se haya convertido en esto!"
+ },
+ {
+  "id": 67,
+  "type": "briefing_transmission",
+  "en": "You boys should really learn to play nice with each other.",
+  "tr": "Chicos, deberíais aprender a ser más cordiales.",
+  "ref": "Chicos, deberíais aprender a ser más cordiales."
+ },
+ {
+  "id": 68,
+  "type": "briefing_transmission",
+  "en": "Kerrigan, are your forces ready to assault Korhal as we planned?",
+  "tr": "Kerrigan, ¿tus fuerzas están listas para atacar Korhal como acordamos?",
+  "ref": "Kerrigan, ¿tus fuerzas están listas para atacar Korhal como acordamos?"
+ },
+ {
+  "id": 69,
+  "type": "briefing_transmission",
+  "en": "Nearly. I still need a substantial cache of resources in order to build up my primary hive clusters. I'm wondering if you gentlemen wouldn't mind going on a fuel raid for me?",
+  "tr": "Casi. Todavía necesito una buena cantidad de recursos para construir mis colmenas principales. ¿Os importaría conseguirme algunos suministros?",
+  "ref": "Casi. Todavía necesito una buena cantidad de recursos para construir mis colmenas principales. ¿Os importaría conseguirme algunos suministros?"
+ },
+ {
+  "id": 70,
+  "type": "briefing_transmission",
+  "en": "It sounds like you've already got a plan. What are ya' thinkin'?",
+  "tr": "Parece que ya tienes un plan. ¿Qué se te ha ocurrido?",
+  "ref": "Parece que ya tienes un plan. ¿Qué se te ha ocurrido?"
+ },
+ {
+  "id": 71,
+  "type": "briefing_transmission",
+  "en": "I'm thinking that we should pay the Kel-Morian Combine a little visit. Moria is one of the largest resource nodes in the sector. If you can bypass their defenses, and steal enough resources from them, we'll be able to afford a full-scale assault on Korhal.",
+  "tr": "Estoy pensando que deberíamos hacer una visita a la Asociación Kel-Morian. Moria es uno de los lugares con más recursos del sector. Si conseguís burlar sus defensas y robarles suficientes recursos, podremos llevar a cabo un ataque a gran escala contra Korhal.",
+  "ref": "Estoy pensando que deberíamos hacer una visita a la Asociación Kel-Morian. Moria es uno de los lugares con más recursos del sector. Si conseguís burlar sus defensas y robarles suficientes recursos, podremos llevar a cabo un ataque a gran escala contra Korhal."
+ },
+ {
+  "id": 72,
+  "type": "briefing_transmission",
+  "en": "It's risky, but I think we can handle it. Fenix, are you into this?",
+  "tr": "Es arriesgado, pero creo que podemos hacerlo. Fénix, ¿te apuntas?",
+  "ref": "Es arriesgado, pero creo que podemos hacerlo. Fénix, ¿te apuntas?"
+ },
+ {
+  "id": 73,
+  "type": "briefing_transmission",
+  "en": "If it betters our chances, I will lead the assault myself.",
+  "tr": "Si con eso mejoramos nuestras expectativas, yo mismo dirigiré el asalto.",
+  "ref": "Si con eso mejoramos nuestras expectativas, yo mismo dirigiré el asalto."
+ },
+ {
+  "id": 74,
+  "type": "briefing_transmission",
+  "en": "Great. Let's get moving.",
+  "tr": "Genial. Vamos allá.",
+  "ref": "Genial. Vamos allá."
+ },
+ {
+  "id": 75,
+  "type": "briefing_transmission",
+  "en": "Do you think they suspect anything, my Queen?",
+  "tr": "¿Crees que sospechan algo, mi Reina?",
+  "ref": "¿Crees que sospechan algo, mi Reina?"
+ },
+ {
+  "id": 76,
+  "type": "briefing_transmission",
+  "en": "Of course. They aren't stupid, Duran. They're siding with the evil they know over the evil they don't... They simply don't yet realize what it will cost them.",
+  "tr": "Por supuesto. No son estúpidos, Duran. Prefieren lo malo conocido a lo malo por conocer. Simplemente aún no se han dado cuenta del precio que van a pagar.",
+  "ref": "Por supuesto. No son estúpidos, Duran. Prefieren lo malo conocido a lo malo por conocer. Simplemente aún no se han dado cuenta del precio que van a pagar."
+ },
+ {
+  "id": 77,
+  "type": "unit_name",
+  "en": "Tome of Intelligence",
+  "tr": "Tomo de Inteligencia",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 78,
+  "type": "transmission",
+  "en": "          FENIX\n               Kerrigan, we have reached our resource quota, and will \n               be returning to Tarsonis.",
+  "tr": "FÉNIX\nKerrigan, hemos conseguido los recursos estipulados y regresamos a Tarsonis."
+ },
+ {
+  "id": 84,
+  "type": "objectives",
+  "en": "ZERG 3: \"THE KEL-MORIAN COMBINE\"\n- Obtain 10,000 minerals.\n- Fenix must survive.",
+  "tr": "ZERG 3: \"LA ASOCIACIÓN KEL-MORIAN\"\n- Obtener 10 000 minerales.\n- Fénix debe sobrevivir."
+ },
+ {
+  "id": 87,
+  "type": "leaderboard",
+  "en": "Minerals Mined",
+  "tr": "Minerales extraídos",
+  "ref": "Minerales extraídos"
+ },
+ {
+  "id": 88,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Remember, Cerebrate, we'll need at least ten thousand \n               units of crystals to maintain the hive clusters. Don't come\n               back with anything less!",
+  "tr": "KERRIGAN\nRecuerda, cerebrado, necesitaremos como mínimo diez mil unidades de minerales para mantener las colmenas. ¡No vuelvas con menos!",
+  "ref": "KERRIGAN\nRecuerda, cerebrado, necesitaremos como mínimo diez mil unidades de minerales para mantener las colmenas. ¡No vuelvas con menos!"
+ },
+ {
+  "id": 93,
+  "type": "transmission",
+  "en": "          FENIX\n               It is difficult to believe that I am working along\n               side my greatest enemy in order to save this sector.\n               Fortune has been whimsical of late.",
+  "tr": "FÉNIX\nMe cuesta creer que esté trabajando junto a mi mayor enemiga para salvar este sector. Últimamente la fortuna se ha mostrado caprichosa.",
+  "ref": "FÉNIX\nMe cuesta creer que esté trabajando junto a mi mayor enemiga para salvar este sector. Últimamente la fortuna se ha mostrado caprichosa."
+ },
+ {
+  "id": 94,
+  "type": "transmission",
+  "en": "          RAYNOR\n               You sound like a tired old man, Fenix!",
+  "tr": "RAYNOR\n¡Pareces un viejo cansado, Fénix!",
+  "ref": "RAYNOR\n¡Pareces un viejo cansado, Fénix!"
+ },
+ {
+  "id": 95,
+  "type": "transmission",
+  "en": "          FENIX\n              Don't let the fact that I am three hundred and sixty eight \n              years older than you dull your impression of me, young \n              Raynor. I can still... how do you Terrans say it... \n              \"Throw down with the best of them!\" ",
+  "tr": "FÉNIX\nNo permitas que el hecho de que sea trescientos sesenta y ocho años mayor que tú te dé una falsa impresión de mí, joven Raynor. Todavía puedo... ¿cómo decís los terran? \"¡Percutir algunos glúteos!\"",
+  "ref": "FÉNIX\nNo permitas que el hecho de que sea trescientos sesenta y ocho años mayor que tú te dé una falsa impresión de mí, joven Raynor. Todavía puedo... ¿cómo decís los terran? \"¡Percutir algunos glúteos!\""
+ },
+ {
+  "id": 96,
+  "type": "text",
+  "en": "          Raynor died long before he could see Kerrigan as a human being.",
+  "tr": "          Raynor murió mucho antes de poder ver a Kerrigan como un ser humano."
+ },
+ {
+  "id": 97,
+  "type": "map_name",
+  "en": "UEDAIP xZ3\n\nSpecial Credit - Pron0go",
+  "tr": "UEDAIP xZ3\n\nMención especial - Pron0go",
+  "ref": "     Fénix ha muerto."
+ },
+ {
+  "id": 99,
+  "type": "transmission",
+  "en": "          JULIAN\n               Zerg? Here?  Mining my minerals? First response squad, move out!\n               I don't want a single crystal to be stolen by these creatures.",
+  "tr": "JULIAN\n¿Zerg? ¿Aquí? ¿Extrayendo mis minerales? ¡Primer escuadrón de respuesta, en marcha! No quiero que estas criaturas se lleven ni un solo cristal."
+ },
+ {
+  "id": 100,
+  "type": "transmission",
+  "en": "          JULIAN\n               They certainly won't see this one coming...",
+  "tr": "JULIAN\nDesde luego, esta no se la esperaban..."
+ },
+ {
+  "id": 103,
+  "type": "transmission",
+  "en": "          RAYNOR\n               I stand corrected.",
+  "tr": "RAYNOR\nMe corrijo.",
+  "ref": "RAYNOR\nSí... lo que sea."
+ },
+ {
+  "id": 104,
+  "type": "transmission",
+  "en": "          FENIX\n               It is strange that this Kel-Morian Combine continues to \n               operate while the UED grips the Dominion with an iron \n               fist. I'll never underestimate the motivational effects of \n               Terran greed again!",
+  "tr": "FÉNIX\nEs extraño que la Asociación Kel-Morian siga funcionando cuando el DUT controla el Dominio con mano de hierro. ¡Nunca volveré a subestimar el poder de la avaricia terran!",
+  "ref": "FÉNIX\nEs extraño que la Asociación Kel-Morian siga funcionando cuando el DUT controla el Dominio con mano de hierro. ¡Nunca volveré a subestimar el poder de la avaricia terran!"
+ },
+ {
+  "id": 106,
+  "type": "transmission",
+  "en": "          FENIX\n               I prefer large scale battles over these covert missions. \n               My heart longs for the epic struggles of my youth, to \n               go into battle alongside my Protoss brethren again. Ah, \n               but time will tell all things.",
+  "tr": "FÉNIX\nPrefiero las batallas a gran escala antes que estas misiones secretas. Anhelo volver a combatir épicas luchas como en mi juventud, y luchar con mis hermanos protoss. Ah, pero el tiempo dirá.",
+  "ref": "FÉNIX\nPrefiero las batallas a gran escala antes que estas misiones secretas. Anhelo volver a combatir épicas luchas como en mi juventud, y luchar con mis hermanos protoss. Ah, pero el tiempo dirá."
+ },
+ {
+  "id": 112,
+  "type": "transmission",
+  "en": "          JULIAN\n               Time is money... and I'm not willing to lose any more of it!\n               End them.",
+  "tr": "JULIAN\nEl tiempo es dinero... ¡y no pienso perder más! Acabad con ellos.",
+  "ref": "FÉNIX\nKerrigan, hemos conseguido los recursos estipulados y regresamos a Tarsonis."
+ },
+ {
+  "id": 114,
+  "type": "transmission",
+  "en": "          JULIAN\n               So powerful... So... Cost-efficient! Death from the sky!",
+  "tr": "JULIAN\n¡Qué potencia! ¡Y qué rentabilidad! ¡Muerte desde el cielo!"
+ },
+ {
+  "id": 115,
+  "type": "transmission",
+  "en": "          JULIAN\n               Do you have any idea how much that cost me!?",
+  "tr": "JULIAN\n¿Tenéis idea de lo que me ha costado eso?",
+  "ref": "FÉNIX\nKerrigan, hemos conseguido los recursos estipulados y regresamos a Tarsonis."
+ },
+ {
+  "id": 120,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 121,
+  "type": "text",
+  "en": "+1 Intelligence Unlocked",
+  "tr": "+1 Inteligencia desbloqueada",
+  "ref": "FÉNIX\nKerrigan, hemos conseguido los recursos estipulados y regresamos a Tarsonis."
+ },
+ {
+  "id": 162,
+  "type": "text",
+  "en": "          Fenix died too early for Kerrigan's plans.",
+  "tr": "          Fénix murió demasiado pronto para los planes de Kerrigan."
+ },
+ {
+  "id": 163,
+  "type": "objectives",
+  "en": "ZERG 3: \"THE KEL-MORIAN COMBINE\"\n- Obtain 10,000 minerals.",
+  "tr": "ZERG 3: \"LA ASOCIACIÓN KEL-MORIAN\"\n- Obtener 10 000 minerales."
+ }
+]

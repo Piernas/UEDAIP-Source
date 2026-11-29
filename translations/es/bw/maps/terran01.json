@@ -1,0 +1,193 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "First Strike",
+  "tr": "Primer ataque",
+  "ref": "Primer ataque"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Confederate Remnants",
+  "tr": "Remanentes confederados",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran",
+  "ref": "Dominio terran"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "UED Strike Team",
+  "tr": "Unidad de asalto del DUT",
+  "ref": "Unidad de asalto del DUT"
+ },
+ {
+  "id": 8,
+  "type": "briefing_objectives",
+  "en": "- Destroy the enemy command center.",
+  "tr": "- Destruir el centro de mando enemigo.",
+  "ref": "TERRAN 1: \"PRIMER ATAQUE\"\n- Destruir el centro de mando enemigo."
+ },
+ {
+  "id": 12,
+  "type": "text",
+  "en": "          Duran has been killed.",
+  "tr": "          Duran ha muerto.",
+  "ref": "     Duran ha muerto."
+ },
+ {
+  "id": 27,
+  "type": "transmission",
+  "en": "          DURAN\n               Captain, I am Lieutenant Samir Duran of the Confederate \n               Resistance Forces. I've been monitoring your attack against the\n               Dominion, and I'd like to offer you my services and skills in return\n               for amnesty.",
+  "tr": "DURAN\nCapitán, soy el teniente Samir Duran, de las fuerzas de la resistencia confederada. He estado siguiendo su ataque contra el Dominio y me gustaría ofrecerle mis servicios y mi talento a cambio de la amnistía.",
+  "ref": "DURAN\nCapitán, soy el teniente Samir Duran, de las fuerzas de la resistencia confederada. He estado siguiendo su ataque contra el Dominio y me gustaría ofrecerle mis servicios y mi talento a cambio de la amnistía."
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          STUKOV\n               Intriguing. Lieutenant, you have absolutely no idea as to who we \n               are or what we have come here to do. Why do you wish to side \n               with us?",
+  "tr": "STUKOV\nQué curioso, Teniente. No tiene ni idea de quiénes somos ni de lo que hemos venido a hacer aquí. ¿Por qué desea apoyarnos?",
+  "ref": "STUKOV\nQué curioso, Teniente. No tiene ni idea de quiénes somos ni de lo que hemos venido a hacer aquí. ¿Por qué desea apoyarnos?"
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          DURAN\n               Because my men and I have sworn to fight against the Dominion\n               and its Emperor. Seeing as how your forces have been laying \n               into this Dominion base, I figured we were on the same side.",
+  "tr": "DURAN\nPorque mis hombres y yo hemos jurado luchar contra el Dominio y su Emperador. Dado que sus fuerzas han estado atacando esta base del Dominio, pensé que estaríamos del mismo lado.",
+  "ref": "DURAN\nPorque mis hombres y yo hemos jurado luchar contra el Dominio y su Emperador. Dado que sus fuerzas han estado atacando esta base del Dominio, pensé que estaríamos del mismo lado."
+ },
+ {
+  "id": 32,
+  "type": "transmission",
+  "en": "          STUKOV\n               I see. How exactly do you propose to be of service to us,\n               Lieutenant?",
+  "tr": "STUKOV\nEntiendo. ¿Y qué servicios pensaba ofrecernos que pudieran sernos de utilidad, Teniente?",
+  "ref": "STUKOV\nEntiendo. ¿Y qué servicios pensaba ofrecernos que pudieran sernos de utilidad, Teniente?"
+ },
+ {
+  "id": 33,
+  "type": "transmission",
+  "en": "          DURAN\n               Well, I possess intimate knowledge of the surrounding area. I can\n               show you an alternate route that leads to the rear of the main \n               Dominion base.",
+  "tr": "DURAN\nBueno, conozco muy bien la zona de los alrededores. Les puedo mostrar una ruta alternativa que lleva hasta la retaguardia de la base principal del Dominio.",
+  "ref": "DURAN\nBueno, conozco muy bien la zona de los alrededores. Les puedo mostrar una ruta alternativa que lleva hasta la retaguardia de la base principal del Dominio."
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          STUKOV\n               Very well, Lieutenant. Consider yourself and your men the first \n               colonial conscripts of the United Earth Directorate. Captain, see\n               that the Lieutenant is given our full cooperation. We shall see if\n               he's worth the effort.",
+  "tr": "STUKOV\nMuy bien, Teniente. Considérense los primeros reclutas coloniales del Directorio de la Unión Terrestre. Capitán, ocúpese de que el Teniente reciba nuestra plena cooperación. Veremos si el esfuerzo merece la pena.",
+  "ref": "STUKOV\nMuy bien, Teniente. Considérense los primeros reclutas coloniales del Directorio de la Unión Terrestre. Capitán, ocúpese de que el Teniente reciba nuestra plena cooperación. Veremos si el esfuerzo merece la pena."
+ },
+ {
+  "id": 37,
+  "type": "objectives",
+  "en": "TERRAN 1: \"FIRST STRIKE\"\n- Destroy the enemy command center.\n- Duran must survive.",
+  "tr": "TERRAN 1: \"PRIMER ATAQUE\"\n- Destruir el centro de mando enemigo.\n- Duran debe sobrevivir.",
+  "ref": "- Destruir el centro de mando\n  enemigo."
+ },
+ {
+  "id": 38,
+  "type": "briefing_transmission",
+  "en": "Adjutant online. Good morning, Captain. Our long voyage from Earth is over, and we are holding a stationary position near the borders of Dominion space. I trust that the effects from your long cold sleep have worn off by now. If not, the Med Officer can provide you with additional CryoStim supplements. Admiral DuGalle has issued a proclamation to the entire fleet via transmat. I'll patch it through to you now.",
+  "tr": "Ayudante activada. Buenos días, Capitán. Nuestro largo viaje desde la Tierra ha terminado y nos mantenemos en posición estacionaria cerca de las fronteras del espacio del Dominio. Espero que los efectos de la hibernación hayan desaparecido ya. Si no, el oficial médico puede proporcionarle suplementos de CryoStim. El almirante DuGalle ha emitido un llamamiento a toda la flota a través del transmisor. Estableceré la conexión para que pueda escucharlo.",
+  "ref": "Ayudante activada. Buenos días, Capitán. Nuestro largo viaje desde la Tierra ha terminado y nos mantenemos en posición estacionaria cerca de las fronteras del espacio del Dominio. Espero que los efectos de la hibernación hayan desaparecido ya. Si no, el oficial médico puede proporcionarle suplementos de CryoStim. El almirante DuGalle ha emitido un llamamiento a toda la flota a través del transmisor. Estableceré la conexión para que pueda escucharlo."
+ },
+ {
+  "id": 39,
+  "type": "transmission",
+  "en": "          DURAN\n               Mission successful, Admiral.",
+  "tr": "DURAN\nLa misión ha sido todo un éxito, Almirante.",
+  "ref": "DURAN\nLa misión ha sido todo un éxito, Almirante."
+ },
+ {
+  "id": 43,
+  "type": "transmission",
+  "en": "          HINT\n               Duran's Refinery will automatically produce Vespene for the UED.",
+  "tr": "CONSEJO\nLa refinería de Duran producirá gas vespeno automáticamente para el DUT.",
+  "ref": "OBJETIVO ADICIONAL DE LA MISIÓN:\nDuran debe sobrevivir."
+ },
+ {
+  "id": 44,
+  "type": "text",
+  "en": "          NEW MISSION OBJECTIVE:\n              - Duran must survive.",
+  "tr": "          OBJETIVO ADICIONAL DE LA MISIÓN:\n              - Duran debe sobrevivir.",
+  "ref": "TERRAN 1: \"PRIMER ATAQUE\"\n- Destruir el centro de mando enemigo.\n- Duran debe sobrevivir."
+ },
+ {
+  "id": 59,
+  "type": "briefing_transmission",
+  "en": "Attention! Defenders of the United Earth Directorate, this is Admiral DuGalle. You were all briefed before we left Earth, so you know that we have come here to conquer this sector in the name of Humanity. Should any of you have second thoughts about performing your assigned duties, be reminded that if we fail in our mission here, not one of us will be going home. We stand or fall together in this forsaken wasteland!\n\nServe the Directorate. Serve Humanity. All other priorities are secondary to victory! DuGalle out.",
+  "tr": "Atención, defensores del Directorio de la Unión Terrestre, les habla el almirante DuGalle. Antes de que abandonaran la Tierra ya recibieron instrucciones, por lo que saben que hemos venido aquí para conquistar este sector en nombre de la humanidad. Si alguno de ustedes está reconsiderando los deberes que se les han asignado, recuerden que, si fracasamos en nuestra misión, ninguno de nosotros volverá a casa. En esta tierra abandonada, ¡nos apoyamos mutuamente o caemos todos juntos!\n\nSirvan al Directorio. Sirvan a la humanidad. ¡La victoria es nuestra única prioridad! Corto y cierro.",
+  "ref": "Atención, defensores del Directorio de la Unión Terrestre, les habla el almirante DuGalle. Antes de que abandonaran la Tierra ya recibieron instrucciones, por lo que saben que hemos venido aquí para conquistar este sector en nombre de la humanidad. Si alguno de ustedes está reconsiderando los deberes que se les han asignado, recuerden que, si fracasamos en nuestra misión, ninguno de nosotros volverá a casa. En esta tierra abandonada, ¡nos apoyamos mutuamente o caemos todos juntos!\n\nSirvan al Directorio. Sirvan a la humanidad. ¡La victoria es nuestra única prioridad! Corto y cierro."
+ },
+ {
+  "id": 60,
+  "type": "briefing_transmission",
+  "en": "Transmat completed. Receiving incoming transmission:",
+  "tr": "Transmisión completada. Recibiendo nuevo mensaje...",
+  "ref": "Transmisión completada. Recibiendo nuevo mensaje..."
+ },
+ {
+  "id": 61,
+  "type": "briefing_transmission",
+  "en": "Good morning, Captain. I am Vice Admiral Stukov, tactical advisor to Admiral DuGalle. I see you've already reviewed his proclamation. I'm sure it doesn't cover anything you weren't already familiar with. Once you get to know the Admiral, I'm sure you'll find that he's actually quite personable.\n\nAt any rate, Captain, I do have orders for you. As we are about to begin our invasion of the Dominion, we will need access to their primary datanet and weapons diagnostics. To this end, you are to assault the outlying planet of Braxis, and take control of its capital city of Boralis. You are to deploy your forces within two standard hours. The Admiral expects perfect results, Captain. Stukov out.",
+  "tr": "Buenos días, Capitán. Soy el vicealmirante Stukov, consejero táctico del almirante DuGalle. Veo que ya ha escuchado su proclama. Estoy seguro de que no dice nada que no supiera ya. Cuando conozca al Almirante, estoy seguro de que le sorprenderá su simpatía.\n\nEn cualquier caso, Capitán, traigo órdenes para usted. Como estamos a punto de comenzar la invasión del Dominio, necesitaremos acceso a su red de datos principal y a su diagnóstico armamentístico. Para ello, deberá atacar el planeta periférico Braxis y hacerse con el control de su capital, Boralis. Deberá desplegar sus tropas dentro de dos horas estándar. El Almirante espera que lleve a cabo una operación impecable, Capitán. Corto y cierro.",
+  "ref": "Buenos días, Capitán. Soy el vicealmirante Stukov, consejero táctico del almirante DuGalle. Veo que ya ha escuchado su proclama. Estoy seguro de que no dice nada que no supiera ya. Cuando conozca al Almirante, estoy seguro que le sorprenderá su simpatía.\n\nEn cualquier caso, Capitán, traigo órdenes para usted. Como estamos a punto de comenzar la invasión del Dominio, necesitaremos acceso a su red de datos principal y a su diagnóstico armamentístico. Para ello, deberá atacar el planeta periférico Braxis y hacerse con el control de su capital, Boralis. Deberá desplegar sus tropas dentro de dos horas estándar. El Almirante espera que lleve a cabo una operación impecable, Capitán. Corto y cierro."
+ },
+ {
+  "id": 62,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 65,
+  "type": "transmission",
+  "en": "          STUKOV\n               Excellent, Lieutenant. This planet's primary defenses are now \n               crippled. Our Tac Teams can now begin to decode the \n               Dominion's security datalink.",
+  "tr": "STUKOV\nExcelente, Teniente. Hemos asestado un duro golpe a las defensas principales de este planeta. Los equipos tácticos pueden proceder a descifrar la red de transmisión de datos de seguridad del Dominio.",
+  "ref": "STUKOV\nExcelente, Teniente. Hemos asestado un duro golpe a las defensas principales de este planeta. Los equipos tácticos pueden proceder a descifrar la red de transmisión de datos de seguridad del Dominio."
+ },
+ {
+  "id": 87,
+  "type": "transmission",
+  "en": "          MARINE\n               Ah, crap! This landing site doesn't have any gas! \n               Guess we better start looking for another geyser.",
+  "tr": "SOLDADO\n¡Oh, no! ¡En este lugar de aterrizaje no hay gas! Creo que será mejor que busquemos otro géiser.",
+  "ref": "SOLDADO\n¡Oh, no! ¡En este lugar de aterrizaje no hay gas! Creo que será mejor que busquemos otro géiser."
+ },
+ {
+  "id": 116,
+  "type": "map_name",
+  "en": "UEDAIP xT1",
+  "tr": ""
+ },
+ {
+  "id": 118,
+  "type": "transmission",
+  "en": "          VASILI\n               Captain! Welcome. This is Lieutenant Vasili. I will take our vespene reserves\n               and provide you with close air support during this operation.",
+  "tr": "VASILI\n¡Capitán! Bienvenido. Soy el teniente Vasili. Me haré cargo de nuestras reservas de vespeno y le proporcionaré apoyo aéreo cercano durante esta operación."
+ },
+ {
+  "id": 119,
+  "type": "objectives",
+  "en": "TERRAN 1: \"FIRST STRIKE\"\n- Destroy the enemy command center.",
+  "tr": "TERRAN 1: \"PRIMER ATAQUE\"\n- Destruir el centro de mando enemigo."
+ },
+ {
+  "id": 124,
+  "type": "transmission",
+  "en": "          APOLLONIS\n               Welcome, Captain. I am an AI designed to assist you during\n               your endeavors in this sector.",
+  "tr": "APOLLONIS\nBienvenido, Capitán. Soy una IA diseñada para ayudarle en sus operaciones en este sector."
+ },
+ {
+  "id": 126,
+  "type": "text",
+  "en": "\u0004Orbital Bombards are hitting the Dominion base.",
+  "tr": "\u0004Los bombardeos orbitales están alcanzando la base del Dominio."
+ }
+]

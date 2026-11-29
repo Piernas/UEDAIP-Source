@@ -1,0 +1,307 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "To Slay the Beast",
+  "tr": "Matar a la bestia",
+  "ref": "Matar a la bestia"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Protoss Warband",
+  "tr": "Guerreros protoss",
+  "ref": "Guerreros protoss"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "UED Garrison",
+  "tr": "Guarnición del DUT",
+  "ref": "Prole esclava del DUT"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "UED Command Fleet",
+  "tr": "Flota principal del DUT",
+  "ref": "Flota principal del DUT"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 23,
+  "type": "objectives",
+  "en": "ZERG 8: \"TO SLAY THE BEAST\"\n- Destroy the Overmind with Dark Templar.\n- Must be able to have Dark Templar.\nTIP: Move a unit to the Brown Protoss Beacon in your base when you want Brown\nto deploy. (Works only if there are no enemy units in the bottom-left corner)",
+  "tr": "ZERG 8: \"MATAR A LA BESTIA\"\n- Destruir a la Supermente con templarios tétricos.\n- Deben poderse entrenar templarios tétricos.\nCONSEJO: Mueve una unidad a la baliza protoss marrón de tu base cuando quieras que Marrón\nse despliegue. (Solo funciona si no hay unidades enemigas en la esquina inferior izquierda)",
+  "ref": "- Destruir a la Supermente con los\n  templarios tétricos.\n- Deben poderse entrenar templarios\n  tétricos."
+ },
+ {
+  "id": 36,
+  "type": "transmission",
+  "en": "          VASILI\n               It is good that the Geneva Convention was abolished - I never really liked the Swiss.",
+  "tr": "VASILI\nMenos mal que abolieron la Convención de Ginebra: nunca me cayeron bien los suizos."
+ },
+ {
+  "id": 46,
+  "type": "briefing_transmission",
+  "en": "The time is finally upon us, my minions, to destroy the wretched Overmind and the last of its Renegade Cerebrates.  We can count on the UED providing us with heavy resistance, but not even they can stand in our way.  Now that the Matriarch, Raszagal is in my custody, I possess the means to attack the Overmind with impunity.",
+  "tr": "Esbirros, por fin ha llegado el momento de destruir a esa maldita Supermente y a sus últimos cerebrados renegados. Sabemos que el DUT ofrecerá una gran resistencia, pero ni siquiera ellos pueden detenernos. Ahora que la Matriarca Raszagal está bajo mi custodia, puedo atacar a la Supermente con impunidad.",
+  "ref": "Esbirros, por fin ha llegado el momento de destruir a esa maldita Supermente y a sus últimos cerebrados renegados. Sabemos que el DUT ofrecerá una gran resistencia, pero ni siquiera ellos pueden detenernos. Ahora que la matriarca Raszagal está bajo mi custodia, puedo atacar a la Supermente con impunidad."
+ },
+ {
+  "id": 47,
+  "type": "briefing_transmission",
+  "en": "But my Queen, I thought only the Dark Templar's energies could harm the Overmind and its Cerebrates.  Even with the numerous Broods at your command, any attack we launch against the Renegades will be in vain.",
+  "tr": "Pero mi Reina, yo creía que solo las energías de los templarios tétricos podían dañar a la Supermente y a sus cerebrados. Aunque juntemos todo el poder de las proles, el ataque que lancemos contra los renegados será inútil.",
+  "ref": "Pero mi Reina, yo creía que solo las energías de los templarios tétricos podían dañar a la Supermente y a sus cerebrados. Aunque juntemos todo el poder de las proles, el ataque que lancemos contra los renegados será inútil."
+ },
+ {
+  "id": 48,
+  "type": "briefing_transmission",
+  "en": "Not so, Duran.  As a matter of fact, I'm expecting my secret weapon to be arriving very soon.",
+  "tr": "No será así, Duran. De hecho, estoy esperando a que mi arma secreta llegue en cualquier momento.",
+  "ref": "No será así, Duran. De hecho, estoy esperando a que mi arma secreta llegue en cualquier momento."
+ },
+ {
+  "id": 49,
+  "type": "briefing_transmission",
+  "en": "As you say, my Queen.  But I still don't understand wh-  \n\nWe are recieving a transmission from an unidentified Protoss Carrier...",
+  "tr": "Como desees, mi Reina. Pero sigo sin comprender por q...\n\nEstamos recibiendo una transmisión de un portanaves protoss sin identificar...",
+  "ref": "Como desees, mi Reina. Pero sigo sin comprender por q...\n\nEstamos recibiendo una transmisión de un portanaves protoss sin identificar..."
+ },
+ {
+  "id": 50,
+  "type": "briefing_transmission",
+  "en": "That's what I love about the Protoss... They're so punctual.",
+  "tr": "Eso es lo que me encanta de los protoss. Son tan puntuales...",
+  "ref": "Eso es lo que me encanta de los protoss. Son tan puntuales..."
+ },
+ {
+  "id": 51,
+  "type": "briefing_transmission",
+  "en": "Kerrigan, this is Zeratul.  I demand to know why you've taken our Matriarch.",
+  "tr": "Kerrigan, aquí Zeratul. Exijo saber por qué te has llevado a la Matriarca.",
+  "ref": "Kerrigan, aquí Zeratul. Exijo saber por qué te has llevado a la Matriarca."
+ },
+ {
+  "id": 52,
+  "type": "briefing_transmission",
+  "en": "Actually, Zeratul, she's not the one I'm truly interested in.  I stole her to get to you.  You see, I need you and your brethren to kill the Overmind for me.  The only way I had of assuring your cooperation was to take away that which you value most.  However, I give you my word that once you've killed the Overmind, I'll allow her to return to you.",
+  "tr": "En realidad, Zeratul, no es ella la que me interesa. La he secuestrado para llegar hasta ti. Mira, os necesito a ti y a tus hermanos para que matéis a la Supermente por mí. La única manera que tenía de conseguir vuestra cooperación era llevarme lo que más valoráis. Sin embargo, te doy mi palabra de que una vez hayáis matado a la Supermente, permitiré que regrese con vosotros.",
+  "ref": "En realidad, Zeratul, no es ella la que me interesa. La he secuestrado para llegar hasta ti. Mira, os necesito a ti y a tus hermanos para que matéis a la Supermente por mí. La única manera que tenía de conseguir vuestra cooperación era llevarme lo que más valoráis. Sin embargo, te doy mi palabra de que una vez hayáis matado a la Supermente, permitiré que regrese con vosotros."
+ },
+ {
+  "id": 53,
+  "type": "briefing_transmission",
+  "en": "As if your word held any value...",
+  "tr": "Como si tu palabra valiera de algo...",
+  "ref": "Como si tu palabra valiera de algo..."
+ },
+ {
+  "id": 54,
+  "type": "briefing_transmission",
+  "en": "Zeratul, my faithful servant.  You must aid Kerrigan in this endeavor.  The Overmind is our common enemy.  It must be destroyed to insure that our people will survive!",
+  "tr": "Zeratul, mi fiel servidor. Debes ayudar a Kerrigan en esta misión. La Supermente es el enemigo común. ¡Hay que destruirla para asegurar la supervivencia de nuestro pueblo!",
+  "ref": "Zeratul, mi fiel servidor. Debes ayudar a Kerrigan en esta misión. La Supermente es el enemigo común. ¡Hay que destruirla para preservar la existencia de nuestro pueblo!"
+ },
+ {
+  "id": 55,
+  "type": "briefing_transmission",
+  "en": "You ask me to aid this vile creature?",
+  "tr": "¿Me estás pidiendo que ayude a esta criatura despreciable?",
+  "ref": "¿Me estás pidiendo que ayude a esta criatura despreciable?"
+ },
+ {
+  "id": 56,
+  "type": "briefing_transmission",
+  "en": "I do not ask this for myself.  Nor do I ask it on Kerrigan's behalf.  I ask you to do this for our people, Zeratul.  Obey me as you always have... Trust in my judgement.",
+  "tr": "No te lo pido por mí, ni en nombre de Kerrigan. Te lo pido por nuestro pueblo, Zeratul. Obedéceme como siempre has hecho. Confía en mi decisión...",
+  "ref": "No te lo pido por mí, ni en nombre de Kerrigan. Te lo pido por nuestro pueblo, Zeratul. Obedéceme como siempre has hecho. Confía en mi decisión..."
+ },
+ {
+  "id": 57,
+  "type": "briefing_transmission",
+  "en": "Very well, Matriarch.  The Overmind will die this day.",
+  "tr": "De acuerdo, Matriarca. La Supermente morirá hoy mismo.",
+  "ref": "De acuerdo, Matriarca. La Supermente morirá hoy mismo."
+ },
+ {
+  "id": 58,
+  "type": "objectives",
+  "en": "ZERG 8: \"TO SLAY THE BEAST\"\n- Destroy the Overmind with Dark Templar.\n- Must be able to make Dark Templar.\n\nBONUS OBJECTIVE\n- Clear red Zerg forces to the south to make space for Dark Templar reinforcements.",
+  "tr": "ZERG 8: \"MATAR A LA BESTIA\"\n- Destruir a la Supermente con templarios tétricos.\n- Deben poderse entrenar templarios tétricos.\n\nOBJETIVO ADICIONAL\n- Eliminar a las fuerzas zerg rojas del sur para dejar espacio a los refuerzos de templarios tétricos.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 69,
+  "type": "transmission",
+  "en": "          VASILI\n               The very peak of zerg evolution. This brood will pave the way for a new,\n               superior generation of zerg - over your dead, rotten body.",
+  "tr": "VASILI\nLa cúspide de la evolución zerg. Esta prole allanará el camino a una nueva generación de zerg, superior... pasando por encima de tu cadáver podrido."
+ },
+ {
+  "id": 73,
+  "type": "transmission",
+  "en": "          VASILI\n               Rise from your graves! SERVE THE DIRECTORATE! Your role is not over, soldiers,\n               for like a phoenix, you will be REBORN!",
+  "tr": "VASILI\n¡Alzaos de vuestras tumbas! ¡SERVID AL DIRECTORIO! Vuestro papel no ha terminado, soldados, ¡pues, como el ave fénix, RENACERÉIS!"
+ },
+ {
+  "id": 76,
+  "type": "transmission",
+  "en": "          DUGALLE\n               This will be our finest hour.",
+  "tr": "DUGALLE\nEsta será nuestra hora más gloriosa.",
+  "ref": "ZERG 8: \"MATAR A LA BESTIA\"\n- Destruir a la Supermente con los templarios\n  tétricos.\n- Deben poderse entrenar templarios tétricos."
+ },
+ {
+  "id": 93,
+  "type": "transmission",
+  "en": "          ZERATUL\n               It's done, Kerrigan. The Overmind is dead as you wished.\n               Now I demand that you release the Matriarch at once!",
+  "tr": "ZERATUL\nYa está, Kerrigan. La Supermente ha muerto, tal y como deseabas. ¡Ahora te exijo que liberes a la Matriarca de inmediato!",
+  "ref": "ZERATUL\nYa está, Kerrigan. La Supermente ha muerto, tal y como deseabas. ¡Ahora te exijo que liberes a la Matriarca de inmediato!"
+ },
+ {
+  "id": 94,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Of course.  Raszagal, do you wish to return to your tribe?",
+  "tr": "KERRIGAN\nPor supuesto. Raszagal, ¿quieres regresar con tu tribu?",
+  "ref": "KERRIGAN\nPor supuesto. Raszagal, ¿quieres regresar con tu tribu?"
+ },
+ {
+  "id": 95,
+  "type": "transmission",
+  "en": "          RASZAGAL\n               No, my Queen. I wish only to serve you and remain at your side.",
+  "tr": "RASZAGAL\nNo, mi Reina. Solo deseo servirte y permanecer a tu lado.",
+  "ref": "RASZAGAL\nNo, mi Reina. Sólo deseo servirte y permanecer a tu lado."
+ },
+ {
+  "id": 96,
+  "type": "transmission",
+  "en": "          ZERATUL\n               What treachery is this, Kerrigan? This pathetic creature\n               cannot possibly be Raszagal!",
+  "tr": "ZERATUL\n¿Qué traición es esta, Kerrigan? ¡Esa patética criatura no puede ser Raszagal!",
+  "ref": "ZERATUL\n¿Qué traición es esta, Kerrigan? ¡Esa patética criatura no puede ser Raszagal!"
+ },
+ {
+  "id": 97,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Ha ha ha. I promised that I'd allow her to return to you, Zeratul.\n               But it looks to me like she doesn't want to go.",
+  "tr": "KERRIGAN\nJa, ja, ja. Te prometí que le permitiría regresar con vosotros, Zeratul, pero me parece que no quiere irse.",
+  "ref": "KERRIGAN\nJa, ja, te prometí que le permitiría regresar con vosotros, Zeratul, pero me parece que no quiere irse."
+ },
+ {
+  "id": 98,
+  "type": "transmission",
+  "en": "          ZERATUL\n               You have corrupted her! Somehow you have poisoned her\n               thoughts. Restore her to her rightful self, or you will pay dearly\n               for this offense, Kerrigan!",
+  "tr": "ZERATUL\n¡La has corrompido! De algún modo has envenenado sus pensamientos. ¡Devuélvela a su ser o pagarás muy cara esta ofensa, Kerrigan!",
+  "ref": "ZERATUL\n¡La has corrompido! Has envenenado sus pensamientos. ¡Devuélvela a su ser o pagarás muy cara esta ofensa, Kerrigan!"
+ },
+ {
+  "id": 99,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               All right, Zeratul, you've got me. I made your Matriarch my\n               slave long before I  joined you on Shakuras. She made the\n               mistake of underestimating my power just like everyone else\n               did. And now she's paid the price.\n\n               With her as my puppet I was able to eradicate the Renegades\n               on Shakuras, and use you to kill the Overmind. And as you can\n               see, your leader belongs to me now. Not bad, huh?",
+  "tr": "KERRIGAN\nEstá bien, Zeratul, me has pillado. Convertí a vuestra Matriarca en mi esclava mucho antes de unirme a vosotros en Shakuras. Cometió el error de subestimar mi poder, como todos los demás. Y ahora ha pagado el precio.\n\nUsándola como marioneta pude erradicar a los renegados de Shakuras y utilizaros a vosotros para matar a la Supermente. Y, como puedes ver, vuestra líder ahora me pertenece. No está mal, ¿eh?",
+  "ref": "KERRIGAN\nEstá bien, Zeratul, me has pillado. Convertí a vuestra Matriarca en mi esclava mucho antes de unirme a vosotros en Shakuras. Cometió el error de subestimar mi poder, como todos los demás. Y ahora ha pagado el precio. La usé como marioneta para erradicar a los renegados de Shakuras y convenceros a vosotros para matar a la Supermente. Y, como puedes ver, vuestra líder ahora me pertenece. No está mal, ¿eh?"
+ },
+ {
+  "id": 100,
+  "type": "transmission",
+  "en": "          ZERATUL\n               We shall see, Kerrigan. We shall see...",
+  "tr": "ZERATUL\nYa veremos, Kerrigan. Ya veremos...",
+  "ref": "ZERATUL\nYa veremos, Kerrigan. Ya veremos..."
+ },
+ {
+  "id": 110,
+  "type": "unit_name",
+  "en": "UED \"Mirage\" Sentry",
+  "tr": "Centinela \"Espejismo\" del DUT",
+  "ref": "Raszagal"
+ },
+ {
+  "id": 164,
+  "type": "transmission",
+  "en": "          VASILI\n               Men, do not fret! Serve the Earth, serve your God, and serve Humanity!",
+  "tr": "VASILI\n¡Hombres, no desesperéis! ¡Servid a la Tierra, servid a vuestro Dios y servid a la Humanidad!"
+ },
+ {
+  "id": 220,
+  "type": "objectives",
+  "en": "ZERG 8: \"TO SLAY THE BEAST\"\n- Destroy the Overmind with Dark Templar.\n- Must be able to make Dark Templar.\n",
+  "tr": "ZERG 8: \"MATAR A LA BESTIA\"\n- Destruir a la Supermente con templarios tétricos.\n- Deben poderse entrenar templarios tétricos.\n"
+ },
+ {
+  "id": 225,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               Kerrigan. If you manage to clear out the UED forces on the southern island,\n               our bretheren will be able to deploy a greater force to assist the assault\n               on the Overmind. Give us a sign when your zerg have dealt with the threat. ",
+  "tr": "TEMPLARIO TÉTRICO\nKerrigan. Si consigues eliminar a las fuerzas del DUT de la isla del sur, nuestros hermanos podrán desplegar un contingente mayor para ayudar en el asalto a la Supermente. Danos una señal cuando tus zerg hayan acabado con la amenaza."
+ },
+ {
+  "id": 234,
+  "type": "map_name",
+  "en": "UEDAIP xZ8\n\nSpecial Credit - Neiv, ciox, Pron0go, kuuls",
+  "tr": ""
+ },
+ {
+  "id": 242,
+  "type": "unit_name",
+  "en": "Terran Science Vessel",
+  "tr": "Nave científica terran"
+ },
+ {
+  "id": 294,
+  "type": "transmission",
+  "en": "          VASILI\n               The Matriarch - she's a majestic creature, isn't she? I can't wait to see\n               her eat you alive, my \"queen\"...",
+  "tr": "VASILI\nLa Matriarca... es una criatura majestuosa, ¿verdad? Estoy impaciente por ver cómo te devora viva, mi \"reina\"..."
+ },
+ {
+  "id": 300,
+  "type": "transmission",
+  "en": "          VASILI\n               This is not the last you see of me.",
+  "tr": "VASILI\nNo será la última vez que me veas."
+ },
+ {
+  "id": 309,
+  "type": "unit_name",
+  "en": "Protoss Command Beacon",
+  "tr": "Baliza de mando protoss"
+ },
+ {
+  "id": 331,
+  "type": "transmission",
+  "en": "(Tortured roar!)",
+  "tr": "(¡Rugido de tormento!)"
+ },
+ {
+  "id": 333,
+  "type": "unit_name",
+  "en": "UED Scientist",
+  "tr": "Científico del DUT"
+ },
+ {
+  "id": 344,
+  "type": "transmission",
+  "en": "          TIP\n               Move a unit to the Brown Protoss Beacon in your base when you want Brown\n               to deploy. (Works only if there are no enemy units in bottom-left corner)",
+  "tr": "CONSEJO\nMueve una unidad a la baliza protoss marrón de tu base cuando quieras que Marrón se despliegue. (Solo funciona si no hay unidades enemigas en la esquina inferior izquierda)"
+ },
+ {
+  "id": 350,
+  "type": "unit_name",
+  "en": "UED \"Star Seraph\" Sentry",
+  "tr": "Centinela \"Serafín Estelar\" del DUT"
+ },
+ {
+  "id": 352,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Overmind with Dark Templar.\n- Must be able to have Dark Templar.",
+  "tr": "- Destruir a la Supermente con templarios tétricos.\n- Deben poderse entrenar templarios tétricos."
+ },
+ {
+  "id": 353,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe"
+ }
+]

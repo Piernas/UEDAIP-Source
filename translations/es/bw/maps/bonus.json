@@ -1,0 +1,344 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Dark Origin",
+  "tr": "Escenario sin título",
+  "ref": "Escenario sin título"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "UEDAIP Bonus Map",
+  "tr": "Mapa extra de UEDAIP",
+  "ref": "Destruir todos los edificios enemigos."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Clandestine Mercenaries",
+  "tr": "Mercenarios clandestinos",
+  "ref": "Mercenarios clandestinos"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Protoss Warband",
+  "tr": "Guerreros protoss",
+  "ref": "Guerreros protoss"
+ },
+ {
+  "id": 6,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "Mercenarios clandestinos"
+ },
+ {
+  "id": 7,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Alert! Alert!\n               Protoss warriors detected in compound!\n               All security units to your stations.",
+  "tr": "AYUDANTE\n¡Alerta! ¡Alerta! Guerreros protoss detectados en el recinto. Todas las unidades de seguridad, a sus puestos.",
+  "ref": "Guerreros protoss"
+ },
+ {
+  "id": 33,
+  "type": "text",
+  "en": "          ACCESS GRANTED\n\n\n",
+  "tr": "          ACCESO CONCEDIDO\n\n\n"
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          DAMAGED ADJUTANT\n               Test subject twenty nine, classified:\n               Atril, in perfect cryonic hybernation. Psionic \n               emanations minimal.",
+  "tr": "AYUDANTE DAÑADA\nEspécimen veintinueve clasificado: Atril, en perfecta criohibernación. Emanaciones psiónicas al mínimo."
+ },
+ {
+  "id": 36,
+  "type": "text",
+  "en": "          TERRAN INFANTRY UPGRADES INCREASED\n\n",
+  "tr": "          MEJORAS DE INFANTERÍA TERRAN AUMENTADAS\n\n"
+ },
+ {
+  "id": 37,
+  "type": "text",
+  "en": "          TERRAN SHIP UPGRADES INCREASED\n\n",
+  "tr": "          MEJORAS DE NAVES TERRAN AUMENTADAS\n\n"
+ },
+ {
+  "id": 40,
+  "type": "briefing_objectives",
+  "en": "- Investigate the energy signature.\n- Zeratul must survive.",
+  "tr": "- Investigar las trazas de energía.\n- Zeratul debe sobrevivir.",
+  "ref": "- Investigar las trazas de energía.\n- Zeratul debe sobrevivir."
+ },
+ {
+  "id": 41,
+  "type": "briefing_transmission",
+  "en": "My friends, we have suffered a great defeat. Our Matriarch is dead, our fleets have been scattered across the Astral Winds, and Kerrigan has gained complete control over the Zerg Swarms.\n\nYet as always, we must struggle onward. Our immediate priority is to find Artanis and his warriors. Once we have made contact with him we can return to Shakuras and plan our next moves.",
+  "tr": "Amigos míos, hemos sufrido una gran derrota. La Matriarca ha muerto, nuestras flotas se han dispersado con los vientos astrales y Kerrigan se ha hecho con el control absoluto del Enjambre zerg.\n\nSin embargo, como siempre, debemos seguir adelante. Nuestra prioridad inmediata consiste en encontrar a Artanis y sus guerreros. Cuando nos hayamos puesto en contacto con él, podremos regresar a Shakuras y planear nuestro próximo movimiento.",
+  "ref": "Amigos míos, hemos sufrido una gran derrota. La Matriarca ha muerto, nuestras flotas se han dispersado con los vientos astrales y Kerrigan se ha hecho con el control absoluto del Enjambre zerg.\n\nSin embargo, como siempre, debemos seguir adelante. Nuestra prioridad inmediata consiste en encontrar a Artanis y sus guerreros. Cuando nos hayamos puesto en contacto con él, podremos regresar a Shakuras y planear nuestro próximo movimiento."
+ },
+ {
+  "id": 44,
+  "type": "transmission",
+  "en": "          ZERATUL\n               There is a Protoss in this cell!",
+  "tr": "ZERATUL\n¡Hay un protoss en esta celda!",
+  "ref": "ZERATUL\n¡Hay un protoss en esta celda!"
+ },
+ {
+  "id": 45,
+  "type": "transmission",
+  "en": "          ZERATUL\n               There is a Protoss within this cell as well.\n               Maybe this computer terminal can give me \n               the answers I seek.",
+  "tr": "ZERATUL\nDentro de esta celda también hay un protoss. Tal vez este terminal de ordenador tenga las respuestas que busco.",
+  "ref": "ZERATUL\nDentro de esta celda también hay un protoss. Tal vez este terminal de ordenador tenga las respuestas que busco."
+ },
+ {
+  "id": 47,
+  "type": "transmission",
+  "en": "          ZERATUL\n               As I suspected... There are more stasis cells here.",
+  "tr": "ZERATUL\nLo que sospechaba... Aquí hay más celdas de estasis.",
+  "ref": "ZERATUL\nLo que sospechaba... Aquí hay más celdas de estasis."
+ },
+ {
+  "id": 48,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Test subject twenty five in cryo-hybernation.\n               Neuro-scan compiling data. DNA code computed\n               and archived. Psionic emanations minimal...",
+  "tr": "AYUDANTE\nEspécimen veinticinco en criohibernación. Escáner neuronal compilando datos. Código de ADN procesado y archivado. Emanaciones psiónicas al mínimo...",
+  "ref": "AYUDANTE\nEspécimen veinticinco en criohibernación. Escáner neuronal compilando datos. Código de ADN procesado y archivado. Emanaciones psiónicas al mínimo..."
+ },
+ {
+  "id": 51,
+  "type": "transmission",
+  "en": "          ZERATUL\n               I've... I've never seen a creature like this before...",
+  "tr": "ZERATUL\nNunca había visto un ser como este...",
+  "ref": "ZERATUL\nNunca había visto un ser como este..."
+ },
+ {
+  "id": 52,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Have you any conception of what you've created \n               here?",
+  "tr": "ZERATUL\n¿Tienes idea de lo que has creado aquí?",
+  "ref": "AYUDANTE\nEspécimen veintinueve clasificado: híbrido de protoss y zerg en perfecta criohibernación. Emanaciones psiónicas al mínimo."
+ },
+ {
+  "id": 53,
+  "type": "transmission",
+  "en": "          ZERATUL\n               No...",
+  "tr": "ZERATUL\nNo...",
+  "ref": "ZERATUL\nNo..."
+ },
+ {
+  "id": 54,
+  "type": "transmission",
+  "en": "          DURAN\n               Magnificent isn't it?",
+  "tr": "DURAN\nMagnífico, ¿verdad?",
+  "ref": "DURAN\nMagnífico, ¿verdad?"
+ },
+ {
+  "id": 55,
+  "type": "transmission",
+  "en": "          ZERATUL\n               What? Who are you?",
+  "tr": "ZERATUL\n¿Qué? ¿Quién eres?",
+  "ref": "ZERATUL\n¿Qué? ¿Quién eres?"
+ },
+ {
+  "id": 56,
+  "type": "transmission",
+  "en": "          DURAN\n               I've had many names throughout the millennia, \n               young prodigal. You would know me best as \n               Samir Duran.",
+  "tr": "DURAN\nHe tenido muchos nombres a lo largo de los milenios, joven pródigo. Tú me conoces como Samir Duran.",
+  "ref": "DURAN\nHe tenido muchos nombres a lo largo de los milenios, joven pródigo. Tú me conoces como Samir Duran."
+ },
+ {
+  "id": 57,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Kerrigan's consort! Is this part of her twisted \n               schemes?",
+  "tr": "ZERATUL\nEl cómplice de Kerrigan. ¿Esto forma parte de sus retorcidos planes?",
+  "ref": "ZERATUL\nEl cómplice de Kerrigan. ¿Esto forma parte de sus retorcidos planes?"
+ },
+ {
+  "id": 58,
+  "type": "transmission",
+  "en": "          DURAN\n               No. Young Kerrigan could not have engineered\n               this grand experiment. Although her rebirth into \n               the Zerg Swarm has sped up my progress, I can \n               assure you that this endeavor is quite beyond her \n               narrow understanding.",
+  "tr": "DURAN\nNo, la joven Kerrigan no podría haber diseñado este grandioso experimento. Aunque su renacimiento dentro del Enjambre zerg ha acelerado mi progreso, te puedo asegurar que esta obra supera con creces su escaso entendimiento.",
+  "ref": "DURAN\nNo, la joven Kerrigan no podría haber diseñado este grandioso experimento. Aunque su renacimiento dentro del Enjambre zerg ha acelerado mi progreso, te puedo asegurar que esta obra supera con creces su escaso entendimiento."
+ },
+ {
+  "id": 59,
+  "type": "transmission",
+  "en": "          ZERATUL\n               If you are not her pawn, then what are you?",
+  "tr": "ZERATUL\nSi no eres su peón, entonces ¿qué eres?",
+  "ref": "ZERATUL\nSi no eres su peón, entonces ¿qué eres?"
+ },
+ {
+  "id": 60,
+  "type": "transmission",
+  "en": "          DURAN\n               I am a servant of a far greater power. A \n               power that has slept for countless ages.\n               And is reflected in the creature within that cell.",
+  "tr": "DURAN\nSirvo a un poder mucho mayor. Un poder que ha permanecido latente desde épocas inmemoriales. Y que se refleja en la criatura que está dentro de esa celda.",
+  "ref": "DURAN\nSirvo a un poder mucho mayor. Un poder que ha permanecido latente desde épocas inmemoriales. Y que se refleja en la criatura que está dentro de esa celda."
+ },
+ {
+  "id": 62,
+  "type": "transmission",
+  "en": "          DURAN\n               Of course I do. This creature is the completion \n               of a cycle. It's role in the cosmic order was \n               preordained when the stars were young. Behold\n               the culmination of your history.",
+  "tr": "DURAN\nClaro que sí. Con esta criatura se completa un ciclo. Su papel en el orden cósmico se definió cuando las estrellas eran jóvenes. Contempla su culminación.",
+  "ref": "DURAN\nClaro que sí. Con esta criatura se completa un ciclo. Su papel en el orden cósmico se definió cuando las estrellas eran jóvenes. Contempla su culminación."
+ },
+ {
+  "id": 63,
+  "type": "transmission",
+  "en": "          ZERATUL\n               All I behold is an abomination.",
+  "tr": "ZERATUL\nLo único que contemplo es una abominación.",
+  "ref": "ZERATUL\nLo único que contemplo es una abominación."
+ },
+ {
+  "id": 64,
+  "type": "transmission",
+  "en": "          ZERATUL\n               What is this? Somehow these Terrans have \n               crafted a Protoss pylon to power a makeshift \n               stasis cell! This is unthinkable... No Terran mind \n               can comprehend the pylon's energies enough to \n               channel them through that cell! What could these\n               Terrans be doing here?",
+  "tr": "ZERATUL\n¿Qué es esto? ¡Los terran han fabricado de algún modo un pilón protoss para dar energía a una celda de estasis improvisada! Es impensable... Ninguna mente terran puede comprender las energías del pilón lo bastante para canalizarlas a través de esa celda. ¿Qué pueden estar haciendo aquí estos terran?",
+  "ref": "DURAN\nTu cólera es previsible, joven pródigo. Al igual que tu incapacidad para comprender el orden mayor de las cosas. Puedes destruir todos los especímenes que hay aquí. No te servirá de nada, pues he diseminado híbridos por numerosos planetas. Nunca los encontrarás a todos antes de que despierten... Y, cuando lo hagan, el universo cambiará para siempre."
+ },
+ {
+  "id": 69,
+  "type": "briefing_transmission",
+  "en": "Prelate Zeratul, we are currently tracking Protoss power signatures emanating from an uncharted moon nearby. Our records do not indicate that there has ever been a Protoss settlement in this quadrant.",
+  "tr": "Prelado Zeratul, estamos detectando en este momento señales de energía protoss que emanan de un satélite cercano desconocido. Nuestros registros no indican que haya habido nunca un asentamiento protoss en este cuadrante.",
+  "ref": "Prelado Zeratul, estamos detectando en este momento señales de energía protoss que emanan de un satélite cercano desconocido. Nuestros registros no indican que haya habido nunca un asentamiento protoss en este cuadrante."
+ },
+ {
+  "id": 70,
+  "type": "briefing_transmission",
+  "en": "Strange. It could be Artanis or other survivors of our fleet down there. At any rate, it is our duty to investigate the source of the energy signatures. Set your course for the dark moon. If Artanis is there, we shall find him.",
+  "tr": "Qué extraño. Ahí abajo podrían estar Artanis u otros supervivientes de nuestra flota. En cualquier caso, nuestro deber es investigar el origen de las señales de energía. Poned rumbo a la luna oscura. Si Artanis se encuentra ahí, lo encontraremos.",
+  "ref": "Qué extraño. Ahí abajo podrían estar Artanis u otros supervivientes de nuestra flota. En cualquier caso, nuestro deber es investigar el origen de las señales de energía. Poned rumbo a la luna oscura. Si Artanis se encuentra ahí, lo encontraremos."
+ },
+ {
+  "id": 71,
+  "type": "objectives",
+  "en": "BONUS SCENARIO : \"THE DARK ORIGIN\"\n- Investigate the energy signature.\n- Zeratul must survive.",
+  "tr": "MISIÓN EXTRA: \"EL ORIGEN DE ALGO OSCURO\"\n- Investigar las trazas de energía.\n- Zeratul debe sobrevivir.",
+  "ref": "MISIÓN EXTRA: \"EL ORIGEN DE ALGO OSCURO\"\n- Investigar las trazas de energía.\n- Zeratul debe sobrevivir."
+ },
+ {
+  "id": 72,
+  "type": "transmission",
+  "en": "          DAMAGED ADJUTANT\n               The Taar were an alien race that the fledgling United Nations government \n               made contact with in the year 2137, during the terraformation of Mars. \n               The aliens were hostile. \n               The conflict that ensued caused\n               major shifts in the geopolitical landscape of Earth.",
+  "tr": "AYUDANTE DAÑADA\nLos taar fueron una raza alienígena con la que el incipiente gobierno de las Naciones Unidas entró en contacto en el año 2137, durante la terraformación de Marte. Los alienígenas eran hostiles. El conflicto que se produjo causó grandes cambios en el panorama geopolítico de la Tierra."
+ },
+ {
+  "id": 84,
+  "type": "transmission",
+  "en": "          ZERATUL\n               By the gods... this can't be happening.",
+  "tr": "ZERATUL\nPor todos los dioses... Esto no puede ser verdad.",
+  "ref": "ZERATUL\nPor todos los dioses... Esto no puede ser verdad."
+ },
+ {
+  "id": 87,
+  "type": "transmission",
+  "en": "          ZERATUL\n               The audacity of these Terrans confounds me!\n               If they seek to know more about Protoss warriors,\n               I will give them a first hand lesson!",
+  "tr": "ZERATUL\n¡La osadía de estos terran me desconcierta! Si quieren saber más sobre los guerreros protoss, ¡les daré una lección de primera mano!",
+  "ref": "ZERATUL\nLa osadía de estos terran me desconcierta. Si quieren saber más sobre los guerreros protoss, ¡les daré una lección de primera mano!"
+ },
+ {
+  "id": 89,
+  "type": "transmission",
+  "en": "          ADJUTANT\n               Danger! Test subject twenty three suffering \n               from psychic feedback. Pylon crystals at \n               critical stage. Cell meltdown imminent...",
+  "tr": "AYUDANTE\n¡Peligro! El espécimen veintitrés registra una retroalimentación psíquica. Los cristales del pilón se encuentran en estado crítico. Fusión de la celda inminente...",
+  "ref": "AYUDANTE\n¡Peligro! El espécimen veintitrés registra una retroalimentación psíquica. Los cristales del pilón se encuentran en estado crítico. Fusión de la celda inminente..."
+ },
+ {
+  "id": 93,
+  "type": "text",
+  "en": "          Zeratul has been killed.",
+  "tr": "          Zeratul ha muerto.",
+  "ref": "     Zeratul ha muerto."
+ },
+ {
+  "id": 98,
+  "type": "transmission",
+  "en": "          TEMPLAR\n               Zeratul, our sensors have detected a small Terran\n               compound near the source of the energy signatures.",
+  "tr": "TEMPLARIO\nZeratul, nuestros sensores han detectado un pequeño recinto terran cerca del origen de las señales de energía.",
+  "ref": "TEMPLARIO\nZeratul, nuestros sensores han detectado un pequeño recinto terran cerca del origen de las señales de energía."
+ },
+ {
+  "id": 99,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Understood. I'll look into this matter myself. ",
+  "tr": "ZERATUL\nComprendido. Me ocuparé de este asunto personalmente.",
+  "ref": "ZERATUL\nComprendido. Me ocuparé de este asunto personalmente."
+ },
+ {
+  "id": 101,
+  "type": "unit_name",
+  "en": "Mercenary Medic",
+  "tr": "Médico mercenario"
+ },
+ {
+  "id": 108,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Damn! The Terrans are having more trouble \n               utilizing pylons than I thought. And I still have \n               no clue as to why they had imprisoned that \n               Protoss within the cell.",
+  "tr": "ZERATUL\n¡Maldita sea! Los terran están teniendo más problemas de los que yo creía para utilizar los pilones. Y todavía no sé por qué han encerrado a ese protoss en la celda.",
+  "ref": "ZERATUL\n¡Maldita sea! Los terran están teniendo más problemas de los que yo creía para utilizar los pilones. Y todavía no sé por qué han encerrado a ese protoss en la celda."
+ },
+ {
+  "id": 186,
+  "type": "unit_name",
+  "en": "Genetic Engineer",
+  "tr": "Ingeniero genetista",
+  "ref": "Ingeniero genetista"
+ },
+ {
+  "id": 215,
+  "type": "transmission",
+  "en": "          DURAN\n               Your violence, young prodigal, is typical. You can destroy all \n               of the specimens here, it will do you no good. You will never\n               find them all before they awaken... And when they \n               do... your universe will be changed... forever.",
+  "tr": "DURAN\nTu violencia es típica, joven pródigo. Puedes destruir todos los especímenes que hay aquí, no te servirá de nada. Nunca los encontrarás a todos antes de que despierten... Y, cuando lo hagan... tu universo cambiará para siempre."
+ },
+ {
+  "id": 242,
+  "type": "text",
+  "en": "          ACCESSING \"RED PLANET\" FILES>...\n\n\n",
+  "tr": "          ACCEDIENDO A LOS ARCHIVOS \"PLANETA ROJO\">...\n\n\n"
+ },
+ {
+  "id": 243,
+  "type": "text",
+  "en": "          ACCESSING \"DARK SIDE OF MARS\">...\n\n\n",
+  "tr": "          ACCEDIENDO A \"EL LADO OSCURO DE MARTE\">...\n\n\n"
+ },
+ {
+  "id": 244,
+  "type": "text",
+  "en": "          ERROR: ACCESS DENIED\n\n\n",
+  "tr": "          ERROR: ACCESO DENEGADO\n\n\n"
+ },
+ {
+  "id": 245,
+  "type": "text",
+  "en": "          ACCESSING \"COUNCIL\" FILES>...\n\n\n",
+  "tr": "          ACCEDIENDO A LOS ARCHIVOS DEL \"CONSEJO\">...\n\n\n"
+ },
+ {
+  "id": 246,
+  "type": "text",
+  "en": "          PLAYING ARCHIVED TRANSMISSION>...\n\n\n",
+  "tr": "          REPRODUCIENDO TRANSMISIÓN ARCHIVADA>...\n\n\n"
+ },
+ {
+  "id": 247,
+  "type": "text",
+  "en": "          CAUTION ADVISED\n\n\n",
+  "tr": "          SE RECOMIENDA PRECAUCIÓN\n\n\n"
+ },
+ {
+  "id": 253,
+  "type": "transmission",
+  "en": "          ZERATUL\n               What's this?\n               What is going on here?",
+  "tr": "ZERATUL\n¿Qué es esto? ¿Qué está pasando aquí?"
+ },
+ {
+  "id": 262,
+  "type": "transmission",
+  "en": "          DAMAGED ADJUTANT\n               Test subject twenty seven in cryo-hybernation.\n               Neuro-scan completed and archived. DNA code computed and archived.\n               Gene splicing between test subjects twenty five and twenty seven\n               in progress. Genetical reconstruction commencing. ",
+  "tr": "AYUDANTE DAÑADA\nEspécimen veintisiete en criohibernación. Escáner neuronal completado y archivado. Código de ADN procesado y archivado. Empalme genético entre los especímenes veinticinco y veintisiete en curso. Comienza la reconstrucción genética."
+ }
+]

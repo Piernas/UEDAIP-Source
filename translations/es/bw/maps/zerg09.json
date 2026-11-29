@@ -1,0 +1,212 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "The Reckoning",
+  "tr": "El juicio final",
+  "ref": "El juicio final"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Protoss Warband",
+  "tr": "Guerreros protoss",
+  "ref": "Guerreros protoss"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "UED Remnants",
+  "tr": "Restos del DUT",
+  "ref": "Restos del DUT"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Guerreros protoss"
+ },
+ {
+  "id": 11,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Protoss base within 30 minutes.\n- Recover the Matriarch and Zeratul.",
+  "tr": "- Destruir la base protoss en 30 minutos.\n- Recuperar a la Matriarca y a Zeratul.",
+  "ref": "Raszagal"
+ },
+ {
+  "id": 28,
+  "type": "transmission",
+  "en": "          RASZAGAL\n               Thank you, Zeratul... You have freed me from\n               her vile control at last. You have always served\n               me with honor... Thus I must ask you... to watch\n               over my tribe... Into your hands I give the future.",
+  "tr": "RASZAGAL\nGracias, Zeratul... Al fin soy libre de su inmundo influjo. Siempre me has servido con honor... Por eso, he de pedirte... que cuides de mi tribu... Su futuro ahora está en tus manos.",
+  "ref": "RASZAGAL\nGracias, Zeratul... Al fin soy libre de su inmundo influjo. Siempre me has servido con honor... Por eso, he de pedirte... que cuides de mi tribu... Su futuro ahora está en tus manos."
+ },
+ {
+  "id": 29,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I can hardly believe this! You've killed your own Matriarch!",
+  "tr": "KERRIGAN\n¡No me lo puedo creer! ¡Has matado a tu Matriarca!",
+  "ref": "KERRIGAN\n¡No me lo puedo creer! ¡Has matado a tu Matriarca!"
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Better that I killed her, than let her live as your slave, Kerrigan.",
+  "tr": "ZERATUL\nMejor muerta y enterrada que viva y a tu merced, Kerrigan.",
+  "ref": "ZERATUL\nMejor muerta y enterrada que viva y a tu merced, Kerrigan."
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Well, I have misjudged you, warrior. You are worthy, \n               indeed. You are free to go.",
+  "tr": "KERRIGAN\nTe he juzgado mal, guerrero. Eres formidable, sin duda. Dejaré que te marches.",
+  "ref": "KERRIGAN\nTe he juzgado mal, guerrero. Eres formidable, sin duda. Dejaré que te marches."
+ },
+ {
+  "id": 32,
+  "type": "transmission",
+  "en": "          ZERATUL\n               What?",
+  "tr": "ZERATUL\n¿Qué?",
+  "ref": "ZERATUL\n¿Qué?"
+ },
+ {
+  "id": 33,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I said, you are free to go. I've already taken\n               your honor. I'll let you live, because I know that\n               from now on, your every waking moment will be\n               torture. You'll never be able to forgive yourself for\n               what I've forced you to do. And that, Zeratul, is a\n               better revenge than I could have ever dreamed of.",
+  "tr": "KERRIGAN\nHe dicho que puedes irte. Ya te he despojado de tu honor; pero, si vives, cada segundo de tu vida será un tormento para ti, un recordatorio de lo que te viste forzado a hacer aquí hoy. Y eso, Zeratul, es la mejor venganza que jamás habría podido soñar.",
+  "ref": "KERRIGAN\nHe dicho que puedes irte. Ya te he despojado de tu honor; pero, si vives, cada segundo de tu vida será un tormento para ti, un recordatorio de lo que te viste forzado a hacer aquí hoy. Y eso, Zeratul, es la mejor venganza que jamás habría podido soñar."
+ },
+ {
+  "id": 36,
+  "type": "transmission",
+  "en": "          ZERATUL\n               You will regret this decision, Kerrigan. We shall \n               meet again.",
+  "tr": "ZERATUL\nLo lamentarás, Kerrigan. Volveremos a vernos.",
+  "ref": "ZERATUL\nLo lamentarás, Kerrigan. Volveremos a vernos."
+ },
+ {
+  "id": 38,
+  "type": "transmission",
+  "en": "          DURAN\n               My Queen, the Cerebrate was too slow!\n               The Protoss are escaping!",
+  "tr": "DURAN\n¡Mi Reina, el cerebrado ha sido demasiado lento! ¡Los protoss escapan!",
+  "ref": "DURAN\n¡Mi Reina, el cerebrado ha sido demasiado lento! ¡Los protoss escapan!"
+ },
+ {
+  "id": 45,
+  "type": "objectives",
+  "en": "ZERG 9: \"THE RECKONING\"\n- Destroy the Protoss base within 30 minutes.\n- Recover the Matriarch and Zeratul.",
+  "tr": "ZERG 9: \"EL JUICIO FINAL\"\n- Destruir la base protoss en 30 minutos.\n- Recuperar a la Matriarca y a Zeratul.",
+  "ref": "ZERG 9: \"EL AJUSTE DE CUENTAS\"\n- Destruir la base protoss en 30 minutos.\n- Recuperar a la Matriarca y a Zeratul."
+ },
+ {
+  "id": 69,
+  "type": "transmission",
+  "en": "          INFESTED VASILI\n               I won't let project Black Flag die. I will forgo even my humanity\n               to keep it alive. And now... It is me! I AM PROJECT BLACK FLAG!\n               And I am coming for you, Kerrigan...",
+  "tr": "VASILI INFESTADO\nNo permitiré que el proyecto Bandera Negra muera. Renunciaré incluso a mi humanidad para mantenerlo vivo. Y ahora... ¡soy yo! ¡YO SOY EL PROYECTO BANDERA NEGRA! Y voy a por ti, Kerrigan..."
+ },
+ {
+  "id": 76,
+  "type": "briefing_transmission",
+  "en": "My Queen, with the Overmind and its cerebrates destroyed, all of the Zerg in this sector have reverted to your direct control. The remnants of the UED fleet have fled the planet, but I have no idea how many functional ships they still possess. \n\nWe have finished relocating your primary hive clusters to this orbital platform. However, we do have a problem. Somehow, Zeratul and his brethren were able to bypass our defenses and steal their Matriarch away from us.",
+  "tr": "Mi Reina, gracias a la destrucción de la Supermente y sus cerebrados, todos los zerg de este sector vuelven a estar bajo tu control. Lo que queda de la flota del DUT huye del planeta, aunque desconozco el número de naves operativas que les queda.\n\nHemos ubicado tus colmenas principales en esta plataforma orbital, pero tenemos un problema: Zeratul y sus hermanos han conseguido burlar nuestras defensas y arrebatarnos a la Matriarca.",
+  "ref": "Mi Reina, gracias a la destrucción de la Supermente y sus cerebrados, todos los zerg de este sector vuelven a estar bajo tu control. Lo que queda de la flota del DUT huye del planeta, aunque desconozco el número de naves operativas que les queda.\n\nHemos ubicado tus colmenas principales en esta plataforma orbital, pero tenemos un problema: Zeratul y sus hermanos han conseguido burlar nuestras defensas y arrebatarnos a la Matriarca."
+ },
+ {
+  "id": 77,
+  "type": "briefing_transmission",
+  "en": "Damn Zeratul! He is a formidable adversary. Where have they run to, Duran?",
+  "tr": "¡Maldito Zeratul! Hay que reconocer que es un adversario formidable. ¿Adónde han ido, Duran?",
+  "ref": "¡Maldito Zeratul! Hay que reconocer que es un adversario formidable. ¿Adónde han ido, Duran?"
+ },
+ {
+  "id": 78,
+  "type": "briefing_transmission",
+  "en": "Our scouts report that they have regrouped with a number of Protoss survivors on the surface of Char. The Matriarch is being held within a stasis cell, leading me to suspect that the Protoss will attempt to take her home to Shakuras.",
+  "tr": "Nuestros exploradores informan de que se han unido a unos supervivientes protoss en la superficie de Char. La Matriarca está en una celda de estasis, lo cual me hace sospechar que los protoss intentarán llevarla hasta Shakuras.",
+  "ref": "Nuestros exploradores informan de que se han unido a unos supervivientes protoss en la superficie de Char. La Matriarca está en una celda de estasis, lo cual me hace sospechar que los protoss intentarán llevarla hasta Shakuras."
+ },
+ {
+  "id": 79,
+  "type": "briefing_transmission",
+  "en": "Heh. They still believe that she can be saved from my influence... Zeratul will be very disappointed to learn that Raszagal is beyond redemption. How much time before their fleet is ready to debark for Shakuras?",
+  "tr": "¡Ja! Creen que pueden liberarla de mi influencia... Zeratul se llevará una sorpresa cuando descubra que ya no hay salvación para Raszagal. ¿Qué le falta a su flota para estar lista para partir hacia Shakuras?",
+  "ref": "¡Ja! Creen que pueden liberarla de mi influencia... Zeratul se llevará una sorpresa cuando descubra que ya no hay salvación para Raszagal. ¿Qué le falta a su flota para estar lista para partir hacia Shakuras?"
+ },
+ {
+  "id": 80,
+  "type": "briefing_transmission",
+  "en": "They will be capable of dimensional recall within thirty minutes, my Queen.",
+  "tr": "Podrán realizar un salto dimensional dentro de treinta minutos, mi Reina.",
+  "ref": "Podrán realizar un salto dimensional dentro de treinta minutos, mi Reina."
+ },
+ {
+  "id": 81,
+  "type": "briefing_transmission",
+  "en": "That may be all the time we need. Cerebrate, mobilize all of my broods and send them to the surface of Char. I want you to bring both the Matriarch and  Zeratul to me alive. Terminate the remaining Protoss with extreme prejudice.",
+  "tr": "Puede que eso nos baste. Cerebrado, moviliza a mi prole y envíala a la superficie de Char. Quiero que me traigas a la Matriarca y a Zeratul vivos. Puedes eliminar al resto de protoss con toda la crueldad que gustes.",
+  "ref": "Puede que eso nos baste. Cerebrado, moviliza a mi prole y envíala a la superficie de Char. Quiero que me traigas a la Matriarca y a Zeratul vivos. Puedes eliminar al resto de protoss con toda la crueldad que gustes."
+ },
+ {
+  "id": 82,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 93,
+  "type": "map_name",
+  "en": "UEDAIP xZ9",
+  "tr": ""
+ },
+ {
+  "id": 123,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Damn you, Kerrigan, for what I must do! ",
+  "tr": "ZERATUL\n¡Maldita seas, Kerrigan, por lo que me has obligado a hacer!",
+  "ref": "ZERATUL\n¡Maldita seas, Kerrigan, por lo que me has obligado a hacer!"
+ },
+ {
+  "id": 125,
+  "type": "unit_name",
+  "en": "Kerrigan",
+  "tr": "Kerrigan",
+  "ref": "Kerrigan"
+ },
+ {
+  "id": 180,
+  "type": "text",
+  "en": "BONUS LEVEL ACTIVATED!",
+  "tr": "¡NIVEL EXTRA ACTIVADO!",
+  "ref": "¡NIVEL EXTRA ACTIVADO!"
+ },
+ {
+  "id": 224,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               Warriors! Defend yourselves!",
+  "tr": "TEMPLARIO TÉTRICO\n¡Guerreros! ¡Defendeos!"
+ },
+ {
+  "id": 226,
+  "type": "transmission",
+  "en": "          INFESTED VASILI\n              The least of gods shall tower over the greatest of mortals, and death\n              shall reign over them all.",
+  "tr": "VASILI INFESTADO\nEl menor de los dioses se erguirá sobre el más grande de los mortales, y la muerte reinará sobre todos ellos."
+ },
+ {
+  "id": 227,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               We must be prepared to defend our base! The zerg are on the move.",
+  "tr": "TEMPLARIO TÉTRICO\n¡Debemos estar preparados para defender nuestra base! Los zerg se acercan."
+ },
+ {
+  "id": 238,
+  "type": "transmission",
+  "en": "          INFESTED VASILI\n               Behold! These are the men you have killed. I can feel them now. \n               The beating of their dead hearts, the breathing of their pierced lungs.\n               And soon... You will be able to feel their misery first hand.",
+  "tr": "VASILI INFESTADO\n¡Contempla! Estos son los hombres a los que has matado. Los siento ahora. El latido de sus corazones muertos, la respiración de sus pulmones perforados. Y pronto... podrás sentir su miseria en carne propia."
+ },
+ {
+  "id": 248,
+  "type": "transmission",
+  "en": "          INFESTED VASILI\n               O! Kerrigan... Didn't you expect to face zerg anymore?",
+  "tr": "VASILI INFESTADO\n¡Oh, Kerrigan! ¿Acaso ya no esperabas enfrentarte a los zerg?"
+ }
+]

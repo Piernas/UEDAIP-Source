@@ -1,0 +1,154 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "The Liberation of Korhal",
+  "tr": "La liberación de Korhal",
+  "ref": "La liberación de Korhal"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "UED Fleet",
+  "tr": "Fuerza 4",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "UED Slave Brood",
+  "tr": "Prole esclava del DUT",
+  "ref": "Prole esclava del DUT"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "UED Planetary Garrison",
+  "tr": "Guarnición planetaria del DUT",
+  "ref": "Guarnición planetaria del DUT"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 29,
+  "type": "briefing_objectives",
+  "en": "- Destroy all enemy bases.",
+  "tr": "- Destruir todas las bases enemigas.",
+  "ref": "- Destruir todas las bases enemigas."
+ },
+ {
+  "id": 30,
+  "type": "briefing_transmission",
+  "en": "You have all performed superbly. Especially you, Fenix. My hive clusters are brimming with energy and my broods are stronger than ever.",
+  "tr": "Lo habéis hecho de maravilla; en especial tú, Fénix. Mis colmenas rebosan de energía y mi prole es más fuerte que nunca.",
+  "ref": "Lo habéis hecho de maravilla; en especial tú, Fénix. Mis colmenas rebosan de energía y mi prole es más fuerte que nunca."
+ },
+ {
+  "id": 34,
+  "type": "objectives",
+  "en": "ZERG 4: \"THE LIBERATION OF KORHAL\"\n- Destroy all enemy bases.",
+  "tr": "ZERG 4: \"LA LIBERACIÓN DE KORHAL\"\n- Destruir todas las bases enemigas.",
+  "ref": "ZERG 4: \"LA LIBERACIÓN DE KORHAL\"\n- Destruir todas las bases enemigas."
+ },
+ {
+  "id": 76,
+  "type": "briefing_transmission",
+  "en": "Then let's waste no time! Every moment we sit here means that the UED's defenses will be that much stronger! And I want nothing to stand between us and the retaking of my planet!",
+  "tr": "¡Pues no perdamos más tiempo! Cuanto más nos demoremos, mayor fuerza cobrarán las defensas del DUT. ¡No quiero que nada se interponga en nuestra reconquista de mi planeta!",
+  "ref": "¡Pues no perdamos más tiempo! Cuanto más nos demoremos, mayor fuerza cobrarán las defensas del DUT. ¡No quiero que nada se interponga en nuestra reconquista de mi planeta!"
+ },
+ {
+  "id": 77,
+  "type": "briefing_transmission",
+  "en": "You're right, Arcturus. The time to strike the UED is now. But remember that we're up against one of the most heavily defended planets in the sector. Laying siege to Korhal won't be easy. Not only does the UED control a substantial standing army, but may have Zerg reinforcements as well.\n\nRaynor, you and Fenix will strike at the more outlying fortification, while my forces are busy assaulting the main UED base at Augustgrad.",
+  "tr": "Tienes razón, Arcturus, es hora de atacar al DUT. Pero recuerda que nos enfrentamos a uno de los planetas mejor defendidos del sector; no será fácil sitiar Korhal. El DUT no solo cuenta con su ejército regular, sino que también podría tener refuerzos zerg.\n\nRaynor: Fénix y tú atacaréis la fortificación más alejada; mientras, mis fuerzas asaltan la base principal del DUT en Augustgrad.",
+  "ref": "Tienes razón, Arcturus, es hora de atacar al DUT. Pero recuerda que nos enfrentamos a uno de los planetas mejor defendidos del sector; no será fácil sitiar Korhal. El DUT no solo cuenta con su ejército regular, sino que también podría tener refuerzos zerg.\n\nRaynor: Fénix y tú atacaréis la fortificación más alejada; mientras, mis fuerzas asaltan la base principal del DUT en Augustgrad."
+ },
+ {
+  "id": 78,
+  "type": "briefing_transmission",
+  "en": "We've discussed this plan a hundred times! Commence the damn attack!",
+  "tr": "¡Hemos repasado el plan mil veces! ¡Ataquemos de una maldita vez!",
+  "ref": "¡Hemos repasado el plan mil veces! ¡Ataquemos de una maldita vez!"
+ },
+ {
+  "id": 79,
+  "type": "briefing_transmission",
+  "en": "Hah... Very well, Arcturus. Before the next sunrise, Korhal will be yours once again.",
+  "tr": "¡Ja! Está bien, Arcturus. Antes del próximo amanecer, Korhal volverá a ser tuyo.",
+  "ref": "¡Ja! Está bien, Arcturus. Antes del próximo amanecer, Korhal volverá a ser tuyo."
+ },
+ {
+  "id": 89,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               As I suspected... The UED has sent its pet Zerg to reinforce \n               their troops. But strangely enough, there aren't very many \n               Zerg attacking. Maybe the UED is having more difficulty \n               controlling the Overmind than I thought?",
+  "tr": "KERRIGAN\nTal y como sospechaba, el DUT ha mandado zerg como refuerzo para sus tropas. Pero, es curioso: no hay muchos atacando. A lo mejor están teniendo más problemas para controlar a la Supermente de los que yo creía.",
+  "ref": "KERRIGAN\nTal y como sospechaba, el DUT ha mandado zerg como refuerzo para sus tropas. Pero, es curioso: no hay muchos atacando. A lo mejor están teniendo más problemas para controlar a la Supermente de los que yo creía."
+ },
+ {
+  "id": 90,
+  "type": "map_name",
+  "en": "UEDAIP xZ4\n\nSpecial Credit - Connor5620, Iquare",
+  "tr": "UEDAIP xZ4\n\nMención especial - Connor5620, Iquare",
+  "ref": "KERRIGAN\n¡Excelente, cerebrado mío! Las defensas del DUT han sido aniquiladas. Arcturus, creo que te dejaré que te quedes con el planeta."
+ },
+ {
+  "id": 96,
+  "type": "unit_name",
+  "en": "UED \"Mirage\" Sentry",
+  "tr": "Centinela \"Espejismo\" del DUT"
+ },
+ {
+  "id": 97,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I hope you make the most of your reign...",
+  "tr": "KERRIGAN\nEspero que disfrutes de tu reinado..."
+ },
+ {
+  "id": 138,
+  "type": "transmission",
+  "en": "         DUGALLE\n               Serve the Directorate! Serve humanity!",
+  "tr": "DUGALLE\n¡Sirvan al Directorio! ¡Sirvan a la humanidad!"
+ },
+ {
+  "id": 141,
+  "type": "transmission",
+  "en": "         DUGALLE\n               Prepare the fleet to move out.",
+  "tr": "DUGALLE\nPreparen la flota para zarpar."
+ },
+ {
+  "id": 142,
+  "type": "transmission",
+  "en": "         DUGALLE\n               In the name of humanity.",
+  "tr": "DUGALLE\nEn nombre de la humanidad."
+ },
+ {
+  "id": 151,
+  "type": "unit_name",
+  "en": "UED \"Star Seraph\" Sentry",
+  "tr": "Centinela \"Serafín Estelar\" del DUT"
+ },
+ {
+  "id": 152,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Excellent work, my Cerebrate! The UED's defenses are broken. \n               Arcturus, you may take possession of this world with my blessings. ",
+  "tr": "KERRIGAN\n¡Excelente trabajo, cerebrado mío! Las defensas del DUT están destrozadas. Arcturus, puedes tomar posesión de este mundo con mi bendición."
+ },
+ {
+  "id": 153,
+  "type": "transmission",
+  "en": "          MENGSK\n               Don't be snide, Kerrigan. This was part of the deal, remember? \n               I've earned this... I am Emperor of the Dominion again. \n               I'll be sending General Duke to establish my base of operations in Augustgrad. ",
+  "tr": "MENGSK\nNo seas sarcástica, Kerrigan. Esto era parte del trato, ¿recuerdas? Me lo he ganado... Vuelvo a ser el Emperador del Dominio. Enviaré al general Duke a establecer mi base de operaciones en Augustgrad."
+ },
+ {
+  "id": 154,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ }
+]

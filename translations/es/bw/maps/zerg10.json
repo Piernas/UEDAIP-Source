@@ -1,0 +1,353 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Omega",
+  "tr": "Omega",
+  "ref": "Omega"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "UED Battle Fleet",
+  "tr": "Flota de combate del DUT",
+  "ref": "Flota de combate del DUT"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Flota del Ejecutor"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran",
+  "ref": "Dominio terran"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 9,
+  "type": "objectives",
+  "en": "ZERG 10: \"OMEGA\"\n- Eliminate all enemy forces. (Destroy all enemy production and kill at least 2 or 3 of each player's units)\n- Don't let your Cerebrate die or get captured.",
+  "tr": "ZERG 10: \"OMEGA\"\n- Destruir todas las fuerzas enemigas. (Destruir toda la producción enemiga y matar al menos a 2 o 3 unidades de cada jugador)\n- Evitar que tu cerebrado muera o sea capturado.",
+  "ref": "- Destruir todas las fuerzas enemigas."
+ },
+ {
+  "id": 11,
+  "type": "map_name",
+  "en": "UEDAIP xZ10\n\nSpecial Credit - pierozki, Jayborino, Deltron, Pron0go, UEDCommander, Connor5620",
+  "tr": "UEDAIP xZ10\n\nMención especial - pierozki, Jayborino, Deltron, Pron0go, UEDCommander, Connor5620"
+ },
+ {
+  "id": 21,
+  "type": "transmission",
+  "en": "          MENGSK\n               Alpha Squadron! Move out!",
+  "tr": "MENGSK\n¡Escuadrón Alfa! ¡En marcha!"
+ },
+ {
+  "id": 37,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               You could no more evade my wrath...",
+  "tr": "TEMPLARIO TÉTRICO\nNo podrías eludir mi ira..."
+ },
+ {
+  "id": 39,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               ...than you could your own shadow.",
+  "tr": "TEMPLARIO TÉTRICO\n...como no puedes eludir tu propia sombra."
+ },
+ {
+  "id": 42,
+  "type": "transmission",
+  "en": "          INFESTED VASILI\n               WHY WON'T YOU JUST DIE?",
+  "tr": "VASILI INFESTADO\n¿POR QUÉ NO TE MUERES DE UNA VEZ?"
+ },
+ {
+  "id": 65,
+  "type": "briefing_transmission",
+  "en": "Cerebrate, our scouts have just identified three separate fleets approaching this platform. With Duran having disappeared, and the bulk of my broods still on the surface of Char, you'll need to hold off the invaders by yourself.",
+  "tr": "Cerebrado, nuestros exploradores han identificado tres flotas independientes que se aproximan a esta plataforma. Como Duran ha desaparecido y el grueso de mi prole sigue en Char, tendrás que encargarte de los invasores tú solo.",
+  "ref": "Cerebrado, nuestros exploradores han identificado tres flotas independientes que se aproximan a esta plataforma. Como Duran ha desaparecido y el grueso de mi prole sigue en Char, tendrás que encargarte de los invasores tú solo."
+ },
+ {
+  "id": 66,
+  "type": "briefing_transmission",
+  "en": "You sound worried, Kerrigan. Have I caught you at a bad time?",
+  "tr": "Pareces preocupada, Kerrigan. ¿Te pillo en mal momento?",
+  "ref": "Pareces preocupada, Kerrigan. ¿Te pillo en mal momento?"
+ },
+ {
+  "id": 67,
+  "type": "briefing_transmission",
+  "en": "Not at all, Arcturus. How'd you manage to scrape up your new fleet? Been raiding the salvage dumps again?",
+  "tr": "En absoluto, Arcturus. ¿Cómo has conseguido formar tu nueva flota? ¿Has vuelto a rebuscar en los vertederos de chatarra?",
+  "ref": "En absoluto, Arcturus. ¿Cómo has conseguido formar tu nueva flota? ¿Has vuelto a rebuscar en la basura?"
+ },
+ {
+  "id": 68,
+  "type": "briefing_transmission",
+  "en": "I called in a few favors. Made a few concessions. You'd be surprised to see how many special interest groups in this sector want to see you dead.",
+  "tr": "He cobrado unos cuantos favores, hecho algunas concesiones... Te sorprendería saber cuántos grupos de interés de este sector están deseando verte muerta.",
+  "ref": "He cobrado unos cuantos favores, hecho algunas concesiones... Te sorprendería saber cuántos grupos distintos de este sector están deseando verte muerta."
+ },
+ {
+  "id": 69,
+  "type": "briefing_transmission",
+  "en": "I'm sorry to have to disappoint your new friends, Arcturus. But you really shouldn't have attempted this stunt. It'll take more than your three little fleets to bring me down.",
+  "tr": "Pues siento decepcionar a tus nuevos amigos, Arcturus, pero no deberías haber intentado esta jugada. Vais a necesitar algo más que tres míseras flotas para acabar conmigo.",
+  "ref": "Pues siento decepcionar a tus amigos, Arcturus, pero vais a necesitar algo más que tres míseras flotas para acabar conmigo. No deberías haber cometido tal estupidez."
+ },
+ {
+  "id": 70,
+  "type": "briefing_transmission",
+  "en": "Three fleets?",
+  "tr": "¿Tres flotas?",
+  "ref": "¿Tres flotas?"
+ },
+ {
+  "id": 71,
+  "type": "briefing_transmission",
+  "en": "Don't play dumb, Arcturus. I've already spotted the other two fleets.",
+  "tr": "No juegues conmigo, Arcturus. Ya he localizado a las otras dos flotas.",
+  "ref": "No juegues conmigo, Arcturus. Ya he localizado a las otras dos..."
+ },
+ {
+  "id": 72,
+  "type": "briefing_transmission",
+  "en": "Kerrigan, this is Artanis. My brethren and I have come to avenge the deaths of Fenix, the Matriarch, and all of the other Protoss who fell before the Swarm! It is long past time you paid for your crimes against our people.",
+  "tr": "Kerrigan, al habla Artanis. ¡Mis hermanos y yo venimos a vengar las muertes de Fénix, la Matriarca y de todos los demás protoss que sucumbieron ante el Enjambre! Hace tiempo que debías pagar por tus crímenes contra los nuestros.",
+  "ref": "Kerrigan, al habla Artanis. ¡Mis hermanos y yo venimos a vengar las muertes de Fénix, la Matriarca y de todos los demás protoss que sucumbieron ante el Enjambre! Es hora de que pagues por tus crímenes contra los nuestros."
+ },
+ {
+  "id": 73,
+  "type": "briefing_transmission",
+  "en": "When it rains, it pours...",
+  "tr": "Vaya, vaya, las desgracias nunca vienen solas...",
+  "ref": "Vaya, vaya, las desgracias nunca vienen solas..."
+ },
+ {
+  "id": 74,
+  "type": "briefing_transmission",
+  "en": "Hah ha ha... The Protoss, too! Care to take a guess as to who the third fleet is?",
+  "tr": "¡Ja, ja, ja! ¡Los protoss también! ¿Quieres adivinar de quién es la tercera flota?",
+  "ref": "¡Ja, ja, ja! ¡Son los protoss! ¿Quieres adivinar de quién es la otra flota?"
+ },
+ {
+  "id": 75,
+  "type": "briefing_transmission",
+  "en": "No need to guess. It's DuGalle and the remainder of the UED fleet.",
+  "tr": "No hace falta: es DuGalle y lo que queda de la flota del DUT.",
+  "ref": "No hace falta: es DuGalle y lo que queda de la flota del DUT."
+ },
+ {
+  "id": 76,
+  "type": "briefing_transmission",
+  "en": "That is correct, Kerrigan. This is Admiral DuGalle. I am giving you one last chance to surrender your forces, and submit to the sovereign authority of the United Earth Directorate.",
+  "tr": "Así es, Kerrigan. Aquí el almirante DuGalle. Te doy una última oportunidad para entregar a tus fuerzas y someterte a la autoridad soberana del Directorio de la Unión Terrestre.",
+  "ref": "Así es, Kerrigan. Aquí el almirante DuGalle. Te doy una última oportunidad para entregarte y someterte a la autoridad soberana del Directorio de la Unión Terrestre."
+ },
+ {
+  "id": 77,
+  "type": "briefing_transmission",
+  "en": "Gee, that's a tough one, Admiral. You'll have let me think for a minute... You know, Admiral, I think I'll just massacre your remaining troops now and watch you die in agony. How would that be?",
+  "tr": "Uuh, qué contundente, Almirante. A ver que piense un momento... Pues, creo que mejor voy a masacrar a las tropas que te quedan y a observar cómo mueres de forma agónica. ¿Qué te parece?",
+  "ref": "Uuh, qué contundente, Almirante. A ver que piense... Pues, creo que mejor voy a masacrar a las tropas que te quedan y a observar cómo mueres de forma agónica y dolorosa. ¿Qué te parece?"
+ },
+ {
+  "id": 78,
+  "type": "briefing_transmission",
+  "en": "You vastly underestimate me, my dear.",
+  "tr": "No me subestimes, querida.",
+  "ref": "No me subestimes, querida."
+ },
+ {
+  "id": 79,
+  "type": "briefing_transmission",
+  "en": "I don't think so, Admiral. You see, at this point... I'm pretty much the Queen Bitch of the Universe. And not all of your little soldiers or space ships will stand in my way again.",
+  "tr": "A ver, Almirante, en estos momentos soy prácticamente la puñetera Reina de todo el universo. Ni todos tus soldaditos ni tus navecitas podrán volver a interponerse en mi camino.",
+  "ref": "A ver, Almirante, en estos momentos soy prácticamente la puñetera Reina de todo el universo. Ni tus soldaditos ni tus navecitas podrán volver a interponerse en mi camino."
+ },
+ {
+  "id": 80,
+  "type": "briefing_transmission",
+  "en": "So be it.",
+  "tr": "Como quieras.",
+  "ref": "Como quieras."
+ },
+ {
+  "id": 81,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 85,
+  "type": "transmission",
+  "en": "          MENGSK\n               Congratulations, Kerrigan. You've beaten me again. Just \n               remember that I'll be out there... waiting for you to slip up. Because \n               sooner or later you'll make a mistake. And when you do...",
+  "tr": "MENGSK\nEnhorabuena, Kerrigan, has vuelto a vencerme. Pero recuerda que estaré ahí fuera, esperando a que cometas un error. Porque, tarde o temprano, te equivocarás. Y, cuando lo hagas...",
+  "ref": "MENGSK\nEnhorabuena, Kerrigan, has vuelto a vencerme. Pero recuerda que estaré esperando a que cometas un error. Porque, tarde o temprano, te equivocarás. Y, cuando lo hagas..."
+ },
+ {
+  "id": 87,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Savor this victory, Kerrigan! For the Protoss will never forget your\n               treachery. We shall be watching you.",
+  "tr": "ARTANIS\n¡Saborea esta victoria, Kerrigan! Los protoss jamás olvidaremos tu traición. Estaremos observándote.",
+  "ref": "ARTANIS\n¡Saborea esta victoria, Kerrigan! Los protoss jamás olvidaremos tu traición. Estaremos observándote."
+ },
+ {
+  "id": 89,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Kerrigan, I am prepared to offer terms of surrender. It is my wish\n               that you allow my men to live-",
+  "tr": "DUGALLE\nKerrigan, estoy dispuesto a ofrecerte mi rendición. Es mi deseo que permitas vivir a mis hombres...",
+  "ref": "DUGALLE\nKerrigan, estoy dispuesto a ofrecerte mi rendición. Pero quiero que mis hombres vivan..."
+ },
+ {
+  "id": 90,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               You're not I a position to offer me anything, Admiral. And I don't \n               take prisoners. I'll tell you what... Turn your remaining ships around\n               and start heading back towards the Earth. I'll let you have a head \n               start, before I send the Swarms after you. It'll be interesting sport to\n               see how far you get before you die.",
+  "tr": "KERRIGAN\nNo estás en situación de ofrecerme nada, Almirante. Y yo no hago prisioneros. Pero tengo una contraoferta: pon las naves que te quedan rumbo a la Tierra. Te daré algo de ventaja antes de enviar al Enjambre a la caza. Será un deporte interesante ver hasta dónde llegáis antes de morir.",
+  "ref": "KERRIGAN\nNo estás en situación de negociar nada, Almirante. Yo no hago prisioneros, pero tengo una contraoferta: pon las naves que te quedan rumbo a la Tierra y a toda máquina. Te daré algo de ventaja antes de enviar al Enjambre a la caza. A ver hasta dónde llegáis antes de morir."
+ },
+ {
+  "id": 174,
+  "type": "transmission",
+  "en": "          INFESTED VASILI\n               Well, well, well... Welcome to MY LAIR!",
+  "tr": "VASILI INFESTADO\nVaya, vaya, vaya... ¡Bienvenida a MI GUARIDA!"
+ },
+ {
+  "id": 175,
+  "type": "transmission",
+  "en": "          MENGSK\n               Kerrigan! The die is cast. This is the last day your swarm darkens\n               the sky of any planet!",
+  "tr": "MENGSK\n¡Kerrigan! La suerte está echada. ¡Este es el último día que tu enjambre oscurece el cielo de un planeta!"
+ },
+ {
+  "id": 188,
+  "type": "transmission",
+  "en": "          DOMINION OFFICER\n               Men! Retreat from the platform! Fall back!",
+  "tr": "OFICIAL DEL DOMINIO\n¡Hombres! ¡Abandonen la plataforma! ¡Retirada!"
+ },
+ {
+  "id": 203,
+  "type": "transmission",
+  "en": "          DARK ARCHON\n               Oblivion will take us...",
+  "tr": "ARCONTE TÉTRICO\nEl olvido nos llevará..."
+ },
+ {
+  "id": 204,
+  "type": "transmission",
+  "en": "          JULIAN\n               Payback time!",
+  "tr": "JULIAN\n¡Es la hora de la venganza!"
+ },
+ {
+  "id": 205,
+  "type": "transmission",
+  "en": "          JULIAN\n               How... With all the money in the world, why couldn't we stop\n               our world from ending?",
+  "tr": "JULIAN\nCómo... Con todo el dinero del mundo, ¿por qué no pudimos evitar que nuestro mundo acabara?"
+ },
+ {
+  "id": 206,
+  "type": "transmission",
+  "en": "          JULIAN\n               Mining encampment fully operational. \n               Commence excavating ZERG BLOOD! ",
+  "tr": "JULIAN\nCampamento minero plenamente operativo. ¡Comiencen a extraer SANGRE ZERG!"
+ },
+ {
+  "id": 207,
+  "type": "transmission",
+  "en": "          DOMINION OFFICER\n               Today is the day we avenge General Duke!",
+  "tr": "OFICIAL DEL DOMINIO\n¡Hoy es el día en que vengaremos al general Duke!"
+ },
+ {
+  "id": 211,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Prepare the fleet to move out.",
+  "tr": "DUGALLE\nPrepare la flota para zarpar."
+ },
+ {
+  "id": 221,
+  "type": "transmission",
+  "en": "          ARBITER\n               Cover their bodies with psi.",
+  "tr": "ÁRBITRO\nCubrid sus cuerpos de psi."
+ },
+ {
+  "id": 222,
+  "type": "unit_name",
+  "en": "Protoss Arbiter",
+  "tr": "Árbitro protoss"
+ },
+ {
+  "id": 232,
+  "type": "transmission",
+  "en": "          INFESTED VASILI\n               Can you hear the voice of the Zerg, Kerrigan?\n               Can you hear what is it saying? All will be one... Under MY REIGN!",
+  "tr": "VASILI INFESTADO\n¿Oyes la voz de los zerg, Kerrigan? ¿Oyes lo que dice? Todos serán uno... ¡Bajo MI REINADO!"
+ },
+ {
+  "id": 239,
+  "type": "unit_name",
+  "en": "Terran Science Vessel",
+  "tr": "Nave científica terran"
+ },
+ {
+  "id": 244,
+  "type": "transmission",
+  "en": "          REVENANT\n               The Dark Wind howls.",
+  "tr": "RENACIDO\nEl Viento Oscuro aúlla."
+ },
+ {
+  "id": 246,
+  "type": "transmission",
+  "en": "          MENGSK\n               I will not be stopped. I will rule this sector,\n               or see it burnt to ashes around me.",
+  "tr": "MENGSK\nNo me detendrán. Gobernaré este sector o lo veré reducido a cenizas a mi alrededor."
+ },
+ {
+  "id": 252,
+  "type": "text",
+  "en": "Your Cerebrate is dead.",
+  "tr": "Tu cerebrado ha muerto."
+ },
+ {
+  "id": 258,
+  "type": "transmission",
+  "en": "          UED Ghost\n               Admiral. The Neurostim injectors are in place. Beggining pacification\n               of the Cerebrate.",
+  "tr": "FANTASMA DEL DUT\nAlmirante, los inyectores de neuroestimulantes están colocados. Comenzamos la pacificación del cerebrado."
+ },
+ {
+  "id": 259,
+  "type": "transmission",
+  "en": "          UED Ghost\n               Admiral. The Zerg are nearly exterminated. We will now commence\n               Operation Tannenbaum and remove the native guerillas.",
+  "tr": "FANTASMA DEL DUT\nAlmirante, los zerg están casi exterminados. Ahora iniciaremos la Operación Tannenbaum y eliminaremos a los guerrilleros nativos."
+ },
+ {
+  "id": 279,
+  "type": "briefing_objectives",
+  "en": "- Destroy all enemy forces. (Destroy all enemy production and kill at least 2 or 3 of each player's units)\n- Don't let your Cerebrate die or get captured.",
+  "tr": "- Destruir todas las fuerzas enemigas. (Destruir toda la producción enemiga y matar al menos a 2 o 3 unidades de cada jugador)\n- Evitar que tu cerebrado muera o sea capturado."
+ },
+ {
+  "id": 281,
+  "type": "unit_name",
+  "en": "Ultralisk Egg",
+  "tr": "Huevo de ultralisco"
+ },
+ {
+  "id": 284,
+  "type": "unit_name",
+  "en": "\u0017Devours Adults",
+  "tr": "\u0017Devorador de Adultos"
+ },
+ {
+  "id": 286,
+  "type": "transmission",
+  "en": "\u0004DEVOURS ADULTS\u0001\nDEATH COMES FOR YOU.",
+  "tr": "\u0004DEVORADOR DE ADULTOS\u0001\nLA MUERTE VA A POR TI."
+ }
+]

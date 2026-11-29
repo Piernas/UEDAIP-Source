@@ -1,0 +1,280 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Ruins of Tarsonis",
+  "tr": "Las ruinas de Tarsonis",
+  "ref": "Las ruinas de Tarsonis"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados",
+  "ref": "Zerg renegados"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "UED Strike Team",
+  "tr": "Unidad de asalto del DUT",
+  "ref": "Unidad de asalto del DUT"
+ },
+ {
+  "id": 8,
+  "type": "objectives",
+  "en": "TERRAN 3: \"RUINS OF TARSONIS\"\n- Bring Duran to the Psi Disrupter.\n- Duran must survive.",
+  "tr": "TERRAN 3: \"LAS RUINAS DE TARSONIS\"\n- Conducir a Duran hasta el disruptor psiónico.\n- Duran debe sobrevivir.",
+  "ref": "TERRAN 3: \"LAS RUINAS DE TARSONIS\"\n- Conducir a Duran hasta el disruptor psiónico.\n- Duran debe sobrevivir."
+ },
+ {
+  "id": 11,
+  "type": "transmission",
+  "en": "         ADJUTANT\n               Captain, our sensors are tracking Zerg signals in every \n               direction. It appears that our intelligence was correct.",
+  "tr": "AYUDANTE\nCapitán, nuestros sensores detectan presencia zerg por todas partes. Parece que la información era correcta.",
+  "ref": "AYUDANTE\nCapitán, nuestros sensores detectan presencia zerg por todas partes. Parece que la información era correcta."
+ },
+ {
+  "id": 12,
+  "type": "transmission",
+  "en": "          DURAN\n               Admiral, If we focus on destroying all of the hives in this \n               area, we may be able to neutralize these Zerg without \n               too much trouble.",
+  "tr": "DURAN\nAlmirante, si nos concentramos en destruir todas las colmenas de esta zona, es posible que podamos neutralizar a estos zerg sin sufrir grandes pérdidas.",
+  "ref": "DURAN\nAlmirante, si nos concentramos en destruir todas las colmenas de esta zona, es posible que podamos neutralizar a estos zerg sin sufrir grandes pérdidas."
+ },
+ {
+  "id": 13,
+  "type": "transmission",
+  "en": "          DUGALLE\n               It's worth a try. Captain, you will provide the \n               Lieutenant with whatever aid he may require.\n               We are sending the main fleet on ahead to \n               Augustgrad, so you will not have any battlecruisers\n               available to you. Good luck!",
+  "tr": "DUGALLE\nMerece la pena intentarlo. Capitán, proporcione al Teniente toda la ayuda que solicite. Vamos a enviar primero a la flota principal hasta Augustgrad, así que no cuente con ningún crucero de batalla. ¡Buena suerte!",
+  "ref": "DUGALLE\nMerece la pena intentarlo. Capitán, proporcione al Teniente toda la ayuda que solicite. Vamos a enviar primero a la flota principal hasta Augustgrad, así que no cuente con ningún crucero de batalla. ¡Buena suerte!"
+ },
+ {
+  "id": 14,
+  "type": "text",
+  "en": "          NEW MISSION OBJECTIVES:\n              - Destroy the Zerg hives to disable the Zerg broods.\n              - Bring Duran to the Psi Disrupter after the Zerg hives are destroyed.",
+  "tr": "          OBJETIVOS ADICIONALES DE LA MISIÓN:\n              - Destruir las colmenas zerg para neutralizar a las proles.\n              - Llevar a Duran hasta el disruptor psiónico tras haber destruido las colmenas zerg.",
+  "ref": "TERRAN 3: \"LAS RUINAS DE TARSONIS\"\n- Destruir las colmenas zerg para\n  neutralizar a las proles.\n- Llevar a Duran hasta el disruptor\n  psiónico tras haber destruido las colmenas zerg.\n- Duran debe sobrevivir."
+ },
+ {
+  "id": 17,
+  "type": "map_name",
+  "en": "UEDAIP xT3",
+  "tr": ""
+ },
+ {
+  "id": 20,
+  "type": "text",
+  "en": "          Duran has been killed.",
+  "tr": "          Duran ha muerto.",
+  "ref": "     Duran ha muerto."
+ },
+ {
+  "id": 21,
+  "type": "transmission",
+  "en": "          DURAN\n               Captain, we've located the Psi Disrupter. Shall we plant the \n               explosives on it?",
+  "tr": "DURAN\nCapitán, hemos localizado el disruptor psiónico. ¿Le colocamos los explosivos?",
+  "ref": "DURAN\nCapitán, hemos localizado el disruptor psiónico. ¿Le colocamos los explosivos?"
+ },
+ {
+  "id": 24,
+  "type": "transmission",
+  "en": "          GHOST\n               Lieutenant Duran, we're here to relieve you. We've \n               come with orders from Admiral Stukov himself to facilitate \n               the Disrupter's disassembly.",
+  "tr": "FANTASMA\nTeniente Duran, hemos venido a relevarlo. Traemos órdenes del propio almirante Stukov para desmontar el disruptor.",
+  "ref": "FANTASMA\nTeniente Duran, hemos venido a relevarlo. Traemos órdenes del almirante Stukov para desmontar el disruptor."
+ },
+ {
+  "id": 48,
+  "type": "transmission",
+  "en": "          DURAN\n               Just as I thought. This brood can't operate without \n               it's primary hive cluster.",
+  "tr": "DURAN\nJusto lo que pensaba. Esta prole no responde sin su colmena principal.",
+  "ref": "DURAN\nJusto lo que pensaba. Esta prole no responde sin su colmena principal."
+ },
+ {
+  "id": 50,
+  "type": "briefing_objectives",
+  "en": "- Bring Duran to the Psi Disrupter.\n- Duran must survive.",
+  "tr": "- Conducir a Duran hasta el disruptor psiónico.\n- Duran debe sobrevivir.",
+  "ref": "- Conducir a Duran hasta el disruptor\n  psiónico.\n- Duran debe sobrevivir."
+ },
+ {
+  "id": 51,
+  "type": "briefing_transmission",
+  "en": "Captain, the Dominion shipyards have been destroyed, and it seems that General Duke has withdrawn his forces from this quadrant. We have impressed most of the remaining Dylarian defense forces into the fleet and stand ready to move to the next phase of our invasion.",
+  "tr": "Capitán, los astilleros del Dominio han sido destruidos y parece que el general Duke ha retirado sus fuerzas de este cuadrante. Hemos incorporado a casi todas las tropas de la defensa de Dylarian restantes a la flota y estamos preparados para pasar a la siguiente fase de la invasión.",
+  "ref": "Capitán, los astilleros del Dominio han sido destruidos y parece que el general Duke ha retirado sus fuerzas de este cuadrante. Hemos incorporado a casi todas las tropas de la defensa de Dylarian restantes a la flota y estamos preparados para pasar a la siguiente fase de la invasión."
+ },
+ {
+  "id": 52,
+  "type": "briefing_transmission",
+  "en": "We've just received word from our research team that they've uncovered some kind of hidden weapons relay upon the planet Tarsonis. They report that it's called a Psi Disrupter, and that its purpose is somehow connected with the Zerg.",
+  "tr": "Nuestro equipo de investigación nos acaba de comunicar que han descubierto una especie de arma transmisora oculta en el planeta Tarsonis. Informan de que se trata de un disruptor psiónico y que su propósito está relacionado de alguna manera con los zerg.",
+  "ref": "Nuestro equipo de investigación nos acaba de comunicar que han descubierto una especie de arma transmisora oculta en el planeta Tarsonis. Informan de que se trata de un disruptor psiónico y que su propósito está relacionado de alguna manera con los zerg."
+ },
+ {
+  "id": 53,
+  "type": "briefing_transmission",
+  "en": "Admiral, during the Zerg invasion of these colonies, the Confederacy had manufactured a number of portable machines called Psi Emitters which had the uncanny ability to lure Zerg to their signals. It was rumored that they had created a specialized emitter that could disrupt the Zerg's communications, but Emperor Mengsk was never able to find it.\n\nIt appears that this Psi Disrupter is the machine he was looking for. I must humbly suggest to you, Admiral, that the Disrupter be destroyed as quickly as possible. If it should fall into the hands of the Dominion we could face some very serious problems.",
+  "tr": "Almirante, durante la invasión zerg en estas colonias, la Confederación fabricó una serie de máquinas portátiles llamadas emisores psiónicos, que tenían la extraordinaria capacidad de atraer a los zerg hacia sus señales. Se rumoreaba que habían creado un emisor especial que podía interrumpir la comunicación entre los zerg, pero el emperador Mengsk nunca llegó a encontrarlo.\n\nParece que este disruptor psiónico es lo que estaba buscando. Le sugiero humildemente, Almirante, que destruyamos el disruptor lo más rápido posible. Si cayera en manos del Dominio, podríamos tener graves problemas.",
+  "ref": "Almirante, durante la invasión zerg en estas colonias, la Confederación fabricó una serie de máquinas portátiles llamadas emisores psiónicos, que tenían la extraordinaria capacidad de atraer a los zerg hacia sus señales. Se rumoreaba que habían creado un emisor especial que podía interrumpir la comunicación entre los zerg, pero el emperador Mengsk nunca llegó a encontrarlo.\n\nParece que este disruptor psiónico es lo que estaba buscando. Le sugiero humildemente, Almirante, que destruyamos el disruptor lo más rápido posible. Si cayera en manos del Dominio, podríamos tener graves problemas."
+ },
+ {
+  "id": 54,
+  "type": "briefing_transmission",
+  "en": "Hmm. A prudent call, Lieutenant. I am inclined to agree. ",
+  "tr": "Mmm. Prudente consejo, Teniente. Estoy de acuerdo con usted. ",
+  "ref": "Mmm. Prudente consejo, Teniente. Estoy de acuerdo con usted."
+ },
+ {
+  "id": 55,
+  "type": "briefing_transmission",
+  "en": "But Admiral, this device could insure our victory over the Zerg! It is foolhardy to discard such an advantage!",
+  "tr": "Pero Almirante, ¡este dispositivo podría asegurar nuestra victoria contra los zerg! ¡Es una insensatez descartar una ventaja así!",
+  "ref": "Pero Almirante, ¡este dispositivo podría asegurar nuestra victoria contra los zerg! ¡Es una insensatez descartar una ventaja así!"
+ },
+ {
+  "id": 56,
+  "type": "briefing_transmission",
+  "en": "Surely, Vice Admiral, you don't doubt the tenacity of your own fleet? Your Directorate forces will devastate the Zerg without the need for such a device. ",
+  "tr": "Vicealmirante, no estará poniendo en duda la tenacidad de su propia flota, ¿verdad? Las tropas del Directorio arrasarán a los zerg sin necesidad de un instrumento como ese. ",
+  "ref": "Vicealmirante, no estará poniendo en duda la tenacidad de su propia flota, ¿verdad? Las tropas del Directorio arrasarán a los zerg sin necesidad de un instrumento como ese. "
+ },
+ {
+  "id": 57,
+  "type": "briefing_transmission",
+  "en": "Listen here, Lieutenant, I've had just about enough of your-",
+  "tr": "Escuche, Teniente, ya me estoy hartando de sus...",
+  "ref": "Escuche, Teniente, ya me estoy hartando de sus..."
+ },
+ {
+  "id": 58,
+  "type": "briefing_transmission",
+  "en": "This conversation is over, Alexei. Given the true nature of our mission to enslave the Overmind, we could hardly stand to have Mengsk control a device of this magnitude. This Psi Disrupter must be destroyed in order to safeguard our mission. Ensign, set your course for Tarsonis.",
+  "tr": "Se acabó la conversación, Alexei. Dada la verdadera naturaleza de nuestra misión de esclavizar a la Supermente, no podríamos permitir que Mengsk controlara un dispositivo de esta magnitud. Hay que destruir el disruptor psiónico para asegurarnos de tener éxito. Alférez, ponga rumbo a Tarsonis.",
+  "ref": "Se acabó la conversación, Alexei. Dada la verdadera naturaleza de nuestra misión de esclavizar a la Supermente, no podríamos permitir que Mengsk controlara un dispositivo de esta magnitud. Hay que destruir el disruptor psiónico para asegurarnos de tener éxito. Alférez, ponga rumbo a Tarsonis."
+ },
+ {
+  "id": 59,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 80,
+  "type": "transmission",
+  "en": "          DROPSHIP\n               Go ahead, HQ.",
+  "tr": "NAVE DE EVACUACIÓN\nAdelante, cuartel general.",
+  "ref": "NAVE DE EVACUACIÓN\nAdelante, cuartel general."
+ },
+ {
+  "id": 84,
+  "type": "transmission",
+  "en": "          DUGALLE\n               Lieutenant Duran, since you have shown such \n               concern for this device's inherent danger, I charge you \n               with finding the Disrupter and securing it. We will commence \n               with its destruction once we've cleared the area.",
+  "tr": "DUGALLE\nTeniente Duran, dada su preocupación por este peligroso dispositivo, le ordeno que encuentre el disruptor y lo ponga a salvo. Procederemos a destruirlo cuando hayamos despejado la zona.",
+  "ref": "DUGALLE\nTeniente Duran, dada su preocupación por este peligroso dispositivo, le ordeno que encuentre el disruptor y lo ponga a salvo. Procederemos a destruirlo cuando hayamos despejado la zona."
+ },
+ {
+  "id": 97,
+  "type": "transmission",
+  "en": "          DURAN\n               Very well. Take it away. Captain, I'll be returning to the \n               command ship presently. ",
+  "tr": "DURAN\nMuy bien. Lleváoslo. Capitán, regreso enseguida a la nave de mando.",
+  "ref": "DURAN\nMuy bien. Lleváoslo. Capitán, regreso a la nave de mando."
+ },
+ {
+  "id": 107,
+  "type": "leaderboard",
+  "en": "Zerg Hives Remaining",
+  "tr": "colmena(s) zerg restante(s)",
+  "ref": "colmena(s) zerg restante(s)"
+ },
+ {
+  "id": 109,
+  "type": "text",
+  "en": "          INCOMPLETE MISSION OBJECTIVE\n               - 4 Zerg Hives Remaining.",
+  "tr": "          OBJETIVO DE LA MISIÓN INCOMPLETO\n               - Quedan 4 colmenas zerg.",
+  "ref": "OBJETIVO DE LA MISIÓN INCOMPLETO\n- Quedan 4 colmenas zerg."
+ },
+ {
+  "id": 112,
+  "type": "text",
+  "en": "          INCOMPLETE MISSION OBJECTIVE\n               - 3 Zerg Hives Remaining.",
+  "tr": "          OBJETIVO DE LA MISIÓN INCOMPLETO\n               - Quedan 3 colmenas zerg.",
+  "ref": "OBJETIVO DE LA MISIÓN INCOMPLETO\n- Quedan 3 colmenas zerg."
+ },
+ {
+  "id": 114,
+  "type": "text",
+  "en": "          INCOMPLETE MISSION OBJECTIVE\n               - 2 Zerg Hives Remaining.",
+  "tr": "          OBJETIVO DE LA MISIÓN INCOMPLETO\n               - Quedan 2 colmenas zerg.",
+  "ref": "OBJETIVO DE LA MISIÓN INCOMPLETO\n- Quedan 2 colmenas zerg."
+ },
+ {
+  "id": 116,
+  "type": "text",
+  "en": "          INCOMPLETE MISSION OBJECTIVE\n               - 1 Zerg Hive Remaining.",
+  "tr": "          OBJETIVO DE LA MISIÓN INCOMPLETO\n               - Queda 1 colmena zerg.",
+  "ref": "OBJETIVO DE LA MISIÓN INCOMPLETO\n- Queda 1 colmena zerg."
+ },
+ {
+  "id": 157,
+  "type": "unit_name",
+  "en": "Crashed Battlecruiser",
+  "tr": "Crucero de batalla estrellado"
+ },
+ {
+  "id": 160,
+  "type": "transmission",
+  "en": "          VASILI\n               Interesting. It seems that this Confederate installation is connected to\n               the Psi Disruptor. I will send a team to investigate. Continue your mission\n               Captain.",
+  "tr": "VASILI\nInteresante. Parece que esta instalación confederada está conectada con el disruptor psiónico. Enviaré un equipo a investigar. Continúe con su misión, Capitán."
+ },
+ {
+  "id": 162,
+  "type": "transmission",
+  "en": "          VASILI\n               You won't be needing any luck, captain! You are now permitted to dispatch\n               UED Skywings to deal with any aerial threats. With them, there won't be\n               a single Zerg that can stand in your way.",
+  "tr": "VASILI\n¡No necesitará suerte, Capitán! Ya puede enviar Skywings del DUT para ocuparse de cualquier amenaza aérea. Con ellas, no habrá ni un solo zerg que pueda detenerle."
+ },
+ {
+  "id": 166,
+  "type": "transmission",
+  "en": "          VASILI\n               Captain, we have determined that hostile target Demetra-3,\n               codenamed \"Daggoth\", leads the enemy Broods.",
+  "tr": "VASILI\nCapitán, hemos determinado que el objetivo hostil Demetra-3, de nombre en clave \"Daggoth\", dirige las proles enemigas."
+ },
+ {
+  "id": 167,
+  "type": "transmission",
+  "en": "          VASILI\n               Captain, our reports indicate that one of the Zerg broods in this area\n               coordinates defense of all the enemy Hives.",
+  "tr": "VASILI\nCapitán, según nuestros informes, una de las proles zerg de esta zona coordina la defensa de todas las colmenas enemigas."
+ },
+ {
+  "id": 168,
+  "type": "transmission",
+  "en": "          VASILI\n               Captain, our scouts report increased aerial Zerg activity in the area.",
+  "tr": "VASILI\nCapitán, nuestros exploradores informan de un aumento de la actividad aérea zerg en la zona."
+ },
+ {
+  "id": 169,
+  "type": "transmission",
+  "en": "          VASILI\n               Captain, our scouts have spotted huge Ultralisk numbers headed in our direction.",
+  "tr": "VASILI\nCapitán, nuestros exploradores han avistado un gran número de ultraliscos que se dirigen hacia nuestra posición."
+ },
+ {
+  "id": 170,
+  "type": "objectives",
+  "en": "TERRAN 3: \"RUINS OF TARSONIS\"\n- Destroy the Zerg hives to disable the Zerg broods.\n- Bring Duran to the Psi Disrupter after the Zerg hives are destroyed.\n- Duran must survive.",
+  "tr": "TERRAN 3: \"LAS RUINAS DE TARSONIS\"\n- Destruir las colmenas zerg para neutralizar a las proles.\n- Llevar a Duran hasta el disruptor psiónico tras haber destruido las colmenas zerg.\n- Duran debe sobrevivir."
+ }
+]

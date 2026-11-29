@@ -1,0 +1,270 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "The Insurgent",
+  "tr": "El insurgente",
+  "ref": "El insurgente"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Khalai Insurgents",
+  "tr": "Insurgentes khalai",
+  "ref": "Insurgentes khalai"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Matriarch",
+  "tr": "Flota de la Matriarca",
+  "ref": "Flota de la Matriarca"
+ },
+ {
+  "id": 21,
+  "type": "transmission",
+  "en": "          ZERATUL\n               It is finished, Judicator. Surrender your remaining forces, and join us\n               in eradicating the Zerg.",
+  "tr": "ZERATUL\nSe acabó, Judicator. Entrégate junto con el resto de tus fuerzas y únete a nosotros para erradicar a los zerg.",
+  "ref": "ZERATUL\nSe acabó, Judicator. Entrégate junto con el resto de tus fuerzas y ayúdanos a erradicar a los zerg."
+ },
+ {
+  "id": 22,
+  "type": "transmission",
+  "en": "          ALDARIS\n               I would sooner die, dark one, than tarnish the memory of Aiur by \n               joining with you. Your fate was sealed the moment your Matriarch\n               allied herself with the Queen of Blades! Those of us still loyal to \n               Aiur will never be slaves to Kerrigan and her Broods.",
+  "tr": "ALDARIS\nPreferiría morir antes que mancillar la memoria de Aiur uniéndome a vosotros, oscuro. ¡Vuestro sino quedó sellado cuando la Matriarca hizo el pacto con la Reina de Espadas! ¡Los que aún somos leales a Aiur jamás nos someteremos a Kerrigan y su prole!",
+  "ref": "ALDARIS\nPreferiría morir antes que mancillar la memoria de Aiur aliándome con los tétricos. ¡Vuestro sino quedó sellado cuando la Matriarca hizo el pacto con la Reina de Espadas! ¡Los que aún somos leales a Aiur jamás nos someteremos a Kerrigan y su prole!"
+ },
+ {
+  "id": 24,
+  "type": "transmission",
+  "en": "          ALDARIS\n               You can no longer afford to be so naive, Artanis. While you were\n               securing the crystals, I discovered that your Matriarch has been \n               harboring a dark secret! She has been manipulated by de-",
+  "tr": "ALDARIS\nYa no puedes permitirte el lujo de ser ingenuo, Artanis. Mientras recuperabais los cristales, ¡descubrí el oscuro secreto que vuestra Matriarca ha estado ocultando! Ha sido manipulada por de...",
+  "ref": "ALDARIS\nYa no puedes permitirte el lujo de ser ingenuo, Artanis. Mientras recuperabais los cristales, ¡descubrí el oscuro secreto que vuestra Matriarca ha estado ocultando! Está bajo el control de..."
+ },
+ {
+  "id": 26,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Kerrigan... What have you done?",
+  "tr": "ZERATUL\nKerrigan... ¿Qué has hecho?",
+  "ref": "ZERATUL\nKerrigan... ¿Qué has hecho?"
+ },
+ {
+  "id": 27,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I just cleaned up your mess, Protoss. Don't be so squeamish.",
+  "tr": "KERRIGAN\nArreglar vuestros problemas. Ahora no me vengas con lamentos, protoss.",
+  "ref": "KERRIGAN\nArreglar vuestros problemas. Ahora no me vengas con lamentos."
+ },
+ {
+  "id": 28,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Wretched creature! This was a Protoss matter; you had no right\n               to interfere! Begone from this world! You are no longer welcome\n               among us!",
+  "tr": "ZERATUL\n¡Miserable criatura! ¡Era asunto de los protoss, no tenías derecho a intervenir! ¡Márchate del planeta! ¡Ya no eres bienvenida entre nosotros!",
+  "ref": "ZERATUL\n¡Miserable criatura! ¡Era asunto de los protoss, no tenías derecho a intervenir! ¡Márchate del planeta! ¡Ya no eres bienvenida entre nosotros!"
+ },
+ {
+  "id": 30,
+  "type": "map_name",
+  "en": "UEDAIP xP7\n\nSpecial Credit - Iquare",
+  "tr": "UEDAIP xP7\n\nMención especial - Iquare",
+  "ref": "Aldaris"
+ },
+ {
+  "id": 34,
+  "type": "objectives",
+  "en": "PROTOSS 7: \"THE INSURGENT\"\n- Kill the traitor Aldaris.",
+  "tr": "PROTOSS 7: \"EL INSURGENTE\"\n- Matar a Aldaris, el traidor.",
+  "ref": "PROTOSS 7: \"EL INSURGENTE\"\n- Matar a Aldaris, el traidor."
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Be advised, Executor, our forces are divided.  Aldaris has taken\n               control of our templar warriors and Arbiters. It is possible that he\n               may even send Archons against us.",
+  "tr": "ARTANIS\nTen presente, Ejecutor, que nuestras fuerzas están divididas. Aldaris se ha hecho con el control de templarios y árbitros. Es posible que incluso envíe arcontes contra nosotros.",
+  "ref": "ARTANIS\nTen presente, Ejecutor, que nuestras fuerzas están divididas. Aldaris se ha hecho con el control de templarios y árbitros. Es posible que incluso envíe arcontes contra nosotros."
+ },
+ {
+  "id": 36,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Fear not, comrades, for we have Archons of our own! Should the\n               dire need arise, all Dark Templar may merge to become Dark \n               Archons. Though we sacrifice our warriors in doing so, only the \n               might of the Dark Archons can match the forces of Aldaris.",
+  "tr": "ZERATUL\nNo temáis, camaradas. ¡Nosotros también tenemos arcontes! Si es necesario, todos los templarios tétricos pueden fusionarse y convertirse en arcontes tétricos. Sacrificaríamos a nuestros guerreros, pero solo el poder de los arcontes tétricos puede igualar a las fuerzas de Aldaris.",
+  "ref": "ZERATUL\nNo temáis, camaradas. ¡Nosotros también tenemos arcontes! Si es necesario, nuestros templarios tétricos pueden fusionarse y convertirse en arcontes tétricos. Sacrificaríamos a nuestros guerreros, pero solo los arcontes tétricos pueden enfrentarse a las fuerzas de Aldaris."
+ },
+ {
+  "id": 48,
+  "type": "transmission",
+  "en": "          ALDARIS\n               You didn't think I'd be caught so easily did you, Executor?  You\n               have only destroyed a phantom.",
+  "tr": "ALDARIS\nNo creerías que me dejaría atrapar tan fácilmente, ¿verdad, Ejecutor? Solo has destruido a una alucinación.",
+  "ref": "ALDARIS\nNo creerías que me dejaría atrapar tan fácilmente, ¿verdad, Ejecutor? Solo has destruido a una alucinación."
+ },
+ {
+  "id": 50,
+  "type": "briefing_objectives",
+  "en": "- Kill the traitor Aldaris.",
+  "tr": "- Matar a Aldaris, el traidor.",
+  "ref": "- Matar a Aldaris, el traidor."
+ },
+ {
+  "id": 51,
+  "type": "briefing_transmission",
+  "en": "Congratulations, Executor. Your success has brought us the promise of hope against the Zerg. However, we face a new threat within our own ranks. In your absence, Judicator Aldaris and an entire legion of Khalai survivors from Aiur have begun an open revolt against us.",
+  "tr": "Mis felicitaciones, Ejecutor. Tu éxito trae la promesa de una esperanza contra los zerg. Sin embargo, una nueva amenaza ha surgido en nuestras filas. En tu ausencia, el Judicator Aldaris y toda una legión de supervivientes khalai de Aiur se han alzado abiertamente contra nosotros.",
+  "ref": "Mis felicitaciones, Ejecutor. Tu éxito trae la promesa de una victoria sobre los zerg. Sin embargo, una nueva amenaza ha surgido en nuestras filas. En tu ausencia, el judicator Aldaris y toda una legión de supervivientes khalai de Aiur se han alzado contra nosotros."
+ },
+ {
+  "id": 52,
+  "type": "briefing_transmission",
+  "en": "By the gods, this is ill news indeed! Why would Aldaris betray us so?",
+  "tr": "¡Por los dioses, tristes noticias! ¿Por qué nos ha traicionado Aldaris?",
+  "ref": "¡Por los dioses, tristes noticias! ¿Por qué nos ha traicionado Aldaris?"
+ },
+ {
+  "id": 53,
+  "type": "briefing_transmission",
+  "en": "He and his ilk believe that it was wrong to have abandoned Aiur and consorted with our people. Their prejudices have driven them to perpetuate the Conclave's sins against us! Even now, Aldaris and his loyalist templar forces are preparing to attack our Citadel.",
+  "tr": "Él y sus seguidores creen que abandonar Aiur y entablar relación con nuestro pueblo fue un error. ¡Sus prejuicios les han llevado a perpetuar los crímenes del Cónclave contra nosotros! En estos momentos, Aldaris y los templarios que le son leales se preparan para atacar la Ciudadela.",
+  "ref": "Él y sus seguidores creen que abandonar Aiur y entablar relación con nuestro pueblo fue un error. ¡Sus prejuicios les han llevado a perpetuar los crímenes del Cónclave contra nosotros! En estos momentos, Aldaris y los templarios que le son leales se preparan para atacar la Ciudadela."
+ },
+ {
+  "id": 56,
+  "type": "transmission",
+  "en": "          ALDARIS\n               Yet again, Executor, you destroy only a simulacrum of myself! You\n               believe me to be a traitor, but it is you and the Matriarch who will\n               usher our race to oblivion!",
+  "tr": "ALDARIS\nDe nuevo, ¡has destruido solo un simulacro de mí, Ejecutor! Sé que me crees un traidor, ¡pero sois la Matriarca y tú los que sumiréis nuestra raza en el olvido!",
+  "ref": "ALDARIS\nDe nuevo, ¡has destruido una de mis copias, Ejecutor! Sé que me crees un traidor, ¡pero sois la Matriarca y tú los que sumiréis nuestra raza en el olvido!"
+ },
+ {
+  "id": 57,
+  "type": "briefing_transmission",
+  "en": "I can scarcely believe this. As if the Zerg were not enough! Matriarch, are you certain of this?",
+  "tr": "Apenas puedo creerlo. ¡Como si no bastase con los zerg! Matriarca, ¿estás segura de esto?",
+  "ref": "Apenas puedo creerlo. ¡Como si no bastase con los zerg! Matriarca, ¿estás segura de esto?"
+ },
+ {
+  "id": 65,
+  "type": "briefing_transmission",
+  "en": "All too certain, young templar. Executor, as Matriarch of the Dark Templar and custodian of this world, I hereby order you to terminate Judicator Aldaris, and quell this untimely uprising without delay! There will be no dissent among us while the Zerg are poised to strike! ",
+  "tr": "Lo estoy, joven templario. Ejecutor, como Matriarca de los templarios tétricos y custodia de este planeta, te ordeno que acabes con el Judicator Aldaris y sofoques ese inoportuno alzamiento sin dilación. ¡No toleraré una insurrección estando los zerg a punto de atacar! ",
+  "ref": "Lo estoy, joven templario. Ejecutor, como Matriarca de los templarios tétricos y custodia de este planeta, te ordeno que acabes con el judicator Aldaris y sofoques ese inoportuno alzamiento sin dilación. ¡No toleraré una insurrección estando en guerra contra los zerg! "
+ },
+ {
+  "id": 66,
+  "type": "briefing_transmission",
+  "en": "There is something amiss here. The Matriarch has always been a wise and gentle soul. Though there is some merit in her decision, this is very unlike her.",
+  "tr": "Hay algo extraño en todo esto. La Matriarca siempre ha sido un alma sabia y bondadosa. Aunque su sentencia no carece de justificación, esto no es propio de ella.",
+  "ref": "Hay algo extraño en todo esto. La Matriarca siempre ha sido un alma sabia y bondadosa. Aunque su sentencia no carece de justificación, esto no es propio de ella."
+ },
+ {
+  "id": 67,
+  "type": "briefing_transmission",
+  "en": "That may well be... But right now we have a friend to kill. May Adun forgive us.",
+  "tr": "Puede que así sea... Pero, por ahora, tenemos un hermano al que matar. Que Adun nos perdone.",
+  "ref": "Puede que así sea... Pero, por ahora, tenemos un hermano al que matar. Que Adun nos perdone."
+ },
+ {
+  "id": 68,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 71,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               We have no time for this!",
+  "tr": "KERRIGAN\n¡No tenemos tiempo para esto!",
+  "ref": "KERRIGAN\n¡No tenemos tiempo para esto!"
+ },
+ {
+  "id": 87,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               It seems as though the templar Aldaris is not attacking us with his full might,\n               Executor. Perhaps there could be a peaceful solution to this conflict?",
+  "tr": "TEMPLARIO TÉTRICO\nParece que el templario Aldaris no nos ataca con toda su fuerza, Ejecutor. ¿Quizá pudiera haber una solución pacífica a este conflicto?"
+ },
+ {
+  "id": 94,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Aldaris, be reasonable! Kerrigan has changed. She no longer \n               seeks to enslave anyone. Do not force us to destroy you.",
+  "tr": "ARTANIS\n¡Aldaris, sé razonable! Kerrigan ha cambiado. Ya no pretende esclavizar a nadie. No nos obligues a destruirte."
+ },
+ {
+  "id": 100,
+  "type": "unit_name",
+  "en": "Protoss Arbiter",
+  "tr": "Árbitro protoss"
+ },
+ {
+  "id": 139,
+  "type": "transmission",
+  "en": "          ALDARIS\n               ABANDON YOUR FOOLISH QUEST!",
+  "tr": "ALDARIS\n¡ABANDONAD VUESTRA INSENSATA BÚSQUEDA!"
+ },
+ {
+  "id": 156,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Fine. I've done what I came here to do. I've insured the\n               destruction of the renegade Cerebrates, and I used you to do it.\n               Have fun, mighty Protoss... We'll be seeing each other again, \n               real soon...",
+  "tr": "KERRIGAN\nDe todas formas, ya he conseguido lo que quería. Me he asegurado de la destrucción de los cerebrados renegados, y para ello os he usado a vosotros. Que os divirtáis, poderosos protoss... Volveremos a vernos pronto...",
+  "ref": "KERRIGAN\nDe todas formas, ya he conseguido lo que quería: usaros como instrumento para destruir a los cerebrados renegados. Que os divirtáis, poderosos protoss... Volveremos a vernos pronto..."
+ },
+ {
+  "id": 239,
+  "type": "transmission",
+  "en": "          ALDARIS\n               It seems we must fend for ourselves...",
+  "tr": "ALDARIS\nParece que debemos valernos por nosotros mismos..."
+ },
+ {
+  "id": 241,
+  "type": "transmission",
+  "en": "          ALDARIS\n               We must stand resolute!",
+  "tr": "ALDARIS\n¡Debemos mantenernos firmes!"
+ },
+ {
+  "id": 243,
+  "type": "transmission",
+  "en": "          ALDARIS\n               It is as I feared...",
+  "tr": "ALDARIS\nEs como me temía..."
+ },
+ {
+  "id": 245,
+  "type": "transmission",
+  "en": "          ALDARIS\n               We should strike now!",
+  "tr": "ALDARIS\n¡Deberíamos atacar ahora!"
+ },
+ {
+  "id": 246,
+  "type": "transmission",
+  "en": "          ALDARIS\n               Unthinkable!",
+  "tr": "ALDARIS\n¡Impensable!"
+ },
+ {
+  "id": 247,
+  "type": "transmission",
+  "en": "          ALDARIS\n               You were warned, Executor...",
+  "tr": "ALDARIS\nSe te advirtió, Ejecutor..."
+ },
+ {
+  "id": 248,
+  "type": "transmission",
+  "en": "          ALDARIS\n               This is laughable.",
+  "tr": "ALDARIS\nEsto es ridículo."
+ },
+ {
+  "id": 263,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               It seems as though the templar Aldaris is not attacking us with his full\n               might, Executor. It might be wise not to provoke him.",
+  "tr": "TEMPLARIO TÉTRICO\nParece que el templario Aldaris no nos ataca con toda su fuerza, Ejecutor. Quizá sea prudente no provocarle."
+ }
+]

@@ -1,0 +1,260 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "True Colors",
+  "tr": "Traición",
+  "ref": "Traición"
+ },
+ {
+  "id": 2,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran",
+  "ref": "Destruir todos los edificios enemigos."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Khalai Protoss",
+  "tr": "Protoss khalai",
+  "ref": "Asaltantes de Raynor"
+ },
+ {
+  "id": 8,
+  "type": "briefing_objectives",
+  "en": "- Destroy the enemy bases.\n- Kill Duke.\n- Kill Fenix.",
+  "tr": "- Destruir las bases enemigas.\n- Matar a Duke.\n- Matar a Fénix.",
+  "ref": "- Destruir las bases enemigas.\n- Matar a Duke.\n- Matar a Fénix."
+ },
+ {
+  "id": 49,
+  "type": "briefing_transmission",
+  "en": "Cerebrate, Duran, the time has come to separate the chaff from the wheat.  Now that the UED's power base is broken on this world, only their forces on Char pose any significant threat to me.  It's time to move to the second phase of my plan.",
+  "tr": "Cerebrado, Duran, ha llegado el momento de separar el grano de la paja. Ahora que el poder del DUT está roto en este mundo, solo sus fuerzas en Char suponen una amenaza seria para mí. Es hora de pasar a la segunda fase de mi plan."
+ },
+ {
+  "id": 50,
+  "type": "briefing_transmission",
+  "en": "And what of your allies here on Korhal, my Queen?  What would you have done with them?",
+  "tr": "¿Y qué hay de tus aliados aquí, en Korhal, mi Reina? ¿Qué quieres hacer con ellos?"
+ },
+ {
+  "id": 51,
+  "type": "briefing_transmission",
+  "en": "They are of no further use to me.  Though they have proven themselves useful, it might be dangerous to allow them to live.  Without the services of General Duke, Mengsk will be easy to deal with.  But Raynor and Fenix are uncannily resourceful.  They must all be eradicated.  Cerebrate, I want both General Duke's and Fenix's bases destroyed.  Leave no one alive.",
+  "tr": "Ya no me sirven de nada. Aunque han demostrado ser útiles, sería peligroso dejarlos con vida. Sin los servicios del general Duke, Mengsk será fácil de manejar. Pero Raynor y Fénix tienen unos recursos asombrosos. Hay que exterminarlos a todos. Cerebrado, quiero que destruyas las bases del general Duke y de Fénix. No dejes a nadie con vida."
+ },
+ {
+  "id": 52,
+  "type": "briefing_transmission",
+  "en": "My Queen, if I may suggest a strategy?  Both the Protoss and Terran forces are resting after our previous victory.  If we attack immediately, while most of them are asleep and unaware, we can whittle down their defenses with relative ease!",
+  "tr": "Mi Reina, ¿me permites sugerirte una estrategia? Tanto los protoss como los terran están descansando después de nuestra victoria anterior. Si atacamos ahora mismo, mientras la mayoría duerme y no sospecha nada, ¡podremos minar sus defensas con relativa facilidad!"
+ },
+ {
+  "id": 53,
+  "type": "briefing_transmission",
+  "en": "Clever.  How long after our initial attack can we expect them to regroup and retaliate?",
+  "tr": "Astuto. ¿Cuánto tiempo pasará desde nuestro primer ataque hasta que se reagrupen y contraataquen?"
+ },
+ {
+  "id": 57,
+  "type": "briefing_transmission",
+  "en": "I'd say in about 3 minutes.",
+  "tr": "Yo diría que unos 3 minutos."
+ },
+ {
+  "id": 62,
+  "type": "briefing_transmission",
+  "en": "That only gives us enough time to launch a surprise attack against one base.  But it is a sound plan.  Cerebrate, feel free to launch your initial attack against either base.  Failure is not an option.  Slaughter them all in my name!",
+  "tr": "Eso solo nos da tiempo para lanzar un ataque sorpresa contra una base. Pero es un buen plan. Cerebrado, ataca primero la base que prefieras. El fracaso no es una opción. ¡Masacradlos a todos en mi nombre!"
+ },
+ {
+  "id": 65,
+  "type": "transmission",
+  "en": "          DUKE:\t\n               Well, well, well. If it isn't little Kerrigan. I had a feelin'\n               we'd be meetin' each other again. You've got a lot to\n               answer for, little girl.",
+  "tr": "DUKE:\t\nVaya, vaya, vaya. Pero si es la pequeña Kerrigan. Me daba en la nariz que volveríamos a vernos. Tienes mucho que explicar, niña."
+ },
+ {
+  "id": 66,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               General Duke. You know I always wanted to have you\n               killed. This is kind of exciting for me.",
+  "tr": "KERRIGAN:\nGeneral Duke. Sabes que siempre he querido verte muerto. Esto me resulta bastante emocionante."
+ },
+ {
+  "id": 67,
+  "type": "transmission",
+  "en": "          DUKE:\n               Do your worst then, girl. You ain't takin' Edmund Duke\n               without a fight!",
+  "tr": "DUKE:\nHaz lo peor que sepas, niña. ¡Edmund Duke no se rinde sin pelear!"
+ },
+ {
+  "id": 68,
+  "type": "transmission",
+  "en": "          MENGSK:\n               Kerrigan, you murdering bitch! We had a deal!",
+  "tr": "MENGSK:\n¡Kerrigan, maldita asesina! ¡Teníamos un trato!"
+ },
+ {
+  "id": 69,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               Oh, come on, Arcturus. Did you really think I'd allow you\n               to come into power again? You practically fed me to the\n               Zerg on Tarsonis! You're directly responsible for the hell\n               I've been through! Did you honestly think I'd let you get\n               away with that? ",
+  "tr": "KERRIGAN:\nVamos, Arcturus. ¿De verdad creías que te permitiría volver al poder? ¡Prácticamente me echaste a los zerg en Tarsonis! ¡Eres el responsable directo del infierno que he pasado! ¿Creías de verdad que iba a dejar que te salieras con la tuya?"
+ },
+ {
+  "id": 70,
+  "type": "transmission",
+  "en": "          MENGSK:\n               But you said revenge was secondary to defeating\n               the UED!",
+  "tr": "MENGSK:\n¡Pero dijiste que la venganza era secundaria frente a derrotar al DUT!"
+ },
+ {
+  "id": 71,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               I lied. I liberated this planet because it was the UED's \n               primary staging point, not because I was under any \n               obligation to you. I used you to destroy the Psi Disrupter. \n               And now that I've got my Broods back, you're no longer \n               necessary for my plans. I think I'll leave you here, \n               Arcturus, among the ashes of your precious Dominion. \n               I want you to live to see me rise to power. And I want\n               you to always remember in your most private moments\n               that it was you who turned me loose in the first place. \n",
+  "tr": "KERRIGAN:\nMentí. Liberé este planeta porque era el principal punto de reunión del DUT, no porque estuviera en deuda contigo. Te utilicé para destruir el disruptor psi. Y ahora que he recuperado mis proles, ya no me eres necesario. Creo que te dejaré aquí, Arcturus, entre las cenizas de tu preciado Dominio. Quiero que vivas para verme alcanzar el poder. Y quiero que recuerdes siempre, en tus momentos más íntimos, que fuiste tú quien me soltó en primer lugar."
+ },
+ {
+  "id": 72,
+  "type": "transmission",
+  "en": "          FENIX:\n               This is a betrayal, most foul, Kerrigan! We were fools to\n               have gone along with this charade! ",
+  "tr": "FÉNIX:\n¡Esto es una traición de lo más vil, Kerrigan! ¡Fuimos unos necios al seguir adelante con esta farsa!"
+ },
+ {
+  "id": 73,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               You're right, Fenix. I used you to get the job done, and\n               you played along just like I knew you would. You Protoss\n               are all so headstrong and predictable, you are your own\n               worst enemies.",
+  "tr": "KERRIGAN:\nTienes razón, Fénix. Os he utilizado para mis fines y me habéis seguido, como sabía que haríais. Los protoss sois tan impetuosos y previsibles... Sois vuestros peores enemigos."
+ },
+ {
+  "id": 74,
+  "type": "transmission",
+  "en": "          FENIX:\n               That's ironic. I can remember Tassadar teaching you a\n               very similar lesson on Char.",
+  "tr": "FÉNIX:\nQué irónico. Recuerdo que Tassadar te dio una lección muy parecida en Char."
+ },
+ {
+  "id": 75,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               I took that lesson to heart, Praetor. Now, are you ready \n               to die a second time?",
+  "tr": "KERRIGAN:\nLa tomé muy en serio, pretor. Y ahora, ¿estás listo para morir por segunda vez?"
+ },
+ {
+  "id": 76,
+  "type": "transmission",
+  "en": "          FENIX:\n               The Khala awaits me, Kerrigan. And although I am\n               prepared to face my destiny, you'll not find me\n               easy prey!",
+  "tr": "FÉNIX:\nLa Khala me espera, Kerrigan. Y aunque estoy preparado para afrontar mi destino, ¡no seré una presa fácil!"
+ },
+ {
+  "id": 77,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               Then that shall be your epitaph.",
+  "tr": "KERRIGAN:\nPues ese será tu epitafio."
+ },
+ {
+  "id": 78,
+  "type": "transmission",
+  "en": "          RAYNOR:\n               Fenix! No!",
+  "tr": "RAYNOR:\n¡Fénix! ¡No!"
+ },
+ {
+  "id": 79,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               What are you worried about, Jim? He died the way all\n               Protoss hope to: In combat!",
+  "tr": "KERRIGAN:\n¿De qué te preocupas, Jim? Ha muerto como todos los protoss desean: ¡en combate!"
+ },
+ {
+  "id": 80,
+  "type": "transmission",
+  "en": "          RAYNOR:\n               He died because you betrayed him. How many noble\n               souls do you need to consume before you're satisfied?\n               How many more people need to die before you realize\n               what you've become?",
+  "tr": "RAYNOR:\nHa muerto porque tú lo has traicionado. ¿Cuántas almas nobles vas a consumir antes de quedar satisfecha? ¿Cuánta gente más tiene que morir antes de que veas en qué te has convertido?"
+ },
+ {
+  "id": 81,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               You don't even know what you're talking about, Jim!",
+  "tr": "KERRIGAN:\n¡Ni siquiera sabes de qué estás hablando, Jim!"
+ },
+ {
+  "id": 82,
+  "type": "transmission",
+  "en": "          RAYNOR:\n               Don't I? I'll see you dead for this, Kerrigan. For Fenix\n               and all the others who got caught between you and\n               your mad quest for power!",
+  "tr": "RAYNOR:\n¿Que no? Te veré muerta por esto, Kerrigan. Por Fénix y por todos los demás que quedaron atrapados entre tú y tu demencial búsqueda de poder."
+ },
+ {
+  "id": 83,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               Tough talk, Jimmy. But I don't think you have what it\n               takes to be a killer.",
+  "tr": "KERRIGAN:\nMuy duro, Jimmy. Pero no creo que tengas lo que hay que tener para ser un asesino."
+ },
+ {
+  "id": 84,
+  "type": "transmission",
+  "en": "          RAYNOR:\n               It may not be tomorrow, darlin'. It may not even happen\n               with an army at my back. But rest assured: I'm the man \n               who's going to kill you some day. I'll be seein' you.",
+  "tr": "RAYNOR:\nQuizá no sea mañana, cariño. Quizá ni siquiera suceda con un ejército a mis espaldas. Pero ten por seguro que soy el hombre que te matará algún día. Nos veremos."
+ },
+ {
+  "id": 86,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing.",
+  "tr": "\n\n          Fin del informe.",
+  "ref": "Cerebrado, Duran, ha llegado el momento de hacer una criba. Ahora que hemos destruido la base del poder del DUT en este mundo, solo queda la amenaza de las fuerzas de Char. Es hora de pasar a la segunda fase de mi plan."
+ },
+ {
+  "id": 112,
+  "type": "transmission",
+  "en": "          CIVILIAN:\n               How y'all doin?",
+  "tr": "CIVIL:\n¿Qué tal, gente?"
+ },
+ {
+  "id": 113,
+  "type": "transmission",
+  "en": "          CIVILIAN:\n               What's up?",
+  "tr": "CIVIL:\n¿Qué hay?"
+ },
+ {
+  "id": 121,
+  "type": "unit_name",
+  "en": "Kerrigan",
+  "tr": "Kerrigan",
+  "ref": "Kerrigan"
+ },
+ {
+  "id": 128,
+  "type": "transmission",
+  "en": "          MARINE:\n               All units prepare for retaliation! Kerrigan caught us with\n               our pants down, but it's time to start givin' some back!",
+  "tr": "SOLDADO:\n¡A todas las unidades, preparaos para contraatacar! ¡Kerrigan nos ha pillado en bragas, pero ya es hora de devolverle la jugada!",
+  "ref": "SOLDADO:\n¡A todas las unidades, preparaos para contraatacar! ¡Kerrigan nos ha pillado en bragas, pero ya es hora de devolverle la jugada!"
+ },
+ {
+  "id": 129,
+  "type": "transmission",
+  "en": "         KERRIGAN:\n               Continue your attack, Cerebrate. Their defenses won't\n               last long against us.",
+  "tr": "KERRIGAN:\nSigue atacando, cerebrado. Sus defensas no durarán mucho más.",
+  "ref": "KERRIGAN:\nSigue atacando, cerebrado. Sus defensas no durarán mucho más."
+ },
+ {
+  "id": 135,
+  "type": "map_name",
+  "en": "UEDAIP xZ5\n\nSpecial Credit - Butane Boss",
+  "tr": "",
+  "ref": "RAYNOR:\nHa muerto porque tú lo has traicionado. ¿Cuántas almas nobles vas a consumir antes de quedar satisfecha? ¿Cuánta gente más tiene que morir antes de que veas en qué te has convertido?"
+ },
+ {
+  "id": 137,
+  "type": "objectives",
+  "en": "ZERG 5: \"TRUE COLORS\"\n- Destroy the enemy bases.\n- Kill Duke.\n- Kill Fenix.",
+  "tr": "ZERG 5: \"TRAICIÓN\"\n- Destruir las bases enemigas.\n- Matar a Duke.\n- Matar a Fénix.",
+  "ref": "KERRIGAN:\nTienes razón, Fénix. Os he utilizado para mis fines y me habéis seguido, como sabía que haríais. Los protoss sois tan impetuosos y previsibles... Sois vuestros peores enemigos."
+ },
+ {
+  "id": 147,
+  "type": "transmission",
+  "en": "          KERRIGAN:\n               It is done, Cerebrate. They've all been destroyed. Let\n               us return to Tarsonis to rest. For the first time since my \n               transfiguration I am wearied of the slaughter.",
+  "tr": "KERRIGAN:\nYa está, cerebrado. Hemos acabado con todos. Regresemos a Tarsonis para descansar. Es la primera vez que el combate me deja agotada desde que me transformé.",
+  "ref": "KERRIGAN:\nYa está, cerebrado. Hemos acabado con todos. Regresemos a Tarsonis para descansar. Es la primera vez que el combate me deja agotada desde que me transformé."
+ }
+]

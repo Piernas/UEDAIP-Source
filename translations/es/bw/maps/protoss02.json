@@ -1,0 +1,207 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "The Dunes of Shakuras",
+  "tr": "Las dunas de Shakuras",
+  "ref": "Las dunas de Shakuras"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Comments",
+  "tr": "Comentarios",
+  "ref": "Comentarios"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Protoss Warband",
+  "tr": "Guerreros protoss",
+  "ref": "Guerreros protoss"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados",
+  "ref": "Zerg renegados"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Protoss Refugees",
+  "tr": "Refugiados protoss",
+  "ref": "Refugiados protoss"
+ },
+ {
+  "id": 8,
+  "type": "objectives",
+  "en": "PROTOSS 2: \"DUNES OF SHAKURAS\"\nEradicate the Zerg infestation:\n- Destroy all Zerg production structures",
+  "tr": "PROTOSS 2: \"LAS DUNAS DE SHAKURAS\"\nErradicar la infestación zerg:\n- Destruir todas las estructuras de producción zerg"
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR \n               Adun Toridas, Zeratul! Glad I am to see that\n               you've returned home after these many decades. \n               But the strange guests that have followed you \n               here seem ill-tempered.",
+  "tr": "TEMPLARIO TÉTRICO\n¡Adun Toridas, Zeratul! Me alegra verte volver a casa tras tantas décadas. Pero los extraños seres que te han seguido parecen tener mala disposición.",
+  "ref": "TEMPLARIO TÉTRICO\n¡Adun Toridas, Zeratul! Me alegra verte volver a casa tras tantas décadas. Pero los extraños seres que te han seguido parecen tener mala disposición."
+ },
+ {
+  "id": 20,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Well met, my brother! Indeed, these creatures known \n               as the Zerg have no regard for the sanctity of life. \n               Once we have secured this area, I shall tell you \n               everything I know about them in council.",
+  "tr": "ZERATUL\n¡Bien hallado, hermano mío! En efecto, estos seres llamados zerg no tienen el menor respeto por la vida. Cuando hayamos asegurado la zona, os contaré todo lo que sé acerca de ellos.",
+  "ref": "ZERATUL\n¡Bien hallado, hermano mío! En efecto, estos seres llamados zerg no tienen el menor respeto por la vida. Cuando hayamos asegurado la zona, os contaré todo lo que sé acerca de ellos."
+ },
+ {
+  "id": 32,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Executor! We have received a transmission from Raynor \n               and Fenix! They are still alive, and are fighting to retake \n               the warp gate on Aiur! We must secure the gate on this \n               side without delay!",
+  "tr": "ARTANIS\n¡Ejecutor! ¡Hemos recibido una transmisión de Fénix y Raynor! ¡Siguen con vida y están luchando por recuperar el control del portal de Aiur! ¡Debemos asegurar el portal desde este lado!",
+  "ref": "ARTANIS\n¡Ejecutor! ¡Hemos recibido una transmisión de Fénix y Raynor! ¡Siguen con vida y están luchando por recuperar el control del portal de Aiur! ¡Debemos asegurar el portal desde este lado!"
+ },
+ {
+  "id": 34,
+  "type": "text",
+  "en": "          NEW MISSION OBJECTIVE:\n               - Destroy the Zerg base.",
+  "tr": "          OBJETIVO ADICIONAL DE LA MISIÓN:\n               - Destruir la base zerg.",
+  "ref": "- Establecer una base y encontrar\n  a los templarios tétricos."
+ },
+ {
+  "id": 35,
+  "type": "briefing_transmission",
+  "en": "En Taro Tassadar, Executor. The survivors from Aiur have made it safely through the gate. Yet, amidst the chaos of our retreat we lost contact with Fenix and Raynor. I fear that they may have been overrun by the Zerg.",
+  "tr": "En Taro Tassadar, Ejecutor. Los supervivientes de Aiur han atravesado el portal sanos y salvos. Sin embargo, en nuestra caótica huida hemos perdido contacto con Fénix y Raynor. Temo que hayan caído ante los zerg.",
+  "ref": "En Taro Tassadar, Ejecutor. Los supervivientes de Aiur han atravesado el portal sanos y salvos. Sin embargo, en nuestra caótica huida hemos perdido contacto con Fénix y Raynor. Temo que hayan caído ante los zerg."
+ },
+ {
+  "id": 36,
+  "type": "briefing_transmission",
+  "en": "Fear not, Artanis. Fenix is as stalwart a warrior as I have ever known, and the Terran Raynor has proven himself to be highly resourceful in the past. I for one believe that they made it here safely. But while we wait for word from them, we must reconnoiter the surrounding area and find a suitable location for a more permanent settlement. Once we're situated we can begin to search for the Dark Templar.",
+  "tr": "No temas, Artanis. Fénix es el guerrero más valiente que jamás haya conocido, y el terran Raynor ha mostrado su valía en numerosas ocasiones. Yo, por mi parte, creo que han llegado sanos y salvos. Pero, mientras esperamos noticias suyas, debemos explorar los alrededores y encontrar un lugar adecuado para instalarnos de forma permanente. Una vez asentados, podremos empezar a buscar a los templarios tétricos.",
+  "ref": "No temas, Artanis. Fénix es el guerrero más valiente que jamás haya conocido, y el terran Raynor ha mostrado su valía en numerosas ocasiones. Sé que han conseguido escapar indemnes. Pero, mientras esperamos noticias suyas, debemos explorar los alrededores y encontrar un lugar para instalarnos de forma permanente. Una vez asentados, podremos empezar a buscar a los templarios tétricos."
+ },
+ {
+  "id": 37,
+  "type": "map_name",
+  "en": "UEDAIP xP2",
+  "tr": "",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 76,
+  "type": "objectives",
+  "en": "PROTOSS 2: \"DUNES OF SHAKURAS\"\n- Establish a base and find the Dark Templar.",
+  "tr": "PROTOSS 2: \"LAS DUNAS DE SHAKURAS\"\n- Establecer una base y encontrar a los templarios tétricos.",
+  "ref": "PROTOSS 2: \"LAS DUNAS DE SHAKURAS\"\n- Establecer una base y encontrar a los\n  templarios tétricos."
+ },
+ {
+  "id": 77,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Executor, my crew and I will remain here on Aiur and shut \n               the gate down on this side. It's the only way to make sure \n               that the Zerg won't send more reinforcements to Shakuras.",
+  "tr": "RAYNOR\nEjecutor, mis hombres y yo nos quedaremos en Aiur y cerraremos el portal desde este lado. Es la única manera de garantizar que los zerg no enviarán más refuerzos a Shakuras.",
+  "ref": "RAYNOR\nEjecutor, mis hombres y yo nos quedaremos en Aiur y cerraremos el portal desde este lado. Es la única manera de garantizar que los zerg no enviarán más refuerzos a Shakuras."
+ },
+ {
+  "id": 84,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               I am sure the Matriarch will be eager to hear \n               your tale as well.",
+  "tr": "TEMPLARIO TÉTRICO\nEstoy seguro de que la Matriarca también ansía oír tu relato.",
+  "ref": "TEMPLARIO TÉTRICO\nEstoy seguro de que la Matriarca también ansía oír tu relato."
+ },
+ {
+  "id": 92,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Executor! There are Zerg on Shakuras! \n               They must have taken control of the warp gate\n               on Aiur!",
+  "tr": "ARTANIS\n¡Ejecutor! ¡Hay zerg en Shakuras! ¡Deben de haberse hecho con el control del portal de Aiur!",
+  "ref": "ARTANIS\n¡Ejecutor! ¡Hay zerg en Shakuras! ¡Deben de haberse hecho con el control del portal de Aiur!"
+ },
+ {
+  "id": 97,
+  "type": "transmission",
+  "en": "          ARTANIS\n               There is no sign of Fenix or Raynor. They must still be on Aiur!",
+  "tr": "ARTANIS\nNo hay señales de Fénix y Raynor. ¡Deben de seguir en Aiur!",
+  "ref": "ARTANIS\nNo hay señales de Fénix y Raynor. ¡Deben de seguir en Aiur!"
+ },
+ {
+  "id": 103,
+  "type": "transmission",
+  "en": "          ARTANIS\n               You will be hopelessly outnumbered, and once the gate \n               is shut down  there will be no one to save you should you \n               be overrun.",
+  "tr": "ARTANIS\nOs veréis superados en número y, cuando el portal se cierre, no habrá quien os salve de vuestro aciago fin.",
+  "ref": "ARTANIS\nOs veréis superados en número y, cuando el portal se cierre, no habrá quien os salve de vuestro aciago fin."
+ },
+ {
+  "id": 104,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Yeah, well... I'm a man of action. What can I say?",
+  "tr": "RAYNOR\nSí, bueno... Me va la marcha, ¿qué puedo decir?",
+  "ref": "RAYNOR\nSí, bueno... Me va la marcha, ¿qué puedo decir?"
+ },
+ {
+  "id": 108,
+  "type": "transmission",
+  "en": "         FENIX\n               I shall remain with Raynor as well, Executor. My duty is to \n               Aiur, after all.",
+  "tr": "FÉNIX\nYo me quedaré junto a Raynor, Ejecutor. A fin de cuentas, me debo a Aiur.",
+  "ref": "FÉNIX\nYo me quedaré junto a Raynor, Ejecutor. A fin de cuentas, me debo a Aiur."
+ },
+ {
+  "id": 112,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Farewell then, brave warriors. We will send through all \n               the troops we can spare.",
+  "tr": "ARTANIS\nBuena suerte, pues, valientes guerreros. Os enviaremos todas las tropas que podamos.",
+  "ref": "ARTANIS\nBuena suerte, pues, valientes guerreros. Os enviaremos todas las tropas que podamos."
+ },
+ {
+  "id": 113,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Thanks. You kids just remember to play nice from now on, \n               ok? Wish us luck.\n",
+  "tr": "RAYNOR\nGracias. Portaos bien en nuestra ausencia, niños. Y deseadnos suerte.",
+  "ref": "RAYNOR\nGracias. Portaos bien en nuestra ausencia, niños. Y deseadnos suerte."
+ },
+ {
+  "id": 116,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               Neraz Gulio",
+  "tr": "TEMPLARIO TÉTRICO\nNeraz Gulio",
+  "ref": "TEMPLARIO TÉTRICO\nNeraz Gulio."
+ },
+ {
+  "id": 117,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               Ner'mah!",
+  "tr": "TEMPLARIO TÉTRICO\n¡Ner'Mah!",
+  "ref": "TEMPLARIO TÉTRICO\n¡Ner'Mah!"
+ },
+ {
+  "id": 140,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               Zerashk gulida!",
+  "tr": "TEMPLARIO TÉTRICO\n¡Zerashk gulida!",
+  "ref": "TEMPLARIO TÉTRICO\n¡Zerashk gulida!"
+ },
+ {
+  "id": 164,
+  "type": "briefing_objectives",
+  "en": "- Establish a base and find the Dark Templar.",
+  "tr": "- Establecer una base y encontrar a los templarios tétricos."
+ },
+ {
+  "id": 165,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 172,
+  "type": "unit_name",
+  "en": "Zerg Pioneer Hatchery",
+  "tr": "Criadero zerg pionero"
+ },
+ {
+  "id": 182,
+  "type": "transmission",
+  "en": "          ARTANIS\n               You will be hopelessly outnumbered, and once the gate \n               is shut down, there will be no one to save you should you \n               be overrun.",
+  "tr": "ARTANIS\nOs veréis superados en número y, cuando el portal se cierre, no habrá quien os salve de vuestro aciago fin."
+ }
+]

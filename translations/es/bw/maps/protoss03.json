@@ -1,0 +1,258 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Legacy of the Xel'naga",
+  "tr": "El legado de los Xel'Naga",
+  "ref": "El legado de los Xel'Naga"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Khalai Refugees",
+  "tr": "Refugiados khalai",
+  "ref": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Matriarch",
+  "tr": "Flota de la Matriarca",
+  "ref": "Flota de la Matriarca"
+ },
+ {
+  "id": 32,
+  "type": "unit_name",
+  "en": "Karu",
+  "tr": "Karu"
+ },
+ {
+  "id": 38,
+  "type": "briefing_transmission",
+  "en": "I am Raszagal, Matriarch of the Dark Templar, and I welcome you and your companions to our world. Zeratul has informed me of the fall of Aiur, and I am deeply grieved. I am one of the few Dark Templar old enough to remember our ancestral home with clarity. Yet, no matter how tragic the circumstances, it is clear that fortune has reunited our people. \n\nWe Dark Templar will never forget our banishment from Aiur, nor the Conclave's sins against us. But you and your companions are no longer of the Conclave. The example set by your fallen hero, Tassadar, has shown you that when the light and dark sides of our energies are united, our power is undeniable.",
+  "tr": "Soy Raszagal, Matriarca de los templarios tétricos, y te doy la bienvenida a ti y a tus compañeros a nuestro mundo. Zeratul me ha informado de la caída de Aiur y me siento profundamente apenada. Soy una de los pocos templarios tétricos lo bastante mayores como para recordar con claridad nuestro hogar ancestral. Sin embargo, por trágicas que sean las circunstancias, es evidente que el destino ha vuelto a reunir a nuestros pueblos. \n\nLos templarios tétricos jamás olvidaremos nuestro destierro de Aiur ni los pecados que el Cónclave cometió contra nosotros. Pero tú y tus compañeros ya no pertenecéis al Cónclave. El ejemplo de vuestro héroe caído, Tassadar, os ha demostrado que, cuando se unen la luz y la oscuridad de nuestras energías, nuestro poder es innegable."
+ },
+ {
+  "id": 39,
+  "type": "briefing_transmission",
+  "en": "But Matriarch, the Zerg who have followed us here are unlike any enemy the Protoss have ever known!",
+  "tr": "Pero, Matriarca, ¡los zerg que nos han seguido hasta aquí no se parecen a ningún enemigo que los protoss hayan conocido jamás!"
+ },
+ {
+  "id": 46,
+  "type": "briefing_transmission",
+  "en": "You speak the truth, Judicator. And yet, there lies a dormant power here that can help us to scour the Zerg from Shakuras forever. Long ago, we Dark Templar were a nomadic people. But when we found a remarkable monument upon this world, we decided to remain here to study it. We discovered that the enormous structure is actually an ancient Xel'Naga Temple, dedicated to the race that sired us all. The Temple is situated above a nexus of powerful cosmic energies. If we were to access those energies...",
+  "tr": "Dices la verdad, Judicator. Y, sin embargo, aquí yace un poder latente que puede ayudarnos a expulsar a los zerg de Shakuras para siempre. Hace mucho, los templarios tétricos éramos un pueblo nómada. Pero, al descubrir un monumento extraordinario en este mundo, decidimos quedarnos a estudiarlo. Descubrimos que la enorme estructura es, en realidad, un antiguo templo xel'naga, dedicado a la raza que nos engendró a todos. El Templo se alza sobre un nexo de poderosas energías cósmicas. Si pudiéramos acceder a esas energías..."
+ },
+ {
+  "id": 48,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 81,
+  "type": "transmission",
+  "en": "          ARTANIS\n               Executor! Our weapons are having little effect on this cerebrate!\n               How are we to destroy these vile creatures?",
+  "tr": "ARTANIS\n¡Ejecutor! ¡Nuestras armas apenas hacen mella en este cerebrado! ¿Cómo vamos a destruir a estas viles criaturas?"
+ },
+ {
+  "id": 83,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Remember, young Templar, cerebrates can be killed only by Dark\n               Templar weapons and energies.  My brethren will make short work\n               of any cerebrate!",
+  "tr": "ZERATUL\nRecuerda, joven templario: los cerebrados solo pueden morir a manos de las armas y energías de los templarios tétricos. ¡Mis hermanos acabarán en un abrir y cerrar de ojos con cualquier cerebrado!"
+ },
+ {
+  "id": 90,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Executor, our sensors show that the two Cerebrates are surrounded\n               by spore colonies.  We will deploy our Corsairs to compensate for \n               their defenses.",
+  "tr": "ZERATUL\nEjecutor, nuestros sensores indican que los dos cerebrados están rodeados de colonias de esporas. Desplegaremos nuestros corsarios para compensar sus defensas."
+ },
+ {
+  "id": 96,
+  "type": "objectives",
+  "en": "PROTOSS 3: \"LEGACY OF THE XEL'NAGA\"\n- Destroy the Zerg cerebrates.\n\nOPTIONAL OBJECTIVE\n- Repower and maintain abandoned Protoss structures for future use.",
+  "tr": "PROTOSS 3: \"EL LEGADO DE LOS XEL'NAGA\"\n- Destruir a los cerebrados zerg.\n\nOBJETIVO ADICIONAL\n- Reactivar y mantener las estructuras protoss abandonadas para su uso futuro."
+ },
+ {
+  "id": 139,
+  "type": "unit_name",
+  "en": "Aldaris",
+  "tr": "Aldaris"
+ },
+ {
+  "id": 160,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Well done, mighty Protoss! I'm glad to see that you all are as \n               violent as ever.",
+  "tr": "KERRIGAN\n¡Bien hecho, poderosos protoss! Me alegra ver que seguís siendo tan violentos como siempre."
+ },
+ {
+  "id": 162,
+  "type": "transmission",
+  "en": "          ZERATUL\n              Kerrigan! What mockery is this?",
+  "tr": "ZERATUL\n¡Kerrigan! ¿A qué viene esta burla?"
+ },
+ {
+  "id": 164,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Relax, warriors. Despite what you may think, I haven't come here\n               to fight you.",
+  "tr": "KERRIGAN\nTranquilos, guerreros. Pese a lo que podáis pensar, no he venido aquí a luchar contra vosotros."
+ },
+ {
+  "id": 167,
+  "type": "transmission",
+  "en": "          ALDARIS\n               This is laughable! Do you truly expect us to believe that your \n               intentions here are honorable? That these Zerg here are not \n               under your sway?",
+  "tr": "ALDARIS\n¡Esto es risible! ¿De verdad esperas que creamos que tus intenciones aquí son honorables? ¿Que estos zerg no están bajo tu influjo?"
+ },
+ {
+  "id": 169,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Look, the Cerebrates you've killed were my enemies as well. If you\n               let me explain, I'm sure you'll understand tha-",
+  "tr": "KERRIGAN\nMirad, los cerebrados que habéis matado también eran enemigos míos. Si me dejáis explicároslo, seguro que entenderéis que..."
+ },
+ {
+  "id": 171,
+  "type": "transmission",
+  "en": "          ZERATUL\n               You are the enemy of all who live, Kerrigan.  What makes you think\n               we would have anything to do with you?",
+  "tr": "ZERATUL\nEres la enemiga de todo ser vivo, Kerrigan. ¿Qué te hace pensar que querríamos tener algo que ver contigo?"
+ },
+ {
+  "id": 173,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Because, Zeratul, I bring news of an event that threatens us all. If\n               you'd be so good as to escort me back to your Citadel, I'll tell you\n               everything I know.",
+  "tr": "KERRIGAN\nPorque, Zeratul, traigo noticias de un suceso que nos amenaza a todos. Si tuvieras la bondad de escoltarme hasta vuestra Ciudadela, os contaré todo lo que sé."
+ },
+ {
+  "id": 175,
+  "type": "transmission",
+  "en": "          RASZAGAL\n               Very well, Kerrigan. We shall hear what you have to say. But be\n               warned: We will not suffer your treachery here.",
+  "tr": "RASZAGAL\nMuy bien, Kerrigan. Escucharemos lo que tengas que decir. Pero ten cuidado: no toleraremos aquí tu traición."
+ },
+ {
+  "id": 200,
+  "type": "briefing_transmission",
+  "en": "Then we should strike now while the Zerg still muster their forces!",
+  "tr": "Entonces deberíamos atacar ahora, ¡mientras los zerg aún reúnen sus fuerzas!"
+ },
+ {
+  "id": 201,
+  "type": "briefing_transmission",
+  "en": "Alas, we cannot. In order to properly channel the energies of the Temple, we will need the twin crystals, Uraj and Khalis, that legends say were separated many ages ago. The Uraj is laced with pure Templar energies, while the Khalis is comprised of Dark Templar energy. Only by using these two crystals in unison, can we hope to channel the potent energies of the Temple.",
+  "tr": "Por desgracia, no podemos. Para canalizar adecuadamente las energías del Templo, necesitaremos los cristales gemelos, Uraj y Khalis, que según las leyendas fueron separados hace eras. El Uraj está imbuido de pura energía templaria, mientras que el Khalis se compone de energía de los templarios tétricos. Solo usando ambos cristales al unísono podremos aspirar a canalizar las poderosas energías del Templo."
+ },
+ {
+  "id": 202,
+  "type": "briefing_transmission",
+  "en": "Then it is clear that we must retrieve these crystals wherever they may be.",
+  "tr": "Entonces es evidente que debemos recuperar esos cristales dondequiera que estén."
+ },
+ {
+  "id": 203,
+  "type": "briefing_transmission",
+  "en": "Agreed. But first, we must deal with the Zerg and their two Cerebrates who have already taken up station around the Temple itself. To arms, my children! Scour the Temple grounds of this foul infestation!",
+  "tr": "De acuerdo. Pero antes debemos ocuparnos de los zerg y de los dos cerebrados que ya se han apostado en el propio Templo. ¡A las armas, hijos míos! ¡Limpiad los terrenos del Templo de esta repugnante infestación!"
+ },
+ {
+  "id": 205,
+  "type": "transmission",
+  "en": "          OPTIONAL MISSION OBJECTIVE\n             - Repower and fortify abandoned Protoss structures for future use.",
+  "tr": "OBJETIVO ADICIONAL DE LA MISIÓN:\n- Reactivar y fortificar las estructuras protoss abandonadas para su uso futuro."
+ },
+ {
+  "id": 207,
+  "type": "transmission",
+  "en": "          TIP\n             - To fortify installations, place and maintain 2 Photon Cannons near them.",
+  "tr": "CONSEJO\n- Para fortificar las instalaciones, coloca y mantén 2 cañones de fotones cerca de ellas."
+ },
+ {
+  "id": 208,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Zerg cerebrates.",
+  "tr": "- Destruir a los cerebrados zerg."
+ },
+ {
+  "id": 214,
+  "type": "map_name",
+  "en": "UEDAIP xP3\n\nSpecial Credit - GameTek Canada",
+  "tr": "UEDAIP xP3\n\nMención especial - GameTek Canada"
+ },
+ {
+  "id": 219,
+  "type": "text",
+  "en": "Scout reinforcements saved!",
+  "tr": "¡Refuerzos de exploradores conservados!"
+ },
+ {
+  "id": 220,
+  "type": "text",
+  "en": "Bridge fortifications saved!",
+  "tr": "¡Fortificaciones del puente conservadas!"
+ },
+ {
+  "id": 221,
+  "type": "text",
+  "en": "Stronger allies saved!",
+  "tr": "¡Aliados más fuertes conservados!"
+ },
+ {
+  "id": 222,
+  "type": "text",
+  "en": "Gateways saved!",
+  "tr": "¡Accesos conservados!"
+ },
+ {
+  "id": 223,
+  "type": "text",
+  "en": "Zealots saved!",
+  "tr": "¡Fanáticos conservados!"
+ },
+ {
+  "id": 224,
+  "type": "text",
+  "en": "Stronger robotics saved!",
+  "tr": "¡Robótica mejorada conservada!"
+ },
+ {
+  "id": 225,
+  "type": "text",
+  "en": "Bonus Vespene saved!",
+  "tr": "¡Vespeno adicional conservado!"
+ },
+ {
+  "id": 226,
+  "type": "text",
+  "en": "Templar saved!",
+  "tr": "¡Templarios conservados!"
+ },
+ {
+  "id": 227,
+  "type": "text",
+  "en": "Fleet Beacon saved!",
+  "tr": "¡Baliza de flota conservada!"
+ },
+ {
+  "id": 228,
+  "type": "objectives",
+  "en": "PROTOSS 3: \"LEGACY OF THE XEL'NAGA\"\n- Destroy the Zerg cerebrates.",
+  "tr": "PROTOSS 3: \"EL LEGADO DE LOS XEL'NAGA\"\n- Destruir a los cerebrados zerg."
+ },
+ {
+  "id": 229,
+  "type": "text",
+  "en": "          TIP\n               As fallen Dark Templar, Revenants are also able to kill cerebrates\n               with their melee Warp Blades.",
+  "tr": "          CONSEJO\n               Como templarios tétricos caídos, los renacidos también pueden matar cerebrados con sus cuchillas de distorsión en combate cuerpo a cuerpo."
+ },
+ {
+  "id": 231,
+  "type": "transmission",
+  "en": "          HINT\n               Argus Talisman, researched in Templar Archives, can give Nerazim units\n               (Dark Templar, Revenants, Corsairs, Zealots) Health regeneration.",
+  "tr": "CONSEJO\nEl talismán de argus, investigado en los archivos templarios, puede otorgar regeneración de salud a las unidades nerazim (templarios tétricos, renacidos, corsarios, fanáticos)."
+ }
+]
