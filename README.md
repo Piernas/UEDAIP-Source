@@ -40,12 +40,15 @@ translations/<lang>/
   <branch>/                     bw, vanilla, beyond
     maps/<mission>.json         [{id, type, en, tr, ref}]
     briefing/<mission>.json     {English: translation} for briefing.ini choices
-    rez_lines.json              rez/*.txt (establishing shots, epilogues)
+    rez_lines.json              {English line: translation} for rez/*.txt and
+                                campaign/**/rez/*.txt (load screens, epilogues)
     stat_txt.official.json      official translation of unchanged stat_txt strings
     stat_txt.json               translation of strings the mod changed or added
     stat_txt.pending.json       work list: changed/added strings with "ref"
-    tips_txt.*                  same for loading tips
-    rez_json/RC3.json           {Key: raw value} for rez/RC3.json
+    tips_txt.*, GLUHIST.*, network.*   same for the other rez/*.xml (vanilla has
+                                GLUHIST = mission list, network = side names)
+    rez_json/RC3.json           {Key: raw value} for rez/RC3.json (campaign menu)
+    ini_terms.json              term replacements in samase/mtl.ini tooltips
     remove.json                 mod files to delete (voice copies)
 .github/workflows/rebuild.yml   CI: rebuild the output branches on upstream updates
 ```
@@ -75,13 +78,58 @@ Two layouts:
 - 'replace' (default): the English files are overwritten and the voice copies in
   'remove.json' are deleted. The result is a mod in that language only.
 - 'locale': the English files are untouched; translated copies go to
-  'locales/<locale>/Assets/<same path>' (maps, briefing.ini, rez/). The game loads them
-  only when it runs in that language (tested with esES), so every language can ship
-  inside the same mod. 'remove.json' cannot be applied this way: those voice copies
-  have to be removed from the mod itself.
+  'locales/<locale>/Assets/<same path>'. The game loads them only when it runs in that
+  language, so every language can ship inside the same mod. 'remove.json' cannot be
+  applied this way: those voice copies have to be removed from the mod itself.
 
-'--fake-gpu-mem' is needed when launching through samase: without it the game may
-report too little video memory and grey out the HD graphics option.
+What was tested in game from 'locales/esES/Assets/' (StarCraft: Remastered 1.23.10,
+game in Spanish, mod launched with samase):
+
+| File | Loaded from the locale folder |
+|---|---|
+| 'campaign/**/staredit/scenario.chk' (maps) | yes |
+| 'campaign/**/staredit/briefing.ini' (samase briefing choices) | yes |
+| 'rez/*.txt' (load screens, epilogues) | yes |
+| 'rez/stat_txt.xml', 'rez/tips_txt.xml' | yes |
+| 'samase/mtl.ini' (unit panel tooltips) | yes |
+| 'campaign/**/rez/pre_mission*.txt' (vanilla load screens) | not tested yet |
+| 'rez/RC3.json', 'rez/GLUHIST.*', 'rez/network.xml' | not tested yet |
+
+## Testing in game
+
+UEDAIP runs through samase, the StarCraft modloader by neivv: it starts the installed
+'StarCraft.exe' and makes it read the mod folder first, without touching the install.
+sezam (github.com/BoneHorror/sezam) is a small GUI around it.
+
+```
+samase64.exe --no-debug --fake-gpu-mem <path to UEDAIP-Source>
+```
+
+- '--no-debug' hides samase's debug overlay.
+- '--fake-gpu-mem' is needed: launched through samase the game reports too little video
+  memory and greys out "HD graphics" (and with it widescreen and the related options),
+  even on a card with plenty of memory. Without HD the mod shows its classic SD sprites,
+  whose colours depend on the tileset palette.
+
+## Pitfalls found
+
+- **A stray backslash in 'stat_txt' breaks samase's mtl.dll.** samase converts
+  'rez/stat_txt.xml' to JSON at start-up; a lone '\' makes that JSON invalid and the
+  tooltips of the unit panel show '???' instead of every upgrade/weapon name. Blizzard's
+  own esES 'stat_txt.json' has such a typo ('Ragnasaurio\\00Planeta de ceniza', a
+  literal '\00' instead of '\u0000'); 'official.py' treats it as a separator.
+- **Per-mission load screens (vanilla).** Besides 'rez/*.txt', the vanilla branch has
+  'campaign/<campaign>/<mission>/rez/pre_mission*.txt'; 'rez_lines.json' covers both.
+- **Fixed English words in mtl.dll.** The size and damage type in the tooltips
+  ('{armor_type}': Small/Medium/Large, '{damage_type}': Normal/Explosive/Concussive) are
+  written inside the plugin, not looked up in a string table ('ARMOR_TYPE_Small' etc. in
+  the binary are expression constants, not translation keys). They stay in English.
+- **Briefing choice width.** The dropdown of 'briefing.ini' choices is 140 UI units wide:
+  about 23 characters.
+- **Official names first.** Mission titles, campaign names ("Rebelión", "La
+  Supermente", "El ocaso") and many lines the mod kept have an official translation;
+  'official/<locale>/rez/' (GLUHIST, Est*.txt, RC3.json) is worth searching before
+  translating a title.
 
 Table rules (enforced by 'check.py'):
 - transmissions are written 'NAME\ntext' in one line; they are re-wrapped with the
@@ -93,16 +141,19 @@ Table rules (enforced by 'check.py'):
 
 'rebuild.yml' runs daily, on demand and when tables change. It clones upstream **without
 Git LFS content**, applies the translation and commits the result to an output branch
-only when something changed: 'es-bw' (replace layout) and 'es-bw-locale' (locale
-layout: upstream plus 'locales/esES/'). The run summary lists the strings whose English
-changed upstream. Add languages/branches/layouts to the matrix.
+only when something changed: 'es-bw' and 'es-vanilla' (replace layout), 'es-bw-locale'
+and 'es-vanilla-locale' (locale layout: upstream plus 'locales/esES/'). The run summary
+lists the strings whose English changed upstream. Add languages/branches/layouts to the
+matrix.
 
 ## Limitations
 
-- Maps packaged as '.scx' ('campaign/packaged maps') are not translated yet (needs an
-  MPQ writer).
-- Maps using 'STRx' or several string sections are reported and skipped.
+- Maps packaged as '.scx' ('campaign/packaged maps', the whole 'beyond' branch) are not
+  translated yet (needs an MPQ writer).
+- Maps with several string sections are reported and skipped ('STR ' and 'STRx' are
+  supported).
 - Voice lines that are new in the mod have no localized dub.
+- Unit size and damage type in the tooltips stay in English (see Pitfalls).
 
 ## Credits
 

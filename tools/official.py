@@ -36,8 +36,11 @@ def unescape(v):
 
 
 def to_mod_format(v):
-    """Official json value ('Name\\u0000*\\u0000Category', escaped) -> UEDAIP xml value."""
-    return unescape(v).split('\x00')[0]
+    """Official json value ('Name\\u0000*\\u0000Category', escaped) -> UEDAIP xml value.
+    Blizzard's esES has at least one typo, 'Ragnasaurio\\\\00Planeta…' (a literal \\00
+    instead of \\u0000): it is treated as a separator too. A stray backslash would make
+    the xml -> json conversion invalid (mtl.dll then shows ??? for every name)."""
+    return re.split(r'\x00|\\0+', unescape(v))[0]
 
 
 def dash_id(k):
