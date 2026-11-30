@@ -1,0 +1,200 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Z6) The Dark Templar",
+  "tr": "Z6) El templario tétrico",
+  "ref": "Z6) The Dark Templar"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Kerrigan discovers that the Protoss have been hiding on Char for some time.",
+  "tr": "Kerrigan descubre que los protoss llevan un tiempo ocultos en Char.",
+  "ref": "Kerrigan discovers that the protoss have been hiding on Char for some time."
+ },
+ {
+  "id": 3,
+  "type": "transmission",
+  "en": "          ZASZ\n               Kerrigan, I sense something strange about \n               this Templar. Perhaps you should \n               reconsider your attack.",
+  "tr": "ZASZ\nKerrigan, percibo algo extraño en el templario. Deberías reconsiderar tu ataque.",
+  "ref": "ZASZ\nKerrigan, percibo algo extraño en el templario. Deberías reconsiderar tu ataque."
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Baelrog Brood",
+  "tr": "Prole Baelrog",
+  "ref": "sin usar"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Leviathan Brood",
+  "tr": "Prole Leviatán",
+  "ref": "Tribu Yadda Yadda"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Flota del Ejecutor"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 10,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               For the last time Zasz, you question my\n               motives and authority at your own peril.",
+  "tr": "KERRIGAN\nPor última vez, Zasz: cuestionar mis motivos y mi autoridad es peligroso para ti.",
+  "ref": "KERRIGAN\nPor última vez, Zasz, deja de cuestionar mi autoridad o no me haré responsable de lo que te ocurra..."
+ },
+ {
+  "id": 12,
+  "type": "transmission",
+  "en": "          ZASZ\n               You dare threaten a Cerebrate? You will be\n               the doom of us all!",
+  "tr": "ZASZ\n¿Te atreves a amenazar a un cerebrado? Vas a ser la ruina de los zerg.",
+  "ref": "ZASZ\n¿Te atreves a amenazar a un cerebrado? Vas a ser la ruina de los zerg."
+ },
+ {
+  "id": 13,
+  "type": "text",
+  "en": "          Kerrigan has been killed.",
+  "tr": "          Kerrigan ha muerto.",
+  "ref": "     Kerrigan ha muerto."
+ },
+ {
+  "id": 18,
+  "type": "transmission",
+  "en": "          KERRIGAN\n                An illusion? Are you afraid to face me, \n                Templar?",
+  "tr": "KERRIGAN\n¿Una ilusión? ¿Tienes miedo de enfrentarte a mí, templario?",
+  "ref": "KERRIGAN\n¿Una ilusión? ¿Tienes miedo de enfrentarte a mí, templario?"
+ },
+ {
+  "id": 21,
+  "type": "transmission",
+  "en": "          TASSADAR\n                So long as you continue to be so \n                predictable, O Queen, I need not face\n                you at all. You are your own worst enemy.",
+  "tr": "TASSADAR\nMientras sigas siendo tan previsible, Reina, no necesitaré enfrentarme a ti. Tu peor enemigo eres tú misma.",
+  "ref": "TASSADAR\nMientras sigas siendo tan previsible, Reina, no necesitaré enfrentarme a ti. Tu peor enemigo eres tú misma."
+ },
+ {
+  "id": 23,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Where are you Tassadar? Do your \n               underlings always do your fighting for you?",
+  "tr": "KERRIGAN\nTassadar, ¿dónde te escondes? ¿Siempre dejas que tus subordinados hagan el trabajo sucio?",
+  "ref": "KERRIGAN\nTassadar, ¿dónde te escondes? ¿Siempre dejas que tus subordinados hagan el trabajo sucio?"
+ },
+ {
+  "id": 26,
+  "type": "transmission",
+  "en": "          TASSADAR\n               This shall be our battleground, O Queen.\n                Face me here, and I will defeat you myself.",
+  "tr": "TASSADAR\nEste será nuestro campo de batalla, Reina. Enfréntate a mí y yo mismo te derrotaré.",
+  "ref": "TASSADAR\nEste será nuestro campo de batalla, Reina. Enfréntate a mí y yo mismo te derrotaré."
+ },
+ {
+  "id": 27,
+  "type": "objectives",
+  "en": "- Bring Kerrigan to Tassadar's challenge, alone.",
+  "tr": "- Llevar a Kerrigan sola hasta Tassadar para el desafío.",
+  "ref": "- Llevar a Kerrigan sola hasta Tassadar para el desafío."
+ },
+ {
+  "id": 28,
+  "type": "text",
+  "en": "               NEW MISSION OBJECTIVES:\n               - Bring Kerrigan to Tassadar's challenge,\n                 alone.",
+  "tr": "               NUEVOS OBJETIVOS DE LA MISIÓN:\n               - Llevar a Kerrigan sola hasta Tassadar\n                 para el desafío.",
+  "ref": "NUEVOS OBJETIVOS DE LA MISIÓN:\n- Llevar a Kerrigan sola hasta Tassadar para el desafío."
+ },
+ {
+  "id": 29,
+  "type": "briefing_objectives",
+  "en": "- Exterminate the Protoss\n  intruders.\n- Kerrigan must survive.\n",
+  "tr": "- Exterminar a los intrusos\n  protoss.\n- Kerrigan debe sobrevivir.\n",
+  "ref": "- Exterminar a los intrusos protoss.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 30,
+  "type": "briefing_transmission",
+  "en": "Do you feel that, Cerebrate? The Protoss are here. On Char. They have been for some time...\n\nHiding.",
+  "tr": "¿Sientes eso, cerebrado? Los protoss están en Char. Llevan aquí bastante tiempo...\n\nEscondidos.",
+  "ref": "¿Sientes eso, cerebrado? Los protoss están en Char. Llevan aquí bastante tiempo... Escondidos."
+ },
+ {
+  "id": 32,
+  "type": "briefing_transmission",
+  "en": "Protoss commander, it was folly of you to come here. For I am Kerrigan, and I am Queen of the Zerg!",
+  "tr": "Comandante protoss, has cometido un grave error viniendo aquí. ¡Soy Kerrigan, Reina de los zerg!",
+  "ref": "Comandante protoss, has cometido un grave error viniendo aquí. Soy Kerrigan, ¡Reina de los zerg!"
+ },
+ {
+  "id": 34,
+  "type": "briefing_transmission",
+  "en": "I know of you well, O Queen of the Zerg, for we have met before. I am Tassadar, of the Templar. I remember your selfless exploits, defending humanity from the Zerg. Unfortunate it is, to see that one who was once so honorable and full of life would succumb to the twisted wiles of the Overmind.",
+  "tr": "Te conozco bien, Reina de los zerg, porque nos hemos visto antes. Soy Tassadar, de los templarios. Recuerdo las desinteresadas hazañas que realizabas contra los zerg para defender a la humanidad. Es desafortunado presenciar cómo un ser tan honorable y lleno de vida ha sucumbido a las retorcidas artimañas de la Supermente...",
+  "ref": "Te conozco bien, Reina de los zerg, porque nos hemos visto antes. Soy Tassadar, de los templarios. Recuerdo las desinteresadas hazañas que realizabas contra los zerg para defender a la humanidad. Es desafortunado presenciar cómo un ser tan honorable y lleno de vida ha sucumbido a las retorcidas artimañas de la Supermente..."
+ },
+ {
+  "id": 36,
+  "type": "briefing_transmission",
+  "en": "Do not presume to judge me, Templar. You'll find my powers to be more than a match for yours. In fact, I sense that your vaunted power has diminished since last we met.",
+  "tr": "No te atrevas a juzgarme, templario. Verás que mi fuerza no tiene nada que envidiar a la tuya. De hecho, siento que tu famoso poder ha disminuido desde la última vez que nos vimos.",
+  "ref": "No te atrevas a juzgarme, templario. Verás que mi fuerza no tiene nada que envidiar a la tuya. De hecho, siento que tu famoso poder ha disminuido desde la última vez que nos vimos."
+ },
+ {
+  "id": 37,
+  "type": "briefing_transmission",
+  "en": "Mayhap, O Queen. Or is it only that I need not flaunt my power in such an infantile test of will?",
+  "tr": "Tal vez, Reina. O puede que no sienta la necesidad de alardear de mis poderes en una prueba de voluntades tan pueril.",
+  "ref": "Tal vez, Reina. O puede que no sienta la necesidad de alardear de mis poderes de una forma tan pueril."
+ },
+ {
+  "id": 38,
+  "type": "briefing_transmission",
+  "en": "Foolish Templar. Prepare your defenses! I will come for you soon.",
+  "tr": "Estúpido templario, ¡prepara tus defensas! Pronto iré a por ti.",
+  "ref": "Estúpido templario, ¡prepara tus defensas! Pronto iré a por ti."
+ },
+ {
+  "id": 42,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 78,
+  "type": "unit_name",
+  "en": "Protoss Arbiter",
+  "tr": "Árbitro protoss"
+ },
+ {
+  "id": 81,
+  "type": "objectives",
+  "en": "ZERG 6: \"THE DARK TEMPLAR\"\n- Exterminate the Protoss intruders.\n- Kerrigan must survive.\n- Kill Protoss to obtain resources.",
+  "tr": "ZERG 6: \"LOS TEMPLARIOS TÉTRICOS\"\n- Exterminar a los intrusos protoss.\n- Kerrigan debe sobrevivir.\n- Matar protoss para obtener recursos."
+ },
+ {
+  "id": 88,
+  "type": "transmission",
+  "en": "          BONUS OBJECTIVE\n               Kill Protoss units and defensive structures to receive resources\n",
+  "tr": "OBJETIVO ADICIONAL\nMata unidades y estructuras defensivas protoss para recibir recursos\n"
+ },
+ {
+  "id": 93,
+  "type": "transmission",
+  "en": "\u0004Even though the Protoss warriors are fierce, they seem to be fewer in number - weakened by a past encounter.",
+  "tr": "\u0004Aunque los guerreros protoss son feroces, parecen menos numerosos: un encuentro anterior los ha debilitado."
+ },
+ {
+  "id": 94,
+  "type": "transmission",
+  "en": "\u0004Zerg manage to loot resources from a destroyed Nexus.",
+  "tr": "\u0004Los zerg logran saquear recursos de un nexo destruido."
+ }
+]

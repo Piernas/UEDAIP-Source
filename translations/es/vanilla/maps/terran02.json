@@ -1,0 +1,213 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "T2) Backwater Station",
+  "tr": "T2) Estación Backwater",
+  "ref": "T2) Backwater Station"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Office of the Colonial Magistrate. Mar Sara Colony: 07:12 SCT, 12.13.2499",
+  "tr": "Despacho del Magistrado colonial. Colonia de Mar Sara: 07:12 SCT, 12.13.2499",
+  "ref": "Despacho del Magistrado colonial. Colonia de Mar Sara: 07:12 SCT, 12.13.2499"
+ },
+ {
+  "id": 3,
+  "type": "force",
+  "en": "Colonial Militia",
+  "tr": "Milicia colonial",
+  "ref": "TERRAN 2: \"ESTACIÓN BACKWATER\"\n- Erradicar la infestación alienígena.\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "unused",
+  "tr": "no usado",
+  "ref": "no usado"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Confederacy",
+  "tr": "Confederación",
+  "ref": "no usado"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 8,
+  "type": "briefing_objectives",
+  "en": "- Eradicate the alien infestation.\n- Raynor must survive.",
+  "tr": "- Erradicar la infestación alienígena.\n- Raynor debe sobrevivir.",
+  "ref": "- Erradicar la infestación alienígena.\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 9,
+  "type": "briefing_transmission",
+  "en": "Receiving incoming transmission. Com-link established:",
+  "tr": "Recibiendo transmisión entrante. Enlace de comunicaciones establecido:",
+  "ref": "Recibiendo transmisión entrante. Enlace de comunicaciones establecido:"
+ },
+ {
+  "id": 10,
+  "type": "briefing_transmission",
+  "en": "Hey, what's up, man? Got yer refugees tucked in nice and tight. Provided you can sidestep anymore surprises from our Confederate friends, and we can keep them away from those critters, they should have an easy time.",
+  "tr": "¡Eh!, ¿qué tal? Tengo a los refugiados sanos y salvos. Siempre y cuando evitemos más sorpresas de nuestros amigos los confederados y los mantengamos alejados de esos bichos, no debería haber problema.",
+  "ref": "¡Ey!, ¿qué tal? Tengo a los refugiados sanos y salvos. Siempre y cuando evitemos más sorpresas de nuestros amigos los confederados y nos mantengamos alejados de esos bichos, no debería haber problema."
+ },
+ {
+  "id": 12,
+  "type": "briefing_transmission",
+  "en": "Priority alert! Backwater station under attack by unknown alien organisms. Distress beacon activated at 0658. Alerting Confederate headquarters on Tarsonis... Stand by for incoming transmission.",
+  "tr": "¡Alerta prioritaria! La estación Backwater está siendo atacada por organismos alienígenas desconocidos. Señal de socorro activada a las 06:58. Alertando al cuartel general confederado en Tarsonis... Espere para recibir la transmisión entrante.",
+  "ref": "¡Alerta! La estación Backwater está siendo atacada por extraños organismos alienígenas. Señal de socorro activada a las 06:58. Alertando al cuartel general de los confederados en Tarsonis... Espere para recibir la transmisión entrante..."
+ },
+ {
+  "id": 14,
+  "type": "briefing_transmission",
+  "en": "We've already received the distress beacon from Backwater, and we'll take care of it. You just sit tight. You'll be notified if there's anything we think you need to know.",
+  "tr": "Ya hemos recibido la señal de socorro de Backwater y nos ocuparemos nosotros del asunto. Usted limítese a esperar. Ya será informado si hay algo que creamos que deba saber.",
+  "ref": "Hemos recibido la señal de socorro de Blackwater y nos ocuparemos nosotros del asunto. Solo manténgase alerta. Ya será informado si hay algo que creamos que deba saber."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "Damn! Listen, if we wait for Confederate reinforcements, that station's dust. I'll head out there now, do what I can. You send in some militia, and we'll save those folks. Trust me.",
+  "tr": "¡Maldita sea! Escucha, si esperamos a los refuerzos de los confederados, esa estación será historia. Voy a salir hacia allí ahora mismo y haré todo lo que pueda. Tú envía algo de milicia y salvaremos a esa gente. Confía en mí.",
+  "ref": "¡Maldita sea! Escucha, si esperamos a los refuerzos de los confederados, esa estación será historia. Voy a salir ahí fuera a hacer todo lo que pueda. Envíame algunas tropas para salvar a esos chicos. Confía en mí."
+ },
+ {
+  "id": 18,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Glad to see you, boys. Time to kick some\n               serious butt.",
+  "tr": "RAYNOR\nEncantado de veros, chicos. Hora de patear unos cuantos traseros.",
+  "ref": "RAYNOR\nEncantado de veros, chicos. Hora de patear unos cuantos traseros."
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          RAYNOR\n               These things have been out here awhile.\n               But they could be pretty useful.",
+  "tr": "RAYNOR\nEstas cosas llevan aquí fuera bastante tiempo. Pero podrían ser muy útiles.",
+  "ref": "RAYNOR\nEstas cosas llevan aquí abandonadas bastante tiempo. Pero podrían ser muy útiles."
+ },
+ {
+  "id": 20,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Receiving incoming transmission...",
+  "tr": "AYUDANTE\nRecibiendo transmisión entrante...",
+  "ref": "AYUDANTE\nRecibiendo transmisión entrante..."
+ },
+ {
+  "id": 21,
+  "type": "transmission",
+  "en": "          DUKE\n               Marshal Raynor, by destroying a\n               vital Confederate installation, you\n               and your men have violated standing\n               colonial law. As of right now, you're\n               all under arrest. I suggest you throw\n               down your weapons and come\n               peaceably.",
+  "tr": "DUKE\nMarshal Raynor, al destruir una instalación confederada vital, usted y sus hombres han violado la ley colonial vigente. Desde este momento, quedan todos arrestados. Les aconsejo que depongan las armas y se entreguen de forma pacífica.",
+  "ref": "DUKE\nMarshal Raynor, al destruir una instalación vital para la Confederación, usted y sus hombres han violado la ley colonial vigente. Desde este momento, quedan arrestados. Les aconsejo que depongan las armas y se entreguen de forma pacífica."
+ },
+ {
+  "id": 22,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Are you outta your mind!? If we\n               hadn't burned that damn factory,\n               this entire colony could have been\n               overrun! Maybe if you hadn't taken\n               your sweet time in getting here -",
+  "tr": "RAYNOR\n¿Se ha vuelto loco? ¡Si no hubiéramos quemado esa maldita fábrica, toda la colonia habría sido arrasada! Quizás, si no hubiesen tardado tanto en llegar hasta aquí...",
+  "ref": "RAYNOR\n¿Está loco? Si no hubiéramos quemado esa maldita instalación, ¡toda la colonia habría sido destruida! Quizás, si no hubiesen tardado tanto en llegar hasta aquí..."
+ },
+ {
+  "id": 23,
+  "type": "transmission",
+  "en": "          DUKE\n               Now I asked you nice the first\n               time, boy. I didn't come here to\n               talk with you. Now throw down\n               them weapons!",
+  "tr": "DUKE\nMira, chico, te lo he pedido una vez de buenas maneras, pero no he venido aquí a charlar contigo. Ahora, ¡soltad las armas!",
+  "ref": "DUKE\nMira, chico, te lo he pedido una vez de buenas maneras, pero no he venido aquí a charlar contigo. Ahora, ¡soltad las armas!"
+ },
+ {
+  "id": 24,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Guess you wouldn't be a\n               Confederate if you weren't a\n               complete pain in the ass.",
+  "tr": "RAYNOR\nSupongo que no sería un auténtico confederado si no fuese un capullo de remate.",
+  "ref": "RAYNOR\nSupongo que no sería un auténtico confederado si no fuese un capullo."
+ },
+ {
+  "id": 25,
+  "type": "transmission",
+  "en": "          RESCUED SCV\n               Thanks for the rescue. We've been\n               holed up in these bunkers for days\n               hiding from the Zerg!",
+  "tr": "VCE RESCATADO\nGracias por el rescate. ¡Llevamos días escondidos de los zerg en estos búnkeres!",
+  "ref": "VCE RESCATADO\nGracias por rescatarnos. Hemos estado escondiéndonos de los zerg en estos búnkeres durante días."
+ },
+ {
+  "id": 26,
+  "type": "transmission",
+  "en": "          RESCUED FIREBAT\n               Need a light?",
+  "tr": "MURCIÉLAGO DE FUEGO RESCATADO\n¿Quieres fuego?",
+  "ref": "MURCIÉLAGO DE FUEGO RESCATADO\n¿Quieres fuego?"
+ },
+ {
+  "id": 29,
+  "type": "transmission",
+  "en": "          MARINE\n               What the hell did they do to\n               that Command Center?",
+  "tr": "SOLDADO\n¿Qué demonios le han hecho a ese centro de mando?",
+  "ref": "SOLDADO\n¿Qué le ha pasado a ese centro de mando?"
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          FIREBAT\n               What the hell did they do to\n               that Command Center?",
+  "tr": "MURCIÉLAGO DE FUEGO\n¿Qué demonios le han hecho a ese centro de mando?",
+  "ref": "MURCIÉLAGO DE FUEGO\n¿Qué le ha pasado a ese centro de mando?"
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Whatever it is, it ain't natural.\n               Burn it, boys.",
+  "tr": "RAYNOR\nSea lo que sea, no es natural. Reventadlo, chicos.",
+  "ref": "RAYNOR\nSea lo que sea, no es natural. Reventadlo, chicos."
+ },
+ {
+  "id": 34,
+  "type": "text",
+  "en": "          Raynor has been killed.",
+  "tr": "          Raynor ha muerto.",
+  "ref": "     Raynor ha muerto."
+ },
+ {
+  "id": 62,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing",
+  "tr": "\n\n         Fin del informe."
+ },
+ {
+  "id": 63,
+  "type": "leaderboard",
+  "en": "res",
+  "tr": "res"
+ },
+ {
+  "id": 67,
+  "type": "objectives",
+  "en": "TERRAN 2: \"BACKWATER STATION\"\n- Destroy all Infested Command Centers\n- Raynor must survive",
+  "tr": "TERRAN 2: \"ESTACIÓN BACKWATER\"\n- Destruir todos los centros de mando infestados\n- Raynor debe sobrevivir"
+ },
+ {
+  "id": 68,
+  "type": "transmission",
+  "en": "NEW MISSION OBJECTIVE\n- Reinforce the Terran outpost",
+  "tr": "NUEVO OBJETIVO DE MISIÓN\n- Reforzar el puesto avanzado terran"
+ },
+ {
+  "id": 82,
+  "type": "unit_name",
+  "en": "Infested Colonist",
+  "tr": "Colono infestado"
+ },
+ {
+  "id": 83,
+  "type": "objectives",
+  "en": "TERRAN 2: \"BACKWATER STATION\"\n- Destroy all Infested Command Centers\n- Raynor must survive\n- Reinforce the Terran outpost",
+  "tr": "TERRAN 2: \"ESTACIÓN BACKWATER\"\n- Destruir todos los centros de mando infestados\n- Raynor debe sobrevivir\n- Reforzar el puesto avanzado terran"
+ }
+]

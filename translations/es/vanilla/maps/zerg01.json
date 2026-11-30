@@ -1,0 +1,170 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Z1) Among the Ruins",
+  "tr": "Z1) Entre las ruinas",
+  "ref": "Z1) Among the Ruins"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Wipe out any Terrans who pose a threat to the  Chrysalis.",
+  "tr": "Aniquila a los terran que supongan una amenaza para la crisálida.",
+  "ref": "Wipe out any terrans who pose a threat to the  Chrysalis."
+ },
+ {
+  "id": 3,
+  "type": "transmission",
+  "en": "          ZASZ\n               Greetings, I am Zasz.  I too am a Cerebrate\n               of the Overmind.  I have located a small\n               band of terrans who could threaten the\n               chrysalis and the hive cluster.  You must\n               not allow them to leave here alive.",
+  "tr": "ZASZ\nSaludos, soy Zasz. Yo también soy un cerebrado de la Supermente. He localizado un pequeño grupo de terran que podría amenazar la crisálida y la colmena. No permitas que salgan vivos de aquí.",
+  "ref": "ZASZ\nSaludos, soy Zasz. Yo también soy un cerebrado de la Supermente. He localizado un pequeño grupo de terran que podría amenazar la crisálida y la colmena. No permitas que salgan vivos de aquí."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Akilae Tribe",
+  "tr": "Tribu Akilae",
+  "ref": "Tribu Akilae"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Remnants of the Confederacy",
+  "tr": "Restos de la Confederación",
+  "ref": "Restos de la Confederación"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 9,
+  "type": "objectives",
+  "en": "- Create a Spawning Pool.\n- Create a Hydralisk Den.\n- Protect the Chrysalis.\n- Destroy the Terran encampment.",
+  "tr": "- Crear una reserva de reproducción.\n- Crear una guarida del hidralisco.\n- Proteger la crisálida.\n- Destruir el campamento terran.",
+  "ref": "- Crear una reserva de reproducción.\n- Crear una guarida del hidralisco.\n- Proteger la crisálida.\n- Destruir el campamento terran.\n"
+ },
+ {
+  "id": 10,
+  "type": "text",
+  "en": "          NEW MISSION OBJECTIVE\n               - Destroy the Terran encampment.",
+  "tr": "          NUEVO OBJETIVO DE MISIÓN\n               - Destruir el campamento terran.",
+  "ref": "NUEVO OBJETIVO DE MISIÓN:\n- Destruir el campamento terran."
+ },
+ {
+  "id": 12,
+  "type": "transmission",
+  "en": "          HINT:\n               Only Hatcheries and Creep Colonies can be placed on clean ground.",
+  "tr": "CONSEJO:\nSolo los criaderos y las colonias de biomateria se pueden colocar en terreno sin biomateria.",
+  "ref": "DAGGOTH\nSe pueden crear colonias de biomateria para extenderla, pero solo el criadero puede construirse en terreno sin biomateria."
+ },
+ {
+  "id": 13,
+  "type": "objectives",
+  "en": "ZERG 1: \"AMONG THE RUINS\"\n- Create a Spawning Pool.\n- Create a Hydralisk Den.\n- Protect the Chrysalis.",
+  "tr": "ZERG 1: \"ENTRE LAS RUINAS\"\n- Crear una reserva de reproducción.\n- Crear una guarida del hidralisco.\n- Proteger la crisálida.",
+  "ref": "ZERG 1: \"ENTRE LAS RUINAS\"\n- Crear una reserva de reproducción.\n- Crear una guarida del hidralisco.\n- Proteger la crisálida."
+ },
+ {
+  "id": 14,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               The Hatchery is the heart of any Zerg\n               colony.  It spontaneously generates larva, \n               which in turn are used to spawn your\n               various warriors and minions.",
+  "tr": "DAGGOTH\nEl criadero es el corazón de cualquier colonia zerg. Éste engendra espontáneamente las larvas, que se utilizan a su vez para crear guerreros y otras tropas.",
+  "ref": "DAGGOTH\nEl criadero es el corazón de cualquier colonia zerg. Éste engendra espontáneamente las larvas, que se utilizan a su vez para crear guerreros y otras tropas."
+ },
+ {
+  "id": 16,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Now, create a Drone and start gathering\n               resources.\n",
+  "tr": "DAGGOTH\nAhora crea un zángano y empieza a recoger recursos.",
+  "ref": "DAGGOTH\nAhora crea un zángano y empieza a recoger recursos."
+ },
+ {
+  "id": 22,
+  "type": "briefing_objectives",
+  "en": "- Create a Spawning Pool.\n- Create a Hydralisk Den.\n- Protect the Chrysalis.",
+  "tr": "- Crear una reserva de reproducción.\n- Crear una guarida del hidralisco.\n- Proteger la crisálida.",
+  "ref": "- Crear una reserva de reproducción.\n- Crear una guarida del hidralisco.\n- Proteger la crisálida."
+ },
+ {
+  "id": 23,
+  "type": "briefing_transmission",
+  "en": "Awaken my child, and embrace the glory that is your birthright. Know that I am the Overmind; the eternal will of the Swarm, and that you have been created to serve me.",
+  "tr": "Despierta, hijo mío, y abraza la gloria que por nacimiento te corresponde. Has de saber que yo soy la Supermente, la voluntad eterna del Enjambre, y que has sido creado para servirme.",
+  "ref": "Despierta, hijo mío, y abraza la gloria que por nacimiento te corresponde. Has de saber que yo soy la Supermente, la voluntad eterna del Enjambre, y que has sido creado para servirme."
+ },
+ {
+  "id": 24,
+  "type": "briefing_transmission",
+  "en": "Behold that I shall set you amongst the greatest of my Cerebrates, that you might benefit from their wisdom and experience. Yet your purpose is unique. While they carry forth my will to the innumerable Broods, you have but one charge entrusted to your care.",
+  "tr": "Te asignaré un puesto entre mis mejores cerebrados para que puedas beneficiarte de sus conocimientos y experiencia. Aun así, tu propósito será único. Ellos hacen que innumerables proles cumplan mi voluntad, pero a ti solo te confiaré el cuidado de una.",
+  "ref": "Te asignaré un puesto entre mis mejores cerebrados para que puedas beneficiarte de sus conocimientos y experiencia. Aun así, tu propósito será único. Ellos hacen que innumerables crías cumplan mi voluntad, pero a ti solo te confiaré el cuidado de una."
+ },
+ {
+  "id": 25,
+  "type": "briefing_transmission",
+  "en": "For I have found a creature that may yet become the greatest of my agents. Even now it resides within a protective Chrysalis, awaiting its rebirth into the Swarm.",
+  "tr": "La criatura que he encontrado podría convertirse en la mejor de mis agentes. En este momento ya se encuentra dentro de su crisálida protectora, esperando renacer en el Enjambre.",
+  "ref": "La criatura que he encontrado podría convertirse en la mejor de mis agentes. En este momento ya se encuentra dentro de su crisálida protectora, esperando renacer en el Enjambre."
+ },
+ {
+  "id": 26,
+  "type": "briefing_transmission",
+  "en": "You must watch over the Chrysalis, and ensure that no harm comes to the creature within it. Go now and keep safe my prize.",
+  "tr": "Tu deber es cuidar de la crisálida y asegurarte de que la criatura que la ocupa no sufre ningún daño. Ahora vete y cuida de mi obra maestra.",
+  "ref": "Tu deber es cuidar de la crisálida y asegurarte de que la criatura que la ocupa no sufre ningún daño. Ahora vete y cuida de mi obra maestra."
+ },
+ {
+  "id": 27,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 29,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               You have enough minerals. Select a larva\n               and mutate it into an Overlord.",
+  "tr": "DAGGOTH\nTienes suficientes minerales. Selecciona una larva y transfórmala en un superamo.",
+  "ref": "DAGGOTH\nTienes suficientes minerales. Selecciona una larva y transfórmala en un superamo."
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Overlords provide control for your minions.\n               As your forces grow in number, you must\n               hatch more Overlords to control them.",
+  "tr": "DAGGOTH\nLos superamos controlan a tus esbirros. A medida que aumente tu ejército, deberás crear más superamos para controlarlos.",
+  "ref": "DAGGOTH\nLos superamos controlan a tus esbirros. A medida que aumente tu ejército, deberás crear más superamos para controlarlos."
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               To create new warrior strains, you must\n               generate the various hive structures.",
+  "tr": "DAGGOTH\nPara crear nuevas variedades de guerreros, debes crear las diversas estructuras que componen la colmena.",
+  "ref": "DAGGOTH\nPara crear nuevas variedades de guerreros, debes crear las diversas estructuras que componen la colmena."
+ },
+ {
+  "id": 32,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               The Drones themselves mutate into these\n               structures.  Yet be careful:  Never use\n               your last Drone to make a building.",
+  "tr": "DAGGOTH\nLos propios zánganos se transforman en estas estructuras. Pero ten mucho cuidado: no utilices nunca tu último zángano para convertirlo en una estructura.",
+  "ref": "DAGGOTH\nLos propios zánganos se transforman en estas estructuras. Pero ten mucho cuidado, no utilices nunca tu último zángano para convertirlo en una estructura."
+ },
+ {
+  "id": 33,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Now, order your Drone to become a \n               Spawning Pool.",
+  "tr": "DAGGOTH\nAhora, ordénale a tu zángano que se convierta en una reserva de reproducción.",
+  "ref": "DAGGOTH\nAhora, ordénale a tu zángano que se convierta en una reserva de reproducción."
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               You'll notice that structures can only implant\n               themselves upon the creep.",
+  "tr": "DAGGOTH\nTe habrás dado cuenta de que las estructuras solo se pueden implantar sobre la biomateria.",
+  "ref": "DAGGOTH\nTe habrás dado cuenta de que las estructuras solo se pueden colocar sobre la biomateria."
+ }
+]

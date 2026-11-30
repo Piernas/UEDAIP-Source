@@ -1,0 +1,183 @@
+[
+ {
+  "id": 1,
+  "type": "unit_name",
+  "en": "Protoss Scout",
+  "tr": "Explorador protoss",
+  "ref": "DAGGOTH\nCerebrado, los protoss han lanzado una ofensiva para alejarnos de las ruinas. ¡Mantenlos a raya durante un tiempo!"
+ },
+ {
+  "id": 2,
+  "type": "objectives",
+  "en": "ZERG 10: \"FULL CIRCLE\"\n- Bring the Khaydarin Crystal to the \n  remains of the Protoss Temple.\n- Must be able to morph Drones or must command a Drone.",
+  "tr": "ZERG 10: \"EL BROCHE DE ORO\"\n- Llevar el cristal Khaydarin hasta las ruinas\n  del templo protoss.\n- Debes poder mutar zánganos o controlar un zángano.",
+  "ref": "ZERG 10: \"EL BROCHE DE ORO\"\n- Llevar el cristal Khaydarin hasta las ruinas\n  del templo protoss."
+ },
+ {
+  "id": 3,
+  "type": "text",
+  "en": "          NEW MISSION OBJECTIVE:    \n\n               Bring the Khaydarin Crystal to the remains \n               of the Protoss Temple.\n",
+  "tr": "          NUEVO OBJETIVO DE MISIÓN:    \n\n               Llevar el cristal Khaydarin hasta las ruinas \n               del templo protoss.\n",
+  "ref": "NUEVO OBJETIVO DE MISIÓN:\n- Llevar el cristal Khaydarin a las ruinas del templo protoss."
+ },
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "Full Circle",
+  "tr": "El broche de oro",
+  "ref": "Untitled Scenario"
+ },
+ {
+  "id": 5,
+  "type": "transmission",
+  "en": "          OVERMIND\n               Now shall the events set into motion so long ago be made\n               complete. For the Protoss, too, were created by the Xel'Naga. They \n               were the first creation, gifted with a purity of form.  And we were the \n               second creation, blessed with a purity of essence. Indeed, our two \n               species are but opposite facets of a greater whole. Soon shall our \n               two races be made as one. Thenceforth shall all feel the wrath of \n               the eternal Swarm... For the hour of judgement is come!                                             ",
+  "tr": "SUPERMENTE\nAhora se completarán los hechos puestos en marcha hace tanto tiempo. Pues los protoss también fueron creados por los Xel'Naga. Fueron la primera creación, dotada de pureza de forma. Y nosotros fuimos la segunda creación, bendecida con pureza de esencia. En verdad, nuestras dos especies no son sino caras opuestas de un todo mayor. Pronto nuestras dos razas se fundirán en una. Desde entonces, todos sentirán la ira del eterno Enjambre... ¡Pues ha llegado la hora del juicio!",
+  "ref": "Destroy all enemy buildings."
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Vanguard of Aiur",
+  "tr": "Vanguardia de Aiur",
+  "ref": "Vanguardia de Aiur"
+ },
+ {
+  "id": 10,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 12,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Protoss Temple.",
+  "tr": "- Destruir el templo protoss.",
+  "ref": "- Destruir el templo protoss."
+ },
+ {
+  "id": 13,
+  "type": "briefing_transmission",
+  "en": "You have done well, my Cerebrate. The Protoss can do nothing but flee before the onslaught of the Swarm. But now you must assault one final site before our conquest is assured.",
+  "tr": "¡Bien hecho, cerebrado! Los protoss tuvieron que huir ante el violento ataque del Enjambre. Pero ahora deberás asaltar un último emplazamiento para completar nuestra conquista.",
+  "ref": "¡Bien hecho, cerebrado! Los protoss tuvieron que huir ante el violento ataque del Enjambre. Pero ahora deberás asaltar un último emplazamiento para completar nuestra conquista."
+ },
+ {
+  "id": 14,
+  "type": "briefing_transmission",
+  "en": "Behold, there is a temple, not far from here, that lies upon ground most hallowed. Though I have born witness to the passing of countless millennia, the temple which you must assault is older by far. For it was constructed by my creators, the Xel'Naga, and it marks the site where the Xel'Naga first set foot upon Aiur.",
+  "tr": "Mira, hay un templo cerca de aquí construido en terreno sagrado. Aunque he sido testigo del paso de incontables milenios, el templo que debes asaltar es mucho más antiguo. Fue erigido por mis creadores, los Xel'Naga, y marca el lugar donde aterrizaron en Aiur.",
+  "ref": "Mira, hay un templo cerca de aquí construido en terreno sagrado. Aunque he sido testigo del paso de incontables milenios, el templo que debes asaltar es mucho más antiguo. Fue erigido por mis creadores, los Xel'Naga, y marca el lugar donde aterrizaron en Aiur."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "The temple must be cleared, and the Khaydarin Crystal set in its place. Only then shall the way be made ready. For it is upon that ground alone that I may be manifest.",
+  "tr": "Hay que destruir el templo y emplazar el cristal Khaydarin sobre las ruinas. Solo entonces el camino se abrirá ante mí, porque es en ese suelo sagrado donde me alzaré.",
+  "ref": "Hay que destruir el templo y emplazar el cristal Khaydarin sobre las ruinas. Solo entonces el camino se abrirá ante mí, porque es en ese suelo sagrado donde me alzaré."
+ },
+ {
+  "id": 16,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 19,
+  "type": "objectives",
+  "en": "ZERG 10: \"FULL CIRCLE\"\n- Destroy the Protoss Temple.\n- Must be able to morph Drones or must command a Drone.",
+  "tr": "ZERG 10: \"EL BROCHE DE ORO\"\n- Destruir el templo protoss.\n- Debes poder mutar zánganos o controlar un zángano.",
+  "ref": "ZERG 10: \"EL BROCHE DE ORO\"\n- Destruir el templo protoss."
+ },
+ {
+  "id": 41,
+  "type": "force",
+  "en": "Imperial Guard",
+  "tr": "Guardia imperial"
+ },
+ {
+  "id": 42,
+  "type": "text",
+  "en": "          BONUS OBJECTIVE:    \n\n               Give a sign to the Tiamat Brood that the area is safe.",
+  "tr": "          OBJETIVO ADICIONAL:    \n\n               Avisa a la prole Tiamat de que la zona es segura."
+ },
+ {
+  "id": 55,
+  "type": "unit_name",
+  "en": "Protoss Zealot",
+  "tr": "Fanático protoss"
+ },
+ {
+  "id": 69,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Cerebrate, the Protoss have launched a \n               final offensive to keep us from the ruins.\n               You must hold them at bay for awhile\n               longer!",
+  "tr": "DAGGOTH\nCerebrado, los protoss han lanzado una ofensiva final para alejarnos de las ruinas. ¡Mantenlos a raya durante un tiempo más!"
+ },
+ {
+  "id": 70,
+  "type": "unit_name",
+  "en": "Protoss Dragoon",
+  "tr": "Dragón protoss"
+ },
+ {
+  "id": 114,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               My Brood shall aid you, Cerebrate, should you require assistance.",
+  "tr": "DAGGOTH\nMi prole te ayudará, cerebrado, si necesitas asistencia."
+ },
+ {
+  "id": 121,
+  "type": "unit_name",
+  "en": "Protoss Arbiter",
+  "tr": "Árbitro protoss"
+ },
+ {
+  "id": 131,
+  "type": "unit_name",
+  "en": "Shelak High Templar",
+  "tr": "Alto templario shelak"
+ },
+ {
+  "id": 144,
+  "type": "transmission",
+  "en": "          BALLOS\n               A NEW ERA is upon Us. Rejoice, minions, for your diligence has brought us...\n               Godhood.                                   ",
+  "tr": "BALLOS\nUNA NUEVA ERA está sobre Nosotros. Regocijaos, esbirros, pues vuestra diligencia nos ha traído... la divinidad."
+ },
+ {
+  "id": 145,
+  "type": "transmission",
+  "en": "          BALLOS\n               Take pride in your assiduity, Cerebrate, for it shall be rewarded.                              ",
+  "tr": "BALLOS\nSiéntete orgulloso de tu aplicación, cerebrado, pues será recompensada."
+ },
+ {
+  "id": 146,
+  "type": "transmission",
+  "en": "          BALLOS\n               GIVE US MORE.                          ",
+  "tr": "BALLOS\nDANOS MÁS."
+ },
+ {
+  "id": 147,
+  "type": "transmission",
+  "en": "          BALLOS\n               YOU ARE FAILING THE SWARM!           ",
+  "tr": "BALLOS\n¡ESTÁS FALLANDO AL ENJAMBRE!"
+ },
+ {
+  "id": 172,
+  "type": "transmission",
+  "en": "\u0004You received a Kukulza!",
+  "tr": "\u0004¡Has recibido un Kukulza!"
+ },
+ {
+  "id": 173,
+  "type": "transmission",
+  "en": "                         BRINGING THE CRYSTAL INTO THIS REMOTE PLACE\n                         YOU'RE FILLED WITH DETERMINATION \n                         TO NOT WASTE ANYMORE TIME SCREWING AROUND.",
+  "tr": "AL TRAER EL CRISTAL A ESTE LUGAR REMOTO\nTE INVADE LA DETERMINACIÓN DE NO PERDER MÁS EL TIEMPO HACIENDO EL TONTO."
+ },
+ {
+  "id": 176,
+  "type": "transmission",
+  "en": "\u0004You received a Torrasque!",
+  "tr": "\u0004¡Has recibido un Torrasque!"
+ }
+]

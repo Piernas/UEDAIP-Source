@@ -1,7 +1,7 @@
 # Glosario UEDAIP → castellano
 
-Criterio: **terminología oficial de Blizzard (StarCraft Remastered, esES)**. Fuente: `oficial/esES`
-(extraído del CASC del juego con `tools/casc.py`) y `oficial/glosario_unidades.json`.
+Criterio: **terminología oficial de Blizzard (StarCraft Remastered, esES)**. Fuente: `official/esES`
+(extraído del CASC del juego con `tools/casc.py`) y `official/glosario_unidades.json`.
 Si una frase del mod es la original de Blizzard, se usa la traducción oficial tal cual
 (los mapas del mod conservan los mismos números de texto que los originales).
 
@@ -60,9 +60,29 @@ Si una frase del mod es la original de Blizzard, se usa la traducción oficial t
 - End of Briefing → «Fin del informe.»
 - NEW MISSION OBJECTIVE → «OBJETIVO ADICIONAL DE LA MISIÓN:»
 - Objetivos en infinitivo: «- Destruir el centro de mando enemigo.»
-- Botones de menú: los del juego en castellano (FINALIZAR MISIÓN, SUBTÍTULOS ACTIVADOS…). Si hay duda, se busca en `oficial/esES/rez/*.ui.json`.
+- Botones de menú: los del juego en castellano (FINALIZAR MISIÓN, SUBTÍTULOS ACTIVADOS…). Si hay duda, se busca en `official/esES/rez/*.ui.json`.
 - HINT → CONSEJO.
 
 ## Formato
 - Transmisiones: en la tabla se escribe «NOMBRE\ntexto». El inyector reparte las líneas con la sangría del mod.
 - Códigos de color (`\u0004`, `\\4…\\1`) y escapes (`\"`) se conservan tal cual.
+
+## Campañas originales (rama vanilla, 30-nov-2026)
+Títulos de misión: los oficiales del menú (`GLUHIST`) cuando la misión existe en el
+original (Hogar, Cazadores de las sombras, En el ojo del huracán, Egresión, El templario
+tétrico…); oficiales también: Un trago amargo (Biting the Bullet), Operación: Grito silencioso;
+nuevos del mod: La revuelta de Antiga, Día de Año Nuevo, Asimilación. Campañas: Rebelión, La Supermente, El ocaso.
+
+| Inglés | Castellano | Nota |
+|---|---|---|
+| Raynor's Raiders / Raynors Riders | Asaltantes de Raynor | RAIDERS MARINE → SOLDADO ASALTANTE |
+| Cerebrate / Chrysalis | cerebrado / crisálida | oficial |
+| Executor / Conclave / Praetor | Ejecutor / Cónclave / pretor | oficial |
+| Advisor (hablante) | AYUDANTE | |
+| HINT / TIP / NOTE | CONSEJO / CONSEJO / NOTA | el oficial de vanilla usa PISTA; se unifica con BW |
+| Impaler / Gorger / Escort | empalador / glotón / escolta | unidades del mod (Lurker, Devourer, Corsair) |
+| Khalai Remnants / Expeditionary Force | Remanentes khalai / Fuerza expedicionaria | nombres de bando |
+| Dominion Garrison / UED Garrison | Guarnición del Dominio / Guarnición del DUT | |
+| Hand of Daggoth / Fleet of the Matriarch | Mano de Daggoth / Flota de la Matriarca | |
+| Former Colonial Militia | Antigua milicia colonial | |
+| Zerg Pioneer Hatchery | Criadero pionero zerg | |

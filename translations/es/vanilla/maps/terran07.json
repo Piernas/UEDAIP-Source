@@ -1,0 +1,174 @@
+[
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "T7) The Trump Card",
+  "tr": "T7) Un as en la manga",
+  "ref": "Tribu Akilae"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "The Secret Base has been surrounded by the Confederates.  You must use the Zerg against the Confederate forces to break the siege.",
+  "tr": "Los confederados han rodeado la base secreta. Usa a los zerg contra las fuerzas confederadas para romper el asedio.",
+  "ref": "Prole Garm"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "unused",
+  "tr": "no usado",
+  "ref": "Prole Jormungand"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Confederacy",
+  "tr": "Confederación"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal"
+ },
+ {
+  "id": 16,
+  "type": "unit_name",
+  "en": "Communications Center",
+  "tr": "Centro de comunicaciones"
+ },
+ {
+  "id": 17,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I'm having doubts about this, Arcturus. I \n               just don't think anyone deserves to have \n               the Zerg unleashed on them.",
+  "tr": "KERRIGAN\nTengo mis dudas sobre esto, Arcturus. No creo que nadie merezca que le echen encima a los zerg."
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          MENGSK\n               I know you have personal feelings about \n               this, but you can't let your past cloud your \n               judgment. Carry out your orders, lieutenant.",
+  "tr": "MENGSK\nSé que tiene sentimientos personales al respecto, pero no puede dejar que su pasado nuble su juicio. Cumpla sus órdenes, teniente."
+ },
+ {
+  "id": 20,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Yes, sir.",
+  "tr": "KERRIGAN\nSí, señor."
+ },
+ {
+  "id": 21,
+  "type": "transmission",
+  "en": "(There appears to be a transmission outgoing from the Communications Center...)",
+  "tr": "(Parece que hay una transmisión saliente desde el centro de comunicaciones...)",
+  "ref": "- Destruye la colmena zerg\n  del centro de la isla.\n- Raynor debe sobrevivir.\n- Duke debe sobrevivir.\n"
+ },
+ {
+  "id": 23,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe."
+ },
+ {
+  "id": 24,
+  "type": "briefing_transmission",
+  "en": "And I know just the way. Lieutenant Kerrigan is going to plant an emitter at the Confederate base camp. Commander, you will provide her with an escort. When the Zerg arrive, they'll break the blockade for us and we'll make our escape. Now get moving.",
+  "tr": "Y sé cómo hacerlo. La teniente Kerrigan va a colocar un emisor en el campamento base confederado. Comandante, usted le proporcionará escolta. Cuando lleguen los zerg, romperán el bloqueo por nosotros y escaparemos. Ahora, en marcha."
+ },
+ {
+  "id": 25,
+  "type": "briefing_transmission",
+  "en": "Just as they destroyed Korhal with nuclear weapons to establish dominance a generation ago, they would use the Zerg to put an end to their other rivals. Only this time there'd be no outrage; who could suspect the aliens were their creation? No, they'd be lauded as heroes for coming in and destroying the Zerg. It's time the Confederacy paid for its crimes.",
+  "tr": "Igual que destruyeron Korhal con armas nucleares para establecer su dominio hace una generación, usarían a los zerg para acabar con sus otros rivales. Solo que esta vez no habría indignación: ¿quién iba a sospechar que los alienígenas eran creación suya? No, los aclamarían como héroes por llegar y destruir a los zerg. Es hora de que la Confederación pague por sus crímenes."
+ },
+ {
+  "id": 26,
+  "type": "briefing_transmission",
+  "en": "I'm saying the Zerg are a secret weapon developed by the Confederacy. I'm saying you were all subjects of a Confederate weapons test.  ",
+  "tr": "Digo que los zerg son un arma secreta desarrollada por la Confederación. Digo que todos vosotros fuisteis sujetos de una prueba de armas confederada.  "
+ },
+ {
+  "id": 27,
+  "type": "briefing_transmission",
+  "en": "What are you saying?",
+  "tr": "¿Qué estás diciendo?"
+ },
+ {
+  "id": 28,
+  "type": "briefing_transmission",
+  "en": "The Confederacy used these Psi Emitters to lure the Zerg into isolated containment areas. Your colony-Mar Sara-Commander, was one such location.",
+  "tr": "La Confederación usó estos emisores psi para atraer a los zerg a zonas de contención aisladas. Su colonia, Mar Sara, Comandante, fue una de esas ubicaciones."
+ },
+ {
+  "id": 29,
+  "type": "briefing_transmission",
+  "en": "Shut up. There's been a lot of secret Confederate research surrounding Ghosts and the Zerg. What we stole was a small but critical piece of the puzzle: designs for a Transplanar Psionic Waveform Emitter. The emitters broadcast the neural imprint of a Ghost, but at a much greater magnitude. These things reach across worlds.",
+  "tr": "Cállate. Ha habido mucha investigación confederada secreta en torno a los fantasmas y los zerg. Lo que robamos fue una pieza pequeña pero crítica del rompecabezas: los diseños de un emisor de ondas psiónicas transplanar. Los emisores transmiten la huella neuronal de un fantasma, pero con una magnitud mucho mayor. Estas cosas llegan de un mundo a otro."
+ },
+ {
+  "id": 30,
+  "type": "briefing_transmission",
+  "en": "So the Zerg are here for you, darlin'? This keeps gettin' better and better.",
+  "tr": "¿Así que los zerg han venido por ti, muñeca? Esto cada vez mejora más."
+ },
+ {
+  "id": 31,
+  "type": "briefing_transmission",
+  "en": "You all know that the Confederates run a program for psychically gifted humans, training them to be Ghosts. Those running the program found that the Zerg are attuned to the psychic emanations of Ghosts.",
+  "tr": "Todos sabéis que los confederados llevan un programa para humanos con dotes psíquicas, entrenándolos para ser fantasmas. Los responsables del programa descubrieron que los zerg están sintonizados con las emanaciones psíquicas de los fantasmas."
+ },
+ {
+  "id": 32,
+  "type": "briefing_transmission",
+  "en": "Greetings. I know you're all concerned about the Confederate strike force, but first we have a grave matter to discuss. It seems our data discs didn't hold weapon designs after all. Lieutenant Kerrigan will explain.",
+  "tr": "Saludos. Sé que a todos les preocupa la fuerza de ataque confederada, pero primero tenemos que tratar un asunto grave. Parece que, después de todo, nuestros discos de datos no contenían diseños de armas. La teniente Kerrigan se lo explicará."
+ },
+ {
+  "id": 33,
+  "type": "briefing_transmission",
+  "en": "Commander, our position has been discovered. As of two hours ago, a large Confederate strike force arrived on Antiga Prime and established a base camp within our defensive perimeter. Arcturus Mengsk is calling a meeting.",
+  "tr": "Comandante, nuestra posición ha sido descubierta. Hace dos horas, una gran fuerza de ataque confederada llegó a Antiga Prime y estableció un campamento base dentro de nuestro perímetro defensivo. Arcturus Mengsk convoca una reunión."
+ },
+ {
+  "id": 36,
+  "type": "briefing_objectives",
+  "en": "- Bring the Psi Emitter to the\n  enemy base.\n- Kerrigan must survive.",
+  "tr": "- Llevar el emisor psi a la\n    base enemiga.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 103,
+  "type": "objectives",
+  "en": "TERRAN 7: \"THE TRUMP CARD\"\n- Bring the Psi Emitter to the enemy base.\n- Kerrigan must survive.\n- BONUS: Destroy the CommCenter to\nweaken Confederates in a future encounter.",
+  "tr": "TERRAN 7: \"UN AS EN LA MANGA\"\n- Llevar el emisor psi a la base enemiga.\n- Kerrigan debe sobrevivir.\n- OBJETIVO ADICIONAL: Destruir el centro de comunicaciones para\ndebilitar a los confederados en un futuro encuentro."
+ },
+ {
+  "id": 140,
+  "type": "transmission",
+  "en": "          MARINE\n               The Confederates caught us by surprise, Commander.\n               They already captured most of our infrastructure to the east, \n               and our comsat readings indicate that they're launching\n               a massive assault on our northern outpost as well. \n               Be prepared, s'far as we can tell they're throwin everything at us \n               but the kitchen sink.",
+  "tr": "SOLDADO\nLos confederados nos han pillado por sorpresa, Comandante. Ya han capturado la mayor parte de nuestra infraestructura del este, y las lecturas de nuestra estación de telecomunicaciones indican que también están lanzando un asalto masivo contra nuestro puesto del norte. Prepárese: por lo que podemos ver, nos están tirando todo lo que tienen, hasta el fregadero."
+ },
+ {
+  "id": 141,
+  "type": "text",
+  "en": "Error: SCV in position but CommCenter was not destroyed or captured yet.\nThis should not be possible unless you cheat, please notify Nekron#2606 on Discord\nif it happened during a legitimate playthrough",
+  "tr": "Error: VCE en posición, pero el centro de comunicaciones aún no ha sido destruido ni capturado.\nEsto no debería ser posible a menos que se hagan trampas; avisa a Nekron#2606 en Discord\nsi ha ocurrido durante una partida legítima"
+ },
+ {
+  "id": 329,
+  "type": "text",
+  "en": "          Kerrigan was killed.",
+  "tr": "          Kerrigan ha muerto."
+ },
+ {
+  "id": 331,
+  "type": "transmission",
+  "en": "          MENGSK\n               We will do whatever it takes to save \n               humanity. Our responsibility is too great to \n               do any less.",
+  "tr": "MENGSK\nHaremos lo que sea necesario para salvar a la humanidad. Nuestra responsabilidad es demasiado grande para hacer menos."
+ },
+ {
+  "id": 332,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Psi-Emitter in place. Just promise me we'll \n               never do anything like this again.",
+  "tr": "KERRIGAN\nEmisor psi colocado. Solo prométeme que nunca volveremos a hacer algo así."
+ }
+]

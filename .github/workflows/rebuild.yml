@@ -40,7 +40,8 @@ jobs:
           #                 (can be merged into the mod; the game picks it by language)
           - { lang: es, branch: bw, upstream_ref: x64, layout: replace, out_branch: es-bw }
           - { lang: es, branch: bw, upstream_ref: x64, layout: locale, out_branch: es-bw-locale }
-          # - { lang: es, branch: vanilla, upstream_ref: vanilla, layout: replace, out_branch: es-vanilla }
+          - { lang: es, branch: vanilla, upstream_ref: vanilla, layout: replace, out_branch: es-vanilla }
+          - { lang: es, branch: vanilla, upstream_ref: vanilla, layout: locale, out_branch: es-vanilla-locale }
           # - { lang: ko, branch: bw, upstream_ref: x64, layout: locale, out_branch: ko-bw-locale }
     env:
       UPSTREAM: https://github.com/BoneHorror/UEDAIP-Source.git

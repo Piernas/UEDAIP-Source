@@ -1,0 +1,137 @@
+[
+ {
+  "id": "strNATION_TERRAN_0",
+  "en": "Terran Dominion",
+  "ref": "Guardia de élite"
+ },
+ {
+  "id": "strNATION_TERRAN_1",
+  "en": "Raynors Riders",
+  "ref": "Mar Sara"
+ },
+ {
+  "id": "strNATION_TERRAN_2",
+  "en": "Elite Guard",
+  "ref": "Asociación Kel-Morian"
+ },
+ {
+  "id": "strNATION_TERRAN_3",
+  "en": "Antigan Resistance",
+  "ref": "Antiga"
+ },
+ {
+  "id": "strNATION_PROTOSS_1",
+  "en": "Expeditionary Force",
+  "ref": "Tribu Sargas"
+ },
+ {
+  "id": "strRACE_ERR_TERRAN_EXP",
+  "en": "Please ignore this hardcoded error, this is vanilla and the Terran campaign is first-in-order.",
+  "ref": "Te recomendamos que completes la campaña protoss antes de jugar esta campaña.\n\n¿Deseas jugar la campaña terran de todas formas?"
+ },
+ {
+  "id": "strRACE_ERR_ZERG_EXP",
+  "en": "We recommend that you complete the Terran Campaign before playing this campaign.\n\nDo you wish to play the Zerg Campaign anyway?",
+  "ref": "Te recomendamos que completes las campañas protoss y terran antes de jugar esta campaña.\n\n¿Deseas jugar la campaña zerg de todas formas?"
+ },
+ {
+  "id": "strNATION_EXP_TERRAN_0",
+  "en": "Terran Dominion",
+  "ref": "Guardia de élite"
+ },
+ {
+  "id": "strNATION_EXP_TERRAN_1",
+  "en": "Raynors Riders",
+  "ref": "Mar Sara"
+ },
+ {
+  "id": "strNATION_EXP_TERRAN_3",
+  "en": "Adrestia Drydock",
+  "ref": "Antiga"
+ },
+ {
+  "id": "strNATION_EXP_TERRAN_4",
+  "en": "Confederate Resistance",
+  "ref": "Escuadrón Delta"
+ },
+ {
+  "id": "strNATION_EXP_TERRAN_5",
+  "en": "Dominion Garrison",
+  "ref": "División Atlas"
+ },
+ {
+  "id": "strNATION_EXP_TERRAN_7",
+  "en": "UED Garrison",
+  "ref": "Escuadrón Epsilon"
+ },
+ {
+  "id": "strNATION_EXP_ZERG_1",
+  "en": "Zerg Swarm",
+  "ref": "Prole Surtur"
+ },
+ {
+  "id": "strNATION_EXP_ZERG_2",
+  "en": "Keller Brood",
+  "ref": "Prole Fenris"
+ },
+ {
+  "id": "strNATION_EXP_ZERG_3",
+  "en": "Zerg Swarm",
+  "ref": "Prole Jormungand"
+ },
+ {
+  "id": "strNATION_EXP_ZERG_4",
+  "en": "Renegade Zerg",
+  "ref": "Prole Garm"
+ },
+ {
+  "id": "strNATION_EXP_ZERG_5",
+  "en": "Renegade Zerg",
+  "ref": "Prole Gréndel"
+ },
+ {
+  "id": "strNATION_EXP_ZERG_6",
+  "en": "Hand of Daggoth",
+  "ref": "Prole Baelrog"
+ },
+ {
+  "id": "strNATION_EXP_PROTOSS_0",
+  "en": "Dark Templar",
+  "ref": "Tribu Ara"
+ },
+ {
+  "id": "strNATION_EXP_PROTOSS_1",
+  "en": "Fleet of the Matriarch",
+  "ref": "Tribu Sargas"
+ },
+ {
+  "id": "strNATION_EXP_PROTOSS_2",
+  "en": "Khalai Remnants",
+  "ref": "Tribu Akilae"
+ },
+ {
+  "id": "strNATION_EXP_PROTOSS_3",
+  "en": "Khalai Remnants",
+  "ref": "Tribu Furinax"
+ },
+ {
+  "id": "strNATION_EXP_PROTOSS_4",
+  "en": "Dark Templar",
+  "ref": "Tribu Auriga"
+ },
+ {
+  "id": "strNATION_EXP_PROTOSS_5",
+  "en": "Khalai Remnants",
+  "ref": "Tribu Venatir"
+ },
+ {
+  "id": "strNATION_EXP_PROTOSS_6",
+  "en": "Khalai Remnants",
+  "ref": "Tribu Shelak"
+ },
+ {
+  "id": "strNATION_EXP_PROTOSS_7",
+  "en": "Khalai Remnants",
+  "ref": "Tribu Velari"
+ }
+]

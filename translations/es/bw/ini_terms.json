@@ -1,0 +1,23 @@
+{
+ "_comment": "Tooltips of the unit panel (samase/mtl.ini, 'text =' lines). Applied in order; {placeholders} are filled by samase/the game.",
+ "samase/mtl.ini": {
+  "key": "text",
+  "replace": [
+   ["Interceptors\\n", "Interceptores\\n"],
+   ["Scarabs\\n", "Alfazaques\\n"],
+   ["Plasma Shields\\nShields: ", "Escudos de plasma\\nEscudos: "],
+   ["Damage: ", "Daño: "],
+   ["Armor: ", "Armadura: "],
+   ["Sight: ", "Visión: "],
+   ["Cooldown(Frames): ", "Recarga (fotogramas): "],
+   ["Range: ", "Alcance: "],
+   [",0=Melee}", ",0=Cuerpo a cuerpo}"],
+   ["(Stimmed, Upgraded)", "(con estimulantes, mejorado)"],
+   ["(Stimmed)", "(con estimulantes)"],
+   ["(Upgraded)", "(mejorado)"],
+   ["(Non-diminishing bounce)", "(rebote sin pérdida de daño)"],
+   ["(per rocket, Explosive)", "(por cohete, explosivo)"],
+   ["(Int./Release)", "(interceptor/lanzamiento)"]
+  ]
+ }
+}

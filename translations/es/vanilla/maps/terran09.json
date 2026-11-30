@@ -1,0 +1,147 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "T9) The Big Push",
+  "tr": "T9) La gran acometida",
+  "ref": "The Big Push"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Destroy all Confederate factories.",
+  "tr": "Destruye todas las fábricas confederadas.",
+  "ref": "Elimina a todas las fuerzas confederadas."
+ },
+ {
+  "id": 3,
+  "type": "text",
+  "en": "          Duke has been killed.",
+  "tr": "          Duke ha muerto.",
+  "ref": "     Duke ha sido asesinado."
+ },
+ {
+  "id": 4,
+  "type": "objectives",
+  "en": "TERRAN 9: \"THE BIG PUSH\"\n-Eliminate the Confederate forces.\n-Duke must survive.",
+  "tr": "TERRAN 9: \"LA GRAN ACOMETIDA\"\n-Eliminar a las fuerzas confederadas.\n-Duke debe sobrevivir.",
+  "ref": "DUKE\nAquí Duke. Los emisores están asegurados y funcionando."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Confederacy",
+  "tr": "Confederación",
+  "ref": "Confederación"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Epsilon Squadron",
+  "tr": "Escuadrón Épsilon",
+  "ref": "Confederación"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "unused",
+  "tr": "no usado",
+  "ref": "no usado"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal",
+  "ref": "Hijos de Korhal"
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          TERRAN MARINE\n               Heh heh! Looks like the Confeds were asleep at the wheel.",
+  "tr": "SOLDADO TERRAN\n¡Je, je! Parece que los confederados se han dormido en los laureles.",
+  "ref": "TERRAN 8: \"LA GRAN ACOMETIDA\"\n- Eliminar a todas las fuerzas confederadas.\n- Duke debe sobrevivir."
+ },
+ {
+  "id": 41,
+  "type": "transmission",
+  "en": "          TERRAN MARINE\n               Oh crap! Looks like the confeds knew we were comin'!",
+  "tr": "SOLDADO TERRAN\n¡Maldita sea! ¡Parece que los confederados sabían que veníamos!"
+ },
+ {
+  "id": 59,
+  "type": "text",
+  "en": "\u0004All Confederate forces have been driven from the platform.",
+  "tr": "\u0004Todas las fuerzas confederadas han sido expulsadas de la plataforma."
+ },
+ {
+  "id": 141,
+  "type": "transmission",
+  "en": "          RAYNOR\n               All right, kids. Let's find a spot to park\n               these bad boys.",
+  "tr": "RAYNOR\nMuy bien, chicos. Busquemos un sitio para aparcar estas bellezas.",
+  "ref": "RAYNOR\nMuy bien. Busquemos un sitio para aparcar estas bellezas."
+ },
+ {
+  "id": 142,
+  "type": "transmission",
+  "en": "          DUKE\n               I can't believe this! Alpha Squadron never \n               would've left this equipment behind! That's \n               what I call sloppy!",
+  "tr": "DUKE\n¡No me lo puedo creer! ¡El Escuadrón Alfa jamás habría abandonado este equipo! ¡A esto lo llamo yo ser chapucero!",
+  "ref": "DUKE\n¡Increíble! ¡El Escuadrón Alfa jamás habría abandonado su equipo! ¡A esto lo llamo yo ser chapucero!"
+ },
+ {
+  "id": 170,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 171,
+  "type": "briefing_transmission",
+  "en": "Right.",
+  "tr": "Vale.",
+  "ref": "Vale."
+ },
+ {
+  "id": 172,
+  "type": "briefing_transmission",
+  "en": "Well, the Confederates have Omega and Delta Squadron troops defending the platform. They're nothing compared to my Alpha Squadron boys.",
+  "tr": "Bueno, los confederados tienen tropas de los Escuadrones Omega y Delta defendiendo la plataforma. No son nada comparadas con mis chicos del Escuadrón Alfa.",
+  "ref": "Bueno, los confederados tienen tropas de los Escuadrones Omega y Delta defendiendo la plataforma. No tienen ninguna posibilidad contra mis chicos del Escuadrón Alfa."
+ },
+ {
+  "id": 173,
+  "type": "briefing_transmission",
+  "en": "General, I'm impressed. I never figured you for the frontal assault type.",
+  "tr": "General, estoy impresionado. Jamás pensé que fuera de los que cargan de frente.",
+  "ref": "General, estoy impresionado. Jamás pensé que fuera de los que cargan de frente."
+ },
+ {
+  "id": 174,
+  "type": "briefing_transmission",
+  "en": "I've defended Tarsonis in over thirty major battles, so I know its defenses inside and out. There are three primary orbital platforms that serve as staging areas for the Confederate fleet. If we assault the central platform, we should cause enough of a ruckus to allow a small force to break through the planetary defenses.",
+  "tr": "He defendido Tarsonis en más de treinta grandes batallas, así que conozco sus defensas como la palma de mi mano. Hay tres plataformas orbitales principales que sirven de zona de estacionamiento para la flota confederada. Si asaltamos la plataforma central, deberíamos armar el alboroto suficiente para que una pequeña fuerza se abra camino a través de las defensas planetarias.",
+  "ref": "He defendido Tarsonis en más de treinta grandes batallas, así que conozco sus defensas como la palma de mi mano. Hay tres plataformas orbitales principales que se usan como estacionamiento para la flota confederada. Si asaltásemos la plataforma central, el subsiguiente caos permitiría que una pequeña fuerza se abriese camino a través de las defensas planetarias."
+ },
+ {
+  "id": 175,
+  "type": "briefing_transmission",
+  "en": "The time of our final strike against the Confederacy is close at hand. Before we can strike at Tarsonis itself, however, we must break through the Confederacy's most potent defenses. General Duke will brief you.",
+  "tr": "Se acerca la hora de dar el golpe final contra la Confederación. Sin embargo, antes de poder atacar Tarsonis, tendremos que abrirnos paso a través de las defensas más poderosas de la Confederación. El general Duke les informará.",
+  "ref": "Se acerca la hora de dar el golpe final contra la Confederación. Sin embargo, antes de poder atacar Tarsonis, tendremos que abrirnos paso a través de las poderosas defensas de la Confederación. El general Duke os informará."
+ },
+ {
+  "id": 176,
+  "type": "briefing_transmission",
+  "en": "Greetings, Commander. Receiving incoming transmission:",
+  "tr": "Saludos, Comandante. Recibiendo transmisión entrante:",
+  "ref": "Saludos, Comandante. Recibiendo transmisión entrante..."
+ },
+ {
+  "id": 177,
+  "type": "briefing_objectives",
+  "en": "-Eliminate the Confederate\n forces.\n-Duke must survive.",
+  "tr": "-Eliminar a las fuerzas\n confederadas.\n-Duke debe sobrevivir.",
+  "ref": "- Eliminar a todas las fuerzas\n  confederadas.\n- Duke debe sobrevivir."
+ }
+]

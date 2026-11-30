@@ -1,0 +1,349 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Assimilation",
+  "tr": "Asimilación",
+  "ref": "Assimilation"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Shane's mom.",
+  "tr": "La madre de Shane.",
+  "ref": "Shane's mom."
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Scientists",
+  "tr": "Científicos",
+  "ref": "Científicos"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran",
+  "ref": "Dominio terran"
+ },
+ {
+  "id": 12,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Security cameras activated.",
+  "tr": "AYUDANTE\nCámaras de seguridad activadas.",
+  "ref": "AYUDANTE\nCámaras de seguridad activadas."
+ },
+ {
+  "id": 14,
+  "type": "text",
+  "en": "          Accessing Dominion Network>...\n\n\n",
+  "tr": "          Accediendo a la red del Dominio>...\n\n\n",
+  "ref": "Accediendo a la red del Dominio>...\n"
+ },
+ {
+  "id": 15,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Security cameras activated.",
+  "tr": "AYUDANTE\nCámaras de seguridad activadas.",
+  "ref": "AYUDANTE\nCámaras de seguridad activadas."
+ },
+ {
+  "id": 16,
+  "type": "text",
+  "en": "          YOU HAVE TELEPORTED TO SECTOR 6.",
+  "tr": "          TE HAS TELETRANSPORTADO AL SECTOR 6.",
+  "ref": "     TE HAS TELETRANSPORTADO AL SECTOR 6."
+ },
+ {
+  "id": 17,
+  "type": "text",
+  "en": "          YOU HAVE TELEPORTED TO SECTOR 5.",
+  "tr": "          TE HAS TELETRANSPORTADO AL SECTOR 5.",
+  "ref": "     TE HAS TELETRASNSPORTADO AL SECTOR 5."
+ },
+ {
+  "id": 18,
+  "type": "text",
+  "en": "PRISON DOORS OPENED.",
+  "tr": "PUERTAS DE LA PRISIÓN ABIERTAS.",
+  "ref": "PUERTAS DE LA PRISIÓN ABIERTAS"
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          MARINE\n               See, they ain't so tough. These critters\n               bleed just like anybody else.",
+  "tr": "SOLDADO\nMirad, no son invencibles. Estas criaturas sangran como todo el mundo.",
+  "ref": "SOLDADO\nMirad, no son invencibles. Estas criaturas sangran como todo el mundo."
+ },
+ {
+  "id": 20,
+  "type": "text",
+  "en": "DOOR IS LOCKED!",
+  "tr": "¡LA PUERTA ESTÁ CERRADA!",
+  "ref": "¡LA PUERTA ESTÁ CERRADA!"
+ },
+ {
+  "id": 21,
+  "type": "text",
+  "en": "YOU HAVE UNLOCKED ALL DOORS!",
+  "tr": "¡HAS ABIERTO TODAS LAS PUERTAS!",
+  "ref": "¡HAS ABIERTO TODAS LAS PUERTAS!"
+ },
+ {
+  "id": 30,
+  "type": "objectives",
+  "en": "ZERG 5: \"THE AMERIGO\"\n- Bring Kerrigan to the Supercomputer.\n- Kerrigan must survive.",
+  "tr": "ZERG 5: \"LA AMERIGO\"\n- Llevar a Kerrigan hasta el superordenador.\n- Kerrigan debe sobrevivir.",
+  "ref": "ZERG 5: \"LA AMERIGO\"\n- Llevar a Kerrigan hasta el superordenador.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Cerebrate, take these, the deadliest of my\n               minions. They shall aid you in your search.",
+  "tr": "DAGGOTH\nCerebrado, te ofrezco mis esbirros más letales. Os ayudarán en vuestra misión.",
+  "ref": "DAGGOTH\nCerebrado, te ofrezco mis esbirros más letales. Os ayudarán en vuestra misión."
+ },
+ {
+  "id": 33,
+  "type": "transmission",
+  "en": "          MARINE\n               You'll never make it out of here alive, bitch!",
+  "tr": "SOLDADO\n¡No saldrás viva de aquí, sabandija asquerosa!",
+  "ref": "SOLDADO\n¡No saldrás viva de aquí, sabandija asquerosa!"
+ },
+ {
+  "id": 46,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               She's infested, stay away from her.",
+  "tr": "CIVIL\nEstá infectada, no os acerquéis.",
+  "ref": "CIVIL\nEstá infectada, no os acerquéis."
+ },
+ {
+  "id": 52,
+  "type": "text",
+  "en": "          Kerrigan has been killed.",
+  "tr": "          Kerrigan ha muerto.",
+  "ref": "     Kerrigan ha muerto."
+ },
+ {
+  "id": 53,
+  "type": "text",
+  "en": "          A TELEPORTER LOCATED IN SECTOR 5!",
+  "tr": "          ¡SE HA LOCALIZADO UN TELETRANSPORTADOR EN EL SECTOR 5!",
+  "ref": "     ¡SE HA LOCALIZADO UN TELETRANSPORTADOR EN EL SECTOR 5!"
+ },
+ {
+  "id": 54,
+  "type": "text",
+  "en": "          SUPERCOMPUTER LOCATED IN SECTOR 6!",
+  "tr": "          ¡SUPERORDENADOR LOCALIZADO EN EL SECTOR 6!",
+  "ref": "     ¡SUPERORDENADOR LOCALIZADO EN EL SECTOR 6!"
+ },
+ {
+  "id": 56,
+  "type": "transmission",
+  "en": "          MARINE\n               We got company!",
+  "tr": "SOLDADO\n¡Tenemos compañía!",
+  "ref": "SOLDADO\n¡Tenemos compañía!"
+ },
+ {
+  "id": 58,
+  "type": "transmission",
+  "en": "          MARINE\n               All right, let's wax these critters.",
+  "tr": "SOLDADO\nMuy bien, ¡a dar cera a esas cosas!",
+  "ref": "SOLDADO\nMuy bien, ¡a dar cera a esas cosas!"
+ },
+ {
+  "id": 59,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Unauthorized entry detected.",
+  "tr": "AYUDANTE\nSe ha detectado una presencia no autorizada.",
+  "ref": "AYUDANTE\nSe ha detectado una presencia no autorizada."
+ },
+ {
+  "id": 60,
+  "type": "text",
+  "en": "          PRISON DOOR LOCKED.",
+  "tr": "          PUERTA DE LA PRISIÓN CERRADA.",
+  "ref": "     PUERTA DE LA PRISIÓN CERRADA."
+ },
+ {
+  "id": 61,
+  "type": "text",
+  "en": "          PRISON DOOR LOCKED.",
+  "tr": "          PUERTA DE LA PRISIÓN CERRADA.",
+  "ref": "     PUERTA DE LA PRISIÓN CERRADA."
+ },
+ {
+  "id": 69,
+  "type": "briefing_objectives",
+  "en": "- Bring Kerrigan to the\n  Supercomputer.\n- Kerrigan must survive.",
+  "tr": "- Llevar a Kerrigan hasta el\n  superordenador.\n- Kerrigan debe sobrevivir.",
+  "ref": "- Llevar a Kerrigan hasta el\n  superordenador.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 70,
+  "type": "briefing_transmission",
+  "en": "Cerebrate, you watched over me during my incubation, and I am grateful to you. It is my wish that you continue your vigil, so that I might strengthen my powers to better aid the Swarm.",
+  "tr": "Cerebrado, tú me cuidaste durante mi periodo de incubación y te lo agradezco. Quiero que prolongues tu cometido para que pueda fortalecer mis poderes y servir mejor al Enjambre.",
+  "ref": "Cerebrado, tú me cuidaste durante mi periodo de incubación y te lo agradezco. Quiero que prolongues tu cometido para que pueda fortalecer mis poderes y poder servir mejor al Enjambre."
+ },
+ {
+  "id": 71,
+  "type": "briefing_transmission",
+  "en": "I have been unable to access the totality of my latent powers, and as such, I would like to infiltrate a Terran science vessel and uncover the secrets of their abandoned Ghost projects. If I can learn more about their mental conditioning, I can undo the damage their tinkering scientists have done to my mind.",
+  "tr": "Aún no he podido desarrollar todo mi potencial y, por ello, me gustaría infiltrarme en una nave científica terran y desvelar los secretos de sus antiguas investigaciones con fantasmas. Si consiguiera averiguar más información sobre cómo funciona el condicionamiento mental, podría reparar el daño que han causado en mi mente sus científicos.",
+  "ref": "Aún no he podido desarrollar todo mi potencial y, por ello, me gustaría infiltrarme en una nave científica terran y desvelar los secretos de sus antiguas investigaciones con fantasmas. Si consiguiera averiguar más información sobre cómo funciona el condicionamiento mental, podría reparar el daño que me han causado sus científicos."
+ },
+ {
+  "id": 72,
+  "type": "briefing_transmission",
+  "en": "Though you be the favored servant of the Overmind, you would do well to remember that you are just a servant. You know of our grand mission, Kerrigan. Would you put your personal whims before the will of the Overmind?",
+  "tr": "Aunque cuentes con el favor de la Supermente, deberías recordar que solo eres su sierva. Ya conoces nuestra gran misión, Kerrigan. ¿Antepondrías tus caprichos personales a la voluntad de la Supermente?",
+  "ref": "Aunque cuentes con el favor de la Supermente, deberías recordar que solo eres su sierva. Ya conoces nuestra gran misión, Kerrigan. ¿Antepondrías tus caprichos personales a la voluntad de la Supermente?"
+ },
+ {
+  "id": 73,
+  "type": "briefing_transmission",
+  "en": "Do not cross me, Zasz. I will do as I see fit, and not you or any other Cerebrate shall stand in my way.",
+  "tr": "No me contraríes, Zasz. Haré lo que considere conveniente y ni tú ni ningún otro cerebrado se interpondrá en mi camino.",
+  "ref": "No me contraríes, Zasz. Haré lo que considere conveniente y ni tú ni ningún otro cerebrado se interpondrá en mi camino."
+ },
+ {
+  "id": 74,
+  "type": "briefing_transmission",
+  "en": "Let her go, Zasz. The greatness of her spirit has been left to her; that the Swarms might benefit from her fierce example. Fear not her designs, for she is bound to me as intimately as any Cerebrate. Truly, no Zerg can stray from my will, for all that you are lies wholly within me. Kerrigan is free to do as she desires.",
+  "tr": "Déjala ir, Zasz. Su espíritu conserva su grandeza y el Enjambre podría beneficiarse de su ferocidad. No temas sus designios, pues nuestra unión es tan fuerte como la de cualquier otro cerebrado. Cierto es que ningún zerg puede traicionar mi voluntad, porque todo lo que sois forma parte de mí. Kerrigan es libre de cumplir sus deseos.",
+  "ref": "Déjala ir, Zasz. Su espíritu conserva su grandeza y el Enjambre podría beneficiarse de su ferocidad. No temas sus designios, pues nuestra unión es tan fuerte como la de cualquier otro cerebrado. Cierto es que ningún zerg puede traicionar mi voluntad, porque todo lo que sois forma parte de mí. Kerrigan es libre de cumplir sus deseos."
+ },
+ {
+  "id": 75,
+  "type": "briefing_transmission",
+  "en": "By your will, Overmind. Cerebrate, you must see that she comes to no harm.",
+  "tr": "Como desees, Supermente. Cerebrado, vigila que no sufra ningún daño.",
+  "ref": "Como desees, Supermente. Cerebrado, vigila que no sufra ningún daño."
+ },
+ {
+  "id": 76,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 78,
+  "type": "transmission",
+  "en": "          TELEPORTATION FIELD ACTIVATED.",
+  "tr": "          CAMPO DE TELETRANSPORTE ACTIVADO.",
+  "ref": "     Campo de teletransporte activado."
+ },
+ {
+  "id": 79,
+  "type": "text",
+  "en": "          YOU HAVE TELEPORTED TO SECTOR 6.",
+  "tr": "          TE HAS TELETRANSPORTADO AL SECTOR 6.",
+  "ref": "     TE HAS TELETRANSPORTADO AL SECTOR 6."
+ },
+ {
+  "id": 81,
+  "type": "text",
+  "en": "          Downloading files>...",
+  "tr": "          Descargando archivos>...",
+  "ref": "     Descargando archivos>..."
+ },
+ {
+  "id": 82,
+  "type": "text",
+  "en": "          ...",
+  "tr": "          ...",
+  "ref": "     ..."
+ },
+ {
+  "id": 83,
+  "type": "unit_name",
+  "en": "Floor Hatch",
+  "tr": "Escotilla del suelo",
+  "ref": "     ..."
+ },
+ {
+  "id": 85,
+  "type": "text",
+  "en": "          File Transfer Complete>...",
+  "tr": "          Transferencia de archivos completada>...",
+  "ref": "     Transferencia de archivos completada>..."
+ },
+ {
+  "id": 86,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Cerebrate, I've located the records I sought. \n               We have everything we need here.",
+  "tr": "KERRIGAN\nCerebrado, he encontrado los documentos que buscaba. Aquí está todo lo que necesitamos.",
+  "ref": "KERRIGAN\nCerebrado, he encontrado los documentos que buscaba. Aquí está todo lo que necesitamos."
+ },
+ {
+  "id": 112,
+  "type": "transmission",
+  "en": "          CIVILIAN\n               Call for help!",
+  "tr": "CIVIL\n¡Pedid ayuda!"
+ },
+ {
+  "id": 140,
+  "type": "transmission",
+  "en": "RESEARCH DEPARTMENT: \nHOMEFRONT",
+  "tr": "DEPARTAMENTO DE INVESTIGACIÓN: \nHOMEFRONT"
+ },
+ {
+  "id": 142,
+  "type": "transmission",
+  "en": "          SECURITY SYSTEM\n               Unauthorized entry detected!",
+  "tr": "SISTEMA DE SEGURIDAD\n¡Se ha detectado una presencia no autorizada!"
+ },
+ {
+  "id": 143,
+  "type": "transmission",
+  "en": "TEST SUBJECT 13\n---\nNO PSIONIC SIGNATURE\n---\nNO ZERG DNA DETECTED\n---",
+  "tr": "SUJETO DE PRUEBAS 13\n---\nSIN FIRMA PSIÓNICA\n---\nNO SE HA DETECTADO ADN ZERG\n---"
+ },
+ {
+  "id": 144,
+  "type": "transmission",
+  "en": "DIRECTORATE SPACE SHIP\nLEON",
+  "tr": "NAVE ESPACIAL DEL DIRECTORIO\nLEON"
+ },
+ {
+  "id": 145,
+  "type": "transmission",
+  "en": "---\n---\n---\n---\nNO PROTOSS DNA DETECTED",
+  "tr": "---\n---\n---\n---\nNO SE HA DETECTADO ADN PROTOSS"
+ },
+ {
+  "id": 150,
+  "type": "text",
+  "en": "          DOOR LOCKED.",
+  "tr": "          PUERTA CERRADA."
+ },
+ {
+  "id": 151,
+  "type": "unit_name",
+  "en": "Crashed Space Ship",
+  "tr": "Nave espacial siniestrada"
+ },
+ {
+  "id": 152,
+  "type": "unit_name",
+  "en": "Terran Trooper?",
+  "tr": "Soldado terran?"
+ },
+ {
+  "id": 153,
+  "type": "unit_name",
+  "en": "Custom Goliath?",
+  "tr": "Goliat personalizado?"
+ }
+]

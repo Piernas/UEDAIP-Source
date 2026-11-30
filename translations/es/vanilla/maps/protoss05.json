@@ -1,0 +1,170 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "vP5",
+  "tr": "vP5"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "UEDAIP WIP",
+  "tr": "UEDAIP WIP",
+  "ref": "PROTOSS 5: \"ESCOGER BANDO\"\n- Llevar a Tassadar y a 2 fanáticos hasta\n  la entrada de la instalación."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Tassadar's Expedition",
+  "tr": "Expedición de Tassadar",
+  "ref": "P5) Choosing Sides"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Tassadar and Aldaris argue bitterly.  Tassadar convinces you to help him rescue Zeratul before returning to Aiur."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Raynor's Raiders",
+  "tr": "Asaltantes de Raynor",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 46,
+  "type": "briefing_transmission",
+  "en": "Executor, by following Tassadar and attempting to rescue the Dark Templar, you have openly defied the will of the Conclave. Abandon this mad scheme now, and the Conclave may show you mercy.",
+  "tr": "Ejecutor, al seguir a Tassadar e intentar rescatar a los templarios tétricos, has desafiado abiertamente la voluntad del Cónclave. Abandona ahora este plan descabellado y puede que el Cónclave se muestre clemente contigo."
+ },
+ {
+  "id": 47,
+  "type": "briefing_transmission",
+  "en": "Don't let him control you, Executor. The Judicator have long since steered the actions of the Templar to their own ends. It's time we acted of our own accord.",
+  "tr": "No dejes que te controle, Ejecutor. Los Judicators llevan mucho tiempo dirigiendo las acciones de los templarios para sus propios fines. Es hora de que actuemos por voluntad propia."
+ },
+ {
+  "id": 48,
+  "type": "briefing_transmission",
+  "en": "Ah, Tassadar, have you fallen so far? To think that you were our brightest hope; our most beloved son. Now you are everything that we are not. You are lost to us. Not only have you damned yourself, but you have damned those who have followed you.",
+  "tr": "Ah, Tassadar, ¿tan bajo has caído? Pensar que eras nuestra mayor esperanza, nuestro hijo más querido. Ahora eres todo lo que nosotros no somos. Estás perdido para nosotros. No solo te has condenado a ti mismo, sino también a quienes te han seguido."
+ },
+ {
+  "id": 49,
+  "type": "briefing_transmission",
+  "en": "Such is the price for our race's salvation, Judicator! I have been here, with the Dark Templar, these last few months. While I helped them in their fight against the Zerg, I learned many of their secrets from their Prelate, Zeratul.",
+  "tr": "¡Ese es el precio de la salvación de nuestra raza, Judicator! He estado aquí, con los templarios tétricos, estos últimos meses. Mientras los ayudaba en su lucha contra los zerg, aprendí muchos de sus secretos de boca de su prelado, Zeratul."
+ },
+ {
+  "id": 50,
+  "type": "briefing_transmission",
+  "en": "Apparently, the energies which empower the Dark Templar also course through the Overmind and its Cerebrates.",
+  "tr": "Al parecer, las energías que dan poder a los templarios tétricos también recorren a la Supermente y a sus cerebrados."
+ },
+ {
+  "id": 51,
+  "type": "briefing_transmission",
+  "en": "Unfortunately, yes. Your attack on the Cerebrate failed because the energies that you wield are useless when used directly against the Overmind and its Cerebrates. ",
+  "tr": "Por desgracia, sí. Tu ataque contra el cerebrado fracasó porque las energías que manejas son inútiles cuando se usan directamente contra la Supermente y sus cerebrados.",
+  "ref": "     Tassadar ha muerto."
+ },
+ {
+  "id": 52,
+  "type": "briefing_transmission",
+  "en": "Only the Dark Templar's power can truly harm the Zerg. That is why we must rescue Zeratul and return him to Aiur!",
+  "tr": "¡Solo el poder de los templarios tétricos puede dañar de verdad a los zerg! Por eso debemos rescatar a Zeratul y llevarlo de vuelta a Aiur."
+ },
+ {
+  "id": 53,
+  "type": "briefing_transmission",
+  "en": "You were warned, Executor. The Conclave will not be pleased.",
+  "tr": "Estabas advertido, Ejecutor. El Cónclave no estará complacido."
+ },
+ {
+  "id": 54,
+  "type": "objectives",
+  "en": "PROTOSS 5: \"CHOOSING SIDES\"\n- Bring Tassadar and two Dragoons to the installation entrance.\n- Clear out the infestation from the island that's housing the installation.",
+  "tr": "PROTOSS 5: \"ESCOGER BANDO\"\n- Llevar a Tassadar y a dos dragones hasta la entrada de la instalación.\n- Limpiar de infestación la isla que alberga la instalación."
+ },
+ {
+  "id": 55,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe."
+ },
+ {
+  "id": 56,
+  "type": "text",
+  "en": "          Tassadar has been killed.",
+  "tr": "          Tassadar ha muerto."
+ },
+ {
+  "id": 60,
+  "type": "transmission",
+  "en": "          DUKE\n               Protoss Commander, this is General \n               Edmund Duke of the Terran Dominion \n               Armada. You are in violation of our \n               air-space and have endangered human \n               lives in your reckless attack against the \n               Zerg. I order you to withdraw your ships\n               immediately. If you fail to comply, I will not \n               hesitate to open fire upon your vessels.",
+  "tr": "DUKE\nComandante protoss, soy el general Edmund Duke de la Armada del Dominio terran. Están violando nuestro espacio aéreo y han puesto en peligro vidas humanas con su temerario ataque contra los zerg. Les ordeno que retiren sus naves de inmediato. Si no acatan la orden, no dudaré en abrir fuego contra ellas."
+ },
+ {
+  "id": 61,
+  "type": "transmission",
+  "en": "          TASSADAR\n               General Duke, I am Tassadar, and you are \n               well known to me. Whatever leniency I \n               extended to you and your comrades before, \n               may have been in error. If you persist in \n               halting our course, we will burn your \n               pathetic fleet down to the last man.",
+  "tr": "TASSADAR\nGeneral Duke, soy Tassadar, y usted me es bien conocido. Puede que la indulgencia que mostré con usted y sus camaradas en el pasado fuera un error. Si persiste en impedir nuestro avance, reduciremos su patética flota a cenizas hasta el último hombre."
+ },
+ {
+  "id": 62,
+  "type": "transmission",
+  "en": "          DUKE\n               I'm going to have to assume that was a \n               hostile response...",
+  "tr": "DUKE\nTendré que suponer que eso ha sido una respuesta hostil..."
+ },
+ {
+  "id": 79,
+  "type": "unit_name",
+  "en": "Thermal Generator",
+  "tr": "Generador térmico"
+ },
+ {
+  "id": 105,
+  "type": "briefing_transmission",
+  "en": "The same Cerebrate which you told us to destroy. Your advice was useless, for the creature was reincarnated before our eyes!",
+  "tr": "El mismo cerebrado que nos dijiste que destruyéramos. ¡Tu consejo no sirvió de nada, pues la criatura se reencarnó ante nuestros propios ojos!"
+ },
+ {
+  "id": 108,
+  "type": "transmission",
+  "en": "          HINT\n               Destroy all Zerg production structures on the infested island\n               before entering the installation.",
+  "tr": "CONSEJO\nDestruye todas las estructuras de producción zerg de la isla infestada antes de entrar en la instalación."
+ },
+ {
+  "id": 109,
+  "type": "text",
+  "en": "               Tassadar and his bravest warriors descend into the installation...",
+  "tr": "               Tassadar y sus guerreros más valientes descienden a la instalación..."
+ },
+ {
+  "id": 110,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar."
+ },
+ {
+  "id": 111,
+  "type": "briefing_objectives",
+  "en": "- Bring Tassadar and two Dragoons\n  to the installation entrance.\n- Clear out the infestation from \nthe island that's housing the installation.",
+  "tr": "- Llevar a Tassadar y a dos dragones\n  hasta la entrada de la instalación.\n- Limpiar de infestación\nla isla que alberga la instalación."
+ },
+ {
+  "id": 116,
+  "type": "transmission",
+  "en": "          RAIDERS MARINE\n               Howdy executor, we're Jim Raynor's crew.\n               Listen, we'll be giving you our best, but we've been fightin'\n               in this hellhole for months, so our gear ain't exactly in prime condition. \n               We got your back, but don't expect no miracles now.",
+  "tr": "SOLDADO ASALTANTE\nEh, Ejecutor, somos la tropa de Jim Raynor. Mira, daremos lo mejor de nosotros, pero llevamos meses peleando en este infierno y el equipo no está precisamente en perfecto estado. Te cubrimos las espaldas, pero no esperes milagros."
+ }
+]

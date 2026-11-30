@@ -1,0 +1,172 @@
+[
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "- Protect the Chrysalis.\n- Destroy the Terrans.",
+  "tr": "- Proteger la crisálida.\n- Destruir a los terran.",
+  "ref": "- Protect the Chrysalis.\n- Destroy the terrans."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Not used",
+  "tr": "Sin usar",
+  "ref": "Sin usar"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran",
+  "ref": "Dominio terran"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 13,
+  "type": "transmission",
+  "en": "          DUKE\n               All right you sorry bastards! Fall Back!\n               Fall Back!",
+  "tr": "DUKE\n¡Malditos bastardos! ¡Retirada! ¡Retirada!",
+  "ref": "DUKE\n¡Malditos bastardos! ¡Retirada!"
+ },
+ {
+  "id": 18,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Hold, Cerebrate. Do not pursue them.",
+  "tr": "DAGGOTH\nEspera, cerebrado. No los persigas.",
+  "ref": "DAGGOTH\nResiste, cerebrado. No los persigas..."
+ },
+ {
+  "id": 23,
+  "type": "objectives",
+  "en": "ZERG 3: \"THE NEW DOMINION\"\n- Protect the Chrysalis.\n- Eliminate the Terran Presence.\n- Sacrifice Zerg to the Baelrog Brood to break through Terran defences.",
+  "tr": "ZERG 3: \"EL NUEVO DOMINIO\"\n- Proteger la crisálida.\n- Eliminar la presencia terran.\n- Sacrificar zerg a la prole Baelrog para abrirse paso entre las defensas terran.",
+  "ref": "- Proteger la crisálida.\n- Eliminar la presencia terran."
+ },
+ {
+  "id": 24,
+  "type": "briefing_transmission",
+  "en": "Behold the power of that which is yet unborn! For the swirling images that flow forth from the Chrysalis are only a shadow of the sleeper's true power.",
+  "tr": "¡Contemplad el vasto poder que se está incubando! Las turbias imágenes que se ven desde la crisálida son solo un ápice del verdadero poder que encierra su moradora.",
+  "ref": "¡Contemplad el vasto poder que se está incubando! Las turbias imágenes que se ven desde la crisálida son solo un ápice del verdadero poder que encierra su moradora."
+ },
+ {
+  "id": 25,
+  "type": "briefing_transmission",
+  "en": "The psionic emanations of the Chrysalis have reached out into the depths of space and lured our enemies to us! Even now, we are aware of their plans:",
+  "tr": "¡La energía psiónica que emite la crisálida ha alcanzado los lugares más recónditos del espacio y ha atraído a nuestros enemigos! Ahora mismo conocemos todos sus planes.",
+  "ref": "¡La energía psiónica que emite la crisálida ha alcanzado los lugares más recónditos del espacio y ha atraído a nuestros enemigos! Ahora mismo conocemos todos sus planes."
+ },
+ {
+  "id": 26,
+  "type": "briefing_transmission",
+  "en": "All right. All squadrons close formation and scan for hostiles. Emperor Arcturus believes that there's Zerg out here, so it's our job to flush 'em out! I don't want any slip-ups this time! We'll show these critters that they can't run from the Terran Dominion!",
+  "tr": "Muy bien, escuadrones. Avanzad en formación cerrada y buscad al enemigo. El emperador Arcturus cree que hay zerg por aquí, ¡así que nuestra tarea consiste en atraerlos a la superficie! ¡Y no quiero errores esta vez! ¡Les mostraremos a esas criaturas que no se pueden esconder del Dominio terran!",
+  "ref": "Muy bien, escuadrones. Avanzad en formación cerrada y buscad al enemigo. El emperador Arcturus cree que hay zerg por aquí, ¡así que nuestra tarea consiste en atraerlos a la superficie! ¡Y no quiero errores esta vez! ¡Les mostraremos a esas criaturas que no se pueden esconder del Dominio terran!"
+ },
+ {
+  "id": 27,
+  "type": "briefing_transmission",
+  "en": "Engage the Terran forces with care. Your priority is to protect the Chrysalis at all costs.",
+  "tr": "Enfréntate a las fuerzas terran con cuidado. Tu máxima prioridad es proteger la crisálida a toda costa.",
+  "ref": "Enfréntate a las fuerzas terran con cuidado. Tu máxima prioridad es proteger la crisálida a toda costa."
+ },
+ {
+  "id": 28,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 30,
+  "type": "text",
+  "en": "          The Chrysalis has been destroyed.",
+  "tr": "          La crisálida ha sido destruida.",
+  "ref": "     La crisálida ha sido destruida."
+ },
+ {
+  "id": 31,
+  "type": "objectives",
+  "en": "ZERG 3: \"THE NEW DOMINION\"\n- Protect the Chrysalis.\n- Eliminate the Terran Presence.\n- Sacrifice Zerg to the Baelrog Brood to break through Terran defences.\n- Feed Baelrog often enough to sate its hunger.",
+  "tr": "ZERG 3: \"EL NUEVO DOMINIO\"\n- Proteger la crisálida.\n- Eliminar la presencia terran.\n- Sacrificar zerg a la prole Baelrog para abrirse paso entre las defensas terran.\n- Alimentar a Baelrog con la frecuencia suficiente para saciar su hambre.",
+  "ref": "ZERG 3: \"EL NUEVO DOMINIO\"\n- Proteger la crisálida.\n- Eliminar la presencia terran."
+ },
+ {
+  "id": 45,
+  "type": "transmission",
+  "en": "          ZASZ\n               Cerebrate you must stay and relocate the \n               Chrysalis to a more secure location. ",
+  "tr": "ZASZ\nCerebrado, debes quedarte y trasladar la crisálida a un lugar más seguro."
+ },
+ {
+  "id": 46,
+  "type": "leaderboard",
+  "en": "Total Resources Stored",
+  "tr": "Total de recursos almacenados"
+ },
+ {
+  "id": 48,
+  "type": "transmission",
+  "en": "         BALLOS\n               I know not why The Creator bestows you with such affection,\n               but we will do our utmost to facilitate The Ordeal.\n               Humble your minions, Cerebrate, and the Swarm shall prosper.",
+  "tr": "BALLOS\nNo sé por qué El Creador te concede tanto afecto, pero haremos todo lo posible por facilitar La Prueba. Humilla a tus esbirros, cerebrado, y el Enjambre prosperará."
+ },
+ {
+  "id": 49,
+  "type": "map_name",
+  "en": "Zerg 3) - The New Dominion",
+  "tr": "Zerg 3) - El nuevo Dominio"
+ },
+ {
+  "id": 59,
+  "type": "transmission",
+  "en": "         BALLOS\n               Your neglect will be punished. REAP.",
+  "tr": "BALLOS\nTu negligencia será castigada. COSECHAREMOS."
+ },
+ {
+  "id": 61,
+  "type": "text",
+  "en": "         HINT\n               Send minions into the Sacrifical Area, marked by a beacon, to appease\n               the Baelrog Cerebrate. More expensive units give more resources and \n               appease Baelrog for longer.",
+  "tr": "         CONSEJO\n               Envía esbirros al área de sacrificio, marcada con una baliza, para aplacar\n               al cerebrado Baelrog. Cuanto más caras son las unidades, más recursos dan y \n               más tiempo aplacan a Baelrog."
+ },
+ {
+  "id": 62,
+  "type": "transmission",
+  "en": "         BALLOS\n              Let go of your pride. Feed us.",
+  "tr": "BALLOS\nAbandona tu orgullo. Aliméntanos."
+ },
+ {
+  "id": 63,
+  "type": "transmission",
+  "en": "         BALLOS\n              WE ARE GROWING IMPATIENT.",
+  "tr": "BALLOS\nNOS ESTAMOS IMPACIENTANDO."
+ },
+ {
+  "id": 64,
+  "type": "transmission",
+  "en": "          BALLOS\n               I shall extinguish the Terrans.",
+  "tr": "BALLOS\nExtinguiré a los terran."
+ },
+ {
+  "id": 65,
+  "type": "briefing_objectives",
+  "en": "- Protect the Chrysalis.\n- Eliminate the Terran presence.\n- Sacrifice Zerg to the Baelrog Brood to break through Terran defences.",
+  "tr": "- Proteger la crisálida.\n- Eliminar la presencia terran.\n- Sacrificar zerg a la prole Baelrog para abrirse paso entre las defensas terran."
+ },
+ {
+  "id": 76,
+  "type": "text",
+  "en": "         BONUS OBJECTIVE\n               Infest Command Centers for later use",
+  "tr": "         OBJETIVO ADICIONAL\n               Infestar centros de mando para usarlos más adelante"
+ },
+ {
+  "id": 77,
+  "type": "objectives",
+  "en": "ZERG 3: \"THE NEW DOMINION\"\n- Protect the Chrysalis.\n- Eliminate the Terran Presence.\n- Sacrifice Zerg to the Baelrog Brood to break through Terran defences.\n- Feed Baelrog often enough to sate its hunger.\nBONUS:\n- Infest Command Centers for later use.",
+  "tr": "ZERG 3: \"EL NUEVO DOMINIO\"\n- Proteger la crisálida.\n- Eliminar la presencia terran.\n- Sacrificar zerg a la prole Baelrog para abrirse paso entre las defensas terran.\n- Alimentar a Baelrog con la frecuencia suficiente para saciar su hambre.\nOBJETIVO ADICIONAL:\n- Infestar centros de mando para usarlos más adelante."
+ }
+]

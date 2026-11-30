@@ -1,0 +1,176 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "P8) The Trial of Tassadar",
+  "tr": "P8) El juicio de Tassadar",
+  "ref": "P8) The Trial of Tassadar"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Zeratul has abandoned you.  Fenix believes rescuing Tassadar is now your only hope.",
+  "tr": "Zeratul os ha abandonado. Fénix cree que rescatar a Tassadar es ahora vuestra única esperanza.",
+  "ref": "Zeratul has abandoned you.  Fenix believes rescuing Tassadar is now your only hope."
+ },
+ {
+  "id": 3,
+  "type": "transmission",
+  "en": "          ALDARIS\n               I expected you to attempt to retrieve your \n               hero. You will learn that the will of the \n               Conclave is absolute. Make peace with \n               Adun.",
+  "tr": "ALDARIS\nEsperaba que intentaseis rescatar a vuestro héroe. Ahora aprenderéis que la voluntad del Cónclave es absoluta. Haced las paces con Adun.",
+  "ref": "ALDARIS\nEsperaba que intentaseis rescatar a vuestro héroe. Ahora aprenderéis que la voluntad del Cónclave es absoluta. Haced las paces con Adun."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Raynor's Raiders",
+  "tr": "Asaltantes de Raynor",
+  "ref": "Sin usar"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Vanguard of Aiur",
+  "tr": "Vanguardia de Aiur",
+  "ref": "Vanguardia de Aiur"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Flota del Ejecutor"
+ },
+ {
+  "id": 17,
+  "type": "briefing_transmission",
+  "en": "En Taro Adun, Executor. All seems lost now, but still we must fight on. We must find Tassadar and secure his release from the Judicator before they can execute him for treason. Without him, I fear there is no way to defeat the Zerg and their Overmind.",
+  "tr": "En Taro Adun, Ejecutor. Sé que todo parece perdido, pero debemos seguir luchando. Hay que encontrar a Tassadar y liberarlo de los Judicators antes de que lo ejecuten por traición. Sin él, no tendremos ninguna posibilidad de acabar con los zerg y su Supermente.",
+  "ref": "En Taro Adun, Ejecutor. Sé que todo parece perdido, pero debemos seguir luchando. Hay que encontrar a Tassadar y liberarlo del Judicator antes de que lo ejecuten por traición. Sin él, no tendremos ninguna posibilidad de acabar con los zerg y su Supermente."
+ },
+ {
+  "id": 19,
+  "type": "briefing_transmission",
+  "en": "Zeratul and his Dark Templar have vanished, leaving us to fend for ourselves. I wonder if Tassadar was mistaken to have put his trust in them. We are receiving a transmission from Captain Raynor's command ship.",
+  "tr": "Zeratul y sus templarios tétricos han desaparecido, dejándonos a nuestra suerte. Me pregunto si Tassadar se equivocaría al confiar en ellos... Estamos recibiendo una transmisión de la nave del capitán Raynor.",
+  "ref": "Zeratul y sus templarios tétricos han desaparecido, dejándonos a nuestra suerte. Me pregunto si Tassadar se equivocaría al confiar en ellos... Estamos recibiendo una transmisión de la nave del capitán Raynor."
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "This is Raynor. I'd like to help if I can. Tassadar laid it on the line for me and my crew on Char. I'd like to repay the debt. Besides, I'm a long way from home, surrounded by hostile aliens. I've got to do something.",
+  "tr": "Aquí Raynor. Me gustaría ayudar en lo que pueda. Tassadar nos echó una mano a mis chicos y a mí en Char, y quiero saldar mi deuda. Además, estoy muy lejos de casa y rodeado de alienígenas cabreados; tengo que hacer algo.",
+  "ref": "Aquí Raynor. Me gustaría ayudar en lo que pueda. Tassadar nos echó una mano a mis chicos y a mí en Char, y quiero saldar mi deuda. Además, estoy muy lejos de casa y rodeado de alienígenas cabreados; necesito una distracción."
+ },
+ {
+  "id": 22,
+  "type": "briefing_transmission",
+  "en": "Then you shall, bold human. You shall.",
+  "tr": "Entonces lo harás, valiente humano. Lo harás.",
+  "ref": "Entonces nos ayudarás, valiente humano."
+ },
+ {
+  "id": 24,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 28,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Stay thy hand, Judicator. The stewards of \n               Tassadar shall not fall while the Dark \n               Templar live. Call off your guards and stand \n               aside, and you may yet live to see another \n               moonrise.",
+  "tr": "ZERATUL\nDetente, Judicator. Los compañeros de Tassadar no caerán mientras los templarios tétricos vivan. Retira a tus guardias y hazte a un lado, y puede que vivas para ver la luz de una nueva luna.",
+  "ref": "ZERATUL\nDetente, Judicator. Los compañeros de Tassadar no caerán mientras los templarios tétricos vivan. Retira a tus tropas, no interfieras, y puede que vivas para ver la luz de una nueva luna."
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          ALDARIS\n               I will not be addressed so by one so devoid \n               of the Khala's light. You and your vile \n               brethren shall die with these traitors.",
+  "tr": "ALDARIS\nNo permitiré que alguien que carece de la luz del Khala me hable en ese tono. Tú y tus viles hermanos moriréis junto a los traidores.",
+  "ref": "ALDARIS\nNo permitiré que alguien que carece de la luz del Khala me hable en ese tono. Tú y tus viles hermanos moriréis junto a los traidores."
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Are you truly so blinded by your vaunted \n               religion, that you cannot see the fall ahead of \n               you? Your Conclave believes that they are \n               winning this war, but all they have succeeded \n               in doing is helping the Overmind to win.",
+  "tr": "ZERATUL\n¿Tan cegado estás por tu adorada religión que no puedes ver la caída que te aguarda? Tu Cónclave cree que está ganando esta guerra, pero todo lo que han conseguido hasta ahora es favorecer a la Supermente.",
+  "ref": "ZERATUL\n¿Tan cegado estás por tu adorada religión que no puedes ver nuestro fin ante tus ojos? Tu Cónclave cree que está ganando esta guerra, pero todo lo que han conseguido hasta ahora es favorecer a la Supermente."
+ },
+ {
+  "id": 32,
+  "type": "transmission",
+  "en": "          ALDARIS\n               What could you possibly know about our \n               designs, blasphemer?",
+  "tr": "ALDARIS\n¿Qué sabrás tú de nuestros planes, blasfemo?",
+  "ref": "ALDARIS\n¡Qué sabrás tú de nuestros planes, blasfemo!"
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          ALDARIS\n               We shall see...",
+  "tr": "ALDARIS\nYa veremos...",
+  "ref": "ALDARIS\nYa veremos..."
+ },
+ {
+  "id": 53,
+  "type": "text",
+  "en": "          \u0004Raynor did not live to see Mengsk fall.",
+  "tr": "          \u0004Raynor no vivió para ver caer a Mengsk.",
+  "ref": "     Fénix ha muerto."
+ },
+ {
+  "id": 63,
+  "type": "transmission",
+  "en": "          FENIX\n               Executor, we have found Tassadar's Stasis Cell. We will attempt to\n               free him now.",
+  "tr": "FÉNIX\nEjecutor, hemos encontrado la célula de estasis de Tassadar. Vamos a intentar liberarlo ahora.",
+  "ref": "FENIX\nEjecutor, hemos encontrado la célula de estasis de Tassadar. Vamos a intentar liberarlo ahora."
+ },
+ {
+  "id": 116,
+  "type": "text",
+  "en": "          \u0004Fenix turned to ash.",
+  "tr": "          \u0004Fénix se convirtió en ceniza."
+ },
+ {
+  "id": 130,
+  "type": "text",
+  "en": "          \u0004BONUS OBJECTIVE:\nFind, rescue and repower abandoned Arbiter Tribunals to enable Arbiter warping.",
+  "tr": "          \u0004OBJETIVO ADICIONAL:\nEncontrar, rescatar y reactivar tribunales del árbitro abandonados para poder invocar árbitros."
+ },
+ {
+  "id": 131,
+  "type": "briefing_objectives",
+  "en": "- Free Tassadar from his Stasis Cell.\n- Fenix and Raynor must \n  survive.",
+  "tr": "- Liberar a Tassadar de su célula de estasis.\n- Fénix y Raynor deben \n  sobrevivir."
+ },
+ {
+  "id": 133,
+  "type": "force",
+  "en": "Dark Templar",
+  "tr": "Templarios tétricos"
+ },
+ {
+  "id": 138,
+  "type": "transmission",
+  "en": "          ZERATUL\n               You speak of knowledge, Judicator? You \n               speak of experience? I have journeyed \n               through the darkness between the most \n               distant stars. I have beheld the births of \n               negative-suns and borne witness to the \n               entropy of entire realities...\n               Unto my experience, Aldaris, all that you have built here on Aiur is but\n               a fleeting dream. A dream from which your precious\n               Conclave shall awaken, finding themselves drowned in a greater nightmare.",
+  "tr": "ZERATUL\n¿Hablas de conocimiento, Judicator? ¿Hablas de experiencia? He viajado a través de la oscuridad que separa las estrellas más lejanas. He contemplado el nacimiento de soles negativos y he sido testigo de la entropía de realidades enteras... Comparado con mi experiencia, Aldaris, todo lo que habéis construido aquí en Aiur no es más que un sueño pasajero. Un sueño del que vuestro preciado Cónclave despertará, para verse ahogado en una pesadilla aún mayor."
+ },
+ {
+  "id": 141,
+  "type": "objectives",
+  "en": "PROTOSS 8: \"THE TRIAL OF TASSADAR\"\n- Free Tassadar from his Stasis Cell.\n- Fenix and Raynor must survive.\nBONUS OBJECTIVE:\n- Find, rescue and repower abandoned Arbiter Tribunals to enable Arbiter warping.",
+  "tr": "PROTOSS 8: \"EL JUICIO DE TASSADAR\"\n- Liberar a Tassadar de su célula de estasis.\n- Fénix y Raynor deben sobrevivir.\nOBJETIVO ADICIONAL:\n- Encontrar, rescatar y reactivar tribunales del árbitro abandonados para poder invocar árbitros."
+ },
+ {
+  "id": 171,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar."
+ },
+ {
+  "id": 172,
+  "type": "transmission",
+  "en": "          RAIDERS MARINE\n               Captain Raynor, dock your ship at one of our starports\n               and we'll fix up any damage she may take.\n               Don't want you wrecking our only way home now.",
+  "tr": "SOLDADO ASALTANTE\nCapitán Raynor, atraque su nave en uno de nuestros puertos estelares y repararemos cualquier daño que sufra. No queremos que destroce nuestro único camino de vuelta a casa."
+ }
+]

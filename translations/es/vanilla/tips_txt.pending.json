@@ -1,0 +1,262 @@
+[
+ {
+  "id": "STR_TIP_T1",
+  "en": "In UEDAIP Vanilla, balance is intentionally different from Brood Wars - this part of the mod attempts to explore how each race could've looked just before they've met and developed more efficient weapons.",
+  "ref": "Puedes ordenar a las unidades que se muevan, ataquen, recojan recursos o reparen otras unidades y edificios de forma automática. Una vez seleccionada la unidad, haz clic derecho sobre la zona donde se ejecutará la acción."
+ },
+ {
+  "id": "STR_TIP_T2",
+  "en": "Some maps will read saved data from an earlier map. This may let you gain some extra units, upgrades, or influence one of your opponents in some way.",
+  "ref": "La refinería terran, el extractor zerg y el asimilador protoss deben construirse sobre un géiser de vespeno para poder recoger el gas."
+ },
+ {
+  "id": "STR_TIP_T3",
+  "en": "Enemies in UEDAIP will often expand if allowed to, and benefit from the extra resources that they can gather. Be careful to not let enemy production get out of hand.",
+  "ref": "Cualquier unidad de infantería terran puede colocarse dentro de un búnker. Mientras estén dentro, quedarán protegidas y podrán atacar. Para meter una unidad dentro de un búnker, selecciona la unidad y haz clic derecho sobre el búnker."
+ },
+ {
+  "id": "STR_TIP_T4",
+  "en": "Ghosts deal two types of damage per attack and receive further damage bonuses from Ocular Implants.",
+  "ref": "Puedes dar paquetes de estimulantes a los soldados y a los murciélagos de fuego terran. Los paquetes de estimulantes aumentan la velocidad de ataque de las unidades a cambio de 10 puntos de vida por uso."
+ },
+ {
+  "id": "STR_TIP_G6",
+  "en": "In some missions, you must return specific units to a particular location, designated by a glowing Command Point Marker, called a \\\"Beacon.\\\"",
+  "ref": "En algunas misiones tendrás que llevar a ciertas unidades hasta una posición concreta, que aparecerá marcada por una baliza luminosa."
+ },
+ {
+  "id": "STR_TIP_T5",
+  "en": "Your enemies may sometimes only develop certain tech if they're allowed to get a new base.",
+  "ref": "Los espectros y los fantasmas terran pueden hacerse invisibles. Cuando usan su invisibilidad no se les puede atacar, a menos que las unidades de detección enemigas los descubran."
+ },
+ {
+  "id": "STR_TIP_G8",
+  "en": "Cancel any unit in a queue by clicking on its icon in the construction \\\"pipeline\\\" display.",
+  "ref": "Para cancelar una unidad de la cadena de producción, pulsa sobre su icono en la pantalla de construcción."
+ },
+ {
+  "id": "STR_TIP_G9",
+  "en": "Toggle the terrain information on and off in the Mini Map by pressing \\\\4TAB\\\\1.",
+  "ref": "Activa o desactiva la visualización del terreno en el minimapa pulsando \u0004TAB\u0001."
+ },
+ {
+  "id": "STR_TIP_T6",
+  "en": "Sometimes, you may need to focus on the objectives instead of spreading your forces too thin.",
+  "ref": "Las naves de evacuación terran transportan de forma rápida a las unidades entre zonas. Selecciona a las unidades y haz clic derecho sobre las naves para cargarlas. Las naves de evacuación se construyen en el puerto estelar."
+ },
+ {
+  "id": "STR_TIP_G10",
+  "en": "Toggle the Mini Map between Team Color Identification and Friend-or-Foe recognition modes by pressing \\\\4SHIFT+TAB\\\\1.",
+  "ref": "Cambia el minimapa entre identificación por color del equipo y reconocimiento amigo o enemigo pulsando \u0004MAYÚS+TAB\u0001."
+ },
+ {
+  "id": "STR_TIP_T7",
+  "en": "Your enemy may sometimes try to bypass your defences or catch you off-guard with drops. Be mindful of enemy transports.",
+  "ref": "La mayoría de los edificios terran pueden volar. Selecciona un edificio y pulsa el botón DESPEGAR para volar; pulsa otra vez el botón y selecciona un lugar donde aterrizar."
+ },
+ {
+  "id": "STR_TIP_T8",
+  "en": "Lift-off can be used to not only secure expansions early, but also bring production structures to islands that need reinforcement.",
+  "ref": "Hazte con el control de los anexos terran (talleres de maquinaria, torres de control, etc.) aterrizando con tus propios edificios junto a ellos."
+ },
+ {
+  "id": "STR_TIP_G15",
+  "en": "In single player games, you can speed up or slow down the game by pressing the \\\\4+\\\\1 or \\\\4-\\\\1 keys.",
+  "ref": "En partidas de un solo jugador, puedes acelerar o desacelerar la partida con las teclas \u0004+\u0001 o \u0004-\u0001."
+ },
+ {
+  "id": "STR_TIP_T9",
+  "en": "In UEDAIP Vanilla, Yamato Cannons are cheaper to cast and deal splash damage around their main target.",
+  "ref": "El silo nuclear terran es un anexo del centro de mando. Para lanzar un ataque nuclear, construye un misil nuclear en el silo y utiliza un fantasma para marcar un objetivo."
+ },
+ {
+  "id": "STR_TIP_G16",
+  "en": "Deselect an individual unit from a group by holding down the \\\\4SHIFT\\\\1 key while selecting that unit.",
+  "ref": "Para deseleccionar una unidad individual de dentro de un grupo, mantén pulsada la tecla \u0004MAYÚS\u0001 mientras seleccionas esa unidad."
+ },
+ {
+  "id": "STR_TIP_T10",
+  "en": "The more overwhelming the army, the less severe the losses. Make sure you're not just throwing your units into a meatgrinder - it's better to wait for some four tanks that could do some damage, instead of suiciding two of them into enemy fortifications.",
+  "ref": "Las torretas de misiles y las naves científicas detectan a las unidades invisibles que están dentro de su alcance. La estación de telecomunicaciones mostrará de forma breve a las unidades camufladas en cualquier ubicación del mapa al usar el barrido de escáner."
+ },
+ {
+  "id": "STR_TIP_Z1",
+  "en": "The Protoss get better and better at dealing with large groups of enemies over time. Try to swarm them early, or establish good map control to deny them effective Tier 3 unit usage.",
+  "ref": "Todos los edificios zerg, excepto el criadero y el extractor, deben construirse sobre biomateria. La biomateria se obtiene al construir un criadero o una colonia de biomateria."
+ },
+ {
+  "id": "STR_TIP_Z2",
+  "en": "The Ion Cannon will fire over all units flying over open space. Its projectile has a significant delay at long ranges, but is absolutely devastating if it hits.",
+  "ref": "El criadero zerg puede evolucionar en guarida y después en colmena. Cada mejora te permitirá construir estructuras zerg adicionales."
+ },
+ {
+  "id": "STR_TIP_G22",
+  "en": "To select a unit's previous group, hold down the \\\\4ALT\\\\1 key while selecting that unit.",
+  "ref": "Para seleccionar el grupo anterior de una unidad, mantén pulsado \u0004ALT\u0001 mientras seleccionas a esa unidad."
+ },
+ {
+  "id": "STR_TIP_Z3",
+  "en": "All Zerg buildings, except the Hatchery, Creep Colony and Extractor, must be constructed on creep. Creep can be created by building a Hatchery or a Creep Colony.",
+  "ref": "Los superamos zerg pueden evolucionar en la guarida o en la colmena. Una vez evolucionados, podrás transportar unidades en ellos. Selecciona un grupo de unidades y haz clic derecho en el superamo."
+ },
+ {
+  "id": "STR_TIP_Z4",
+  "en": "Daggoth's Tiamat Brood has access to powerful Sunken Colonies and Hunter Killers, that regenerate their health with incredible speed.",
+  "ref": "Las reinas zerg pueden INFESTAR los centros de mando terran que hayan sido dañados. Una vez infestados, estos se convierten en estructuras zerg que pueden producir terran infestados, que explotan cuando atacan."
+ },
+ {
+  "id": "STR_TIP_G26",
+  "en": "The \\\\4SHIFT\\\\1 key allows you to chain together multiple commands. Hold down the SHIFT key while issuing commands; the unit will finish each task before proceeding to the next.",
+  "ref": "La tecla \u0004MAYÚS\u0001 te permite encadenar órdenes. Mantén pulsado MAYÚS mientras das las órdenes; la unidad las irá completando una tras otra en el orden en que las hayas dado."
+ },
+ {
+  "id": "STR_TIP_Z5",
+  "en": "The Baelrog Brood receives resources from sacrifices, as well as from killing enemy units. Make sure to keep it well-fed, or else it may want to take a bite of your Brood by force.",
+  "ref": "La mayoría de las unidades terrestres zerg pueden ENTERRARSE para esconderse. Cuando estén enterradas, no podrán ni atacar ni ser atacadas, a menos que se las descubra."
+ },
+ {
+  "id": "STR_TIP_Z6",
+  "en": "Groups of enemies that are hostile to eachother can fight eachother without your intervention. Don't be surprised if the map state changes a bit without your knowledge!",
+  "ref": "Los mutaliscos zerg pueden transformarse en guardianes. Al evolucionar una espiral en espiral mayor, todos los mutaliscos desarrollarán la capacidad de transformarse en guardianes de forma automática."
+ },
+ {
+  "id": "STR_TIP_G31",
+  "en": "To send messages to your opponent during multiplayer games, press \\\\4Enter\\\\1, type in your message and press \\\\4Enter\\\\1 again.",
+  "ref": "Para enviar mensajes a tu adversario durante las partidas multijugador, pulsa \u0004INTRO\u0001, escribe tu mensaje y vuelve a pulsar \u0004INTRO\u0001."
+ },
+ {
+  "id": "STR_TIP_Z7",
+  "en": "If you're struggling, don't be afraid to SAVE. Use ALT+S to quickly SAVE a mission and ALT+L to quickly LOAD a mission.",
+  "ref": "Los corruptores zerg pueden CONSUMIR a sus propias unidades. Cada unidad consumida otorga 50 puntos de energía al corruptor."
+ },
+ {
+  "id": "STR_TIP_Z8",
+  "en": "Kerrigan is a very powerful hero that can kill groups of units on her own, but even she can fall without support. Make sure to keep track of where she is, and how healthy she is!",
+  "ref": "Usa PLAGA para infligir graves daños a una unidad o estructura; infligirá hasta 300 puntos de daño al objetivo, pero no lo matará."
+ },
+ {
+  "id": "STR_TIP_G35",
+  "en": "Pressing \\\\4CTRL-S\\\\1 will toggle the sound on or off.  \\\\4CTRL-M\\\\1 will toggle the music on or off.",
+  "ref": "Pulsar \u0004CTRL+S\u0001 activa y desactiva el sonido. \u0004CTRL+M\u0001 activa y desactiva la música."
+ },
+ {
+  "id": "STR_TIP_Z9",
+  "en": "Offense is the best defense. Exploit gaps in enemy defense to take out enemy bases before they can hit you with their full might.",
+  "ref": "Puedes hacer que un hostigador zerg patrulle una zona; así atacará de forma automática a toda unidad aérea enemiga que se acerque."
+ },
+ {
+  "id": "STR_TIP_Z10",
+  "en": "Some Dark Templar may try to run straight past your units, or even use Shuttles to escape. Make sure to maintain good vision of each exit.",
+  "ref": "Las habilidades ATRAPAR de la reina zerg y PLAGA de los corruptores pueden utilizarse contra unidades invisibles para descubrirlas y permitir que otras las puedan atacar."
+ },
+ {
+  "id": "STR_TIP_P1",
+  "en": "The Shelak Tribe has powerful High Templar that can use Psionic Storms to make their fellow warriors more powerful.",
+  "ref": "Todos los edificios protoss, excepto el nexo, deben construirse dentro del campo de energía de un pilón."
+ },
+ {
+  "id": "STR_TIP_G38",
+  "en": "To save your current position on the map, press \\\\4Shift-F2\\\\1. To recall that position at any time, press \\\\4F2\\\\1. You can save up to three views using keys F2-F4 in this manner.",
+  "ref": "Para guardar tu posición actual en el mapa, pulsa \u0004MAYÚS+F2\u0001. Para volver a esa posición en cualquier momento, pulsa \u0004F2\u0001. Puedes guardar un máximo de tres ubicaciones del mapa de esta manera usando las teclas F2, F3 y F4."
+ },
+ {
+  "id": "STR_TIP_P2",
+  "en": "In some missions, you may have an increased supply cap. Use it to keep some defensive troops even while attacking - the time they afford you may come in clutch.",
+  "ref": "Los conceptores protoss lanzan alfazaques explosivos contra sus objetivos. Para producir alfazaques, selecciona al conceptor y pulsa el botón CONSTRUIR ALFAZAQUE."
+ },
+ {
+  "id": "STR_TIP_P3",
+  "en": "Be mindful of ambushes! The insidious Zerg may try to get some troops behind you as you move around the map.",
+  "ref": "Las sondas protoss pueden construir múltiples edificios a la vez. Una vez iniciada la invocación de un edificio, la sonda emprenderá una nueva tarea."
+ },
+ {
+  "id": "STR_TIP_G40",
+  "en": "Hold down \\\\4CTRL\\\\1 while selecting a unit to select all units of the same type within your view.",
+  "ref": "Mantén pulsado \u0004CTRL\u0001 mientras seleccionas una unidad para elegir a todas las unidades del mismo tipo que haya en tu campo de visión."
+ },
+ {
+  "id": "STR_TIP_P4",
+  "en": "Enemy Zerg can use Nydus Canals to produce units. Destroying them is an extra way to slow down enemy production in some maps.",
+  "ref": "Usa TORMENTA PSIÓNICA para dañar a todas las unidades que se encuentren dentro de su área de efecto. Es devastadora contra las formaciones cerradas del enemigo."
+ },
+ {
+  "id": "STR_TIP_P5",
+  "en": "Specific enemies will have specific ways in which they try to defeat you. Keep in mind what Broods, Squadrons or Tribes you're up against.",
+  "ref": "Los templarios protoss tienen la habilidad de transformarse en arcontes, unas poderosas unidades de combate. Selecciona dos templarios y pulsa el botón INVOCAR ARCONTE para crear uno."
+ },
+ {
+  "id": "STR_TIP_P6",
+  "en": "When controlling multiple races, remember that upgrading them both may stretch you thin on resources.",
+  "ref": "Utiliza ALUCINACIÓN para crear múltiples hologramas de una sola unidad. Utilízalas para explorar y como señuelos para atraer el fuego enemigo."
+ },
+ {
+  "id": "STR_TIP_G43",
+  "en": "To save your currently selected group of units, press \\\\4CTRL-1\\\\1. To recall that group at any time, press \\\\0041\\\\1. You can save up to ten groups using keys 1 through 0 in this manner. This also works for buildings.",
+  "ref": "Para guardar el grupo de unidades seleccionado, pulsa \u0004CTRL-1\u0001. Para acceder a ese grupo en cualquier momento, pulsa \u0004 1\u0001. Puedes guardar hasta diez grupos utilizando las teclas del 1 al 0. Esto también funciona con los edificios."
+ },
+ {
+  "id": "STR_TIP_P7",
+  "en": "Destroying any of the abandoned Terran installations throughout the map will put you on Duke's radar - as far as he can spare anything that's not fighting the Zerg, anyway.",
+  "ref": "Los observadores protoss son estupendos para explorar: permanecen constantemente camuflados y pueden detectar unidades ocultas."
+ },
+ {
+  "id": "STR_TIP_G44",
+  "en": "In a multiplayer game, pressing \\\\4SHIFT-ENTER\\\\1 sends your message to all players.",
+  "ref": "En las partidas multijugador, pulsa \u0004MAYÚS+INTRO\u0001 para enviar un mensaje a todos los jugadores."
+ },
+ {
+  "id": "STR_TIP_P8",
+  "en": "Infested Terrans in this installation are not quite as deadly as the ones you've met before. Nonetheless, don't be afraid to SAVE! Use ALT+S to quickly SAVE a mission and ALT+L to quickly LOAD a mission.",
+  "ref": "Los portanaves protoss atacan lanzando pequeños interceptores contra su objetivo. Para construir interceptores, selecciona el portanaves y haz clic en CONSTRUIR INTERCEPTORES."
+ },
+ {
+  "id": "STR_TIP_G45",
+  "en": "In a multiplayer game, pressing \\\\4CTRL-ENTER\\\\1 sends a message that is exclusive to your allies.",
+  "ref": "En las partidas multijugador, pulsa \u0004CTRL+INTRO\u0001 para enviar un mensaje solo a los aliados."
+ },
+ {
+  "id": "STR_TIP_P9",
+  "en": "Infested Terrans in this installation are not quite as deadly as the ones you've met before. Nonetheless, don't be afraid to SAVE! Use ALT+S to quickly SAVE a mission and ALT+L to quickly LOAD a mission.",
+  "ref": "El árbitro protoss camuflará a todas las unidades cercanas, pero él permanecerá visible. Los árbitros no se pueden camuflar unos a otros."
+ },
+ {
+  "id": "STR_TIP_P10",
+  "en": "Your allies can help, but they are not strong enough to win on their own. Consider them as a way to save your own resources and supply.",
+  "ref": "Los árbitros protoss pueden usar la habilidad LLAMADA para invocar unidades a su posición."
+ },
+ {
+  "id": "STR_TIP_G47",
+  "en": "In Greed and Slaughter Mutiplayer games, a leaderboard displays the current leader. Press \\\\4CTRL-R\\\\1 to toggle between displaying the leader, and displaying all players.",
+  "ref": "En los modos Codicia y Matanza de las partidas multijugador, la clasificación muestra al líder actual. Pulsa \u0004CTRL+R\u0001 para alternar entre mostrar al líder y mostrar a todos los jugadores."
+ },
+ {
+  "id": "STR_TIP_XP1",
+  "en": "Arbiters are expensive and replacing them clogs up enemy production. Try focusing them down with speedy units whenever you can.",
+  "ref": "Usa la orden ATACAR-MOVER para que tus fuerzas se abran camino entre las masas enemigas. Pulsa la tecla \u0004A\u0001 y haz clic izquierdo en una ubicación para que tus unidades ataquen mientras avanzan hacia esa posición."
+ },
+ {
+  "id": "STR_TIP_XP2",
+  "en": "Enemy casters will try to disrupt your armies whenever possible. Sometimes spreading out your units may be the only possible course.",
+  "ref": "La combinación de distintos tipos de unidades hará que tus ataques sean más efectivos, ya que los puntos fuertes de algunas unidades pueden contrarrestar los débiles de otras."
+ },
+ {
+  "id": "STR_TIP_XP3",
+  "en": "The Overmind will defend fiercely, use special Zerg strains, and react with large groups of units even to small attack forces. Don't waste your warrior's lives on attacks that aren't decisive.",
+  "ref": "La red de disrupción del corsario impide que las unidades enemigas puedan atacar mientras se encuentren dentro del área de efecto. Esta habilidad es muy efectiva contra las torres enemigas."
+ },
+ {
+  "id": "STR_TIP_XP5",
+  "en": "Select a unit and press the \\\\4H\\\\1 key to have the unit hold-ground, which will prevent it from wandering into enemy territory.",
+  "ref": "Selecciona una unidad y presiona \u0004T\u0001 para que esta mantenga su posición. Esto hará que no se aventure en terreno enemigo."
+ },
+ {
+  "id": "STR_TIP_XT1",
+  "en": "All Zerg buildings, except the Hatchery, Creep Colony and Extractor, must be constructed on creep. Creep can be created by building a Hatchery or a Creep Colony.",
+  "ref": "Mejora las habilidades de ataque y defensa de tus unidades para aumentar su efectividad."
+ },
+ {
+  "id": "STR_TIP_XZ1",
+  "en": "Be mindful of ambushes! The Zerg may try to get some troops behind you as you move around the map.",
+  "ref": "Usa la habilidad ENGENDRAR CRÍA de la reina para destruir de forma instantánea una unidad enemiga resistente."
+ }
+]

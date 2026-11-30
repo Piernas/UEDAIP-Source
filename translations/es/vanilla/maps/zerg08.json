@@ -1,0 +1,174 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Z8) The Dark Templar",
+  "tr": "Z8) El templario tétrico",
+  "ref": "Z8) The Dark Templar"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "You must destroy the Dark Templar who've made you look like such a ninny.",
+  "tr": "Debes destruir a los templarios tétricos que te han hecho quedar como una necia.",
+  "ref": "You must destroy the Dark Templar who've made you look like such a ninny."
+ },
+ {
+  "id": 3,
+  "type": "text",
+  "en": "               A Dark Templar has escaped.",
+  "tr": "               Un templario tétrico ha escapado.",
+  "ref": "     Un templario tétrico ha escapado."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "unused",
+  "tr": "no usado",
+  "ref": "no usado"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Khalai Vanguard",
+  "tr": "Vanguardia khalai",
+  "ref": "Fuerza expedicionaria"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Templar Expedition",
+  "tr": "Expedición templaria",
+  "ref": "Fuerza expedicionaria"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 19,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 20,
+  "type": "briefing_transmission",
+  "en": "For now we must ensure that the Dark Templar can cause no more harm. Cerebrate, you shall set a trap for our foes. Kerrigan will lead them to you.",
+  "tr": "Ahora debemos asegurarnos de que los templarios tétricos no vuelvan a causarnos problemas. Cerebrado, prepara una trampa para los enemigos. Kerrigan los guiará hacia ti.",
+  "ref": "Ahora debemos asegurarnos de que los templarios tétricos no vuelvan a causarnos problemas. Cerebrado, prepara una trampa para los enemigos. Kerrigan los guiará hacia ti."
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "At long last, my children, our searching is done. Soon we shall assault Aiur directly.",
+  "tr": "Por fin, hijos míos, nuestra búsqueda ha concluido. Pronto iniciaremos el ataque directo contra Aiur.",
+  "ref": "Por fin, nuestra búsqueda ha concluido. Pronto iniciaremos el ataque contra Aiur."
+ },
+ {
+  "id": 22,
+  "type": "briefing_transmission",
+  "en": "Yet shall their overweening pride be their downfall. For when the assassin Zeratul murdered Zasz, his mind touched with mine, and all his secrets were made known to me. I have taken from his mind the secret location of Aiur, the Protoss Homeworld.",
+  "tr": "Pero su arrogancia les hará caer, porque cuando el asesino Zeratul mató a Zasz, nuestras mentes se unieron y todos sus secretos me fueron desvelados. Sus pensamientos me han revelado la ubicación secreta de Aiur, el mundo natal de los protoss.",
+  "ref": "Pero su arrogancia les hará caer, porque cuando Zeratul asesinó a Zasz, nuestras mentes se unieron y todos sus secretos me fueron desvelados. Sus pensamientos me han revelado la ubicación secreta de Aiur, el mundo natal de los protoss."
+ },
+ {
+  "id": 23,
+  "type": "briefing_transmission",
+  "en": "Behold, my long silence is now broken, and I am made whole once more. The cunning Protoss have dared strike down that which was immortal. For the Protoss who murdered Zasz are unlike anything we have faced before. These Dark Templar radiate energies that are much like my own, and it is by these energies that they have caused me harm.",
+  "tr": "Observad, hijos míos, mi silencio se ha roto y vuelvo a estar completo. Los astutos protoss han osado derribar a un ser inmortal. Nunca nos habíamos enfrentado a nada como los protoss que han asesinado a Zasz. Los templarios tétricos emiten energías similares a las mías, y son esas energías las que me han dañado.",
+  "ref": "Observad, hijos míos, mi silencio se ha roto y vuelvo a estar completo. Los astutos protoss han osado derribar a un ser inmortal. Nunca nos habíamos enfrentado a nada como los protoss que han asesinado a Zasz. Los templarios tétricos emiten energías similares a las mías, y son esas energías las que me han dañado."
+ },
+ {
+  "id": 24,
+  "type": "text",
+  "en": "          Too many Dark Templar have escaped!",
+  "tr": "          ¡Han escapado demasiados templarios tétricos!",
+  "ref": "- Destruir las bases protoss.\n- Impedir que escape ningún\n  templario tétrico.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 25,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Protoss bases.\n- Let no more than 5 Dark Templar escape.\n- Kerrigan must survive.",
+  "tr": "- Destruir las bases protoss.\n- Impedir que escapen más de 5 templarios tétricos.\n- Kerrigan debe sobrevivir.",
+  "ref": "ZERG 8: \"OJO POR OJO\"\n- Destruir las bases protoss.\n- Impedir que escape ningún templario tétrico.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 26,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Cerebrate, your Overlords are in place. Be\n               certain that they remain there. ",
+  "tr": "DAGGOTH\nCerebrado, tus superamos están en posición. Asegúrate de que permanecen en su sitio.",
+  "ref": "DAGGOTH\nCerebrado, tus superamos están en posición. Asegúrate de que permanecen en su sitio."
+ },
+ {
+  "id": 27,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Once again, I grow tired of slaughtering\n               your servants. Have the mighty Templar\n               lost their infallible courage?",
+  "tr": "KERRIGAN\nEstoy cansada de aniquilar a tus siervos. ¿Has perdido el coraje, gran templario?",
+  "ref": "KERRIGAN\nEstoy cansada de aniquilar a tus siervos. ¿Has perdido el coraje, gran templario?"
+ },
+ {
+  "id": 29,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Well spoken, Concubine of the Zerg. But\n               though we strike at you from the shadows,\n               do not think that we lack the courage to\n               stand in the light. You would do well to\n               abandon this attack.",
+  "tr": "ZERATUL\nNo te equivoques, servidora de los zerg. Aunque golpeemos desde las sombras, no pienses que carecemos del valor para combatir a plena luz. Harías bien en detener este ataque.",
+  "ref": "ZERATUL\nNo te equivoques, servidora de los zerg. Aunque golpeemos desde las sombras, no pienses que carecemos del valor para combatir a plena luz. Harías bien en detener este ataque."
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               You seem overconfident of your abilities,\n               dark one. I am no helpless Cerebrate to be\n               assailed under cover of darkness. I am the\n               Queen of Blades, and my stare alone would\n               reduce you to ashes. You and your ilk\n               cease to amuse me. Prepare yourself for\n               oblivion's embrace.",
+  "tr": "KERRIGAN\nParece que confías demasiado en tus habilidades, templario. Yo no soy ningún cerebrado indefenso que ataca desde su escondrijo, sino la Reina de Espadas, y solo con mi mirada podría reducirte a cenizas. Tú y los de tu calaña ya no me divertís. ¡Prepárate para caer en el olvido!",
+  "ref": "KERRIGAN\nParece que confías demasiado en tus habilidades, templario. Yo no soy ningún cerebrado indefenso que ataca desde su escondrijo, sino la Reina de Espadas, y solo con mi mirada podría reducirte a cenizas. Tú y los de tu calaña ya no me divertís. ¡Prepárate para caer en el olvido!"
+ },
+ {
+  "id": 33,
+  "type": "text",
+  "en": "          Kerrigan has been killed.",
+  "tr": "          Kerrigan ha muerto.",
+  "ref": "     Kerrigan ha muerto."
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Re-position your Overlords, Cerebrate!\n               They've fallen out of place.",
+  "tr": "DAGGOTH\n¡Reubica a tus superamos, cerebrado! No se encuentran en posición.",
+  "ref": "DAGGOTH\n¡Reubica a tus superamos, cerebrado! No se encuentran en posición."
+ },
+ {
+  "id": 36,
+  "type": "unit_name",
+  "en": "Protoss Arbiter",
+  "tr": "Árbitro protoss",
+  "ref": "PISTA\nMantén en posición a tus superamos para detectar a los templarios tétricos."
+ },
+ {
+  "id": 39,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Now, Protoss, you shall know my wrath.\n               Now you will know the fury of the Queen of\n               Blades!",
+  "tr": "KERRIGAN\nY ahora, protoss, seréis testigos de mi ira. ¡Contemplad la furia de la Reina de Espadas!",
+  "ref": "KERRIGAN\nY ahora, protoss, seréis testigos de mi ira. ¡Contemplad la furia de la Reina de Espadas!"
+ },
+ {
+  "id": 69,
+  "type": "leaderboard",
+  "en": "Escaped Dark Templar",
+  "tr": "Templarios tétricos escapados"
+ },
+ {
+  "id": 70,
+  "type": "objectives",
+  "en": "ZERG 8: \"EYE FOR AN EYE\"\n- Destroy the Protoss bases.\n- Let no more than 5 Dark Templar escape.\n- Kerrigan must survive.",
+  "tr": "ZERG 8: \"OJO POR OJO\"\n- Destruir las bases protoss.\n- Impedir que escapen más de 5 templarios tétricos.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 71,
+  "type": "transmission",
+  "en": "          HINT\n               Nerazim are using Revenants, a mechanical interface much like the Dragoon,\n               that lets injured warriors return to battle more quickly. Take note that Revenants\n               escaping will count the same as Dark Templar themselves.",
+  "tr": "CONSEJO\nLos nerazim usan renacidos, una interfaz mecánica muy parecida al dragón, que permite a los guerreros heridos volver al combate con más rapidez. Ten en cuenta que los renacidos que escapen cuentan igual que los propios templarios tétricos."
+ }
+]

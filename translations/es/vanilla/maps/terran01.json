@@ -1,0 +1,183 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "T1) Wasteland",
+  "tr": "T1) Las tierras áridas",
+  "ref": "T1) Wasteland"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Office of the Colonial Magistrate. Mar Sara Colony: 19:43 SCT, 12.12.2499",
+  "tr": "Despacho del Magistrado colonial. Colonia de Mar Sara: 19:43 SCT, 12.12.2499",
+  "ref": "Despacho del Magistrado colonial. Colonia de Mar Sara: 19:43 SCT, 12.12.2499"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "unused",
+  "tr": "no usado",
+  "ref": "no usado"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Unidentified Creatures",
+  "tr": "Criaturas no identificadas",
+  "ref": "Criaturas no identificadas"
+ },
+ {
+  "id": 6,
+  "type": "objectives",
+  "en": "TERRAN 1: \"WASTELAND\"\n- Raynor must survive.\n- Evacuate 15 supply worth of Marines or Vultures for future use.\nOR\n- Destroy all Zerg Hatcheries.",
+  "tr": "TERRAN 1: \"LAS TIERRAS ÁRIDAS\"\n- Raynor debe sobrevivir.\n- Evacuar soldados o buitres por valor de 15 de suministro para uso futuro.\nO\n- Destruir todos los criaderos zerg.",
+  "ref": "no usado"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Colonial Militia",
+  "tr": "Milicia colonial",
+  "ref": "Milicia colonial"
+ },
+ {
+  "id": 8,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Howdy, boys. I'm Jim Raynor, the Marshal \n               of these parts.",
+  "tr": "RAYNOR\nHola, chicos. Soy Jim Raynor, el marshal de estos lares.",
+  "ref": "RAYNOR\nHola, chicos. Soy Jim Raynor, el marshal de estos lares."
+ },
+ {
+  "id": 12,
+  "type": "text",
+  "en": "          NEW MISSION OBJECTIVE:\n               - Raynor must survive.\n",
+  "tr": "          NUEVO OBJETIVO DE MISIÓN:\n               - Raynor debe sobrevivir.\n",
+  "ref": "NUEVO OBJETIVO DE MISIÓN:\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 13,
+  "type": "transmission",
+  "en": "          HINT\n               In UEDAIP Vanilla, production buildings are more expensive, and many\n               units regress from their Brood War roles.\n               For instance, Marines are cheaper and more expendable, as the Terrans\n               lacked the means to keep them alive at the beginning of the Great War.\n               Those changes are reverted in Brood War.",
+  "tr": "CONSEJO\nEn UEDAIP Vanilla, los edificios de producción son más caros y muchas unidades retroceden respecto a sus funciones en Brood War. Por ejemplo, los soldados son más baratos y más prescindibles, ya que los terran carecían de medios para mantenerlos con vida al comienzo de la Gran Guerra. Esos cambios se revierten en Brood War.",
+  "ref": "- Encontrar a Raynor.\n- Construir un barracón.\n- Entrenar a 10 soldados."
+ },
+ {
+  "id": 14,
+  "type": "text",
+  "en": "          Raynor has been killed.",
+  "tr": "          Raynor ha muerto.",
+  "ref": "     Raynor ha muerto."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "Adjutant Online. Good evening, Magistrate. I'll fill you in on what's been happening: Confederate traffic has increased substantially within the system due to the recent Protoss destruction of the Chau Sara colony. The Confederates have tightened security on all outlying systems, and it's likely that this colony will be locked-down as well.  An encrypted Confederate transmission came for you while you were at dinner. Replaying transmission:",
+  "tr": "Ayudante en línea. Buenas tardes, Magistrado. Le informaré de la situación: se ha registrado un aumento considerable del tráfico confederado en el sistema como resultado de la reciente destrucción de la colonia de Chau Sara a manos de los protoss. Los confederados han reforzado la seguridad en todos los sistemas exteriores; es posible que la colonia en que nos hallamos entre también en cuarentena. Mientras cenaba, ha recibido una transmisión confederada codificada. Reproduciendo transmisión:",
+  "ref": "Ayudante en línea. Buenas tardes, Magistrado, le informaré de la situación: se ha registrado un aumento considerable del tráfico confederado en el sistema como resultado de la reciente destrucción de la colonia de Chau Sara a manos de los protoss. Los confederados han reforzado todos los sistemas de defensa exteriores; es posible que la colonia en que nos hallamos entre en cuarentena. Mientras cenaba, ha recibido una transmisión confederada codificada. Reproduciendo transmisión:"
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "Greetings, Magistrate. I'm General Edmund Duke of the Confederate Security Forces, Alpha Squadron. The Confederacy has quarantined this entire planet, and we'll proceed with the lock-down within 48 hours. You're to relocate your core colonists to the outlying wastelands. Now I know there won't be any problems with these new arrangements.",
+  "tr": "Saludos, Magistrado. Soy el general Edmund Duke de las Fuerzas de Seguridad Confederadas, Escuadrón Alfa. La Confederación ha puesto en cuarentena el planeta y procederemos a su bloqueo en 48 horas. Tendrá que reubicar a sus colonos en las tierras áridas. Sé que no tendrá problema en adoptar estas nuevas disposiciones.",
+  "ref": "Saludos, Magistrado. Soy el general Edmund Duke de las Fuerzas de Seguridad Confederadas, Escuadrón Alfa. La Confederación ha puesto en cuarentena el planeta y procederemos a su bloqueo en 48 horas. Tendrá que reubicar a sus colonos en las tierras áridas. Sé que no tendrá problema en adoptar estas nuevas disposiciones."
+ },
+ {
+  "id": 17,
+  "type": "briefing_transmission",
+  "en": "Transmission ended. I have contacted the local Marshal, James Raynor. Raynor has agreed to meet your personnel en route and escort them to the new wasteland site. ",
+  "tr": "Fin de la transmisión. He contactado con el marshal local, James Raynor. Raynor ha aceptado encontrarse con ustedes y escoltarlos al nuevo emplazamiento en las tierras áridas. ",
+  "ref": "Fin de la transmisión. He contactado con el marshal local, James Raynor. Raynor ha aceptado encontrarse con ustedes y escoltarlos al nuevo emplazamiento en las tierras áridas."
+ },
+ {
+  "id": 18,
+  "type": "objectives",
+  "en": "TERRAN 1: \"WASTELAND\"\n- Find Raynor.\n- Evacuate 15 supply worth of Marines or Vultures for future use.",
+  "tr": "TERRAN 1: \"LAS TIERRAS ÁRIDAS\"\n- Encontrar a Raynor.\n- Evacuar soldados o buitres por valor de 15 de suministro para uso futuro.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 19,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "TERRAN 1: \"LAS TIERRAS ÁRIDAS\"\n- Encontrar a Raynor.\n- Construir un barracón.\n- Entrenar a 10 soldados."
+ },
+ {
+  "id": 20,
+  "type": "unit_name",
+  "en": "Devours Infants",
+  "tr": "Devorabebés",
+  "ref": "PISTA\nPuedes seleccionar varias unidades haciendo clic, manteniendo pulsado y arrastrando el puntero alrededor de ellas. También puedes mantener pulsada la tecla CTRL y hacer clic sobre una unidad para seleccionar múltiples unidades del mismo tipo."
+ },
+ {
+  "id": 22,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Infantry units, such as Marines, can be\n               trained at this facility.",
+  "tr": "AYUDANTE\nLas unidades de infantería, como los soldados, pueden entrenarse en esta instalación.",
+  "ref": "AYUDANTE\nLas unidades de infantería, como los soldados, pueden entrenarse en esta instalación."
+ },
+ {
+  "id": 25,
+  "type": "transmission",
+  "en": "          TERRAN SCV\n               I can't believe we're being sent to \n               the Wasteland. These Confederates \n               think they can push anybody around.\n",
+  "tr": "VCE TERRAN\nNo me puedo creer que nos manden a las tierras áridas. Esos confederados piensan que pueden hacer lo que quieran.",
+  "ref": "VCE TERRAN\nNo me puedo creer que nos manden a las tierras áridas. Esos confederados piensan que pueden hacer lo que quieran."
+ },
+ {
+  "id": 26,
+  "type": "text",
+  "en": "          You do not have the resources to complete your objectives.",
+  "tr": "          No tienes suficientes recursos para completar tus objetivos.",
+  "ref": "     No tienes suficientes recursos para completar tus objetivos."
+ },
+ {
+  "id": 42,
+  "type": "transmission",
+  "en": "          RAYNOR\n               What the hell is that? Looks like\n               the ground there is alive.",
+  "tr": "RAYNOR\n¿Qué demonios es eso? Parece que el suelo de ahí está vivo."
+ },
+ {
+  "id": 44,
+  "type": "text",
+  "en": "\n               Alternate objective: Destroy all Zerg Hatcheries",
+  "tr": "\n               Objetivo alternativo: destruir todos los criaderos zerg"
+ },
+ {
+  "id": 46,
+  "type": "leaderboard",
+  "en": "Supply of Units Evacuated",
+  "tr": "Suministro de unidades evacuadas"
+ },
+ {
+  "id": 54,
+  "type": "transmission",
+  "en": "          HINT\n               In UEDAIP Vanilla, many structures spawn a token unit on death.\n               This serves to increase defenders' advantage further and slow the game down.\n               Those changes are reverted in Brood War.",
+  "tr": "CONSEJO\nEn UEDAIP Vanilla, muchas estructuras generan una unidad simbólica al ser destruidas. Esto aumenta aún más la ventaja de los defensores y ralentiza la partida. Esos cambios se revierten en Brood War."
+ },
+ {
+  "id": 55,
+  "type": "text",
+  "en": "\n               Objective counter activated.\n               Evacuate Marines or Vultures via the Beacon south from your base.",
+  "tr": "\n               Contador de objetivo activado.\n               Evacúa soldados o buitres por la baliza situada al sur de tu base."
+ },
+ {
+  "id": 56,
+  "type": "transmission",
+  "en": "          HINT\n               In UEDAIP most cooldowns and durations are expressed in Frames.\n               One real-life second equals 15 Frames on Normal, and 24 Frames on Fastest.",
+  "tr": "CONSEJO\nEn UEDAIP la mayoría de los tiempos de reutilización y las duraciones se expresan en fotogramas. Un segundo real equivale a 15 fotogramas en velocidad Normal y a 24 fotogramas en la más rápida."
+ },
+ {
+  "id": 58,
+  "type": "objectives",
+  "en": "TERRAN 1: \"WASTELAND\"\n- Raynor must survive.\n- Evacuate 15 supply worth of Marines or Vultures for future use.",
+  "tr": "TERRAN 1: \"LAS TIERRAS ÁRIDAS\"\n- Raynor debe sobrevivir.\n- Evacuar soldados o buitres por valor de 15 de suministro para uso futuro."
+ },
+ {
+  "id": 61,
+  "type": "briefing_objectives",
+  "en": "- Find Raynor.\n- Evacuate 15 supply worth of Marines or Vultures for future use.",
+  "tr": "- Encontrar a Raynor.\n- Evacuar soldados o buitres por valor de 15 de suministro para uso futuro."
+ }
+]

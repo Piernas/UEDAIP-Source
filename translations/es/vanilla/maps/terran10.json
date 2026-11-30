@@ -1,0 +1,199 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "T10) Operation Silent Scream",
+  "tr": "T10) Operación: Grito silencioso",
+  "ref": "T10) Operation Silent Scream"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Command Ship Hyperion, Holding close orbit over Confederate Capitol World, Tarsonis: 10:46 SCT, 01,12,2500\n",
+  "tr": "Nave de mando Hyperion, en órbita cercana al planeta capital de la Confederación, Tarsonis: 10:46 SCT, 01,12,2500\n",
+  "ref": "Nave de mando Hyperion, dentro de la órbita del planeta capital de la Confederación, Tarsonis: 10:46 SCT, 01,12,2500\n"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Unused",
+  "tr": "No usado",
+  "ref": "Escuadrón Omega de los confederados"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "General Duke",
+  "tr": "General Duke",
+  "ref": "Escuadrón Nova de los confederados"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Confederate Garrison",
+  "tr": "Guarnición confederada",
+  "ref": "Escuadrón Delta de los confederados"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal",
+  "ref": "Hijos de Korhal"
+ },
+ {
+  "id": 41,
+  "type": "objectives",
+  "en": "TERRAN 10 - OPERATION SILENT SCREAM\n- Destroy all Confederate Power Plants.\n- Destroy all Confederate Physics Labs.\n- Destroy the Confederate NG CommCenter.\n- Raynor and Kerrigan must survive.\n- Duke's Science Facility must survive.",
+  "tr": "TERRAN 10 - OPERACIÓN GRITO SILENCIOSO\n- Destruir todas las centrales eléctricas confederadas.\n- Destruir todos los laboratorios de física confederados.\n- Destruir el centro de comunicaciones NG confederado.\n- Raynor y Kerrigan deben sobrevivir.\n- Las instalaciones científicas de Duke deben sobrevivir."
+ },
+ {
+  "id": 43,
+  "type": "text",
+  "en": "          Duke's Science Facility has been razed.",
+  "tr": "          Las instalaciones científicas de Duke han sido arrasadas."
+ },
+ {
+  "id": 50,
+  "type": "briefing_objectives",
+  "en": "- Destroy all Confederate Power Plants.\n- Destroy all Confederate Physics Labs.\n- Destroy the Confederate NG CommCenter.\n- Raynor and Kerrigan must survive.\n- Duke's Science Facility must survive.",
+  "tr": "- Destruir todas las centrales eléctricas confederadas.\n- Destruir todos los laboratorios de física confederados.\n- Destruir el centro de comunicaciones NG confederado.\n- Raynor y Kerrigan deben sobrevivir.\n- Las instalaciones científicas de Duke deben sobrevivir.",
+  "ref": "Raynor: Ella tiene razón, tío. Piénsalo..."
+ },
+ {
+  "id": 63,
+  "type": "text",
+  "en": "          Kerrigan was killed.",
+  "tr": "          Kerrigan ha muerto.",
+  "ref": "     Kerrigan ha muerto."
+ },
+ {
+  "id": 80,
+  "type": "text",
+  "en": "          Raynor was killed.",
+  "tr": "          Raynor ha muerto.",
+  "ref": "     Raynor ha muerto."
+ },
+ {
+  "id": 82,
+  "type": "unit_name",
+  "en": "New Gettysburg CommCenter",
+  "tr": "Centro de comunicaciones de New Gettysburg"
+ },
+ {
+  "id": 86,
+  "type": "transmission",
+  "en": "          DUKE\n               This is Duke. The emitters are secured and \n               on-line.",
+  "tr": "DUKE\nAquí Duke. Los emisores están asegurados y en funcionamiento."
+ },
+ {
+  "id": 87,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Who authorized the use of Psi-Emitters?",
+  "tr": "KERRIGAN\n¿Quién ha autorizado el uso de emisores psi?"
+ },
+ {
+  "id": 88,
+  "type": "transmission",
+  "en": "          MENGSK\n               I did, Lieutenant.",
+  "tr": "MENGSK\nYo, teniente."
+ },
+ {
+  "id": 89,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               What? The Confederates on Antiga were\n               bad enough, but now you're going to use\n               the Zerg against an entire planet? This is\n               insane.",
+  "tr": "KERRIGAN\n¿Qué? Los confederados de Antiga ya fueron bastante malos, ¿y ahora vas a usar a los zerg contra un planeta entero? Esto es una locura."
+ },
+ {
+  "id": 91,
+  "type": "transmission",
+  "en": "          MENGSK \n               I have thought it through. Believe me.\n               You all have your orders. Carry them out.",
+  "tr": "MENGSK\nLo he pensado bien. Créeme. Todos tenéis vuestras órdenes. Cumplidlas."
+ },
+ {
+  "id": 94,
+  "type": "transmission",
+  "en": "          MARINE\n               If them Confeds bang up your suit, Lieutenant, head over\n               to the Science Lab at the center of our camp.\n               Those eggheads will fix you right up.",
+  "tr": "SOLDADO\nSi esos confederados le abollan el traje, teniente, vaya al laboratorio de ciencias del centro de nuestro campamento. Esos cerebritos se lo dejarán como nuevo."
+ },
+ {
+  "id": 95,
+  "type": "transmission",
+  "en": "          MARINE\n               We'll be pumpin' out vehicles as fast as we can, Captain,\n               so don't be afraid of crammin' these bikes down the Confed's throats.",
+  "tr": "SOLDADO\nSacaremos vehículos todo lo rápido que podamos, capitán, así que no tenga miedo de metérselos a los confederados por el gaznate."
+ },
+ {
+  "id": 100,
+  "type": "transmission",
+  "en": "\u0004You received a Goliath!",
+  "tr": "\u0004¡Has recibido un Goliat!"
+ },
+ {
+  "id": 101,
+  "type": "briefing_transmission",
+  "en": "I'll do it, boy. You just wait...  I'll do it.",
+  "tr": "Lo haré, chico. Espera y verás. Lo haré.",
+  "ref": "Lo haré, chico. Espera y verás. Lo haré."
+ },
+ {
+  "id": 102,
+  "type": "briefing_transmission",
+  "en": "How are you going to do that?",
+  "tr": "¿Y cómo vas a hacer eso?",
+  "ref": "¿Y cómo vas a hacer eso?\n"
+ },
+ {
+  "id": 103,
+  "type": "briefing_transmission",
+  "en": "Once the area has been secured, I'll come in to put down any attempted counter-strike.",
+  "tr": "Una vez asegurada la zona, yo me ocuparé de neutralizar cualquier intento de contraataque.",
+  "ref": "Una vez asegurada la zona, yo me ocuparé de neutralizar cualquier intento de contraataque."
+ },
+ {
+  "id": 104,
+  "type": "briefing_transmission",
+  "en": "Arcturus, that's not what we discussed! Even if we can capture it, how will we ever hold that area?",
+  "tr": "¡Arcturus, eso no es lo que hablamos! Aunque pudiéramos capturar esa zona, ¿cómo podríamos defenderla?",
+  "ref": "¡Arcturus, eso no es lo que hablamos! Aunque pudiéramos capturar esa zona, ¿cómo podríamos defenderla?"
+ },
+ {
+  "id": 105,
+  "type": "briefing_transmission",
+  "en": "Commander, you've demonstrated exemplary skills thus far. You will spearhead our invasion. Take your force straight to New Gettysberg and establish control over the area.",
+  "tr": "Comandante, ha demostrado unas habilidades ejemplares hasta el momento. Liderará nuestra invasión. Lleve sus fuerzas directamente a New Gettysburg y hágase con el control de la zona.",
+  "ref": "Comandante, ha demostrado unas habilidades ejemplares hasta el momento. Liderará nuestra invasión. Lleve sus fuerzas directamente a New Gettysburg y hágase con el control de la zona."
+ },
+ {
+  "id": 106,
+  "type": "briefing_transmission",
+  "en": "We stand now upon the very threshold of victory over the Confederacy. The only thing that can save them now is if we falter in our resolution. And we are not going to falter.",
+  "tr": "Nos encontramos en el umbral de la victoria sobre la Confederación. Lo único que podría salvarlos ahora es que flaqueásemos en nuestra resolución. Y no vamos a flaquear.",
+  "ref": "Nos encontramos en el umbral de la victoria sobre la Confederación. Solo podrían salvarse si titubeásemos, pero nuestra resolución es firme."
+ },
+ {
+  "id": 107,
+  "type": "briefing_transmission",
+  "en": "I've monitored Confederate satellite data as you requested.  Confederate forces are still mobilizing for their counterstrike.  Arcturus has called for a quick round-table before continuing with our assault.  Patching you in...",
+  "tr": "Siguiendo sus instrucciones, he monitorizado los datos de los satélites confederados. Las fuerzas confederadas aún se están movilizando para el contraataque. Arcturus ha convocado una mesa redonda rápida antes de continuar con nuestro asalto. Conectando...",
+  "ref": "Siguiendo sus instrucciones, he monitorizado los datos del satélite confederado. Las fuerzas confederadas se movilizan para el contraataque. Arcturus ha convocado una mesa redonda antes de continuar con nuestros asalto. Conectando..."
+ },
+ {
+  "id": 108,
+  "type": "transmission",
+  "en": "\u0004You received a Siege Tank!",
+  "tr": "\u0004¡Has recibido un tanque de asedio!",
+  "ref": "- Destruir todos los puertos estelares\nconfederados.\n- Destruir todas las fábricas\n confederadas.\n- Raynor y Kerrigan deben sobrevivir."
+ },
+ {
+  "id": 109,
+  "type": "transmission",
+  "en": "\u0004You received a Vulture!",
+  "tr": "\u0004¡Has recibido un buitre!"
+ },
+ {
+  "id": 111,
+  "type": "transmission",
+  "en": "          RAYNOR:\n               She's right, man. Think this through.",
+  "tr": "RAYNOR:\nTiene razón, tío. Piénsalo bien."
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "P9) Shadow Hunters",
+  "tr": "P9) Cazadores de las sombras",
+  "ref": "P9) Shadow Hunters"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Now that's everyone's together, it's time to take out the Zerg.",
+  "tr": "Ahora que todos están juntos, es hora de acabar con los zerg.",
+  "ref": "Now that's everyone's together, it's time to take out the Zerg."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Flota del Ejecutor"
+ },
+ {
+  "id": 13,
+  "type": "briefing_objectives",
+  "en": "- Use Zeratul to destroy the \n  Zerg Cerebrates.\n- Zeratul and Fenix must survive.",
+  "tr": "- Usar a Zeratul para destruir a los\n  cerebrados zerg.\n- Zeratul y Fénix deben sobrevivir.",
+  "ref": "- Usa a Zeratul para destruir a los\n  cerebrados zerg.\n- Zeratul y Fénix deben sobrevivir."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "En Taro Adun, Executor! My gratitude to you, for having secured my release, knows no bounds. By all the gods, we may win yet! The time has come to let loose the fury of the Dark Templar. Zeratul, perhaps the time has come to tell our friends of the foe we face.",
+  "tr": "¡En Taro Adun, Ejecutor! Mi gratitud hacia ti por liberarme es infinita. ¡Por los dioses, aún podemos vencer! Ha llegado el momento de desatar la furia de los templarios tétricos. Zeratul, quizás haya llegado la hora de contar a nuestros amigos a qué enemigo nos enfrentamos.",
+  "ref": "¡En Taro Adun, Ejecutor! Mi gratitud hacia ti por liberarme es infinita. ¡Por los dioses, aún podemos vencer! Ha llegado el momento de desatar la furia de los templarios tétricos. Zeratul, cuenta a nuestros aliados a qué enemigo nos enfrentamos."
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "Indeed. When I slew the Cerebrate on Char, I touched briefly with the essence of the Overmind. In that instant, my mind was filled with its thoughts, and I tell you now our worst fears have come true. ",
+  "tr": "Sea. Cuando maté al cerebrado en Char, conecté por un instante con la esencia de la Supermente. En ese momento, mi mente se inundó con sus pensamientos... Debéis saber que nuestros peores temores se han confirmado.",
+  "ref": "Sea. Cuando maté al cerebrado en Char, conecté por un instante con la esencia de la Supermente. En ese momento, mi mente se inundó con sus pensamientos... Debéis saber que nuestros peores temores se han confirmado."
+ },
+ {
+  "id": 19,
+  "type": "briefing_transmission",
+  "en": "The Zerg were indeed created by the ancient Xel'Naga, the same beings that empowered us in our infancy. But the Overmind grew beyond their constraints, and has at last come to finish the experiments they began so long ago.",
+  "tr": "Los zerg fueron creados por los antiguos Xel'Naga, los mismos seres que nos insuflaron poder en nuestro nacimiento. Pero la Supermente sobrepasó todos los límites, y por fin ha venido a completar los experimentos que los Xel'Naga iniciaron hace tanto tiempo.",
+  "ref": "Los zerg fueron creados por los antiguos Xel'Naga, los mismos seres que nos insuflaron poder en nuestro nacimiento. Pero la Supermente sobrepasó todos los límites, y ahora es ella quien ha completado los experimentos que los Xel'Naga iniciaron."
+ },
+ {
+  "id": 20,
+  "type": "briefing_transmission",
+  "en": "So you see my friends, we fight not only to save Aiur, but all creation! If we fall to the Zerg then the Overmind will run rampant throughout the stars, consuming all sentience-all life. It is up to us to put an end to this madness, once and for all. ",
+  "tr": "Como veis, amigos, luchamos no solo por Aiur, ¡sino para salvar la creación! Si caemos ante los zerg, la Supermente arrasará el cosmos, consumiendo y aniquilando toda forma de vida. De nosotros depende ponerle freno de una vez por todas.",
+  "ref": "Como veis, amigos, luchamos no solo por Aiur, ¡sino para salvar la creación! Si caemos ante los zerg, la Supermente arrasará el cosmos, consumiendo y aniquilando toda forma de vida. De nosotros depende ponerle freno de una vez por todas."
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "Our forces shall engage the primary Zerg Hive clusters in an attempt to weaken their defenses. Once their numbers have thinned out, Zeratul and his companions can infiltrate the clusters and assassinate the Cerebrates. Adun willing, the Cerebrates' deaths will distract the Overmind long enough for us to assault it directly.",
+  "tr": "Nuestras fuerzas atacarán las principales colmenas zerg para minar sus defensas. Una vez diezmadas, Zeratul y sus compañeros se infiltrarán en ellas y aniquilarán a los cerebrados. Las muertes de los cerebrados, Adun mediante, distraerán a la Supermente lo suficiente como para lanzar un ataque frontal.",
+  "ref": "Nuestras fuerzas atacarán las principales colmenas zerg para minar sus defensas. Una vez diezmadas, Zeratul y sus compañeros se infiltrarán en ellas y aniquilarán a los cerebrados. Las muertes de los cerebrados, Adun mediante, distraerán a la Supermente lo suficiente como para lanzar un ataque frontal."
+ },
+ {
+  "id": 22,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 26,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar.",
+  "ref": "     Fénix ha muerto."
+ },
+ {
+  "id": 28,
+  "type": "text",
+  "en": "          \u0004Zeratul grasped his last breath, shivered, and lay silent.",
+  "tr": "          \u0004Zeratul exhaló su último aliento, se estremeció y quedó en silencio.",
+  "ref": "Zeratul ha muerto.\n"
+ },
+ {
+  "id": 55,
+  "type": "text",
+  "en": "          With its Cerebrate destroyed, the Zerg Brood runs amok.",
+  "tr": "          Con su cerebrado destruido, la prole zerg se desboca."
+ },
+ {
+  "id": 56,
+  "type": "text",
+  "en": "          With both Cerebrates slain, the Protoss make their way to the Overmind's\n          impact zone.",
+  "tr": "          Con ambos cerebrados muertos, los protoss se dirigen a la zona de impacto de\n          la Supermente."
+ },
+ {
+  "id": 57,
+  "type": "text",
+  "en": "          \u0004Aiur's secrets lay safe with Zeratul no more.",
+  "tr": "          \u0004Los secretos de Aiur ya no están a salvo con Zeratul."
+ },
+ {
+  "id": 58,
+  "type": "text",
+  "en": "          \u0004Fenix perished in battle before he could be betrayed.",
+  "tr": "          \u0004Fénix pereció en combate antes de poder ser traicionado."
+ },
+ {
+  "id": 61,
+  "type": "text",
+  "en": "              \u0004A veteran Revenant from Tassadar's Char expedition joins your cause.",
+  "tr": "              \u0004Un renacido veterano de la expedición de Tassadar a Char se une a tu causa."
+ },
+ {
+  "id": 62,
+  "type": "text",
+  "en": "          \u0004Two veteran Revenants from Tassadar's Char expedition join your cause.",
+  "tr": "          \u0004Dos renacidos veteranos de la expedición de Tassadar a Char se unen a tu causa."
+ },
+ {
+  "id": 70,
+  "type": "objectives",
+  "en": "PROTOSS 9: \"SHADOW HUNTERS\"\n- Use Dark Templar units to destroy the Zerg Cerebrates.\n- Zeratul and Fenix must survive.",
+  "tr": "PROTOSS 9: \"CAZADORES DE SOMBRAS\"\n- Usar unidades de templarios tétricos para destruir a los cerebrados zerg.\n- Zeratul y Fénix deben sobrevivir."
+ }
+]

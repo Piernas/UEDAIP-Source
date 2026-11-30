@@ -53,6 +53,29 @@ def json_apply(path, table):
     return len(done), sorted(set(table) - done)
 
 
+def terms_apply(path, key, pairs):
+    """Replace substrings (pairs: [[English, translation], ...], in order) only in the
+    values of '<key> = ...' lines of an .ini (e.g. tooltips of samase/mtl.ini). Comments
+    and other keys are untouched. Returns number of lines changed."""
+    raw = open(path, 'rb').read()
+    bom = raw.startswith(b'\xef\xbb\xbf')
+    lines = raw.decode('utf-8-sig').split('\n')
+    pat = re.compile(r'^(\s*' + re.escape(key) + r'\s*=\s*)(.*?)(\r?)$')
+    n = 0
+    for i, l in enumerate(lines):
+        m = pat.match(l)
+        if not m:
+            continue
+        v = m.group(2)
+        for a, b in pairs:
+            v = v.replace(a, b)
+        if v != m.group(2):
+            lines[i] = m.group(1) + v + m.group(3)
+            n += 1
+    open(path, 'wb').write((b'\xef\xbb\xbf' if bom else b'') + '\n'.join(lines).encode('utf-8'))
+    return n
+
+
 def lines_apply(path, table):
     """table: {English line: translated line}. Returns number of lines replaced."""
     raw = open(path, 'rb').read()

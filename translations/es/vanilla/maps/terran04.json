@@ -1,0 +1,316 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "T4) The Jacobs Installation",
+  "tr": "T4) La instalación Jacobs",
+  "ref": "Untitled Scenario"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Infiltrate the Confederate secret facility.",
+  "tr": "Infíltrate en las instalaciones secretas de la Confederación.",
+  "ref": "Destroy all enemy buildings."
+ },
+ {
+  "id": 11,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Hey, we've found the plans, man. Have \n               the transports waiting when we come out.",
+  "tr": "RAYNOR\n¡Eh! ¡Hemos encontrado los planos! Que el transporte esté preparado para cuando salgamos.",
+  "ref": "RAYNOR\n¡Eh! ¡Hemos encontrado los planos! Que el transporte esté preparado para cuando salgamos."
+ },
+ {
+  "id": 25,
+  "type": "force",
+  "en": "Confederacy",
+  "tr": "Confederación",
+  "ref": "Confederación"
+ },
+ {
+  "id": 26,
+  "type": "force",
+  "en": "Neutrals",
+  "tr": "Neutrales",
+  "ref": "Neutrales"
+ },
+ {
+  "id": 27,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 28,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal",
+  "ref": "Hijos de Korhal"
+ },
+ {
+  "id": 29,
+  "type": "objectives",
+  "en": "TERRAN 4: \"THE JACOBS INSTALLATION\"\n- Retrieve the data discs from the\n  Confederate Network.\n- Raynor must survive.",
+  "tr": "TERRAN 4: \"LA INSTALACIÓN JACOBS\"\n- Recuperar los discos de datos\n    de la red confederada.\n- Raynor debe sobrevivir.",
+  "ref": "TERRAN 4: \"LA INSTALACIÓN JACOBS\"\n- Recuperar los discos de datos\n  de la red confederada.\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "         ADVISOR\n               Unauthorized entry detected.",
+  "tr": "AYUDANTE\nSe ha detectado una presencia no autorizada.",
+  "ref": "AYUDANTE\nSe ha detectado una presencia no autorizada."
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Zerg! I don't believe this!",
+  "tr": "RAYNOR\n¡Zerg! ¡No me lo puedo creer!",
+  "ref": "RAYNOR\n¡Zerg! ¡No me lo puedo creer!"
+ },
+ {
+  "id": 34,
+  "type": "text",
+  "en": "          YOU HAVE TELEPORTED TO SECTOR 1.",
+  "tr": "          TE HAS TELETRANSPORTADO AL SECTOR 1.",
+  "ref": "     TE HAS TELETRANSPORTADO AL SECTOR 1"
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "         ADVISOR\n               Security Cameras Activated.",
+  "tr": "AYUDANTE\nCámaras de seguridad activadas.",
+  "ref": "AYUDANTE\nCámaras de seguridad activadas."
+ },
+ {
+  "id": 36,
+  "type": "transmission",
+  "en": "          CIVILIAN\n                Hey! You're not allowed in here!",
+  "tr": "CIVIL\n¡Oye, no se puede entrar aquí!",
+  "ref": "CIVIL\n¡Oye, no se puede entrar aquí!"
+ },
+ {
+  "id": 40,
+  "type": "text",
+  "en": "          YOU HAVE TELEPORTED TO SECTOR 5.",
+  "tr": "          TE HAS TELETRANSPORTADO AL SECTOR 5.",
+  "ref": "     TE HAS TELETRANSPORTADO AL SECTOR 5"
+ },
+ {
+  "id": 41,
+  "type": "text",
+  "en": "          YOU HAVE TELEPORTED TO SECTOR 2.",
+  "tr": "          TE HAS TELETRANSPORTADO AL SECTOR 2.",
+  "ref": "     TE HAS TELETRANSPORTADO AL SECTOR 2"
+ },
+ {
+  "id": 42,
+  "type": "briefing_objectives",
+  "en": "- Retrieve data discs from the\n  Confederate network.\n- Raynor must survive.",
+  "tr": "- Recuperar los discos de datos\n    de la red confederada.\n- Raynor debe sobrevivir.",
+  "ref": "- Recuperar los discos de datos\n  de la red confederada.\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 43,
+  "type": "briefing_transmission",
+  "en": "Your tenure as Colonial Magistrate is suspended, pending an official Investigation of your affiliation with the Sons of Korhal. Receiving incoming transmission...",
+  "tr": "Su magistratura en la colonia queda suspendida, pendiente de una investigación oficial sobre su afiliación a los Hijos de Korhal. Recibiendo transmisión entrante...",
+  "ref": "Su magistratura en la colonia queda suspendida, pendiente de una investigación oficial sobre su afiliación a los Hijos de Korhal. Recibiendo transmisión entrante..."
+ },
+ {
+  "id": 44,
+  "type": "briefing_transmission",
+  "en": "Hey, man. Arcturus' boys sprung me from the prison ship. Apparently, they're as frustrated with the Confederates as we are! I know their reputation, but they seem to be on the level. I think Arcturus wanted to speak with you...",
+  "tr": "¡Qué pasa! Los chicos de Arcturus me sacaron de la nave prisión. ¡Parece que están tan hartos de los confederados como nosotros! Sé que tienen mala fama, pero parecen legales. Creo que Arcturus quería hablar contigo...",
+  "ref": "¡Qué pasa! Los chicos de Arcturus me sacaron de la nave prisión. ¡Parece que están tan hartos de los confederados como nosotros! Sé que tienen mala fama, pero parecen legales. Creo que Arcturus quería hablar contigo..."
+ },
+ {
+  "id": 45,
+  "type": "briefing_transmission",
+  "en": "Commander, Mar Sara is almost completely overrun by the Zerg. The Confederates are abandoning the planet, and so are we. However, there is one thing I'd like to do before we leave.",
+  "tr": "Comandante, Mar Sara ha sido invadida por los zerg casi por completo. Los confederados están abandonando el planeta, y nosotros también. Sin embargo, hay una cosa que me gustaría hacer antes de irnos.",
+  "ref": "Comandante, Mar Sara ha sido invadida por los zerg casi por completo. Los confederados están abandonando el planeta, y nosotros también. Sin embargo, hay una cosa que me gustaría hacer antes de irnos."
+ },
+ {
+  "id": 46,
+  "type": "briefing_transmission",
+  "en": "I want you to raid this colony's  Confederate outpost and retrieve whatever design or weapons' schematics that you can find in their networks. With the chaos of the Confederates' evacuation, you shouldn't have any trouble getting in or out of their installation.",
+  "tr": "Quiero que asalte el puesto confederado de esta colonia y recupere cualquier plano o diseño de armas que pueda encontrar en sus redes. En el caos de la evacuación confederada, entrar y salir de las instalaciones no debería suponer un problema.",
+  "ref": "Quiero que asalte el puesto confederado de esta colonia y recupere cualquier plano o diseño de armas que pueda encontrar en sus redes. En el caos de la evacuación confederada, entrar y salir de las instalaciones no debería suponer un problema."
+ },
+ {
+  "id": 47,
+  "type": "briefing_transmission",
+  "en": "I'm into it.",
+  "tr": "Allí voy.",
+  "ref": "Allá voy."
+ },
+ {
+  "id": 48,
+  "type": "text",
+  "en": "          YOU HAVE TELEPORTED TO SECTOR 6.",
+  "tr": "          TE HAS TELETRANSPORTADO AL SECTOR 6.",
+  "ref": "     TE HAS TELETRASNSPORTADO AL SECTOR 6"
+ },
+ {
+  "id": 49,
+  "type": "transmission",
+  "en": "          Teleportation field activated.",
+  "tr": "          Campo de teletransporte activado.",
+  "ref": "     ¡Campo de teletransporte activado!"
+ },
+ {
+  "id": 50,
+  "type": "transmission",
+  "en": "          Teleportation field activated.",
+  "tr": "          Campo de teletransporte activado.",
+  "ref": "     ¡Campo de teletransporte activado!"
+ },
+ {
+  "id": 51,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 52,
+  "type": "text",
+  "en": "          Raynor has been killed.",
+  "tr": "          Raynor ha muerto.",
+  "ref": "     Raynor ha muerto."
+ },
+ {
+  "id": 110,
+  "type": "text",
+  "en": "          ERROR: ACCESS CODE DENIED",
+  "tr": "          ERROR: CÓDIGO DE ACCESO DENEGADO"
+ },
+ {
+  "id": 114,
+  "type": "unit_name",
+  "en": "???",
+  "tr": "???"
+ },
+ {
+  "id": 115,
+  "type": "text",
+  "en": "          ACCESSING \"HOMEFRONT\" RESEARCH>...\n\n\n",
+  "tr": "          ACCEDIENDO A LA INVESTIGACIÓN \"HOMEFRONT\">...\n\n\n"
+ },
+ {
+  "id": 123,
+  "type": "transmission",
+  "en": "          \"MARINE\"\n               *opens beer* Eeeey, is that a custom Goliath? Fuckin' rad.",
+  "tr": "\"SOLDADO\"\n*abre una cerveza* Eeeeh, ¿eso es un Goliat personalizado? Joder, qué pasada."
+ },
+ {
+  "id": 138,
+  "type": "unit_name",
+  "en": "Healing Station",
+  "tr": "Estación de curación"
+ },
+ {
+  "id": 140,
+  "type": "unit_name",
+  "en": "Martian Rover",
+  "tr": "Rover marciano"
+ },
+ {
+  "id": 145,
+  "type": "transmission",
+  "en": "          MENGSK\n              Believe it. I saw Zerg within Confederate\n              holding pens myself, and that was over a \n              year ago. It's clear the Confederates have\n              known of these creatures for some time. For\n              all we know they could be breeding the \n              things! Be that as it may, our priority here is\n              accessing the Confederate network. We'll\n              deal with the Zerg another day.",
+  "tr": "MENGSK\nCréelo. Yo mismo vi zerg en los corrales de retención confederados, y de eso hace más de un año. Está claro que los confederados conocen a estas criaturas desde hace tiempo. ¡Quién sabe si no las están criando! Sea como sea, nuestra prioridad aquí es acceder a la red confederada. Ya nos ocuparemos de los zerg otro día."
+ },
+ {
+  "id": 146,
+  "type": "transmission",
+  "en": "      TIP\nYou can heal your infantry units around the Healing Station.",
+  "tr": "      CONSEJO\nPuedes curar a tus unidades de infantería cerca de la estación de curación."
+ },
+ {
+  "id": 156,
+  "type": "transmission",
+  "en": "          CIVILIAN\n                You rebel scum!",
+  "tr": "CIVIL\n¡Escoria rebelde!",
+  "ref": "CIVIL\n¡Escoria rebelde!"
+ },
+ {
+  "id": 190,
+  "type": "transmission",
+  "en": "          MARINE\n               It's them! Blast them!",
+  "tr": "SOLDADO\n¡Son ellos! ¡Freídlos!",
+  "ref": "SOLDADO\niSon ellos! ¡Freídlos!"
+ },
+ {
+  "id": 220,
+  "type": "text",
+  "en": "                This Door is locked.",
+  "tr": "                Esta puerta está cerrada.",
+  "ref": "     La puerta está cerrada."
+ },
+ {
+  "id": 229,
+  "type": "text",
+  "en": "         Cell Doors Open.",
+  "tr": "         Puertas de celda abiertas.",
+  "ref": "     Puertas de celda abiertas."
+ },
+ {
+  "id": 230,
+  "type": "text",
+  "en": "                This Door is locked.",
+  "tr": "                Esta puerta está cerrada.",
+  "ref": "     La puerta está cerrada."
+ },
+ {
+  "id": 240,
+  "type": "text",
+  "en": "         Automatic Defense System Deactivated.",
+  "tr": "         Sistema de defensa automático desactivado.",
+  "ref": "     Sistema de defensa automático desactivado."
+ },
+ {
+  "id": 241,
+  "type": "text",
+  "en": "          FILE TRANSFER COMPLETE>...",
+  "tr": "          TRANSFERENCIA DE ARCHIVOS COMPLETADA>...",
+  "ref": "     TRANSFERENCIA DE ARCHIVOS COMPLETADA>..."
+ },
+ {
+  "id": 242,
+  "type": "text",
+  "en": "          ...",
+  "tr": "          ...",
+  "ref": "     ..."
+ },
+ {
+  "id": 243,
+  "type": "text",
+  "en": "          ...",
+  "tr": "          ...",
+  "ref": "     ..."
+ },
+ {
+  "id": 244,
+  "type": "text",
+  "en": "          ...",
+  "tr": "          ...",
+  "ref": "     ..."
+ },
+ {
+  "id": 245,
+  "type": "text",
+  "en": "          DOWNLOADING FILES>...",
+  "tr": "          DESCARGANDO ARCHIVOS>...",
+  "ref": "     DESCARGANDO ARCHIVOS>..."
+ },
+ {
+  "id": 246,
+  "type": "text",
+  "en": "          ACCESSING CONFEDERATE NETWORK>...\n\n\n",
+  "tr": "          ACCEDIENDO A LA RED CONFEDERADA>...\n\n\n",
+  "ref": "ACCEDIENDO A LA RED CONFEDERADA>...\n"
+ }
+]

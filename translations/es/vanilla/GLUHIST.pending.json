@@ -1,0 +1,37 @@
+[
+ {
+  "id": "histTERRAN_8",
+  "en": "9. The Big Push",
+  "ref": "8. La gran acometida"
+ },
+ {
+  "id": "histTERRAN_9",
+  "en": "11. New Gettysburg",
+  "ref": "9. New Gettysburg"
+ },
+ {
+  "id": "histTERRAN_10",
+  "en": "12. The Hammer Falls",
+  "ref": "10. Sentencia"
+ },
+ {
+  "id": "histTFLIC_5",
+  "en": "8. Biting the Bullet",
+  "ref": "Cinemática terran 5"
+ },
+ {
+  "id": "histPROTOSS_6",
+  "en": "6. Into the Darkness  (SD or No RTL)",
+  "ref": "6. Oscuridad"
+ },
+ {
+  "id": "histPFLIC_5",
+  "en": "10. Operation: Silent Scream",
+  "ref": "Cinemática protoss 5"
+ },
+ {
+  "id": "histZFLIC_5",
+  "en": "6. Into the Darkness  (RTL Enabled)",
+  "ref": "Cinemática zerg 5"
+ }
+]

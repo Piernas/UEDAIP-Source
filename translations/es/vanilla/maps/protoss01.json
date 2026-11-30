@@ -1,0 +1,197 @@
+[
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "vP1 First Strike",
+  "tr": "vP1 Primer ataque",
+  "ref": "P1) First Strike"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "UEDAIP vP1",
+  "tr": "UEDAIP vP1",
+  "ref": "Save Antioch!"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Unused",
+  "tr": "Sin usar",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Antioch Guard",
+  "tr": "Guardia de Antioch",
+  "ref": "Armada protoss"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Flota del Ejecutor"
+ },
+ {
+  "id": 13,
+  "type": "briefing_objectives",
+  "en": "- Meet Fenix at Antioch.\n- Destroy the Zerg base.\n- Fenix must survive.",
+  "tr": "- Encontrarse con Fénix en Antioch.\n- Destruir la base zerg.\n- Fénix debe sobrevivir.",
+  "ref": "- Encontrarse con Fénix en Antioch.\n- Destruir la base zerg.\n- Fénix debe sobrevivir."
+ },
+ {
+  "id": 14,
+  "type": "briefing_transmission",
+  "en": "En Taro Adun, Executor. I am Judicator Aldaris, and I have been sent by the Conclave to serve and counsel you. The former Executor, Tassadar, was commanded to halt the Zerg progress in the Terran sector by burning the infested human worlds.",
+  "tr": "En Taro Adun, Ejecutor. Soy el Judicator Aldaris, y he sido enviado por el Cónclave para servirte y ayudarte. Al anterior Ejecutor, Tassadar, se le ordenó detener a los zerg del sector terran mediante la incineración de los mundos humanos infestados.",
+  "ref": "En Taro Adun, Ejecutor. Soy el judicator Aldaris, y he sido enviado por el Cónclave para servirte y ayudarte. Al anterior Ejecutor, Tassadar, se le ordenó detener a los zerg del sector terran mediante la incineración de los mundos humanos infestados."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "Unfortunately, he disregarded his orders and attempted to destroy the Zerg while sparing the Terrans from the flame. Clearly, Tassadar has failed us. You must not.",
+  "tr": "Por desgracia, no acató las órdenes e intentó destruir a los zerg salvando a los terran de las llamas. Obviamente, Tassadar nos ha fallado. Tú no debes hacerlo.",
+  "ref": "Por desgracia, no acató las órdenes e intentó destruir a los zerg salvando a los terran de las llamas. Obviamente, Tassadar nos ha fallado. Tú no debes hacerlo."
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "The Conclave has dictated that our first priority is to strengthen our defenses. You must reinforce our outpost in Antioch and make certain that the province does not fall to the Zerg. Your old comrade, Praetor Fenix, will meet you there and assist you in this endeavor.  ",
+  "tr": "El Cónclave ha establecido como prioridad fortalecer nuestras defensas. Debes reforzar nuestro puesto estelar en Antioch y asegurarte de que la provincia no cae en manos de los zerg. Tu viejo compañero, el pretor Fénix, se encontrará contigo allí y te ayudará en esta empresa.",
+  "ref": "El Cónclave ha establecido como prioridad fortalecer nuestras defensas. Debes reforzar nuestro puesto estelar en Antioch y asegurarte de que la provincia no cae en manos de los zerg. Tu viejo compañero, el pretor Fénix, se encontrará contigo allí y te ayudará en esta empresa."
+ },
+ {
+  "id": 17,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 26,
+  "type": "transmission",
+  "en": "All Probes were lost.",
+  "tr": "Se han perdido todas las sondas.",
+  "ref": "NOTA\nLas sondas robóticas, que se usan para invocar estructuras y recoger recursos, pueden construirse en el nexo."
+ },
+ {
+  "id": 27,
+  "type": "transmission",
+  "en": "          FENIX\n               Ah, Executor! En Taro Adun! It is good to    \n               see you once more upon the field of battle. ",
+  "tr": "FÉNIX\n¡Ah, Ejecutor! ¡En Taro Adun! Es un placer volver a verte en el campo de batalla.",
+  "ref": "NOTA\nLas estructuras protoss solo pueden colocarse dentro del área de efecto de un pilón (área azul)."
+ },
+ {
+  "id": 32,
+  "type": "text",
+  "en": "          Fenix has been killed.",
+  "tr": "          Fénix ha muerto.",
+  "ref": "PROTOSS 1: \"PRIMER ATAQUE\"\n- Encontrarse con Fénix en Antioch.\n- Destruir la base zerg.\n- Fénix debe sobrevivir."
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          FENIX\n               Alas, all of our Probes were lost in the\n               last Zerg attack, and we had no \n               resources with which to replace them.",
+  "tr": "FÉNIX\nMe temo que perdimos todas nuestras sondas en el último ataque zerg y no teníamos recursos para reponerlas.",
+  "ref": "NOTA\nEn cuanto se inicie la invocación, se podrá volver a dar órdenes a la sonda. La estructura aparecerá por sí sola más adelante."
+ },
+ {
+  "id": 37,
+  "type": "text",
+  "en": "          NOTE\n               Robotic Probes - which are use to warp\n               in buildings and gather resources - can\n               be built at a Nexus.",
+  "tr": "          NOTA\n               Las sondas robóticas, que se usan para\n               invocar estructuras y recoger recursos,\n               pueden construirse en el nexo."
+ },
+ {
+  "id": 39,
+  "type": "transmission",
+  "en": "          FENIX\n               You know, Executor, although we two\n               have  marched across hundreds of worlds\n               together, I never imagined that we would\n               be fighting on Aiur. The Zerg are indeed \n               worthy foes.",
+  "tr": "FÉNIX\nFíjate, Ejecutor: aunque juntos hemos recorrido cientos de mundos, jamás imaginé que acabaríamos luchando en Aiur. Los zerg son, sin duda, enemigos dignos."
+ },
+ {
+  "id": 41,
+  "type": "transmission",
+  "en": "          FENIX\n               I had intended to construct Photon\n               Cannons here for defense, but\n               without Probes, we could not do so.",
+  "tr": "FÉNIX\nPensaba construir cañones de fotones aquí para defendernos, pero sin sondas no hemos podido hacerlo."
+ },
+ {
+  "id": 53,
+  "type": "transmission",
+  "en": "          FENIX\n               Our Gateway has no power.  We\n               must build a Pylon near it, so\n               that our forces can be brought to\n               this place.",
+  "tr": "FÉNIX\nNuestro acceso no tiene energía. Debemos construir un pilón cerca para que nuestras fuerzas puedan llegar hasta este lugar."
+ },
+ {
+  "id": 57,
+  "type": "text",
+  "en": "          HINT\n               Protoss buildings can only be placed\n               within the blue area of influence of a\n               Pylon.",
+  "tr": "          CONSEJO\n               Las estructuras protoss solo pueden\n               colocarse dentro del área de efecto de un\n               pilón (área azul)."
+ },
+ {
+  "id": 60,
+  "type": "text",
+  "en": "          HINT\n               Protoss buildings no longer within\n               a Pylon's area of influence will not\n               function unless a new Pylon is\n               placed nearby.\n",
+  "tr": "          CONSEJO\n               Las estructuras protoss que ya no estén\n               dentro del área de efecto de un pilón no\n               funcionarán hasta que se coloque un nuevo\n               pilón cerca.\n"
+ },
+ {
+  "id": 65,
+  "type": "transmission",
+  "en": "          TIP\n               From now on, the RED Player will control Fenix and all Dragoons.",
+  "tr": "CONSEJO\nA partir de ahora, el jugador ROJO controlará a Fénix y a todos los dragones."
+ },
+ {
+  "id": 66,
+  "type": "objectives",
+  "en": "PROTOSS 1: \"FIRST STRIKE\"\n- Meet Fenix at Antioch.\n- Escort Probes to Antioch.\n- Destroy the Zerg base.\n- Fenix must survive.",
+  "tr": "PROTOSS 1: \"PRIMER ATAQUE\"\n- Encontrarse con Fénix en Antioch.\n- Escoltar a las sondas hasta Antioch.\n- Destruir la base zerg.\n- Fénix debe sobrevivir."
+ },
+ {
+  "id": 86,
+  "type": "text",
+  "en": "          HINT\n               After it has started a building's\n               warp rift, a Probe can be given\n               new commands.  The building will\n               finish warping in on its own.",
+  "tr": "          CONSEJO\n               En cuanto se inicie la invocación de una\n               estructura, se podrá volver a dar órdenes a\n               la sonda. La estructura aparecerá por sí\n               sola más adelante."
+ },
+ {
+  "id": 88,
+  "type": "text",
+  "en": "          NOTE\n               Robotic Probes - which are used to warp\n               in buildings and gather resources - can\n               be built at a Nexus.",
+  "tr": "          NOTA\n               Las sondas robóticas, que se usan para\n               invocar estructuras y recoger recursos,\n               pueden construirse en el nexo."
+ },
+ {
+  "id": 91,
+  "type": "transmission",
+  "en": "          FENIX\n               Heh, heh... I was remembering the time we \n               faced the Tagal on Dannuth VII. They \n               outnumbered us thirty to one that day. Yet \n               we overcame their legions like true \n               Templar, just as we shall overcome our \n               foes today. I wish Tassadar could be here \n               with us...",
+  "tr": "FÉNIX\nJe, je... Estaba recordando cuando nos enfrentamos a los tagal en Dannuth VII. Nos superaban en número treinta a uno aquel día. Y aun así derrotamos a sus legiones como verdaderos templarios, igual que derrotaremos hoy a nuestros enemigos. Ojalá Tassadar pudiera estar aquí con nosotros..."
+ },
+ {
+  "id": 105,
+  "type": "objectives",
+  "en": "PROTOSS 1: \"FIRST STRIKE\"\n- Meet Fenix at Antioch.\n- Escort Probes to Antioch.",
+  "tr": "PROTOSS 1: \"PRIMER ATAQUE\"\n- Encontrarse con Fénix en Antioch.\n- Escoltar a las sondas hasta Antioch."
+ },
+ {
+  "id": 106,
+  "type": "transmission",
+  "en": "          NEW OBJECTIVES\n               - Destroy the Zerg bases.\n               - Fenix must survive.",
+  "tr": "NUEVOS OBJETIVOS\n- Destruir las bases zerg.\n- Fénix debe sobrevivir."
+ },
+ {
+  "id": 107,
+  "type": "objectives",
+  "en": "PROTOSS 1: \"FIRST STRIKE\"\n- Destroy the Zerg bases.\n- Fenix must survive.",
+  "tr": "PROTOSS 1: \"PRIMER ATAQUE\"\n- Destruir las bases zerg.\n- Fénix debe sobrevivir."
+ },
+ {
+  "id": 108,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar."
+ }
+]

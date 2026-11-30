@@ -7,7 +7,8 @@
 extract  needs the game installed with that language. Writes official/<locale>/ and
          official/enUS/ (rez/* and campaign/**/scenario.chk). Only files installed
          locally can be read; English campaign maps are usually not installed.
-rez      for rez/stat_txt.xml and rez/tips_txt.xml of the mod: strings whose English is
+rez      for every rez/<name>.xml of the mod that the game also has (stat_txt, tips_txt,
+         GLUHIST, network...): strings whose English is
          identical to Blizzard's enUS get the official translation
          (<name>.official.json); the rest go to <name>.pending.json with the official
          text of the same id as "ref", for a translator.
@@ -83,7 +84,13 @@ def rez(lang, branch):
     loc = config.locale(lang)
     out = config.tr_dir(lang, branch)
     os.makedirs(out, exist_ok=True)
-    for name in ('stat_txt', 'tips_txt'):
+    # every rez/<name>.xml of the mod that Blizzard also ships (stat_txt, tips_txt,
+    # GLUHIST, network...)
+    ls = subprocess.run(['git', '-C', config.REPO, 'ls-files', 'rez'], capture_output=True, text=True, check=True).stdout
+    names = sorted(os.path.basename(f)[:-4] for f in ls.splitlines()
+                   if f.lower().endswith('.xml') and f.count('/') == 1
+                   and os.path.exists(os.path.join(config.OFFICIAL, 'enUS', 'rez', os.path.basename(f)[:-4] + '.json')))
+    for name in names:
         x = git_show(f'rez/{name}.xml').decode('utf-8-sig')
         mod = {i: html.unescape(v).replace('\r\n', '\n')
                for i, v in re.findall(r'<id>([^<]*)</id>\s*<value>(.*?)</value>', x, re.S)}
@@ -128,7 +135,10 @@ def maps(lang, branch):
     for rel in sorted(l for l in ls.splitlines() if l.lower().endswith('/staredit/scenario.chk')):
         mission = rel.split('/')[-3].lower()
         _, _, vis = analyse(git_show(rel))
-        of = official.get(rel.lower()[len('campaign/'):])
+        key = rel.lower()[len('campaign/'):]
+        of = official.get(key)
+        if not of:   # variants of a mission (vanilla: protoss06rtl, protoss06sd -> protoss06)
+            of = official.get(re.sub(r'(\d+)[a-z]+(/staredit/scenario\.chk)$', r'\1\2', key))
         ref = {}
         if of:
             _, _, vo = analyse(open(of, 'rb').read())

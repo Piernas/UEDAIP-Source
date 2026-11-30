@@ -1,0 +1,112 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Z7) The Culling",
+  "tr": "Z7) Sacrificio",
+  "ref": "Z7) The Culling"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "While you were distracted by Tassadar, he slew Zasz - sending the Garm Brood into an uncontrolled rampage.  You must destroy the Garm Brood.",
+  "tr": "Mientras Tassadar te distraía, mató a Zasz y la prole Garm se ha desbocado. Debes destruir a la prole Garm.",
+  "ref": "While you were distracted by Tassadar, he slew Zasz - sending the Garm Brood into an uncontrolled rampage.  You must destroy the Garm Brood."
+ },
+ {
+  "id": 4,
+  "type": "briefing_objectives",
+  "en": "- Eradicate every last remnant\n  of the Garm Brood.",
+  "tr": "- Erradicar cualquier resto de\n  la prole Garm.",
+  "ref": "- Erradicar cualquier resto de\n  la prole Garm."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "unused",
+  "tr": "no usado",
+  "ref": "no usado"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 12,
+  "type": "briefing_transmission",
+  "en": "Insufferable Protoss coward! Tassadar cannot evade my wrath forever! I shall find him and-",
+  "tr": "¡Maldito protoss cobarde! ¡Tassadar sufrirá mi ira tarde o temprano! Lo encontraré y...",
+  "ref": "¡Maldito protoss cobarde! ¡Tassadar sufrirá mi ira tarde o temprano! Lo encontraré..."
+ },
+ {
+  "id": 13,
+  "type": "briefing_transmission",
+  "en": "Kerrigan, Zasz is dead!",
+  "tr": "Kerrigan, Zasz ha muerto.",
+  "ref": "Kerrigan, Zasz ha muerto."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "Oh? It is a pity that Cerebrates cannot truly be killed. I expect that the Overmind will reincarnate him soon.",
+  "tr": "Vaya, qué pena que los cerebrados no puedan morir de forma permanente. Supongo que la Supermente lo revivirá pronto...",
+  "ref": "Vaya, qué pena que los cerebrados no puedan morir de forma permanente. Supongo que la Supermente lo revivirá pronto..."
+ },
+ {
+  "id": 17,
+  "type": "briefing_transmission",
+  "en": "No. He will not! The Protoss have devised some new attack. An attack powerful enough to nullify our reincarnation and give pause to the Overmind itself!",
+  "tr": "¡Esta vez no podrá! Los protoss han diseñado un nuevo ataque lo bastante potente como para impedir nuestra reencarnación y sembrar la duda en la mismísima Supermente.",
+  "ref": "¡Esta vez no podrá! Los protoss han diseñado un ataque lo bastante potente como para impedir nuestra reencarnación y sembrar la duda en la mismísima Supermente."
+ },
+ {
+  "id": 18,
+  "type": "briefing_transmission",
+  "en": "So. Tassadar's plan was merely a diversion. I should not have underestimated him so.",
+  "tr": "Así que el plan de Tassadar solo era una distracción. No debería haberlo subestimado.",
+  "ref": "Así que el plan de Tassadar solo era una distracción. No debería haberlo subestimado."
+ },
+ {
+  "id": 19,
+  "type": "briefing_transmission",
+  "en": "Without its master, Zasz's Brood has run amok and even now threatens the Hive cluster. Cerebrate, you must eradicate the rampaging Brood and stem any further damage it might cause. I shall deal with the Protoss myself.",
+  "tr": "Sin su maestro, la prole de Zasz está fuera de control y amenaza la colmena. Cerebrado, elimina la prole enfurecida e impide que cause más estragos. Yo me ocuparé personalmente de los protoss.",
+  "ref": "Sin su maestro, la prole de Zasz está fuera de control y amenaza la colmena. Cerebrado, elimina la prole enfurecida e impide que cause más estragos. Yo me ocuparé personalmente de los protoss."
+ },
+ {
+  "id": 20,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 21,
+  "type": "force",
+  "en": "Garm Brood",
+  "tr": "Prole Garm",
+  "ref": "----"
+ },
+ {
+  "id": 22,
+  "type": "objectives",
+  "en": "ZERG 7: \"THE CULLING\"\n- Eradicate every last remnant of the Garm Brood.",
+  "tr": "ZERG 7: \"SACRIFICIO\"\n- Erradicar cualquier resto de la prole Garm.",
+  "ref": "ZERG 7: \"SACRIFICIO\"\n- Erradicar cualquier resto de la prole Garm."
+ },
+ {
+  "id": 40,
+  "type": "text",
+  "en": "NOW, I HAVE YOUR HEART.",
+  "tr": "AHORA TENGO TU CORAZÓN."
+ },
+ {
+  "id": 41,
+  "type": "unit_name",
+  "en": "Heart",
+  "tr": "Corazón"
+ }
+]

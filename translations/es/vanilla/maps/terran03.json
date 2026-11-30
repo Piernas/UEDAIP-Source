@@ -1,0 +1,193 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "T3) Desperate Alliance",
+  "tr": "T3) Una alianza desesperada",
+  "ref": "T3) Desperate Alliance"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Besieged by the Zerg, you reluctantly agree to be rescued by the terrorist group called the \"Sons of Korhal\".",
+  "tr": "Asediado por los zerg, aceptas a regañadientes que te rescate el grupo terrorista llamado los \"Hijos de Korhal\".",
+  "ref": "Besieged by the zerg, you reluctantly agree to be rescued by the terrorist group called the \"Sons of Korhal\"."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Ruins",
+  "tr": "Ruinas",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal",
+  "ref": "Hijos de Korhal"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Colonial Militia",
+  "tr": "Milicia colonial",
+  "ref": "Milicia colonial"
+ },
+ {
+  "id": 8,
+  "type": "objectives",
+  "en": "TERRAN 3: \"DESPERATE ALLIANCE\"\n- Survive for 30 minutes.",
+  "tr": "TERRAN 3: \"UNA ALIANZA DESESPERADA\"\n- Sobrevivir 30 minutos.",
+  "ref": "TERRAN 3: \"UNA ALIANZA DESESPERADA\"\n- Sobrevivir 30 minutos."
+ },
+ {
+  "id": 9,
+  "type": "transmission",
+  "en": "          VULTURE\n               Hey, this thing's on fire! You oughta' send \n               an SCV out here and repair it,\n               and fix my bike up too while he's at it.",
+  "tr": "BUITRE\n¡Eh, esto se está quemando! Hay que mandar un VCE para repararlo. Y ya que está, que arregle mi moto también.",
+  "ref": "BUITRE\n¡Eh, esto se está quemando! Hay que mandar un VCE para repararlo. Y ya que está, que arregle mi moto también."
+ },
+ {
+  "id": 10,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Ten minutes until dropship arrival.",
+  "tr": "AYUDANTE\nDiez minutos para la llegada de las naves de evacuación.",
+  "ref": "AYUDANTE\nDiez minutos para la llegada de las naves de evacuación."
+ },
+ {
+  "id": 12,
+  "type": "transmission",
+  "en": "          ADVISOR\n               We've broken through to the dropships.",
+  "tr": "AYUDANTE\nHemos conseguido llegar a las naves de evacuación.",
+  "ref": "AYUDANTE\nHemos conseguido llegar a las naves de evacuación."
+ },
+ {
+  "id": 13,
+  "type": "transmission",
+  "en": "          DROPSHIP PILOT\n               Strap yourselves in, boys.",
+  "tr": "PILOTO DE LA NAVE DE EVACUACIÓN\nPoneos el cinturón, chicos.",
+  "ref": "PILOTO DE LA NAVE DE EVACUACIÓN\nPoneos el cinturón, chicos."
+ },
+ {
+  "id": 15,
+  "type": "transmission",
+  "en": "          MARINE\n               We can take cover in these bunkers \n               if things get too dicey.\n",
+  "tr": "SOLDADO\nPodemos resguardarnos en estos búnkeres si la cosa se pone fea.",
+  "ref": "SOLDADO\nPodemos resguardarnos en estos búnkeres si la cosa se pone fea."
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          ADVISOR\n               One minute until dropship arrival.",
+  "tr": "AYUDANTE\nUn minuto para la llegada de las naves de evacuación.",
+  "ref": "AYUDANTE\nUn minuto para la llegada de las naves de evacuación."
+ },
+ {
+  "id": 20,
+  "type": "briefing_objectives",
+  "en": "- Survive for 30 minutes.",
+  "tr": "- Sobrevivir 30 minutos.",
+  "ref": "- Sobrevivir 30 minutos."
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "Receiving incoming transmission. Com-link established:",
+  "tr": "Recibiendo transmisión entrante. Enlace de comunicaciones establecido:",
+  "ref": "Recibiendo transmisión entrante. Enlace de comunicaciones establecido:"
+ },
+ {
+  "id": 22,
+  "type": "briefing_transmission",
+  "en": "I got your message, Magistrate, and frankly I don't care what you have to say about Confederate regulations. You damn fringe world yokels are all alike, don't know where your loyalties lie. Y'all have a real good day now, y'hear?",
+  "tr": "Magistrado, he recibido su mensaje y, francamente, no me importa lo que opine sobre las normas confederadas. Los paletos de los mundos limítrofes son todos iguales, no saben a quién deben su lealtad. Que tengan un buen día, ¿eh?",
+  "ref": "Magistrado, he recibido su mensaje y, francamente, no me importa lo que opine sobre las normas confederadas. Los paletos de los mundos limítrofes sois todos iguales, quién sabe a quién debéis vuestra lealtad. Que pase un buen día, ¿eh?..."
+ },
+ {
+  "id": 23,
+  "type": "briefing_transmission",
+  "en": "Transmission ended. The report you requested is ready. Sixteen outland stations have reported sightings of the alien invaders identified as Zerg. The Confederates have arrested all standing militia forces and continue to avoid action against the Zerg. Three stations have fallen to the Zerg already. We've been unable to locate any source of military relief except... the extremist faction known as The Sons of Korhal. Their liaison is holding on line.",
+  "tr": "Fin de la transmisión. El informe solicitado está listo. Dieciséis estaciones exteriores informan de que han avistado a los invasores alienígenas identificados como zerg. Los confederados han arrestado a toda la milicia y siguen evitando actuar contra los zerg. Tres estaciones ya han caído en manos de los zerg. No hemos sido capaces de localizar ninguna fuente de apoyo militar, excepto... la facción extremista conocida como los Hijos de Korhal. Su portavoz está en línea...",
+  "ref": "Fin de la transmisión. El informe solicitado está listo. Dieciséis estaciones exteriores informan de que han avistado a los invasores alienígenas zerg. Los confederados han arrestado a la milicia y evitan actuar contra los zerg. Tres estaciones ya han caído bajo el asedio. No hemos sido capaces de localizar ninguna fuente de apoyo militar, excepto... la facción extremista conocida como los Hijos de Korhal. Su portavoz está en línea..."
+ },
+ {
+  "id": 24,
+  "type": "briefing_transmission",
+  "en": "Good day, Magistrate. My name is Arcturus Mengsk, and I represent The Sons of Korhal. You're familiar with the Confederate propaganda surrounding my group, but your reputation suggests you'll see past it. It's never been our practice to operate in any one place for long, but these Zerg don't look like they're going to wait. I'm going to make you an offer, Magistrate. I'd like to help you out by sending down a number of transports to your colony and evacuating any survivors.",
+  "tr": "Buenos días, Magistrado. Me llamo Arcturus Mengsk y represento a los Hijos de Korhal. Supongo que ya me conocerá por la propaganda que los confederados han hecho de mi organización, pero su reputación me indica que será capaz de ver más allá. Jamás hemos operado en un sitio durante mucho tiempo, pero estos zerg no parecen dispuestos a esperar. Voy a hacerle una oferta, Magistrado: me gustaría ayudarle enviando varios transportes a su colonia para evacuar a los supervivientes.",
+  "ref": "Buenos días, Magistrado. Me llamo Arcturus Mengsk y represento a los Hijos de Korhal. Supongo que ya me conocerá por la propaganda que los confederados han hecho de mi organización, pero creo que será capaz de ver más allá. Jamás hemos operado en un sitio durante mucho tiempo, pero estos zerg no parecen dispuestos a esperar, así que voy a hacerle una oferta: le ayudaré enviando unas cuantas naves a su colonia para evacuar a los supervivientes."
+ },
+ {
+  "id": 25,
+  "type": "briefing_transmission",
+  "en": "You know, of course, that my organization operates outside the bounds of Confederate law. That's why they spread their lies and misinformation. If you decide to accept our help, you'll be branded as an outlaw too. But, it's a chance to save those people. Time to make a stand, Magistrate.",
+  "tr": "Ya sabe, por supuesto, que mi organización opera al margen de las leyes confederadas; por eso difunden mentiras sobre nosotros y fomentan la desinformación. Si decide aceptar nuestra ayuda, será considerado un forajido, pero tendrá una oportunidad de salvar a su gente. Magistrado, es hora de plantar cara.",
+  "ref": "Ya sabe, por supuesto, que mi organización opera al margen de las leyes confederadas; y por eso difunden mentiras sobre nosotros y fomentan la desinformación. Si decide aceptar nuestra ayuda, será considerado un forajido, pero tendrá una oportunidad de salvar a su gente. Magistrado, debe tomar una decisión."
+ },
+ {
+  "id": 26,
+  "type": "briefing_transmission",
+  "en": "Ending transmission. Priority Alert! Evacuation Zone under attack by Zerg forces. Distress beacon activated at 1220. ",
+  "tr": "Fin de la transmisión... ¡Alerta prioritaria! La zona de evacuación está bajo ataque zerg. Señal de socorro activada a las 12:20. ",
+  "ref": "Fin de la transmisión... ¡Alerta! La Zona de Evacuación está bajo ataque zerg. Señal de socorro activada a las 12:20."
+ },
+ {
+  "id": 52,
+  "type": "objectives",
+  "en": "- Survive for 30 minutes\nOR\n- Destroy the Zerg Lair",
+  "tr": "- Sobrevivir 30 minutos\nO\n- Destruir la guarida zerg"
+ },
+ {
+  "id": 53,
+  "type": "unit_name",
+  "en": "Unidentified Spacecraft",
+  "tr": "Nave espacial no identificada"
+ },
+ {
+  "id": 74,
+  "type": "briefing",
+  "en": "\n\n\n         End of Briefing",
+  "tr": "\n\n\n         Fin del informe."
+ },
+ {
+  "id": 108,
+  "type": "text",
+  "en": "MISSION OBJECTIVES:\n- Survive for 30 minutes.\nOR\n- Destroy the Zerg Lair.",
+  "tr": "OBJETIVOS DE LA MISIÓN:\n- Sobrevivir 30 minutos.\nO\n- Destruir la guarida zerg."
+ },
+ {
+  "id": 112,
+  "type": "transmission",
+  "en": "          TIP\n               Idle SCVs will try to automatically repair nearby damaged mechanical\n               units and buildings. This, and similar behaviors, can be turned off by using the map\n               \"Autocast Settings.scx\" that is located in the \"config\" folder in the repository.",
+  "tr": "CONSEJO\nLos VCE inactivos intentarán reparar automáticamente las unidades mecánicas y los edificios dañados cercanos. Este comportamiento, y otros similares, se pueden desactivar usando el mapa \"Autocast Settings.scx\", que se encuentra en la carpeta \"config\" del repositorio."
+ },
+ {
+  "id": 459,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Magistrate, analysis shows that it may be \n               possible to break through the Zerg's \n               defenses and reach Mengsk's transports.",
+  "tr": "AYUDANTE\nMagistrado, nuestro análisis indica que existe la posibilidad de atravesar las defensas zerg y alcanzar las naves de Mengsk.",
+  "ref": "AYUDANTE\nMagistrado, nuestro análisis indica que existe la posibilidad de atravesar las defensas zerg y alcanzar las naves de Mengsk."
+ },
+ {
+  "id": 464,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Five minutes until dropship arrival.",
+  "tr": "AYUDANTE\nCinco minutos para la llegada de las naves de evacuación.",
+  "ref": "AYUDANTE\nCinco minutos para la llegada de las naves de evacuación."
+ },
+ {
+  "id": 473,
+  "type": "transmission",
+  "en": "          ADVISOR\n                Sons of Korhal dropships approaching.",
+  "tr": "AYUDANTE\nNaves de los Hijos de Korhal aproximándose.",
+  "ref": "AYUDANTE\nNaves de los Hijos de Korhal aproximándose."
+ }
+]

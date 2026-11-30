@@ -1,0 +1,212 @@
+[
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "T5) The Antigan Revolt",
+  "tr": "T5) La revuelta de Antiga",
+  "ref": "T5) The Antigan Revolt"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "Secret Staging Area, Second moon of Antiga Prime. ",
+  "tr": "Área secreta de preparación, segunda luna de Antiga Prime. ",
+  "ref": "Área secreta, segunda luna de Antiga Prime. "
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "unused",
+  "tr": "no usado",
+  "ref": "no usado"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Colonial Militia",
+  "tr": "Milicia colonial",
+  "ref": "Milicia colonial"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Confederacy",
+  "tr": "Confederación",
+  "ref": "Confederación"
+ },
+ {
+  "id": 10,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal",
+  "ref": "Hijos de Korhal"
+ },
+ {
+  "id": 11,
+  "type": "text",
+  "en": "          Kerrigan has been killed.",
+  "tr": "          Kerrigan ha muerto.",
+  "ref": "     Kerrigan ha muerto."
+ },
+ {
+  "id": 14,
+  "type": "text",
+  "en": "          Raynor has been killed.",
+  "tr": "          Raynor ha muerto.",
+  "ref": "     Raynor ha muerto."
+ },
+ {
+  "id": 15,
+  "type": "objectives",
+  "en": "TERRAN 5: \"REVOLUTION\"\n- Bring Kerrigan to the Antigan \n  Command Center.\n- Defend the Antigan rebels.\n- Raynor and Kerrigan must\n  survive.",
+  "tr": "TERRAN 5: \"REVOLUCIÓN\"\n- Llevar a Kerrigan hasta el centro de mando\n    de Antiga.\n- Defender a los rebeldes de Antiga.\n- Raynor y Kerrigan deben\n    sobrevivir.",
+  "ref": "TERRAN 5: \"REVOLUCIÓN\"\n- Llevar a Kerrigan hasta el centro de mando\n  de Antiga.\n- Defender a los rebeldes de Antiga.\n- Raynor y Kerrigan deben sobrevivir."
+ },
+ {
+  "id": 16,
+  "type": "objectives",
+  "en": "TERRAN 5: \"REVOLUTION\"\n- Destroy the Confederate base.\n- Raynor and Kerrigan must\n  survive.",
+  "tr": "TERRAN 5: \"REVOLUCIÓN\"\n- Destruir la base confederada.\n- Raynor y Kerrigan deben\n    sobrevivir.",
+  "ref": "NUEVOS OBJETIVOS DE LA MISIÓN:\n- Destruir la base confederada.\n- Raynor y Kerrigan deben sobrevivir.\n"
+ },
+ {
+  "id": 17,
+  "type": "transmission",
+  "en": "(Kerrigan kills the Confederate Officer)",
+  "tr": "(Kerrigan mata al oficial confederado)",
+  "ref": "(Kerrigan mata al oficial confederado)"
+ },
+ {
+  "id": 18,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I've taken care of business on this end, \n               Commander. I think the Antigans are ready \n               to back us up, too.",
+  "tr": "KERRIGAN\nComandante, me he ocupado de todo por aquí. Creo que la gente de Antiga también está lista para respaldarnos.",
+  "ref": "KERRIGAN\nComandante, me he ocupado de todo por aquí. Creo que la gente de Antiga está lista para respaldarnos."
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          ANTIGAN MARINE\n               That's right. We've tolerated these\n               Confederate goons long enough!",
+  "tr": "SOLDADO DE ANTIGA\nAsí es. ¡Ya hemos aguantado a esos matones confederados suficiente tiempo!",
+  "ref": "SOLDADO DE ANTIGA\nAsí es. Ya hemos aguantado a esos confederados suficiente tiempo."
+ },
+ {
+  "id": 20,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Commander, I'm picking up a large\n               Confederate strike force advancing on our\n               position.",
+  "tr": "AYUDANTE\nComandante, detecto una gran fuerza de ataque confederada avanzando hacia nuestra posición.",
+  "ref": "CONSEJERO\nComandante, detecto una gran fuerza de ataque confederada avanzado hacia nuestra posición."
+ },
+ {
+  "id": 22,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Well, they're not wasting any time.",
+  "tr": "KERRIGAN\nVaya, no pierden el tiempo.",
+  "ref": "KERRIGAN\nVaya, no pierden el tiempo."
+ },
+ {
+  "id": 23,
+  "type": "text",
+  "en": "          NEW MISSION OBJECTIVES\n               - Destroy the Confederate base.",
+  "tr": "          NUEVOS OBJETIVOS DE LA MISIÓN\n               - Destruir la base confederada.",
+  "ref": "NUEVOS OBJETIVOS DE LA MISIÓN:\n- Destruir la base confederada."
+ },
+ {
+  "id": 481,
+  "type": "text",
+  "en": "          HINT\n               Kerrigan can use her Cloaking ability to\n               sneak by most enemy forces.\n\n               Only \"detectors\" such as Missile Turrets\n               can be used to spot cloaked units.",
+  "tr": "          CONSEJO\n               Kerrigan puede usar su habilidad de camuflaje para\n               colarse entre la mayoría de las fuerzas enemigas.\n\n               Solo los \"detectores\", como las torretas de misiles,\n               pueden descubrir unidades camufladas.",
+  "ref": "PISTA\nKerrigan puede utilizar su invisibilidad para escapar de la mayoría de los enemigos. Solo los \"detectores\", como las torretas de misiles, pueden descubrir unidades camufladas."
+ },
+ {
+  "id": 602,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I hate these things. They can sense me\n               even when I'm cloaked. We should take\n               these out.",
+  "tr": "KERRIGAN\nOdio esas cosas. Pueden detectarme incluso estando camuflada. Acabemos con ellas.",
+  "ref": "KERRIGAN\nOdio esas cosas. Pueden detectarme incluso estando camuflada. Acabemos con ellas."
+ },
+ {
+  "id": 695,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 696,
+  "type": "briefing_transmission",
+  "en": "It will be your job, Commander, to free this colony and show our good intent to the Antigan people. Lieutenant Kerrigan will help you deal with Duke's officers. The rest of the Confederates are yours to deal with.",
+  "tr": "Comandante, su misión consiste en liberar a la colonia y demostrar así nuestras buenas intenciones al pueblo de Antiga. La teniente Kerrigan le ayudará a deshacerse de los oficiales de Duke. Haga lo que considere oportuno con el resto de los confederados.",
+  "ref": "Comandante, su misión consiste en liberar a la colonia y probar así nuestras buenas intenciones para con el pueblo de Antiga. La teniente Kerrigan le ayudará a deshacerse de los oficiales de Duke. Haga lo que considere oportuno con el resto de los confederados.\n"
+ },
+ {
+  "id": 697,
+  "type": "briefing_transmission",
+  "en": "I'll get straight to the point. Our sources tell us that Antiga Prime is ready to begin open revolt against the Confederacy. Unfortunately, the Confederates seem to be aware of this as well. They've stationed a large detachment of Alpha Squadron troops there, under the command of General Duke.",
+  "tr": "Iré directamente al grano. Nuestras fuentes indican que Antiga Prime está lista para iniciar una revuelta abierta contra la Confederación. Desgraciadamente, los confederados también parecen saberlo y han estacionado allí un gran destacamento de tropas del Escuadrón Alfa, comandadas por el general Duke.",
+  "ref": "Iré directamente al grano. Nuestras fuentes indican que Antiga Prime está lista para iniciar una revuelta contra la Confederación. Desgraciadamente, los confederados también parecen saberlo y han estacionado cerca un gran destacamento de tropas del Escuadrón Alfa, comandadas por el general Duke."
+ },
+ {
+  "id": 698,
+  "type": "briefing_transmission",
+  "en": "You and Captain Raynor have done well, Commander. I believe our efforts have weakened the Confederacy's grip on the fringe worlds, but our job out here isn't done yet. Lieutenant Kerrigan, my second in command, will elaborate.",
+  "tr": "Comandante, usted y el capitán Raynor lo han hecho bien. Creo que nuestros esfuerzos han debilitado el control de la Confederación sobre los mundos limítrofes, pero nuestra tarea aún no ha terminado. La teniente Kerrigan, mi segunda al mando, les dará más detalles.",
+  "ref": "Comandante, su colaboración con el capitán Raynor ha sido un éxito. Creo que nuestros esfuerzos han debilitado el control de la Confederación sobre los mundos limítrofes, pero nuestra tarea aún no ha terminado. Paso la palabra a la teniente Kerrigan, mi segunda oficial al mando."
+ },
+ {
+  "id": 699,
+  "type": "briefing_transmission",
+  "en": "Receiving incoming transmission from Arcturus Mengsk:",
+  "tr": "Recibiendo transmisión entrante de Arcturus Mengsk:",
+  "ref": "Recibiendo transmisión entrante de Arcturus Mengsk..."
+ },
+ {
+  "id": 700,
+  "type": "briefing_transmission",
+  "en": "Hey, man. Headquarters has begun analysis of the discs. They expect to have them decoded shortly. I hope whatever's on those discs is worth it.",
+  "tr": "¡Qué hay! El cuartel general ha empezado a analizar los discos. Esperan tenerlos decodificados en breve. Espero que lo que sea que contengan valga la pena.",
+  "ref": "¿Qué hay? El cuartel general ha empezado a analizar los discos. Esperan tenerlos decodificados en breve. Espero que lo que sea que contengan valga la pena."
+ },
+ {
+  "id": 701,
+  "type": "briefing_objectives",
+  "en": "- Bring Kerrigan to the Antigan \n  Command Center.\n- Defend the Antigan rebels.\n- Raynor and Kerrigan must\n  survive.",
+  "tr": "- Llevar a Kerrigan al centro de mando\n    de Antiga.\n- Defender a los rebeldes de Antiga.\n- Raynor y Kerrigan deben\n    sobrevivir.",
+  "ref": "- Llevar a Kerrigan al centro de mando\n  de Antiga.\n- Defender a los rebeldes de Antiga.\n- Raynor y Kerrigan deben sobrevivir."
+ },
+ {
+  "id": 713,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Right.",
+  "tr": "KERRIGAN\nVale.",
+  "ref": "KERRIGAN\nVale."
+ },
+ {
+  "id": 714,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Oh yeah, you're a telepath. Look, let's just\n               get on with this, okay?",
+  "tr": "RAYNOR\n¡Ah, claro! Eres telépata... Bueno, acabemos con esto, ¿vale?",
+  "ref": "RAYNOR\n¡Ah, claro! Una telépata... Bueno, acabemos con esto, ¿vale?"
+ },
+ {
+  "id": 715,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Yeah, but you were thinking it.",
+  "tr": "KERRIGAN\nLo sé, pero lo estabas pensando.",
+  "ref": "KERRIGAN\nLo sé, pero lo estaba pensando."
+ },
+ {
+  "id": 716,
+  "type": "transmission",
+  "en": "          RAYNOR\n               What? I haven't even said anything to you\n               yet!",
+  "tr": "RAYNOR\n¿Qué? ¡Pero si ni siquiera te he dicho nada todavía!",
+  "ref": "RAYNOR\n¿Qué? ¡Pero si ni siquiera he dicho nada!"
+ },
+ {
+  "id": 717,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Captain Raynor, I've finished scouting out\n               the area, and-you pig!",
+  "tr": "KERRIGAN\nCapitán Raynor, he terminado de explorar la zona y... ¡será cerdo!",
+  "ref": "KERRIGAN\nCapitán Raynor. He terminado de explorar la zona y... ¡será cerdo!"
+ }
+]

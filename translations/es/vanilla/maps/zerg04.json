@@ -1,0 +1,201 @@
+[
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "Z4) Agent of the Swarm",
+  "tr": "Z4) Asimilada por el Enjambre",
+  "ref": "Z4) Asimilada por el Enjambre"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "Take care of the Chrysalis.",
+  "tr": "Encargarse de la crisálida.",
+  "ref": "Encargarse de la crisálida."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran",
+  "ref": "sin usar"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Former Colonial Militia",
+  "tr": "Antigua milicia colonial"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 10,
+  "type": "text",
+  "en": "          Kerrigan has been killed.",
+  "tr": "          Kerrigan ha muerto.",
+  "ref": "     Kerrigan ha muerto."
+ },
+ {
+  "id": 11,
+  "type": "transmission",
+  "en": "          OVERMIND     \n               Arise, my daughter. Arise... Kerrigan.",
+  "tr": "SUPERMENTE\nDespierta, hija mía. Despierta... Kerrigan.",
+  "ref": "SUPERMENTE\nDespierta, hija mía. Despierta... Kerrigan."
+ },
+ {
+  "id": 13,
+  "type": "briefing_objectives",
+  "en": "- Protect the Chrysalis until it is\n  ready to hatch.",
+  "tr": "- Proteger la crisálida hasta que\n  esté lista para eclosionar.",
+  "ref": "- Proteger la crisálida hasta que\n  esté lista para eclosionar. "
+ },
+ {
+  "id": 14,
+  "type": "briefing_transmission",
+  "en": "Cerebrate, be warned. While Daggoth is occupied with the forces of the Dominion, the emanations of the Chrysalis have called even more of our enemies to Char!",
+  "tr": "Cerebrado, ten cuidado. Daggoth se está ocupando de las fuerzas del Dominio, pero la energía psiónica que emite la crisálida ha atraído a un mayor número de enemigos a Char.",
+  "ref": "Cerebrado, ten cuidado. Daggoth se está ocupando de las fuerzas del Dominio, pero la energía psiónica que emite la crisálida ha atraído a un mayor número de enemigos a Char."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "These too shall be eradicated by your hand, Cerebrate, for you grow more cunning with each passing battle. Indeed, you are a testament to my will and the fury of the Swarm.",
+  "tr": "Deberías ser tú quien se ocupe de ellos, cerebrado. Tu astucia aumenta con cada batalla. No cabe duda de que eres la encarnación de mi voluntad y de la furia del Enjambre.",
+  "ref": "Deberías ser tú quien se ocupe de ellos, cerebrado. Tu astucia aumenta con cada batalla. No cabe duda de que eres la encarnación de mi voluntad y de la furia del Enjambre."
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "Yet first must you stay your wrath, and watch over the Chrysalis a while longer. For the very hour of the sleeper's rebirth is at hand, and soon my greatest creation shall be loosed.",
+  "tr": "Pero primero deberás contener tu ira y cuidar de la crisálida un poco más. Ya casi ha llegado la hora de que renazca su moradora, por lo que pronto podremos liberar a mi mayor creación.",
+  "ref": "Pero primero, deberás contener tu ira y cuidar de la crisálida un poco más. Ya casi ha llegado la hora de que renazca su moradora, por lo que pronto podremos liberar a mi mayor creación."
+ },
+ {
+  "id": 17,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 18,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               By your will, father, I live to serve... Let all \n               who oppose the Overmind feel the wrath of\n               the Swarm.",
+  "tr": "KERRIGAN\nPor tu voluntad, padre, vivo para servir... Que todos los que se opongan a la Supermente sientan la ira del Enjambre.",
+  "ref": "KERRIGAN\nPor tu voluntad, padre, vivo para servir. Que todos los que se opongan a la Supermente sientan la ira del Enjambre."
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          OVERMIND\n               Well done, Cerebrate! What I have wrought \n               this day shall be the undoing of my enemies! \n               Let not a Terran survive...",
+  "tr": "SUPERMENTE\n¡Bien hecho, cerebrado! ¡Mi nuevo vástago será la ruina de mis enemigos! No dejaremos vivo a un solo terran...",
+  "ref": "SUPERMENTE\n¡Bien hecho, cerebrado! ¡Mi nuevo vástago será la ruina de mis enemigos! No dejaremos vivo a un solo terran..."
+ },
+ {
+  "id": 20,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Mother of God... Kerrigan what have they \n               done to you? ",
+  "tr": "RAYNOR\nSanto cielo... ¿Qué te han hecho, Kerrigan?",
+  "ref": "RAYNOR\nSanto cielo... ¿Qué te han hecho, Kerrigan?"
+ },
+ {
+  "id": 21,
+  "type": "objectives",
+  "en": "- Infest or destroy Raynor's Command Center.\n- Kerrigan must survive.",
+  "tr": "- Infestar o destruir el centro de mando de Raynor.\n- Kerrigan debe sobrevivir.",
+  "ref": "- Infestar o destruir el centro de mando de Raynor.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 22,
+  "type": "text",
+  "en": "               NEW MISSION OBJECTIVES:\n               - Infest or destroy Raynor's Command\n                 center.          \n               - Kerrigan must Survive.\n",
+  "tr": "               NUEVOS OBJETIVOS DE LA MISIÓN:\n               - Infestar o destruir el centro de mando\n                 de Raynor.          \n               - Kerrigan debe sobrevivir.\n",
+  "ref": "NUEVOS OBJETIVOS DE LA MISIÓN:\n- Infestar o destruir el centro de mando de Raynor. - Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 24,
+  "type": "transmission",
+  "en": "          RAYNOR\n               All right. All crews, stay frosty, and keep\n               your eyes peeled for our target. Remember,\n               not only are we up against the Zerg here,\n               but our old pal General Duke may be\n               creepin' around too. Let's hope this trip \n               wasn't a big mistake...",
+  "tr": "RAYNOR\nTripulación, permaneced en vuestros puestos y mantened los ojos bien abiertos. Recordad que no solo nos enfrentaremos a los zerg, sino que podría aparecer nuestro viejo amigo, el general Duke. Espero que este viaje no nos salga caro...",
+  "ref": "RAYNOR\nTripulación, permaneced en vuestros puestos y mantened los ojos bien abiertos. Recordad que no solo nos enfrentaremos a los zerg, sino que podría aparecer nuestro viejo amigo, el general Duke. Espero que este viaje no nos salga caro..."
+ },
+ {
+  "id": 25,
+  "type": "text",
+  "en": "          The Chrysalis has been destroyed.",
+  "tr": "          La crisálida ha sido destruida.",
+  "ref": "     La crisálida ha sido destruida."
+ },
+ {
+  "id": 29,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Sarah... Is that really you?",
+  "tr": "RAYNOR\nSarah... ¿Eres tú de verdad?",
+  "ref": "RAYNOR\nSarah... ¿Eres tú de verdad?"
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               To an extent... I'm far more than I once \n               was, Jim. You shouldn't have come here.",
+  "tr": "KERRIGAN\nHasta cierto punto... Soy mucho más de lo que era antes, Jim. No deberías haber venido aquí.",
+  "ref": "KERRIGAN\nHasta cierto punto... Soy mucho más de lo que era antes, Jim. No deberías haber venido aquí."
+ },
+ {
+  "id": 31,
+  "type": "transmission",
+  "en": "          RAYNOR\n               But the dreams... I dreamed you were still \n               alive... that somehow... you were calling to \n               me.",
+  "tr": "RAYNOR\nPero los sueños... Soñé que seguías viva... Y que, de alguna manera, me pedías ayuda.",
+  "ref": "RAYNOR\nPero los sueños... Soñé que seguías viva... Y que, de alguna manera, me pedías ayuda."
+ },
+ {
+  "id": 33,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               I was. While I was in the Chrysalis, I \n               instinctively reached out to you and \n               Arcturus telepathically. Apparently, Arcturus \n               sent Duke here to reclaim me. But that was \n               then, Jim. I'm one of the Zerg, now. And I \n               like what I am. You can't imagine how this feels...",
+  "tr": "KERRIGAN\nY así fue. Cuando estaba en la crisálida, intenté comunicarme por telepatía contigo y con Arcturus. Parece ser que Arcturus envió aquí a Duke para recuperarme... Pero eso ya es el pasado, Jim. Ahora formo parte de los zerg, y me gusta lo que soy. No puedes imaginarte lo que se siente...",
+  "ref": "KERRIGAN\nY así fue. Cuando estaba en la crisálida, intenté comunicarme por telepatía contigo y con Arcturus. Parece ser que Arcturus envió aquí a Duke para recuperarme... Pero eso ya es el pasado, Jim. Ahora formo parte de los zerg, y me gusta lo que soy. No puedes imaginarte lo que se siente..."
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          RAYNOR\n               So what? Are you goin' to kill me now, \n               darlin'?",
+  "tr": "RAYNOR\n¿Y qué piensas hacer? ¿Vas a matarme, cariño?",
+  "ref": "RAYNOR\n¿Y qué piensas hacer? ¿Vas a matarme, cariño?"
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               It is certainly within my power. But you're not \n               a threat to me, Jim. Be smart. Leave here \n               now, and never seek to confront the Zerg \n               again.",
+  "tr": "KERRIGAN\nPodría hacerlo si quisiera, pero no supones ninguna amenaza para mí. No seas necio y sal de aquí mientras puedas. Y no vuelvas a enfrentarte a los zerg nunca más.",
+  "ref": "KERRIGAN\nPodría hacerlo si quisiera, pero no supones ninguna amenaza para mí. No seas necio y sal de aquí mientras puedas. Y no vuelvas a enfrentarte a los zerg nunca más."
+ },
+ {
+  "id": 36,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Doesn't look like I have much choice.  ",
+  "tr": "RAYNOR\nMe parece que no tengo muchas más opciones...",
+  "ref": "RAYNOR\nMe parece que no tengo muchas más opciones..."
+ },
+ {
+  "id": 64,
+  "type": "objectives",
+  "en": "ZERG 4: \"AGENT OF THE SWARM\"\n- Protect the Chrysalis until it is \n  ready to hatch.",
+  "tr": "ZERG 4: \"ASIMILADA POR EL ENJAMBRE\"\n- Proteger la crisálida hasta que\n  esté lista para eclosionar."
+ },
+ {
+  "id": 67,
+  "type": "transmission",
+  "en": "          ZASZ\n               Cerebrate! The chrysalis is opening! Do not allow any Terrans near it!",
+  "tr": "ZASZ\n¡Cerebrado! ¡La crisálida se está abriendo! ¡No permitas que ningún terran se acerque a ella!"
+ },
+ {
+  "id": 75,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Damn it...",
+  "tr": "RAYNOR\nMaldita sea..."
+ }
+]

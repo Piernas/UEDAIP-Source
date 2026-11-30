@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "P4) The Hunt for Tassadar",
+  "tr": "P4) La persecución de Tassadar",
+  "ref": "P4) The Hunt for Tassadar"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Now that things seem well at home, the Conclave sends you to Char to arrest Tassadar and bring him back to Aiur.",
+  "tr": "Ahora que todo parece ir bien en casa, el Cónclave te envía a Char para arrestar a Tassadar y devolverlo a Aiur.",
+  "ref": "Now that things seem well at home, the Conclave sends you to Char to arrest Tassadar and bring him back to Aiur."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Followers of Tassadar",
+  "tr": "Seguidores de Tassadar",
+  "ref": "Seguidores de Tassadar"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Flota del Ejecutor"
+ },
+ {
+  "id": 11,
+  "type": "transmission",
+  "en": "          TASSADAR\n               You have my thanks, Executor. Now let's \n               find Zeratul and speed our way home.",
+  "tr": "TASSADAR\nCuentas con mi gratitud, Ejecutor. Busquemos a Zeratul y volvamos a casa sin más demora.",
+  "ref": "TASSADAR\nCuentas con mi gratitud, Ejecutor. Busquemos a Zeratul y volvamos a casa sin más demora."
+ },
+ {
+  "id": 13,
+  "type": "transmission",
+  "en": "          TASSADAR\n               Aldaris? Executor? How is it that you've \n               come here? I was about to abandon all \n               hope of rescue!",
+  "tr": "TASSADAR\n¿Aldaris? ¿Ejecutor? ¿Cómo habéis llegado hasta aquí? ¡Ya casi había perdido toda esperanza de auxilio!",
+  "ref": "TASSADAR\n¿Aldaris? ¿Ejecutor? ¿Cómo habéis llegado hasta aquí? ¡Ya casi había perdido toda esperanza de auxilio!"
+ },
+ {
+  "id": 15,
+  "type": "transmission",
+  "en": "          ALDARIS\n               I have come to arrest you and bring you \n               home to Aiur to stand trial.",
+  "tr": "ALDARIS\nHe venido a arrestarte y a llevarte a Aiur para ser juzgado.",
+  "ref": "ALDARIS\nHe venido a arrestarte y a llevarte a Aiur para ser juzgado."
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          HIGH TEMPLAR\n               We've been surrounded!",
+  "tr": "ALTO TEMPLARIO\n¡Estamos rodeados!",
+  "ref": "ALTO TEMPLARIO\n¡Estamos rodeados!"
+ },
+ {
+  "id": 20,
+  "type": "transmission",
+  "en": "          TASSADAR\n               Arrest me? Aiur burns at the touch of the \n               Zerg, and you travel all this way to arrest \n               me? ",
+  "tr": "TASSADAR\n¿A arrestarme? Aiur se consume arrasada por los zerg, ¿y tú viajas hasta aquí para arrestarme?",
+  "ref": "TASSADAR\n¿A arrestarme? Aiur se consume arrasada por los zerg, ¿y tú viajas hasta aquí para arrestarme?"
+ },
+ {
+  "id": 22,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Don't let it get to you, man. This happened \n               to me once...",
+  "tr": "RAYNOR\nNo te mosquees, tío. A mí me pasó lo mismo una vez...",
+  "ref": "RAYNOR\nNo te mosquees, tío. A mí me pasó lo mismo una vez..."
+ },
+ {
+  "id": 23,
+  "type": "transmission",
+  "en": "          ALDARIS\n               Who is this human, Tassadar?",
+  "tr": "ALDARIS\n¿Quién es ese humano, Tassadar?",
+  "ref": "ALDARIS\n¿Quién es ese humano, Tassadar?"
+ },
+ {
+  "id": 24,
+  "type": "transmission",
+  "en": "          RAYNOR\n               The name's Jim Raynor, pal. And I won't be \n               talked down to by anybody. Not even a \n               Protoss.",
+  "tr": "RAYNOR\nPues soy Jim Raynor, colega. Y no voy a permitir que nadie me ningunee. Ni siquiera un protoss.",
+  "ref": "RAYNOR\nPues soy Jim Raynor, colega. Y no voy a permitir que nadie me ningunee. Ni siquiera un protoss."
+ },
+ {
+  "id": 26,
+  "type": "transmission",
+  "en": "          ALDARIS\n               Amusing... Tassadar, your taste in \n               companions grows ever more inexplicable. \n               Executor, prepare to take Tassadar into \n               custody.",
+  "tr": "ALDARIS\n¡Fascinante! Tassadar, tu elección de compañeros es verdaderamente exótica. Ejecutor, prepárate para poner a Tassadar bajo custodia.",
+  "ref": "ALDARIS\n¡Fascinante! Tassadar, tu elección de compañeros es verdaderamente exótica. Ejecutor, prepárate para poner a Tassadar bajo custodia."
+ },
+ {
+  "id": 27,
+  "type": "transmission",
+  "en": "          TASSADAR\n               Executor, wait. I do not know what they \n               have told you about me, but what I've \n               done, I've done for Aiur. Help me find \n               Zeratul and his Dark Templar. They alone \n               can defeat the Overmind's Cerebrates. Once \n               we've won I'll gladly submit myself to the \n               judgement of the Conclave.          ",
+  "tr": "TASSADAR\nEjecutor, espera. No sé qué te habrán contado sobre mí, pero lo que hice, lo hice por Aiur. Ayúdame a encontrar a Zeratul y a sus templarios tétricos. Ellos pueden derrotar a los cerebrados de la Supermente. Una vez que hayamos ganado, no me opondré a un juicio ante el Cónclave.",
+  "ref": "TASSADAR\nEjecutor, espera. No sé qué te habrán contado sobre mí, pero lo que hice, lo hice por Aiur. Ayúdame a encontrar a Zeratul y a sus templarios tétricos. Ellos pueden derrotar a los cerebrados de la Supermente. Una vez que hayamos ganado, no me opondré a un juicio ante el Cónclave."
+ },
+ {
+  "id": 28,
+  "type": "transmission",
+  "en": "          ALDARIS\n               Unthinkable! You presume that we would \n               side with the Dark Ones as you have? You \n               have gone quite mad, Tassadar. ",
+  "tr": "ALDARIS\n¡Impensable! ¿Acaso crees que nos aliaríamos con los tétricos al igual que tú? Tu locura no conoce límites, Tassadar.",
+  "ref": "ALDARIS\n¿Acaso crees que nos aliaríamos con los tétricos al igual que tú? Tu locura no conoce límites, Tassadar."
+ },
+ {
+  "id": 29,
+  "type": "transmission",
+  "en": "          TASSADAR\n               You shall speak of them with respect, \n               Aldaris. Executor, there is much that I can \n               explain to you, if only you'll help me find \n               Zeratul.",
+  "tr": "TASSADAR\nAldaris, muéstrales el respeto que merecen. Ejecutor, daré respuesta a muchas de tus dudas si me ayudas a encontrar a Zeratul.",
+  "ref": "TASSADAR\nAldaris, muéstrales el respeto que merecen. Ejecutor, daré respuesta a muchas de tus dudas si me ayudas a encontrar a Zeratul."
+ },
+ {
+  "id": 30,
+  "type": "text",
+  "en": "          Raynor has been killed.",
+  "tr": "          Raynor ha muerto.",
+  "ref": "     Raynor ha muerto."
+ },
+ {
+  "id": 34,
+  "type": "briefing_objectives",
+  "en": "- Find Tassadar.\n- Bring Tassadar to the beacon.",
+  "tr": "- Encontrar a Tassadar.\n- Llevar a Tassadar hasta la baliza.",
+  "ref": "- Encontrar a Tassadar.\n- Llevar a Tassadar hasta la baliza."
+ },
+ {
+  "id": 35,
+  "type": "briefing_transmission",
+  "en": "Executor, I know that you were reluctant to leave Aiur in this dark hour, and that you still grieve for the loss of your comrade, Fenix. But remember that he lived and died as a Templar. He has reached the Khala's end. There is no greater glory than that.",
+  "tr": "Ejecutor, sé que muestras reticencia a salir de Aiur en esta oscura hora, y que sigues afectado por la muerte de tu amigo Fénix. Pero recuerda que él vivió y murió como un templario. Ahora es uno con el Khala, y no hay mayor gloria que esa.",
+  "ref": "Ejecutor, sé que muestras reticencia a salir de Aiur en esta oscura hora, y que sigues afectado por la muerte de tu amigo Fénix. Pero recuerda que él vivió y murió como un templario. Ahora es uno con el Khala, y no hay mayor gloria que esa."
+ },
+ {
+  "id": 37,
+  "type": "briefing_transmission",
+  "en": "We Judicator are called to look beyond such matters; to ensure the safety and future of our people. It is not the Zerg, but the rogue Tassadar, who represents the greatest threat to us now.",
+  "tr": "Nosotros, los Judicatores, somos los encargados de supervisar la seguridad y el futuro de nuestro pueblo. No son los zerg, sino el rebelde Tassadar quien representa la mayor amenaza para nosotros ahora.",
+  "ref": "Nosotros, los judicatores, somos los encargados de supervisar la seguridad y el futuro de nuestro pueblo. No son los zerg, sino el guerrero Tassadar quien representa la mayor amenaza para nosotros ahora."
+ },
+ {
+  "id": 39,
+  "type": "briefing_transmission",
+  "en": "If he is allowed to spread the Dark Templar's tainted influence to Aiur, all will be lost. We will find him and bring him to judgment.",
+  "tr": "Si consigue extender la oscura influencia de los templarios tétricos por Aiur, estaremos perdidos. Debemos encontrarlo y someterlo a juicio.",
+  "ref": "Si consigue extender la oscura influencia de los templarios tétricos por Aiur, estaremos perdidos. Debemos encontrarlo y someterlo a juicio."
+ },
+ {
+  "id": 40,
+  "type": "briefing_transmission",
+  "en": "Tassadar claimed that this world was abandoned by the Zerg just prior to the invasion of Aiur. Yet, I still sense a lingering darkness here. Be prepared for anything, Executor. If there are still Zerg on this world, then they must surely know of our arrival.",
+  "tr": "Tassadar dijo que los zerg abandonaron este mundo justo antes de invadir Aiur. Sin embargo, aún siento cierta oscuridad aquí... Ejecutor, prepárate para cualquier cosa. Si aún hay zerg en el planeta, seguro que ya saben de nuestra llegada.",
+  "ref": "Tassadar dijo que los zerg abandonaron este mundo justo antes de invadir Aiur. Sin embargo, aún siento cierta oscuridad aquí... Ejecutor, prepárate para cualquier cosa. Si aún hay zerg en el planeta, seguro que ya saben de nuestra llegada."
+ },
+ {
+  "id": 41,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 43,
+  "type": "text",
+  "en": "          Tassadar has been killed.",
+  "tr": "          Tassadar ha muerto.",
+  "ref": "     Tassadar ha muerto."
+ },
+ {
+  "id": 44,
+  "type": "objectives",
+  "en": "PROTOSS 4: \"THE HUNT FOR TASSADAR\"\n- Find Tassadar.\n- Bring Tassadar to the Beacon.",
+  "tr": "PROTOSS 4: \"LA PERSECUCIÓN DE TASSADAR\"\n- Encontrar a Tassadar.\n- Llevar a Tassadar hasta la baliza.",
+  "ref": "PROTOSS 4: \"LA PERSECUCIÓN DE TASSADAR\"\n- Encontrar a Tassadar.\n- Llevar a Tassadar hasta la baliza."
+ },
+ {
+  "id": 85,
+  "type": "objectives",
+  "en": "PROTOSS 4: \"THE HUNT FOR TASSADAR\"\n- Bring Probes to repair at least 3 Shuttles\n- Bring Tassadar and Raynor inside a Shuttle to the Warpgate.\n- Bring two (Total three) additional Shuttles to the Warpgate.\n- Can't lose more than 2 Shuttles or any Heroes",
+  "tr": "PROTOSS 4: \"LA PERSECUCIÓN DE TASSADAR\"\n- Llevar sondas para reparar al menos 3 lanzaderas.\n- Llevar a Tassadar y a Raynor en una lanzadera hasta el portal de distorsión.\n- Llevar dos lanzaderas más (tres en total) hasta el portal de distorsión.\n- No se pueden perder más de 2 lanzaderas ni ningún héroe."
+ },
+ {
+  "id": 86,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar."
+ },
+ {
+  "id": 87,
+  "type": "text",
+  "en": "\nNEW MISSION OBJECTIVES:\n- Bring Probes to repair at least 3 Shuttles\n- Bring Tassadar, Raynor and 3 Shuttles to the Warpgate.\n- Can't lose more than 2 Shuttles or any Heroes",
+  "tr": "\nNUEVOS OBJETIVOS DE LA MISIÓN:\n- Llevar sondas para reparar al menos 3 lanzaderas.\n- Llevar a Tassadar, a Raynor y 3 lanzaderas hasta el portal de distorsión.\n- No se pueden perder más de 2 lanzaderas ni ningún héroe."
+ }
+]

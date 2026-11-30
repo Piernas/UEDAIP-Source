@@ -1,0 +1,153 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Eye of the Storm",
+  "tr": "En el ojo del huracán",
+  "ref": "Untitled Scenario"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Kill the Overmind",
+  "tr": "Mata a la Supermente",
+  "ref": "Destroy all enemy buildings."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Sin usar."
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Vanguard of Aiur",
+  "tr": "Vanguardia de Aiur",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Overmind Defenders",
+  "tr": "Defensores de la Supermente",
+  "ref": "Flota del Ejecutor"
+ },
+ {
+  "id": 29,
+  "type": "text",
+  "en": "          \u0004Zeratul did not live to be a Prophet.",
+  "tr": "          \u0004Zeratul no vivió para ser profeta."
+ },
+ {
+  "id": 31,
+  "type": "text",
+  "en": "          \u0004Raynor did not live to see Kerrigan again.",
+  "tr": "          \u0004Raynor no vivió para volver a ver a Kerrigan."
+ },
+ {
+  "id": 32,
+  "type": "text",
+  "en": "          \u0004The Overmind was enlightened as it absorbed Tassadar's remains.",
+  "tr": "          \u0004La Supermente se iluminó al absorber los restos de Tassadar."
+ },
+ {
+  "id": 33,
+  "type": "transmission",
+  "en": "          TASSADAR\n               Executor, the Overmind has been weakened, but \n               I fear we have sustained severe damage ourselves. \n               I will steer the Gantrithor into a collision course with \n               the Overmind. If I can channel enough of the Dark \n               Templars' energy through the hull of the Gantrithor, I \n               should be able to bring swift death to the accursed \n               abomination. Remember us, Executor. Remember \n               what was done here today. May Adun watch over you.",
+  "tr": "TASSADAR\nEjecutor, la Supermente se ha debilitado, pero me temo que nosotros también hemos sufrido graves daños. Dirigiré el Gantrithor en rumbo de colisión con la Supermente. Si consigo canalizar suficiente energía de los templarios tétricos a través del casco del Gantrithor, podré darle una muerte fulminante a esa maldita abominación. Recordadnos, Ejecutor. Recordad lo que se hizo aquí hoy. Que Adun vele por ti."
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "          ALDARIS\n               Executor. Tassadar. This comes too late to you.\n               But the Conclave has witnessed your defeat of \n               the Cerebrate. They know now that they cannot \n               deny the necessity or the valiancy of your actions.\n               We sought to punish you, while it was we who were\n               in error. You represent what is greatest in us all, and\n               all our hopes go with you. EN TARO ADUN, brave \n               Sons of Aiur!",
+  "tr": "ALDARIS\nEjecutor. Tassadar. Esto os llega demasiado tarde. Pero el Cónclave ha sido testigo de vuestra victoria sobre el cerebrado. Ahora saben que no pueden negar la necesidad ni la valentía de vuestras acciones. Quisimos castigaros cuando éramos nosotros quienes estábamos en el error. Representáis lo mejor de todos nosotros, y todas nuestras esperanzas os acompañan. ¡EN TARO ADUN, valientes hijos de Aiur!"
+ },
+ {
+  "id": 37,
+  "type": "objectives",
+  "en": "PROTOSS 10: \"EYE OF THE STORM\"\n- Destroy the Overmind.\n- Tassadar, Raynor, and \n  Zeratul must survive.",
+  "tr": "PROTOSS 10: \"OJO DE LA TORMENTA\"\n- Destruir a la Supermente.\n- Tassadar, Raynor y\n  Zeratul deben sobrevivir."
+ },
+ {
+  "id": 38,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar."
+ },
+ {
+  "id": 39,
+  "type": "briefing_transmission",
+  "en": "Executor, our plan worked perfectly. The Zerg defenses are broken, and the way to the Overmind is laid bare! The time for our stand has come.",
+  "tr": "Ejecutor, nuestro plan ha funcionado a la perfección. Las defensas zerg están rotas y el camino hasta la Supermente queda despejado. ¡Ha llegado la hora de plantar cara!"
+ },
+ {
+  "id": 40,
+  "type": "briefing_transmission",
+  "en": "Indeed. My friends, this is our final hour. Not all of us may survive the coming conflict. Yet, death may be a blessing should we fail here. We seek now to destroy a foe that has ravaged its way across the universe consuming all in its path. ",
+  "tr": "En efecto. Amigos míos, esta es nuestra hora final. Puede que no todos sobrevivamos al combate que se avecina. Pero la muerte puede ser una bendición si fracasamos aquí. Vamos a destruir a un enemigo que ha asolado el universo consumiendo todo a su paso."
+ },
+ {
+  "id": 41,
+  "type": "briefing_transmission",
+  "en": "And now it has reached the end of its long journey. The Overmind has come to destroy all that we hold dear and assimilate us into itself. And I say to thee, this shall not come to pass! Aiur shall not fall! Executor, I stand ready!",
+  "tr": "Y ahora ha llegado al final de su largo viaje. La Supermente ha venido a destruir todo lo que apreciamos y a asimilarnos. ¡Y yo os digo que esto no ocurrirá! ¡Aiur no caerá! Ejecutor, estoy listo."
+ },
+ {
+  "id": 42,
+  "type": "briefing_transmission",
+  "en": "As do I.",
+  "tr": "Yo también."
+ },
+ {
+  "id": 43,
+  "type": "briefing_transmission",
+  "en": "Well, I guess all I have left is to see this through. The Zerg have taken everything from me: my home, my family, my friends. I know that nothing I do can bring those things back, but I'll be damned if I just sit on my hands and wait for the end. I want a piece of 'em, all right. I'm in.",
+  "tr": "Bueno, supongo que lo único que me queda es llevar esto hasta el final. Los zerg me lo han quitado todo: mi hogar, mi familia, mis amigos. Sé que nada de lo que haga puede devolvérmelos, pero que me aspen si me quedo de brazos cruzados esperando el final. Quiero cobrarme mi parte, ya lo creo. Contad conmigo."
+ },
+ {
+  "id": 44,
+  "type": "briefing_transmission",
+  "en": "Then let our actions speak for us! For Adun! For Aiur!",
+  "tr": "¡Entonces que nuestros actos hablen por nosotros! ¡Por Adun! ¡Por Aiur!"
+ },
+ {
+  "id": 45,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe."
+ },
+ {
+  "id": 46,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Overmind.\n- Tassadar, Raynor, and \n  Zeratul must survive.",
+  "tr": "- Destruir a la Supermente.\n- Tassadar, Raynor y\n  Zeratul deben sobrevivir.",
+  "ref": "ALDARIS\nEjecutor, Tassadar, esto es algo que debimos haber comprendido hace tiempo. El Cónclave ha sido testigo de vuestra victoria sobre los cerebrados y admite tanto la necesidad como la valentía de vuestras justas acciones. Os tachamos de traidores, siendo nosotros los que estábamos errados. Representáis lo mejor de nuestra raza, y contáis con nuestro apoyo. ¡EN TARO ADUN, hijos de Aiur!"
+ },
+ {
+  "id": 73,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Wow. Does that mean they're goin' to send \n               some back-up for us?",
+  "tr": "RAYNOR\nVaya. ¿Eso quiere decir que nos van a enviar refuerzos?"
+ },
+ {
+  "id": 110,
+  "type": "transmission",
+  "en": "          CARRIER\n               Affirmative.",
+  "tr": "PORTANAVES\nAfirmativo."
+ },
+ {
+  "id": 149,
+  "type": "unit_name",
+  "en": "Unknown Object",
+  "tr": "Objeto desconocido"
+ }
+]

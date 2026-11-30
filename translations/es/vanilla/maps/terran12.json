@@ -1,0 +1,204 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "T12) The Hammer Falls",
+  "tr": "T12) Sentencia",
+  "ref": "T12) Sentencia"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Destroy the giant Ion Cannon.",
+  "tr": "Destruye el cañón de iones gigante.",
+  "ref": "Destruye el cañón de iones gigante."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Confederate Installations",
+  "tr": "Instalaciones confederadas",
+  "ref": "no usado"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal",
+  "ref": "Hijos de Korhal"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Alpha Squadron",
+  "tr": "Escuadrón Alfa",
+  "ref": "Hijos de Korhal"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Former Colonial Militia",
+  "tr": "Antigua milicia colonial",
+  "ref": "Antigua milicia colonial"
+ },
+ {
+  "id": 8,
+  "type": "text",
+  "en": "          Raynor has been killed.",
+  "tr": "          Raynor ha muerto.",
+  "ref": "     Raynor ha muerto."
+ },
+ {
+  "id": 11,
+  "type": "transmission",
+  "en": "          MARINE\n               We're with you, Captain Raynor, but this ain't gonna be a picnic.\n               Mengsk set up a bigass blockade and we're gonna need some heavy\n               firepower to break through. Comsat shows there're a few lightly\n               protected Battlecruisers docked on the platform, but we're gonna need\n               to strike fast before they're gonna figure out what we're up to.",
+  "tr": "SOLDADO\nEstamos con usted, capitán Raynor, pero esto no va a ser un paseo. Mengsk ha montado un bloqueo enorme y necesitaremos mucha potencia de fuego para abrirnos paso. La estación de telecomunicaciones indica que hay algunos cruceros de batalla poco protegidos atracados en la plataforma, pero tendremos que atacar rápido, antes de que se den cuenta de lo que tramamos.",
+  "ref": "RAYNOR\nVale, Comandante, creo que estamos solos. Tiene gracia... Parece que fue ayer cuando Arcturus era el idealista, el \"cruzado rebelde\". Ahora, él es la ley y nosotros los criminales. Me revienta pensar que nosotros le ayudamos a alcanzar sus sueños de conquista."
+ },
+ {
+  "id": 13,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Ion Cannon.\n- Raynor must survive.",
+  "tr": "- Destruir el cañón de iones.\n- Raynor debe sobrevivir.",
+  "ref": "- Destruir el cañón de iones.\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 14,
+  "type": "briefing_transmission",
+  "en": "The fleet has lost contact with the ground forces at New Gettysburg. General Mengsk has ordered the immediate disengagement of the Korhal fleet from the Tarsonian system. Protoss and Zerg forces continue to battle across the core continent of Tarsonis. Receiving incoming transmission:",
+  "tr": "La flota ha perdido contacto con las fuerzas de tierra de New Gettysburg. El general Mengsk ha ordenado la retirada inmediata de la flota de Korhal del sistema de Tarsonis. Las fuerzas protoss y zerg siguen luchando por todo el continente central de Tarsonis. Recibiendo transmisión entrante:",
+  "ref": "La flota ha perdido contacto con las fuerzas de tierra estacionadas en New Gettysburg. El general Mengsk ha ordenado la retirada inmediata de las tropas de Korhal del sistema Tarsonian. Las fuerzas protoss y zerg siguen luchando por todo el continente de Tarsonis. Recibiendo transmisión entrante..."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "I can't believe he actually left her down there! I'm gone, and you'd better come with me. There's no tellin' who Arcturus'll screw over next.",
+  "tr": "¡No me puedo creer que de verdad la haya dejado ahí abajo! Me largo, y será mejor que vengas conmigo. Quién sabe a quién se cargará Arcturus después.",
+  "ref": "¡No me puedo creer que la haya dejado allí abajo! Me largo, y será mejor que vengas conmigo. Quién sabe a quién se cargará Arcturus después."
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "Receiving incoming transmission:",
+  "tr": "Recibiendo transmisión entrante:",
+  "ref": "Recibiendo transmisión entrante..."
+ },
+ {
+  "id": 17,
+  "type": "briefing_transmission",
+  "en": "Gentlemen, you've done very well, but remember that we've still got a job to do. The seeds of a new Empire have been sewn, and if we hope to reap -",
+  "tr": "Caballeros, lo habéis hecho muy bien, pero recordad que aún tenemos un trabajo que hacer. Las semillas de un nuevo Imperio han sido sembradas y, si queremos cosechar...",
+  "ref": "Caballeros, lo habéis hecho muy bien, pero recordad que aún nos queda mucho por hacer. Hemos plantado la semilla de un nuevo Imperio; y si queremos que germine..."
+ },
+ {
+  "id": 19,
+  "type": "briefing_transmission",
+  "en": "Aw, to hell with you!",
+  "tr": "¡Vete al infierno!",
+  "ref": "¡Vete al infierno!"
+ },
+ {
+  "id": 20,
+  "type": "briefing_transmission",
+  "en": "You're making a terrible mistake. Don't even think to cross me. I've sacrificed too much to let this fall apart.",
+  "tr": "Estás cometiendo un terrible error. Ni se te ocurra traicionarme. He sacrificado demasiado como para dejar que todo esto se venga abajo.",
+  "ref": "No cometas el error de contrariarme. He sacrificado demasiadas cosas como para dejar que esto se derrumbe ahora."
+ },
+ {
+  "id": 22,
+  "type": "briefing_transmission",
+  "en": "You mean like you sacrificed Kerrigan?",
+  "tr": "¿Como sacrificaste a Kerrigan?",
+  "ref": "\"Cosas\" como Kerrigan, ¿no?"
+ },
+ {
+  "id": 23,
+  "type": "briefing_transmission",
+  "en": "You'll regret that. You don't seem to realize my situation here. I will not be stopped. Not by you, or the Confederates, or the Protoss or anyone! I will rule this sector or see it burnt to ashes around me. If you try to get in my - ",
+  "tr": "Te arrepentirás. Parece que no te das cuenta de cuál es mi situación aquí. Nada me detendrá. ¡Ni tú, ni los confederados, ni los protoss, ni nadie! Gobernaré este sector o lo veré reducido a cenizas a mi alrededor. Si intentas interponerte en mi... ",
+  "ref": "Te arrepentirás. Creo que no te das cuenta de cuál es la situación aquí... Nada me detendrá. ¡Ni tú ni los confederados ni los protoss ni nadie! Gobernaré este sector o lo veré reducido a cenizas. Si intentas interponerte en mi..."
+ },
+ {
+  "id": 25,
+  "type": "briefing_transmission",
+  "en": "\nThe fleet is prepped and ready, Commander. Awaiting orders.",
+  "tr": "\nLa flota está preparada, Comandante. Esperando órdenes.",
+  "ref": "\nLa flota está preparada, Comandante. Esperando órdenes..."
+ },
+ {
+  "id": 26,
+  "type": "briefing_transmission",
+  "en": "The hell with him. We're gone.",
+  "tr": "Que le den. Vámonos.",
+  "ref": "Que le den. Vámonos."
+ },
+ {
+  "id": 27,
+  "type": "briefing_transmission",
+  "en": "It appears that General Duke has successfully activated Tarsonis' primary defensive weapon, the Ion Cannon. The Cannon must be shut down if any escape attempt is to be made.",
+  "tr": "Parece que el general Duke ha activado con éxito el arma defensiva principal de Tarsonis: el cañón de iones. El cañón debe desactivarse para que cualquier intento de huida pueda prosperar.",
+  "ref": "Parece que el general Duke ha activado el arma defensiva principal de Tarsonis: el cañón de iones. El cañón debe desactivarse para que nuestra tentativa de huida prospere."
+ },
+ {
+  "id": 28,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Well, Commander, it looks like we're on our\n               own. It's funny... It seems like yesterday\n               Arcturus was the idealistic rebel crusader. \n               Now he's the law and we're the criminals.\n               It kills me to know that we helped him\n               achieve his goals of conquest.",
+  "tr": "RAYNOR\nBueno, Comandante, parece que estamos solos. Tiene gracia... Parece que fue ayer cuando Arcturus era el idealista, el cruzado rebelde. Ahora él es la ley y nosotros los criminales. Me revienta pensar que le ayudamos a alcanzar sus sueños de conquista.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 29,
+  "type": "objectives",
+  "en": "TERRAN 10: \"THE HAMMER FALLS\"\n- Destroy the Ion Cannon.\n- Raynor must survive.",
+  "tr": "TERRAN 10: \"SENTENCIA\"\n- Destruir el cañón de iones.\n- Raynor debe sobrevivir.",
+  "ref": "TERRAN 10: \"SENTENCIA\"\n- Destruir el cañón de iones.\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 84,
+  "type": "objectives",
+  "en": "TERRAN 10: \"THE HAMMER FALLS\"\nEvaluating possible ways of escaping the Platform...\n- Raynor must survive.",
+  "tr": "TERRAN 10: \"SENTENCIA\"\nEvaluando posibles formas de escapar de la plataforma...\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 85,
+  "type": "text",
+  "en": "--NEW MISSION OBJECTIVES--\n- Capture a Battlecruiser\n- Raynor must survive.",
+  "tr": "--NUEVOS OBJETIVOS DE LA MISIÓN--\n- Capturar un crucero de batalla\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 86,
+  "type": "objectives",
+  "en": "TERRAN 10: \"THE HAMMER FALLS\"\n- Capture a Battlecruiser.\n- Raynor must survive.",
+  "tr": "TERRAN 10: \"SENTENCIA\"\n- Capturar un crucero de batalla.\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 87,
+  "type": "text",
+  "en": "--NEW MISSION OBJECTIVES--\n- Destroy the Ion Cannon.\n- Raynor must survive.",
+  "tr": "--NUEVOS OBJETIVOS DE LA MISIÓN--\n- Destruir el cañón de iones.\n- Raynor debe sobrevivir."
+ },
+ {
+  "id": 89,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing",
+  "tr": "\n\n         Fin del informe."
+ },
+ {
+  "id": 90,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Damn it! I shouldn't have let her go alone.",
+  "tr": "RAYNOR\n¡Maldita sea! No debí dejar que fuera sola."
+ },
+ {
+  "id": 99,
+  "type": "text",
+  "en": "          Raynor's Ghost managed to hack into one of the platform's terminals.\n          All Missile Turrets directly around the Ion Cannon are now disabled.",
+  "tr": "          El fantasma de Raynor ha conseguido piratear uno de los terminales de la plataforma.\n          Todas las torretas de misiles situadas junto al cañón de iones han quedado desactivadas."
+ },
+ {
+  "id": 175,
+  "type": "text",
+  "en": "HINT\nSpacecraft flying over open space can be shot at by the Ion Cannon.",
+  "tr": "CONSEJO\nLas naves espaciales que sobrevuelen el espacio abierto pueden ser alcanzadas por el cañón de iones."
+ }
+]

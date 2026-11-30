@@ -18,11 +18,14 @@ same and the script can be re-run after any mod update.
 translations/<lang>/<branch>/
   maps/<mission>.json      string tables for campaign/**/<mission>/staredit/scenario.chk
   briefing/<mission>.json  {English: translation} for "name =" lines of briefing.ini
-  rez_lines.json           {English line: translated line} for rez/*.txt
+  rez_lines.json           {English line: translated line} for rez/*.txt and
+                           campaign/**/rez/*.txt (per-mission screens)
   stat_txt.official.json   official Blizzard translation (made by official.py)
   stat_txt.json            own translation of strings changed/added by the mod
   tips_txt.official.json, tips_txt.json   same for loading tips
   rez_json/<name>.json     {Key: raw value} for rez/<name>.json (RC3.json...)
+  ini_terms.json           {"samase/mtl.ini": {"key": "text", "replace": [[en, tr]...]}}
+                           term replacements inside 'key = value' lines (tooltips)
   remove.json              {path: reason} files of the mod to delete (e.g. copies of
                            original voice lines that hide the localized dub)
 
@@ -70,6 +73,11 @@ def find(files, suffix):
     """Tracked files ending with suffix (case-insensitive)."""
     suffix = suffix.lower()
     return [f for f in files if f.lower().endswith(suffix)]
+
+
+def exact(files, rel):
+    """Tracked files with exactly this path (case-insensitive)."""
+    return [f for f in files if f.lower() == rel.lower()]
 
 
 def load(p):
@@ -128,7 +136,9 @@ def main():
     lines = os.path.join(tr, 'rez_lines.json')
     if os.path.exists(lines):
         t = {k: v for k, v in load(lines).items() if not k.startswith('_')}
-        for rel in [f for f in files if f.lower().startswith('rez/') and f.lower().endswith('.txt')]:
+        # rez/*.txt and per-mission screens (vanilla: campaign/**/rez/pre_mission*.txt)
+        for rel in [f for f in files if f.lower().endswith('.txt') and
+                    (f.lower().startswith('rez/') or (f.lower().startswith('campaign/') and '/rez/' in f.lower()))]:
             path = restore(rel)
             n = rez_text.lines_apply(path, t)
             if n:
@@ -137,7 +147,7 @@ def main():
                 unused(path)
 
     for table in sorted(glob.glob(os.path.join(tr, 'rez_json', '*.json'))):
-        hits = find(files, 'rez/' + os.path.basename(table))
+        hits = exact(files, 'rez/' + os.path.basename(table))
         if len(hits) != 1:
             problems.append(f'rez_json/{os.path.basename(table)}: {len(hits)} files found')
             continue
@@ -147,10 +157,14 @@ def main():
         if missing:
             problems.append(f'{hits[0]}: keys not found {missing}')
 
-    for name in ('stat_txt', 'tips_txt'):
+    # rez/<name>.xml (stat_txt, tips_txt, GLUHIST, network...): <name>.official.json +
+    # <name>.json; the same table also goes to rez/<name>.json when the mod ships one
+    names = sorted({os.path.basename(x).split('.')[0] for x in glob.glob(os.path.join(tr, '*.json'))
+                    if not x.endswith('.pending.json')})
+    for name in names:
         parts = [os.path.join(tr, f'{name}.official.json'), os.path.join(tr, f'{name}.json')]
         parts = [x for x in parts if os.path.exists(x)]
-        hits = find(files, f'rez/{name}.xml')
+        hits = exact(files, f'rez/{name}.xml')
         if not parts or len(hits) != 1:
             continue
         table = {}
@@ -161,6 +175,29 @@ def main():
         say(f'{rel_out(path)}: {n} strings')
         if missing:
             problems.append(f'{hits[0]}: ids not found {missing}')
+        twin = exact(files, f'rez/{name}.json')   # not locales/*/Assets/rez/ (other languages)
+        if len(twin) == 1 and not os.path.exists(os.path.join(tr, 'rez_json', f'{name}.json')):
+            path = restore(twin[0])
+            raw = {k: json.dumps(v, ensure_ascii=False)[1:-1] for k, v in table.items()}
+            n, _ = rez_text.json_apply(path, raw)
+            if n:
+                say(f'{rel_out(path)}: {n} strings')
+            else:
+                unused(path)
+
+    # ini_terms.json: {"samase/mtl.ini": {"key": "text", "replace": [[en, tr], ...]}}
+    terms = os.path.join(tr, 'ini_terms.json')
+    if os.path.exists(terms):
+        for rel, spec in load(terms).items():
+            if rel.startswith('_'):
+                continue
+            hits = exact(files, rel)
+            if len(hits) != 1:
+                problems.append(f'ini_terms: {rel} not found')
+                continue
+            path = restore(hits[0])
+            n = rez_text.terms_apply(path, spec['key'], spec['replace'])
+            say(f'{rel_out(path)}: {n} lines')
 
     rem = os.path.join(tr, 'remove.json')
     if os.path.exists(rem) and LOCALE_DIR is not None:

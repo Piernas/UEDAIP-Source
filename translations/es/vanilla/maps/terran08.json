@@ -1,0 +1,211 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "T8) Biting the Bullet",
+  "tr": "T8) Un trago amargo"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Secret Staging Area, Antiga Prime Colony: 08:56 SCT, 01.03.2500",
+  "tr": "Área secreta de preparación, colonia de Antiga Prime: 08:56 SCT, 01.03.2500"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Akilae Tribe",
+  "tr": "Tribu Akilae",
+  "ref": "T8) The Trump Card"
+ },
+ {
+  "id": 5,
+  "type": "text",
+  "en": "          Duke has been killed.",
+  "tr": "          Duke ha muerto.",
+  "ref": "Los confederados han rodeado la base secreta. Usa las fuerzas zerg contra los confederados para romper el asedio."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "no usado"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal",
+  "ref": "no usado"
+ },
+ {
+  "id": 21,
+  "type": "objectives",
+  "en": "- Destroy the Zerg Hive located on the Center Isle.\n- Raynor must survive.\n- Duke must survive.",
+  "tr": "- Destruir la colmena zerg situada en la isla central.\n- Raynor debe sobrevivir.\n- Duke debe sobrevivir.",
+  "ref": "PISTA\nLas naves científicas y las torretas de misiles pueden utilizarse para detectar enemigos invisibles. El barrido de escáner de la estación de telecomunicaciones también puede usarse para esto."
+ },
+ {
+  "id": 60,
+  "type": "text",
+  "en": "                NEW MISSION OBJECTIVES:\n                - Exterminate the Zerg.\n                - Raynor must survive.\n                - Duke must survive.",
+  "tr": "                NUEVOS OBJETIVOS DE LA MISIÓN:\n                - Exterminar a los zerg.\n                - Raynor debe sobrevivir.\n                - Duke debe sobrevivir."
+ },
+ {
+  "id": 62,
+  "type": "text",
+  "en": "               NEW MISSION OBJECTIVES:\n               - Destroy the Zerg.\n               - Raynor must survive.\n               - Duke must survive.",
+  "tr": "               NUEVOS OBJETIVOS DE LA MISIÓN:\n               - Destruir a los zerg.\n               - Raynor debe sobrevivir.\n               - Duke debe sobrevivir."
+ },
+ {
+  "id": 66,
+  "type": "transmission",
+  "en": "                 MARINE?:\n                 Eyyy, who-r these bozos anyway? The Protoss?\n                 They ain't so tough. Nothing like I've seen on the TV.",
+  "tr": "SOLDADO?:\nEeeh, ¿y estos pazguatos quiénes son? ¿Los protoss? No son tan duros. Nada que ver con lo que he visto en la tele."
+ },
+ {
+  "id": 73,
+  "type": "transmission",
+  "en": "                 SCIENCE VESSEL:\n                 Captain! We have observed that the Protoss base structures\n                 are emitting a strange field that seems to somehow regenerate\n                 nearby mineral deposits.",
+  "tr": "NAVE CIENTÍFICA:\n¡Capitán! Hemos observado que las estructuras base protoss emiten un extraño campo que, de algún modo, parece regenerar los depósitos de minerales cercanos."
+ },
+ {
+  "id": 97,
+  "type": "text",
+  "en": "          Raynor has been killed.",
+  "tr": "          Raynor ha muerto."
+ },
+ {
+  "id": 156,
+  "type": "briefing_transmission",
+  "en": "Very well, then. Commander, you have tactical authority. Captain Raynor and General Duke will assist you.",
+  "tr": "Muy bien, entonces. Comandante, usted tiene la autoridad táctica. El capitán Raynor y el general Duke le prestarán apoyo."
+ },
+ {
+  "id": 157,
+  "type": "briefing_transmission",
+  "en": "Agreed.",
+  "tr": "De acuerdo."
+ },
+ {
+  "id": 158,
+  "type": "briefing_transmission",
+  "en": "She's right. Save it for the Zerg. I think your plan's a wild one Jim, but it's worth a try. Lieutenant Kerrigan?",
+  "tr": "Tiene razón. Guardáoslo para los zerg. Creo que tu plan es una locura, Jim, pero merece la pena intentarlo. ¿Teniente Kerrigan?"
+ },
+ {
+  "id": 159,
+  "type": "briefing_transmission",
+  "en": "Are you two through?",
+  "tr": "¿Habéis terminado los dos?"
+ },
+ {
+  "id": 160,
+  "type": "briefing_transmission",
+  "en": "I don't need to take that from you, boy!",
+  "tr": "¡No tengo por qué aguantarte eso, chico!"
+ },
+ {
+  "id": 161,
+  "type": "briefing_transmission",
+  "en": "You damn coward! What, does the prospect of saving innocent civilians instead of wiping 'em out churn your stomach?",
+  "tr": "¡Maldito cobarde! ¿Qué pasa, que la idea de salvar a civiles inocentes en lugar de aniquilarlos te revuelve el estómago?"
+ },
+ {
+  "id": 162,
+  "type": "briefing_transmission",
+  "en": "That'll never work. Where'd you study tactics, boy? You'd be outnumbered at least twenty to one.",
+  "tr": "Eso nunca funcionará. ¿Dónde estudiaste táctica, chico? Te superarían en número al menos veinte a uno."
+ },
+ {
+  "id": 163,
+  "type": "briefing_transmission",
+  "en": "This defensive crap just isn't working! This is just like Mar Sara, man... Look, it's risky, but I think we can save the Colonists and still buy time to get off-world. If we attack the main Zerg Hive Cluster, they'll have to recall their forces to protect the nerve center.",
+  "tr": "¡Esta táctica defensiva no está funcionando! Esto es igual que Mar Sara, tío... Mira, es arriesgado, pero creo que podemos salvar a los colonos y aun así ganar tiempo para abandonar el planeta. Si atacamos el cúmulo principal de la colmena zerg, tendrán que retirar sus fuerzas para proteger el centro neurálgico."
+ },
+ {
+  "id": 164,
+  "type": "briefing_transmission",
+  "en": "We're getting distress calls from several of the fringe colonies. The Zerg have initiated a new offensive, and Protoss warships are wreaking havoc on some of the outer worlds. I'll patch you in to the emergency planning commission:\n",
+  "tr": "Estamos recibiendo llamadas de socorro de varias colonias periféricas. Los zerg han iniciado una nueva ofensiva y las naves de guerra protoss están causando estragos en algunos de los mundos exteriores. Le conectaré con la comisión de planificación de emergencia:\n"
+ },
+ {
+  "id": 165,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Zerg Hive located\n  on the center island.\n- Raynor must survive.\n- Duke must survive.\n",
+  "tr": "- Destruir la colmena zerg situada\n    en la isla central.\n- Raynor debe sobrevivir.\n- Duke debe sobrevivir.\n"
+ },
+ {
+  "id": 203,
+  "type": "objectives",
+  "en": "- Destroy the Zerg\n- Raynor must survive.\n- Tassadar must survive.\n- Duke must survive.",
+  "tr": "- Destruir a los zerg\n- Raynor debe sobrevivir.\n- Tassadar debe sobrevivir.\n- Duke debe sobrevivir."
+ },
+ {
+  "id": 204,
+  "type": "transmission",
+  "en": "                TASSADAR:\n                 I commend your courage.",
+  "tr": "TASSADAR:\nAplaudo su valentía."
+ },
+ {
+  "id": 205,
+  "type": "transmission",
+  "en": "               RAYNOR:\n               Wow... well, hell. The more the merrier.",
+  "tr": "RAYNOR:\nVaya... pues qué demonios. Cuantos más, mejor."
+ },
+ {
+  "id": 206,
+  "type": "transmission",
+  "en": "               TASSADAR:\n               Terran Commander, I am Tassadar, High\n               Templar and Executor of the Protoss Fleet.\n                I come bearing no ill will towards you or \n                your brethren. I have watched your \n                struggle with the Zerg and stand ready to\n                aid you in your struggle against them. ",
+  "tr": "TASSADAR:\nComandante terran, soy Tassadar, alto templario y ejecutor de la flota protoss. No albergo mala voluntad hacia usted ni hacia sus hermanos. He observado su lucha contra los zerg y estoy dispuesto a ayudarles en ella."
+ },
+ {
+  "id": 207,
+  "type": "transmission",
+  "en": "               RAYNOR:\n               Oh, man... What the hell do they want?\n               Stay alert people, these guys play hardball.\n ",
+  "tr": "RAYNOR:\nAy, madre... ¿Qué demonios querrán? Atentos todos, esta gente juega duro."
+ },
+ {
+  "id": 208,
+  "type": "transmission",
+  "en": "                 ADVISOR:\n                 Commander, I have an incoming \n                 transmission from the Protoss flagship,\n                 Gantrithor... I'll patch it through.",
+  "tr": "AYUDANTE:\nComandante, tengo una transmisión entrante de la nave insignia protoss, el Gantrithor... Se la paso."
+ },
+ {
+  "id": 215,
+  "type": "text",
+  "en": "                NEW MISSION OBJECTIVES:\n                - Survive the Zerg onslaught.\n                - Raynor must survive.\n                - Duke must survive.",
+  "tr": "                NUEVOS OBJETIVOS DE LA MISIÓN:\n                - Sobrevivir a la oleada zerg.\n                - Raynor debe sobrevivir.\n                - Duke debe sobrevivir."
+ },
+ {
+  "id": 216,
+  "type": "objectives",
+  "en": "- Survive the zerg onslaught.\n- Raynor must survive.\n- Duke must survive.",
+  "tr": "- Sobrevivir a la oleada zerg.\n- Raynor debe sobrevivir.\n- Duke debe sobrevivir."
+ },
+ {
+  "id": 217,
+  "type": "transmission",
+  "en": "                RAYNOR:\n                Great.",
+  "tr": "RAYNOR:\nGenial."
+ },
+ {
+  "id": 218,
+  "type": "transmission",
+  "en": "               DUKE:\n               Well... more than we can handle... ",
+  "tr": "DUKE:\nBueno... más de los que podemos manejar..."
+ },
+ {
+  "id": 219,
+  "type": "transmission",
+  "en": "               RAYNOR:\n               Yeah, just what we need... How many are\n               out there, Dukie?",
+  "tr": "RAYNOR:\nSí, justo lo que necesitábamos... ¿Cuántos hay ahí fuera, Dukie?"
+ },
+ {
+  "id": 220,
+  "type": "transmission",
+  "en": "               DUKE:\n               We kicked those Zergs' butts, but nobody\n               start pattin' yerselves on the back just yet.\n               I've picked up a whole new load of zerg \n               signals comin' straight for us. ",
+  "tr": "DUKE:\nLes hemos dado una buena paliza a esos zerg, pero que nadie empiece a felicitarse todavía. He captado una nueva remesa de señales zerg que vienen directas hacia nosotros."
+ }
+]

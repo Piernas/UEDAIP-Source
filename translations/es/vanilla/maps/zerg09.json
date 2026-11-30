@@ -1,0 +1,163 @@
+[
+ {
+  "id": 1,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Cerebrate, the Khaydarin Crystals are now\n               in our possession.  Now, all shall tremble\n               before the might of the swarms.",
+  "tr": "DAGGOTH\nCerebrado, los cristales Khaydarin ya son nuestros. ¡Ahora todos temblarán ante el poder de los enjambres!",
+  "ref": "DAGGOTH\nCerebrado, el cristal Khaydarin ya es nuestro. ¡Es hora de hacer que todos tiemblen ante el poder del Enjambre!"
+ },
+ {
+  "id": 2,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               The Crystal is being harvested.",
+  "tr": "DAGGOTH\nSe está recolectando el cristal."
+ },
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "Z9) The Invasion of Aiur",
+  "tr": "Z9) La invasión de Aiur",
+  "ref": "Z9) The Invasion of Aiur"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "Now that your here, the Overmind says you've got to do some wacky stuff before he can manifest himself.",
+  "tr": "Ahora que estás aquí, la Supermente dice que tienes que hacer unas cuantas cosas raras antes de que pueda manifestarse.",
+  "ref": "Now that your here, the Overmind says you've got to do some wacky stuff before he can manifest himself."
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Vanguard of Aiur",
+  "tr": "Vanguardia de Aiur",
+  "ref": "Vanguardia de Aiur"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Vanguardia de Aiur"
+ },
+ {
+  "id": 9,
+  "type": "unit_name",
+  "en": "Zerg Pioneer Hatchery",
+  "tr": "Criadero zerg pionero",
+  "ref": "Vanguardia de Aiur"
+ },
+ {
+  "id": 11,
+  "type": "text",
+  "en": "               -10 Minutes until harvesting is complete.",
+  "tr": "               -10 minutos hasta completar la recolección.",
+  "ref": "DAGGOTH\nHemos comenzado a recolectar el cristal."
+ },
+ {
+  "id": 13,
+  "type": "objectives",
+  "en": "ZERG 9: \"THE INVASION OF AIUR\"\n- Hold off the protoss forces while the\n  drone harvests the Khaydarin Crystal.",
+  "tr": "ZERG 9: \"LA INVASIÓN DE AIUR\"\n- Rechazar a las fuerzas protoss mientras\n  el zángano recolecta el cristal Khaydarin.",
+  "ref": "     - 10 minutos hasta completar la recolección."
+ },
+ {
+  "id": 15,
+  "type": "text",
+  "en": "\n          MISSION OBJECTIVES:\n               - Hold off the protoss forces while the drone \n                 harvests the Khaydarin Crystals.",
+  "tr": "\n          OBJETIVOS DE LA MISIÓN:\n               - Rechazar a las fuerzas protoss mientras el zángano \n                 recolecta los cristales Khaydarin.",
+  "ref": "ZERG 9: \"LA INVASIÓN DE AIUR\"\n- Rechazar a las fuerzas protoss mientras\n  el zángano recolecta el cristal Khaydarin."
+ },
+ {
+  "id": 17,
+  "type": "transmission",
+  "en": "Harvesting Complete.",
+  "tr": "Recolección completada.",
+  "ref": "Recolección completada."
+ },
+ {
+  "id": 18,
+  "type": "objectives",
+  "en": "ZERG 9: \"THE INVASION OF AIUR\"\n- Bring Khaydarin Crystal to the Beacon.",
+  "tr": "ZERG 9: \"LA INVASIÓN DE AIUR\"\n- Llevar el cristal Khaydarin hasta la baliza.",
+  "ref": "ZERG 9: \"LA INVASIÓN DE AIUR\"\n- Llevar el cristal Khaydarin hasta la baliza."
+ },
+ {
+  "id": 19,
+  "type": "text",
+  "en": "\nMISSION OBJECTIVES\n- Bring Khaydarin Crystal to the Beacon.",
+  "tr": "\nOBJETIVOS DE LA MISIÓN:\n- Llevar el cristal Khaydarin hasta la baliza.",
+  "ref": "\nOBJETIVOS DE LA MISIÓN:\n- Llevar el cristal Khaydarin hasta la baliza."
+ },
+ {
+  "id": 20,
+  "type": "objectives",
+  "en": "ZERG 9: \"THE INVASION OF AIUR\"\n- Bring a Drone to the Khaydarin Crystal Formation.\n- Destroy enemy bases to deploy more broods\n- Must be able to morph Drones or must command a Drone.",
+  "tr": "ZERG 9: \"LA INVASIÓN DE AIUR\"\n- Llevar un zángano hasta la formación de cristales Khaydarin.\n- Destruir las bases enemigas para desplegar más proles.\n- Debes poder mutar zánganos o controlar un zángano.",
+  "ref": "- Llevar un zángano hasta el\n  cristal Khaydarin."
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "My children, the hour of our victory is at hand. For upon this world of Aiur shall we incorporate the strongest known species into our fold. Then shall we be the greatest of creation's children. We shall be...\n\nPerfect.",
+  "tr": "Hijos míos, la hora de la victoria se acerca. Aquí, en Aiur, incorporaremos a las criaturas más fuertes a nuestra especie. Entonces, nos convertiremos en los seres supremos de la creación. Seremos...\n\nperfectos.",
+  "ref": "Hijos míos, la hora de la victoria se acerca. Aquí, en Aiur, incorporaremos a las criaturas más fuertes a nuestra especie. Entonces, nos convertiremos en los seres supremos de la creación. Seremos... perfectos."
+ },
+ {
+  "id": 22,
+  "type": "briefing_transmission",
+  "en": "Yet before I can be made manifest upon this world, the way must be prepared. You must seize the Khaydarin Crystals. For within them lies power undreamed of by the Protoss.",
+  "tr": "Pero antes de que pueda asentarme en este mundo, debemos allanar el terreno. Consigue los cristales Khaydarin, pues encierran un poder inimaginable para los protoss.",
+  "ref": "Pero antes de que pueda asentarme en este mundo, debemos allanar el terreno. Consigue el cristal Khaydarin, pues encierra un poder inimaginable para los protoss."
+ },
+ {
+  "id": 23,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Do with my minions as you will Cerebrate.\n               They will serve you unquestioningly. Go and\n               bring swift wrath to all who would oppose\n               the Swarm.",
+  "tr": "DAGGOTH\nHaz lo que quieras con mis esbirros, cerebrado. Su obediencia es incondicional. Ve y haz que la furia del Enjambre caiga sobre nuestros enemigos."
+ },
+ {
+  "id": 24,
+  "type": "briefing_transmission",
+  "en": "Go now, my Cerebrate. Secure the crystals, and bring swift wrath to all who oppose the Swarm!",
+  "tr": "Ve ahora, mi cerebrado. ¡Recupera los cristales y desata tu ira sobre todos aquellos que se opongan al Enjambre!",
+  "ref": "Ve ahora, mi cerebrado. ¡Recupera el cristal y desata tu ira sobre todos aquellos que se opongan al Enjambre!"
+ },
+ {
+  "id": 25,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 46,
+  "type": "unit_name",
+  "en": "Shelak High Templar",
+  "tr": "Alto templario shelak"
+ },
+ {
+  "id": 76,
+  "type": "transmission",
+  "en": "                 TELEPORTED!\nTeleporter recharging...",
+  "tr": "                 ¡TELETRANSPORTADO!\nTeletransportador recargándose..."
+ },
+ {
+  "id": 77,
+  "type": "briefing_objectives",
+  "en": "- Bring a Drone to the \n  Khaydarin Crystal Formation.\n- Destroy enemy bases to deploy more broods",
+  "tr": "- Llevar un zángano hasta la \n  formación de cristales Khaydarin.\n- Destruir las bases enemigas para desplegar más proles"
+ },
+ {
+  "id": 78,
+  "type": "unit_name",
+  "en": "Teleporter",
+  "tr": "Teletransportador"
+ },
+ {
+  "id": 94,
+  "type": "transmission",
+  "en": "BONUS OBJECTIVE:\n                   - Destroy enemy bases and clear any units near them to deploy more broods",
+  "tr": "OBJETIVO ADICIONAL:\n                   - Destruir las bases enemigas y despejar las unidades cercanas para desplegar más proles"
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "id": 2,
+  "type": "transmission",
+  "en": "          FENIX\n               Executor! Antioch is under attack by\n               overwhelming Zerg forces! ",
+  "tr": "FÉNIX\n¡Ejecutor! ¡Una enorme fuerza zerg ataca Antioch!",
+  "ref": "FENIX\n¡Ejecutor! ¡Una enorme fuerza zerg ataca Antioch!"
+ },
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "P3) Higher Ground",
+  "tr": "P3) Terreno elevado",
+  "ref": "P3) Higher Ground"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "Since the Cerebrate reincarnated, Aldaris suggests a more traditional approach:  Kill them all!",
+  "tr": "Como el cerebrado se ha reencarnado, Aldaris propone un enfoque más tradicional: ¡matarlos a todos!",
+  "ref": "Since the Cerebrate reincarnated, Aldaris suggests a more traditional approach:  Kill them all!"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "unused",
+  "tr": "Sin usar",
+  "ref": "no usado"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 11,
+  "type": "transmission",
+  "en": "          ALDARIS\n               Praetor, you must hold your position for as \n               long as possible. Fight on, brave Fenix. And \n               know that the gods watch over you. \n               En Taro Adun!",
+  "tr": "ALDARIS\nPretor, debes resistir en tu posición lo máximo posible. Sigue luchando, valiente Fénix; los dioses velan por ti. ¡En Taro Adun!",
+  "ref": "ALDARIS\nPretor, debes resistir en tu posición lo máximo posible. Sigue luchando, valiente Fénix; los dioses velan por ti. ¡En Taro Adun!"
+ },
+ {
+  "id": 13,
+  "type": "briefing_objectives",
+  "en": "- Destroy all production capabilities of the Zerg colonies.",
+  "tr": "- Destruir toda la capacidad de producción de las colonias zerg.",
+  "ref": "PROTOSS 3: \"TERRENO ELEVADO\"\n- Destruir las colonias zerg."
+ },
+ {
+  "id": 14,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar.",
+  "ref": "- Destruir las colonias zerg."
+ },
+ {
+  "id": 17,
+  "type": "briefing_transmission",
+  "en": "Executor, I bring news most dire. The Cerebrate that we thought we had killed has arisen again. The creature's battered form was reincarnated, despite the considerable damage we inflicted upon it. Even now, the Cerebrate drives its Brood in preparation for their next offensive.",
+  "tr": "Ejecutor, traigo noticias funestas. El cerebrado que creíamos haber aniquilado ha resurgido. La mutilada forma de la criatura, a pesar de los graves daños que le infligimos, se ha reencarnado. En estos instantes, prepara a su prole para una nueva ofensiva.",
+  "ref": "Ejecutor, traigo noticias funestas. El cerebrado que creíamos haber aniquilado ha resurgido. La mutilada forma de la criatura, a pesar de los graves daños que le infligimos, se ha reencarnado. En estos instantes, prepara a su prole para una nueva ofensiva."
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "It is as I feared. It was folly to believe Tassadar could be trusted. The Conclave will not soon forget his wanton betrayal. Nevertheless, we must stand resolute. For attacking defenseless Cerebrates is not the way of true Protoss warriors! We shall overcome the entire Swarm with the might and the fury that is our heritage!",
+  "tr": "Como me temía, fue una necedad confiar en Tassadar. ¡El Cónclave no olvidará pronto su pérfida traición! Sin embargo, debemos mantenernos firmes. ¡Atacar a unos cerebrados indefensos no es el camino del guerrero protoss! ¡Debemos enfrentarnos a todo el Enjambre con la fuerza y el ímpetu que nos caracterizan!",
+  "ref": "Como me temía, fue una necedad confiar en Tassadar. ¡El Cónclave no olvidará su pérfida traición! Sin embargo, debemos mantenernos firmes. ¡Atacar a unos cerebrados indefensos no es el camino del guerrero protoss! ¡Debemos enfrentarnos a todo el Enjambre con la fuerza y el ímpetu que nos caracterizan!"
+ },
+ {
+  "id": 22,
+  "type": "briefing_transmission",
+  "en": "Executor, we shall lead our main strike force to the province of Scion which has fallen to the Zerg. It's time the Zerg felt the wrath of the Sons of Aiur! Praetor Fenix will remain here with a small detachment and guard Antioch from any further assaults.",
+  "tr": "Ejecutor, llevaremos a nuestra fuerza de ataque principal a la provincia de Scion, que ha caído bajo el dominio de los zerg. ¡Ha llegado el momento de que los zerg sientan la ira de los Hijos de Aiur! El pretor Fénix se quedará aquí con un pequeño destacamento y protegerá Antioch de cualquier posible asalto.",
+  "ref": "Ejecutor, llevaremos a nuestra fuerza de ataque principal a la provincia de Scion, que ha caído bajo el dominio de los zerg. ¡Ha llegado el momento de que los zerg sientan la ira de los Hijos de Aiur! El pretor Fénix se quedará aquí con un pequeño destacamento y protegerá Antioch de cualquier posible asalto."
+ },
+ {
+  "id": 23,
+  "type": "briefing_transmission",
+  "en": "Adun be with you, Executor. Bring swift death to the enemies of Aiur.",
+  "tr": "¡Que Adun te acompañe, Ejecutor! Lleva la muerte a los enemigos de Aiur.",
+  "ref": "¡Que Adun te acompañe, Ejecutor! Lleva la muerte a los enemigos de Aiur."
+ },
+ {
+  "id": 25,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 68,
+  "type": "text",
+  "en": "Gain the wisdom of a path not taken.",
+  "tr": "Adquiere la sabiduría de un camino no tomado."
+ },
+ {
+  "id": 69,
+  "type": "objectives",
+  "en": "PROTOSS 3: \"HIGHER GROUND\"\n- Destroy all production capabilities of the Zerg colonies.",
+  "tr": "PROTOSS 3: \"TERRENO ELEVADO\"\n- Destruir toda la capacidad de producción de las colonias zerg."
+ }
+]

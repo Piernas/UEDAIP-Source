@@ -1,0 +1,262 @@
+[
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "T6) New Year's Day",
+  "tr": "T6) Día de Año Nuevo",
+  "ref": "T6) New Year's Day"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "Duke crash lands near an Antigan settlement.  Mengsk orders Raynor and Kerrigan to save him.",
+  "tr": "La nave de Duke se estrella cerca de un asentamiento de Antiga. Mengsk ordena a Raynor y a Kerrigan que lo salven.",
+  "ref": "La nave de Duke se ha estrellado cerca de un asentamiento en Antiga. Mengsk ordena a Raynor y Kerrigan que lo salven."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "objectives",
+  "en": "TERRAN 6: \"NORAD II\"\n- Bring Raynor, and at least 8 SCVs and 4 Dropships \n  to Norad II before it is destroyed.",
+  "tr": "TERRAN 6: \"NORAD II\"\n- Llevar a Raynor, al menos 8 VCE y 4 naves de evacuación \n    al Norad II antes de que sea destruido.",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Confederacy",
+  "tr": "Confederación",
+  "ref": "Confederación"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal",
+  "ref": "Hijos de Korhal"
+ },
+ {
+  "id": 11,
+  "type": "briefing_transmission",
+  "en": "It appears that the Confederates are in a state of panic about the Antigan revolt. I'm picking up a high number of Confederate transmissions going back and forth between their outposts and their headquarters on Tarsonis. Most of the transmissions are heavily coded, but wait, here's something:",
+  "tr": "Parece que la revuelta de Antiga ha sembrado el pánico entre los confederados. Capto una gran cantidad de transmisiones confederadas entre sus avanzadas y su cuartel general en Tarsonis. La mayoría de las transmisiones están muy codificadas, pero... Un momento, tengo algo:",
+  "ref": "Parece que la revuelta de Antiga ha sembrado el caos entre los confederados. Capto una gran cantidad de transmisiones confederadas entre sus avanzadas estelares y el cuartel general en Tarsonis. La mayoría de las transmisiones están codificadas, pero... Un momento, tengo algo..."
+ },
+ {
+  "id": 12,
+  "type": "briefing_transmission",
+  "en": "This is General Duke calling from Alpha Squadron Flagship Norad II! We've crash-landed and are being hit hard by the Zerg! Request immediate backup from anyone receiving this signal! Repeat, this is a priority one distress call-",
+  "tr": "¡Aquí el general Duke llamando desde el buque insignia del Escuadrón Alfa, el Norad II! ¡Nos hemos estrellado y los zerg nos están machacando! ¡Solicito refuerzos inmediatos a quienquiera que reciba esta señal! Repito, esta es una señal de socorro de prioridad uno...",
+  "ref": "Aquí el general Duke del Escuadrón Alfa llamando desde el buque insignia Norad II. ¡Nos hemos estrellado y los zerg nos están asediando! A quienquiera que reciba esto, ¡necesitamos refuerzos! Repito, esta es una señal de socorro de prioridad uno..."
+ },
+ {
+  "id": 14,
+  "type": "briefing_transmission",
+  "en": "Zerg? Here? Serves 'em right. 'Bout time they got a taste of what it's like to be in there mixin' it up.",
+  "tr": "¿Zerg? ¿Aquí? Se lo merecen. Ya era hora de que probaran lo que es estar en primera línea y meterse en el fregado.",
+  "ref": "¿Zerg? ¿Aquí? Se lo merecen. Ya era hora de que probaran su propia medicina ..."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "Jim, I want you to move in and save that base.",
+  "tr": "Jim, quiero que entres y salves esa base.",
+  "ref": "Jim, quiero que tú y Kerrigan vayáis a salvar esa nave."
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "I'm positive I didn't hear that right.",
+  "tr": "Seguro que no he oído bien.",
+  "ref": "Creo que no te he oído bien."
+ },
+ {
+  "id": 17,
+  "type": "briefing_transmission",
+  "en": "Arcturus, have you lost your mind?",
+  "tr": "Arcturus, ¿has perdido la cabeza?",
+  "ref": "Arcturus, ¿has perdido la cabeza?"
+ },
+ {
+  "id": 18,
+  "type": "briefing_transmission",
+  "en": "Listen, I know Duke's a cold hearted bastard, but an entire colony shouldn't have to suffer for that. Besides, a Confederate general could prove to be a powerful ally. This is an opportunity we cannot miss.",
+  "tr": "Escucha, sé que Duke es un cabrón sin entrañas, pero una colonia entera no debería sufrir por eso. Además, un general confederado podría resultar un poderoso aliado. Es una oportunidad que no podemos dejar escapar.",
+  "ref": "Sé que Duke es un cabrón inmisericorde, pero la colonia no tiene por qué pagar el precio. Además, un general confederado podría ser un poderoso aliado. No podemos dejar escapar esta oportunidad."
+ },
+ {
+  "id": 19,
+  "type": "briefing_transmission",
+  "en": "I don't like this at all.",
+  "tr": "Esto no me gusta nada.",
+  "ref": "Esto no me gusta nada."
+ },
+ {
+  "id": 20,
+  "type": "briefing_transmission",
+  "en": "I'm not asking you to like it. I'm asking you to do it.",
+  "tr": "No te pido que te guste. Te pido que lo hagas.",
+  "ref": "No espero que estés de acuerdo. Espero que cumplas las órdenes."
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "Yes, sir.",
+  "tr": "Sí, señor.",
+  "ref": "Sí, señor."
+ },
+ {
+  "id": 22,
+  "type": "briefing_transmission",
+  "en": "Great. Let's get this over with.",
+  "tr": "Estupendo. Acabemos con esto de una vez.",
+  "ref": "Estupendo. Acabemos con esto."
+ },
+ {
+  "id": 23,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 24,
+  "type": "briefing_objectives",
+  "en": "- Bring Raynor, and at least 8 SCVs and 4 Dropships \n  to Norad II before it is destroyed.",
+  "tr": "- Llevar a Raynor, al menos 8 VCE y 4 naves de evacuación \n    al Norad II antes de que sea destruido.",
+  "ref": "TERRAN 6: \"NORAD II\"\n- Proteger el crucero de batalla Norad II.\n- Llevar a Raynor y a 2 naves de evacuación\n  hasta el Norad II."
+ },
+ {
+  "id": 27,
+  "type": "transmission",
+  "en": "          RAYNOR\n               If we're doin' this, we'd better hurry. That \n               ship won't last long against those Zerg.",
+  "tr": "RAYNOR\nSi vamos a hacerlo, mejor que nos demos prisa. Esa nave no aguantará mucho contra los zerg.",
+  "ref": "RAYNOR\nSi vamos a hacerlo, mejor que nos demos prisa. Esa nave no aguantará mucho contra los zerg."
+ },
+ {
+  "id": 30,
+  "type": "text",
+  "en": "          Raynor has been killed.",
+  "tr": "          Raynor ha muerto.",
+  "ref": "     Raynor ha muerto."
+ },
+ {
+  "id": 31,
+  "type": "text",
+  "en": "          Norad II has been destroyed.",
+  "tr": "          El Norad II ha sido destruido.",
+  "ref": "     Norad II ha sido destruido."
+ },
+ {
+  "id": 32,
+  "type": "transmission",
+  "en": "          DUKE\n               You're about the last folks I expected to\n               show up. What's your angle here, Mengsk?",
+  "tr": "DUKE\nSois los últimos que esperaba ver aparecer. ¿Qué tramáis, Mengsk?",
+  "ref": "DUKE\nSois los últimos de quienes esperaba recibir ayuda. ¿Qué tramáis, Mengsk?"
+ },
+ {
+  "id": 33,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Our angle? I'll give you an angle, you slimy\n               Confederate piece of -",
+  "tr": "RAYNOR\n¿Que qué tramamos? Te voy a dar yo a ti trama, confederado hijo de...",
+  "ref": "RAYNOR\n¿Que qué tramamos? Te voy a dar yo a ti trama, confederado hijo de..."
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "          DUKE\n               Your point?",
+  "tr": "DUKE\nVe al grano.",
+  "ref": "DUKE\nVe al grano..."
+ },
+ {
+  "id": 36,
+  "type": "transmission",
+  "en": "          MENGSK\n               I'm giving you a choice.\n               You can return to the Confederacy and\n               lose, or you can join us and help save our\n               entire race from being overrun by the Zerg. I\n               don't think it's a difficult decision.",
+  "tr": "MENGSK\nLe planteo una elección: puede volver a la Confederación y perder, o unirse a nosotros y ayudar a salvar a toda nuestra raza de ser arrasada por los zerg. No creo que sea una decisión difícil.",
+  "ref": "MENGSK\nLe planteo una elección: volver a la Confederación y sucumbir, o unirse a nosotros y salvar a nuestra raza de la aniquilación zerg. No creo que sea una elección difícil."
+ },
+ {
+  "id": 37,
+  "type": "transmission",
+  "en": "               DUKE\n                    Join forces? With you? I'm a general, for \n                    God's sake!",
+  "tr": "DUKE\n¿Unir fuerzas? ¿Con vosotros? ¡Soy un general, por el amor de Dios!",
+  "ref": "DUKE\n¿Unir fuerzas? ¿Con vosotros? ¡Soy un general, por el amor de dios!"
+ },
+ {
+  "id": 38,
+  "type": "transmission",
+  "en": "          MENGSK\n               A general without an army. I'm offering\n               you a position in my cabinet, not just some \n               backwater post. Don't test my patience,\n               Edmund.",
+  "tr": "MENGSK\nUn general sin ejército. Le ofrezco un puesto en mi gabinete, y no un simple destino en una avanzadilla remota. No ponga a prueba mi paciencia, Edmund.",
+  "ref": "MENGSK\nUn general sin ejército. Conmigo, tendría un puesto en mi gabinete, y no en una avanzadilla remota. No ponga a prueba mi paciencia, Edmund."
+ },
+ {
+  "id": 39,
+  "type": "transmission",
+  "en": "               DUKE\n                    All right, Mengsk. You've got a deal.",
+  "tr": "DUKE\nMuy bien, Mengsk. Trato hecho.",
+  "ref": "DUKE\nMuy bien, Mengsk. Trato hecho."
+ },
+ {
+  "id": 40,
+  "type": "transmission",
+  "en": "               MENGSK\n                    You've made the right choice, General \n                    Duke.",
+  "tr": "MENGSK\nHa elegido lo correcto, general Duke.",
+  "ref": "MENGSK\nHa elegido lo correcto, general Duke."
+ },
+ {
+  "id": 41,
+  "type": "transmission",
+  "en": "          RAYNOR\n               I can't believe you're really going to trust\n               this snake!",
+  "tr": "RAYNOR\n¡No me puedo creer que vayas a fiarte de esta serpiente!",
+  "ref": "RAYNOR\n¡No me puedo creer que vayas a confiar en esa víbora!"
+ },
+ {
+  "id": 42,
+  "type": "transmission",
+  "en": "          MENGSK\n               Don't worry, Jim. He's our snake now.",
+  "tr": "MENGSK\nNo te preocupes, Jim. Ahora es nuestra serpiente.",
+  "ref": "MENGSK\nNo te preocupes, Jim. Lo tenemos en la palma de la mano."
+ },
+ {
+  "id": 80,
+  "type": "transmission",
+  "en": "          INFESTED TERRAN\n               YOU'RE TOO LATE!",
+  "tr": "TERRAN INFESTADO\n¡LLEGÁIS DEMASIADO TARDE!"
+ },
+ {
+  "id": 81,
+  "type": "transmission",
+  "en": "          INFESTED TERRAN\n               WE SEE ALL. YOU WILL TOO.",
+  "tr": "TERRAN INFESTADO\nLO VEMOS TODO. TÚ TAMBIÉN LO VERÁS."
+ },
+ {
+  "id": 82,
+  "type": "transmission",
+  "en": "          INFESTED TERRAN\n               JOIN US.",
+  "tr": "TERRAN INFESTADO\nÚNETE A NOSOTROS."
+ },
+ {
+  "id": 86,
+  "type": "transmission",
+  "en": "          INFESTED TERRAN\n               PLEASE... KILL ME.",
+  "tr": "TERRAN INFESTADO\nPOR FAVOR... MÁTAME."
+ },
+ {
+  "id": 89,
+  "type": "transmission",
+  "en": "          MENGSK\n               Jim, enough! I'll handle this. The\n               Confederacy is falling apart, Duke. Its\n               colonies are in open revolt. The Zerg are\n               rampaging unchecked. What would have\n               happened here today if we hadn't shown\n               up?",
+  "tr": "MENGSK\nJim, ¡basta! Yo me ocupo. La Confederación se desmorona, Duke. Sus colonias están en abierta revuelta. Los zerg arrasan sin control. ¿Qué habría pasado hoy aquí si no hubiéramos aparecido?"
+ },
+ {
+  "id": 124,
+  "type": "transmission",
+  "en": "                              \u0004Destroying several Zerg clusters seems to have weakened \n                              \u0004them enough to be less of a threat in a future encounter...",
+  "tr": "                              \u0004Destruir varios grupos zerg parece haberlos debilitado lo\n                              \u0004bastante como para que sean menos peligrosos en un futuro encuentro..."
+ }
+]

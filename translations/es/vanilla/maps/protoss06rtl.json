@@ -1,0 +1,216 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Protoss 06",
+  "tr": "Protoss 06",
+  "ref": "Protoss 06"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Rescue Zeratul.",
+  "tr": "Rescata a Zeratul.",
+  "ref": "Rescue Zeratul."
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Terran Survivors",
+  "tr": "Supervivientes terran",
+  "ref": "Supervivientes terran"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 14,
+  "type": "transmission",
+  "en": "          TERRAN MARINE\n                 What was that?",
+  "tr": "SOLDADO TERRAN\n¿Qué ha sido eso?",
+  "ref": "SOLDADO TERRAN\n¿Qué ha sido eso?"
+ },
+ {
+  "id": 35,
+  "type": "briefing_objectives",
+  "en": "- Rescue Zeratul.\n- Tassadar must survive.\n ",
+  "tr": "- Rescatar a Zeratul.\n- Tassadar debe sobrevivir.\n ",
+  "ref": "- Rescatar a Zeratul.\n- Tassadar debe sobrevivir."
+ },
+ {
+  "id": 36,
+  "type": "briefing_transmission",
+  "en": "Executor, I sense that Zeratul and his brethren are close by. But I have been unable to make contact with them. I fear they may be in grave danger. We must scour this area immediately and find the Dark Templar, lest they be overcome by the Zerg.",
+  "tr": "Ejecutor, percibo a Zeratul y a sus hermanos cerca, pero me es imposible contactar con ellos. Temo que estén en grave peligro. Deberíamos explorar la zona de inmediato y encontrar a los templarios tétricos, antes de que sucumban ante los zerg.",
+  "ref": "Ejecutor, percibo a Zeratul y a sus hermanos cerca, pero me es imposible contactar con ellos. Temo que estén en grave peligro. Deberíamos explorar la zona de inmediato y encontrar a los templarios tétricos, antes de que sucumban ante los zerg."
+ },
+ {
+  "id": 37,
+  "type": "briefing_transmission",
+  "en": "That won't be easy, man. That's Kerrigan down there leading those Zerg. She won't let us go without a fight.",
+  "tr": "No será sencillo, tío. Es Kerrigan la que está al mando de los zerg ahí abajo. No dejará que nos vayamos de rositas.",
+  "ref": "No será sencillo, tío. Es Kerrigan la que está al mando de los zerg ahí abajo. No dejará que nos vayamos de rositas."
+ },
+ {
+  "id": 38,
+  "type": "briefing_transmission",
+  "en": "I know, my friend. With all due respect to you, and to the feelings you once had for her, you must know that I will not hesitate to destroy her should she pose a threat to us. Nothing shall prevent me from delivering the Dark Templar to Aiur.\n\nNothing.",
+  "tr": "Lo sé, amigo. Mas, pese a que respeto los sentimientos que una vez albergaste por ella, debes saber que no dudaré en destruirla si supone una amenaza para nosotros. Nada me impedirá llevar a los templarios tétricos hasta Aiur.\n\nNada.",
+  "ref": "Lo sé, amigo. Mas, pese a que respeto los sentimientos que una vez albergaste por ella, debes saber que no dudaré en destruirla si supone una amenaza para nosotros. Nada me impedirá llevar a los templarios tétricos hasta Aiur."
+ },
+ {
+  "id": 39,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 41,
+  "type": "transmission",
+  "en": "          TERRAN MARINE\n                 Did you hear that?",
+  "tr": "SOLDADO TERRAN\n¿Qué es ese ruido?",
+  "ref": "SOLDADO TERRAN\n¿Qué es ese ruido?"
+ },
+ {
+  "id": 42,
+  "type": "text",
+  "en": "          Security Doors unlocked.",
+  "tr": "          Puertas de seguridad abiertas.",
+  "ref": "     Puertas de seguridad abiertas."
+ },
+ {
+  "id": 43,
+  "type": "text",
+  "en": "          Opening cell doors.",
+  "tr": "          Abriendo puertas de celda.",
+  "ref": "     Abriendo puertas de celda."
+ },
+ {
+  "id": 48,
+  "type": "transmission",
+  "en": "          TASSADAR\n               Greetings, Dark One. I have come to bring you home. ",
+  "tr": "TASSADAR\nSaludos, prelado tétrico. He venido a llevarte a casa.",
+  "ref": "TASSADAR\nSaludos, prelado tétrico. He venido a llevarte a casa."
+ },
+ {
+  "id": 50,
+  "type": "transmission",
+  "en": "          TASSADAR\n               Outcasts though you may be, it is your vision and courage that may \n               yet save our Homeworld from the Swarm. I beg of you, Zeratul, \n               return with us to Aiur. Though they are petty, and have, in ignorance\n               cursed your kind for generations... help me save our people.",
+  "tr": "TASSADAR\nProscritos o no, vuestra visión y coraje son lo único que, quizás, pueda salvar nuestro hogar del Enjambre. Te lo ruego, Zeratul, regresa con nosotros a Aiur. Aunque, en su ignorancia, los nuestros hayan maldecido a tu casta durante generaciones... Ayúdame a salvar a nuestro pueblo.",
+  "ref": "TASSADAR\nProscritos o no, vuestra visión y coraje son lo único que, quizás, pueda salvar nuestro hogar del Enjambre. Te lo ruego, Zeratul, regresa con nosotros a Aiur. Aunque, en su ignorancia, los nuestros hayan maldecido a tu casta durante generaciones... Ayúdame a salvar a nuestro pueblo."
+ },
+ {
+  "id": 52,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Since our banishment long ago, we have never failed in our\n               responsibility to Aiur. Though it shall cause us great pain to see our\n               homeland once more, we shall return with you, Tassadar. We will \n               do what we can.",
+  "tr": "ZERATUL\nJamás, incluso a pesar de nuestro largo destierro, hemos faltado a nuestro deber para con Aiur. Y a pesar del dolor que el ver de nuevo nuestra tierra pueda provocarnos, volveremos contigo, Tassadar. Haremos cuanto podamos.",
+  "ref": "ZERATUL\nJamás, incluso a pesar de nuestro largo destierro, hemos faltado a nuestro deber para con Aiur. Y a pesar del dolor que el ver de nuevo nuestra tierra pueda provocarnos, volveremos contigo, Tassadar. Haremos cuanto podamos."
+ },
+ {
+  "id": 53,
+  "type": "text",
+  "en": "          This door is locked.",
+  "tr": "          La puerta está cerrada.",
+  "ref": "     La puerta está cerrada."
+ },
+ {
+  "id": 55,
+  "type": "objectives",
+  "en": "PROTOSS 6: \"INTO THE DARKNESS\"\n- Rescue Zeratul.\n- Tassadar must survive.",
+  "tr": "PROTOSS 6: \"OSCURIDAD\"\n- Rescatar a Zeratul.\n- Tassadar debe sobrevivir.",
+  "ref": "PROTOSS 6: \"OSCURIDAD\"\n- Rescatar a Zeratul.\n- Tassadar debe sobrevivir."
+ },
+ {
+  "id": 75,
+  "type": "text",
+  "en": "          Tassadar has been killed.",
+  "tr": "          Tassadar ha muerto.",
+  "ref": "     Tassadar ha muerto."
+ },
+ {
+  "id": 80,
+  "type": "text",
+  "en": "          This door is locked.",
+  "tr": "          La puerta está cerrada.",
+  "ref": "     La puerta está cerrada."
+ },
+ {
+  "id": 85,
+  "type": "transmission",
+  "en": "          TERRAN MARINE\n                 Mind if we tag along?",
+  "tr": "SOLDADO TERRAN\n¿Podemos ir contigo?",
+  "ref": "SOLDADO TERRAN\n¿Podemos ir contigo?"
+ },
+ {
+  "id": 111,
+  "type": "unit_name",
+  "en": "Fortified Probe",
+  "tr": "Sonda fortificada"
+ },
+ {
+  "id": 112,
+  "type": "unit_name",
+  "en": "Light Crystal",
+  "tr": "Cristal de luz"
+ },
+ {
+  "id": 130,
+  "type": "transmission",
+  "en": "          TERRAN MARINE\n                Oh my god... He's whacked.",
+  "tr": "SOLDADO TERRAN\nPor Dios... Está como una cabra."
+ },
+ {
+  "id": 133,
+  "type": "transmission",
+  "en": "          TERRAN GHOST\n                 Ghost reporting.",
+  "tr": "FANTASMA TERRAN\nFantasma presentándose."
+ },
+ {
+  "id": 148,
+  "type": "transmission",
+  "en": "          TERRAN MARINE\n                 We're trapped in here, surrounded by hostiles. Requesting immediate backup!",
+  "tr": "SOLDADO TERRAN\nEstamos atrapados aquí dentro, rodeados de hostiles. ¡Solicitamos refuerzos de inmediato!"
+ },
+ {
+  "id": 176,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar."
+ },
+ {
+  "id": 231,
+  "type": "transmission",
+  "en": "                              \u001f Nearby units healed!",
+  "tr": "                              \u001f ¡Unidades cercanas curadas!"
+ },
+ {
+  "id": 232,
+  "type": "unit_name",
+  "en": "Heal Pack",
+  "tr": "Paquete de curación"
+ },
+ {
+  "id": 233,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Greetings to you mighty Tassadar. I knew that you would\n               not forsake us. For in the time that you have spent with us,\n               you have learned to value our ways and our methods. You \n               have learned to channel our dark power as well as that of \n               your masters; thus, you alone have found completeness \n               beyond the scope of the Khala. But I fear that the Conclave,\n               in its pride, could never bring itself to welcome outcasts such as\n               we.",
+  "tr": "ZERATUL\nSaludos, poderoso Tassadar. Sabía que no nos abandonarías. Pues en el tiempo que has pasado con nosotros has aprendido a valorar nuestras costumbres y nuestros métodos. Has aprendido a canalizar nuestro poder tétrico igual que el de tus maestros; así, tú solo has hallado una plenitud que va más allá del Khala. Pero temo que el Cónclave, en su orgullo, jamás podría acoger a proscritos como nosotros."
+ },
+ {
+  "id": 238,
+  "type": "unit_name",
+  "en": "Terran Machinery",
+  "tr": "Maquinaria terran"
+ }
+]

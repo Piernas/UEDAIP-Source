@@ -1,0 +1,302 @@
+[
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "P7) Homeland",
+  "tr": "P7) Hogar",
+  "ref": "P7) Homeland"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "Upon your return to Aiur, you are greeted by Praetor Fenix - now a Dragoon - who let's you know you must hide Zeratul to protect him from the Conclave.",
+  "tr": "A tu regreso a Aiur, te recibe el pretor Fénix, ahora convertido en dragón, que te advierte de que debes ocultar a Zeratul para protegerlo del Cónclave.",
+  "ref": "Upon your return to Aiur, you are greeted by Praetor Fenix - now a Dragoon - who let's you know you must hide Zeratul to protect him from the Conclave."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4",
+  "ref": "Fuerza 4"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "Flota del Ejecutor"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Vanguard of Aiur",
+  "tr": "Vanguardia de Aiur",
+  "ref": "Vanguardia de Aiur"
+ },
+ {
+  "id": 9,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar.",
+  "ref": "Vanguardia de Aiur"
+ },
+ {
+  "id": 14,
+  "type": "transmission",
+  "en": "          ALDARIS\n               Executor, you and the traitor Tassadar are \n               to cease your resistance and surrender \n               yourselves to the judgment of the Conclave. \n               We will take the outlaw, Zeratul, into \n               custody and deal with him as is written by \n               the Khala's law.",
+  "tr": "ALDARIS\nEjecutor, tú y el traidor Tassadar debéis cesar toda resistencia y someteros al juicio del Cónclave. Pondremos al forajido, Zeratul, bajo custodia y lo trataremos según dictan las leyes del Khala.",
+  "ref": "ALDARIS\nEjecutor, tú y el traidor Tassadar debéis cesar toda resistencia y someteros al juicio del Cónclave. Pondremos al forajido, Zeratul, bajo custodia y lo trataremos según dictan las leyes del Khala."
+ },
+ {
+  "id": 15,
+  "type": "transmission",
+  "en": "          TASSADAR\n               Flee back to your masters Aldaris, and \n               huddle with them in darkness! For your \n               actions shall set us all unto the Zerg!",
+  "tr": "TASSADAR\n¡Regresa con tus amos, Aldaris, y ocultaos al abrigo de las sombras, pues vuestras acciones precipitarán nuestra caída ante los zerg!",
+  "ref": "TASSADAR\n¡Regresa con tus amos, Aldaris, y ocultaos al abrigo de las sombras, pues vuestras acciones precipitarán nuestra caída ante los zerg!"
+ },
+ {
+  "id": 17,
+  "type": "briefing_transmission",
+  "en": "Greetings Executor! And greetings to you, Tassadar. I am overjoyed to see you both return home in this dark hour. The Zerg have redoubled their efforts, and it seems-",
+  "tr": "¡Saludos, Ejecutor! ¡Y saludos a ti, Tassadar! Me embarga la alegría de ver que ambos volvéis a casa en estos oscuros tiempos. Los zerg han redoblado sus esfuerzos, y parece que...",
+  "ref": "¡Saludos, Ejecutor! ¡Y saludos a ti, Tassadar! Me embarga la alegría de ver que ambos volvéis a casa en estos oscuros tiempos. Los zerg han redoblado sus esfuerzos, y parece que..."
+ },
+ {
+  "id": 18,
+  "type": "transmission",
+  "en": "          TASSADAR\n               Executor! Aldaris! This madness must stop!\n               The sight of my brethren slaughtering one \n               another is more than I can stand. Though I\n               fear you would doom us all, Aldaris, I \n               surrender myself to the Conclave. En Taro\n               Adun, Executor. Don't give up the fight!",
+  "tr": "TASSADAR\n¡Ejecutor! ¡Aldaris! ¡Debemos detener esta locura! No soporto ver a mis hermanos luchando unos contra otros. Aldaris, aunque me temo que tus acciones supondrán nuestra ruina, me someteré al juicio del Cónclave. En Taro Adun, Ejecutor. ¡No te rindas!",
+  "ref": "TASSADAR\n¡Ejecutor! ¡Aldaris! ¡Debemos detener esta locura! No soporto ver a mis hermanos luchando unos contra otros. Aldaris, aunque me temo que tus acciones supondrán nuestra ruina, me someteré al juicio del Cónclave. En Taro Adun, Ejecutor. ¡No te rindas!"
+ },
+ {
+  "id": 25,
+  "type": "transmission",
+  "en": "          ALDARIS\n               Tassadar of the Templar, by your actions you have severed \n               yourself from the mercy of your brethren. You refused to destroy the \n               Terran worlds as was commanded. You have questioned time and \n               time again, the sacred will of the Conclave. And you have\n               abandoned your Homeworld in its darkest hour. Most grievous of all\n               is that you have allied yourself with the blasphemous Dark Ones, \n               and learned to utilize their profane powers in tandem with our own! \n               What say you, oh fallen Templar?",
+  "tr": "ALDARIS\nTassadar de los templarios, tus acciones te hacen indigno de la misericordia de tus hermanos: te has negado a destruir los mundos terran, como se te ordenó; has cuestionado una y otra vez la sagrada voluntad del Cónclave; y has abandonado tu hogar en esta hora aciaga. Pero lo peor de todo es que te has aliado con los herejes tétricos, ¡y has aprendido a utilizar sus profanos poderes junto con los nuestros! ¿Tienes algo que decir, templario caído?",
+  "ref": "ALDARIS\nTassadar de los templarios, tus acciones te hacen indigno de la misericordia de tus hermanos: te has negado a destruir los mundos terran, como se te ordenó; has cuestionado una y otra vez la sagrada voluntad del Cónclave; y has abandonado tu hogar en esta hora aciaga. Pero lo peor de todo es que te has aliado con los herejes tétricos, ¡y has aprendido a utilizar sus profanos poderes junto con los nuestros! ¿Tienes algo que decir, templario caído?"
+ },
+ {
+  "id": 28,
+  "type": "transmission",
+  "en": "          TASSADAR\n               Aldaris, I submit myself to the Conclave's judgment. But know this, \n               given the same choices again, I would surely have made them. I \n               have sacrificed all that our world might live. I have sullied my honor, \n               I have discarded my rank and standing, and I have even broken \n               our own most ancient traditions. But never think that I would, for \n               one moment, regret my actions. For I am Templar, and above all \n               else, I have sworn to Protect our Homeworld 'till the end.",
+  "tr": "TASSADAR\nAldaris, me someteré al juicio del Cónclave; pero debes saber que, si pudiera volver a elegir, haría otra vez lo mismo. Lo he sacrificado todo por mi pueblo. He mancillado mi honor, he renunciado a mi rango y posición, y hasta he roto nuestras más antiguas tradiciones. Pero no cometas el error de asumir que me arrepiento de mis acciones. Por encima de todo, soy un templario, y juré proteger nuestro hogar hasta el final.",
+  "ref": "TASSADAR\nAldaris, me someteré al juicio del Cónclave; pero debes saber que, si pudiera volver a elegir, haría otra vez lo mismo. Lo he sacrificado todo por mi pueblo. He mancillado mi honor, he renunciado a mi rango y posición, y hasta he roto nuestras más antiguas tradiciones. Pero no cometas el error de asumir que me arrepiento de mis acciones. Por encima de todo, soy un templario, y juré proteger nuestro hogar hasta el final."
+ },
+ {
+  "id": 29,
+  "type": "briefing_transmission",
+  "en": "Fenix? It can't be! The Executor told me of how you fell before the Zerg. How is it that you live and breathe?",
+  "tr": "¿Fénix? ¡No puede ser! El Ejecutor me dijo que sucumbiste ante los zerg. ¿Cómo es posible que hayas sobrevivido?",
+  "ref": "¿Fénix? ¡No puede ser! El Ejecutor me dijo que sucumbiste ante los zerg. ¿Cómo es posible que hayas sobrevivido?"
+ },
+ {
+  "id": 31,
+  "type": "briefing_transmission",
+  "en": "Ha hah... Well, after my unfortunate defeat, my ruined body was recovered by our brethren. I now reside within the cold, robotic shell of a Dragoon.",
+  "tr": "¡Ja, ja! Tras mi desgraciada derrota, nuestros hermanos recuperaron mi mutilado cuerpo. Ahora resido en el frío y robótico armazón de un dragón.",
+  "ref": "¡Ja, ja! Tras mi desgraciada derrota, nuestros hermanos recuperaron mi mutilado cuerpo. Ahora resido en el frío y robótico armazón de un dragón."
+ },
+ {
+  "id": 32,
+  "type": "briefing_transmission",
+  "en": "Old friend-would that this never came to pass...",
+  "tr": "Viejo amigo... ¡Ojalá esto nunca hubiera pasado!",
+  "ref": "Viejo amigo... ¡Ojalá esto nunca hubiera pasado!"
+ },
+ {
+  "id": 33,
+  "type": "briefing_transmission",
+  "en": "Nonsense! There is no shame in defeat so long as the spirit is unconquered, and I am still able to serve Aiur to a degree. But enough of this.",
+  "tr": "¡Tonterías! No hay deshonra en la derrota si el espíritu permanece inquebrantable. Además, aún puedo servir a Aiur, hasta cierto punto. Pero basta de palabrería.",
+  "ref": "¡Tonterías! No hay deshonra en la derrota si el espíritu permanece inquebrantable. Además, aún puedo servir a Aiur, hasta cierto punto. Pero basta de palabrería."
+ },
+ {
+  "id": 34,
+  "type": "briefing_transmission",
+  "en": "There is much you both need to know. You have been branded as traitors by Aldaris and the Conclave. Even now they seek to arrest you and execute the Dark Templar, Zeratul.",
+  "tr": "Hay mucho que contar. Ambos habéis sido acusados de traición por Aldaris y el Cónclave. En estos momentos, pretenden arrestaros y ejecutar al templario tétrico, Zeratul.",
+  "ref": "Hay mucho que contar. Ambos habéis sido acusados de traición por Aldaris y el Cónclave. En estos momentos, pretende arrestaros y ejecutar al templario tétrico, Zeratul."
+ },
+ {
+  "id": 36,
+  "type": "briefing_transmission",
+  "en": "I never believed that they would go so far. In the face of total annihilation they still cling to their failing traditions!",
+  "tr": "Jamás pensé que irían tan lejos. ¡Aun a las puertas de la aniquilación total, se siguen aferrando a sus decadentes tradiciones!",
+  "ref": "Jamás pensé que irían tan lejos. ¡Aun a las puertas de la aniquilación total, se siguen aferrando a sus decadentes tradiciones!"
+ },
+ {
+  "id": 37,
+  "type": "briefing_transmission",
+  "en": "Yes, and that makes them all the more dangerous. They hunt you even now, Tassadar. And though I damn myself by doing so, I shall stand by you till the end.",
+  "tr": "Así es, y eso los hace aún más peligrosos. Tassadar, te están buscando. Y, aun a riesgo de condenarme por hacerlo, te prestaré mi apoyo hasta el final.",
+  "ref": "Así es, y eso los hace aún más peligrosos. Tassadar, te están buscando. Y, aun a riesgo de condenarme por hacerlo, te prestaré mi apoyo hasta el final."
+ },
+ {
+  "id": 38,
+  "type": "briefing_transmission",
+  "en": "En Taro Adun, noble Fenix. Executor, it seems that if our world is to live, we must protect the Dark Templar from our own brethren. Although it pains me greatly, not even the Conclave shall stand in our way.",
+  "tr": "En Taro Adun, noble Fénix. Ejecutor, parece que, si queremos que nuestro mundo sobreviva, tendremos que proteger a los templarios tétricos de nuestros propios hermanos. Aunque me duele en el alma, ni siquiera el Cónclave se interpondrá en nuestro camino.",
+  "ref": "En Taro Adun, noble Fénix. Ejecutor, parece que, si queremos que nuestro mundo sobreviva, tendremos que combatir a nuestros hermanos para proteger a los templarios tétricos. Ni el Cónclave se interpondrá en nuestro camino."
+ },
+ {
+  "id": 39,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 41,
+  "type": "objectives",
+  "en": "PROTOSS 7: \"HOMELAND\"\n- Destroy all Conclave Nexii \n- Fenix, Zeratul and Tassadar must survive.\nBONUS OBJECTIVES:\n- Secure Blazer alliance by keeping ground units near the Temple with no significant enemy presence\n- Secure Aegis control by keeping 4 Probes around its control interface\n- Protect the Furinax from the Conclave",
+  "tr": "PROTOSS 7: \"TIERRA NATAL\"\n- Destruir todos los nexos del Cónclave.\n- Fénix, Zeratul y Tassadar deben sobrevivir.\nOBJETIVOS ADICIONALES:\n- Asegurar la alianza de los Blazer manteniendo unidades terrestres cerca del templo sin presencia enemiga significativa.\n- Asegurar el control de Aegis manteniendo 4 sondas alrededor de su interfaz de control.\n- Proteger a los Furinax del Cónclave.",
+  "ref": "     Fénix ha muerto."
+ },
+ {
+  "id": 43,
+  "type": "text",
+  "en": "          \u0004Zeratul has been slain. Shakuras mourns this day.",
+  "tr": "          \u0004Zeratul ha caído. Shakuras llora este día.",
+  "ref": "     Tassadar ha muerto."
+ },
+ {
+  "id": 44,
+  "type": "text",
+  "en": "         \u0004 Tassadar has fallen. All hope is lost.",
+  "tr": "         \u0004 Tassadar ha caído. Toda esperanza está perdida.",
+  "ref": "     Zeratul ha muerto."
+ },
+ {
+  "id": 46,
+  "type": "text",
+  "en": "Blazer alliance secured (Debug)",
+  "tr": "Alianza con los Blazer asegurada (depuración)"
+ },
+ {
+  "id": 65,
+  "type": "text",
+  "en": "ConditionBlazerSetTrace(Debug)",
+  "tr": "ConditionBlazerSetTrace(Debug)"
+ },
+ {
+  "id": 67,
+  "type": "unit_name",
+  "en": "Blazer Temple of War",
+  "tr": "Templo de guerra Blazer"
+ },
+ {
+  "id": 70,
+  "type": "force",
+  "en": "Aiur Tribes",
+  "tr": "Tribus de Aiur"
+ },
+ {
+  "id": 88,
+  "type": "text",
+  "en": "\u0004Aegis swapped hands too many times.\n\u0004It cannot be recaptured again by either side.",
+  "tr": "\u0004Aegis ha cambiado de manos demasiadas veces.\n\u0004Ninguno de los dos bandos puede volver a capturarlo."
+ },
+ {
+  "id": 96,
+  "type": "unit_name",
+  "en": "Aegis Mainframe",
+  "tr": "Unidad central Aegis"
+ },
+ {
+  "id": 119,
+  "type": "text",
+  "en": "\u0004Aegis is contested! The system will be hostile to both us and the Conclave until\n\u0004we can retake it.",
+  "tr": "\u0004¡Aegis está en disputa! El sistema será hostil tanto con nosotros como con el Cónclave hasta que\n\u0004lo recuperemos."
+ },
+ {
+  "id": 120,
+  "type": "text",
+  "en": "\u0004We have lost control over Aegis! The system will now be hostile to our Templar.",
+  "tr": "\u0004¡Hemos perdido el control de Aegis! El sistema será ahora hostil con nuestros templarios."
+ },
+ {
+  "id": 121,
+  "type": "text",
+  "en": "\u0004The Blazer Tribe recognizes our cause, and will now fight alongside us against \n\u0004the Conclave oppressors.",
+  "tr": "\u0004La tribu Blazer reconoce nuestra causa y combatirá ahora a nuestro lado contra\n\u0004los opresores del Cónclave."
+ },
+ {
+  "id": 133,
+  "type": "transmission",
+  "en": "          HINT\n               The Blazer tribe will offer their loyalty to the first Tribe whose warriors can\n               hold their Temple without suffering any loses for a period of time.",
+  "tr": "CONSEJO\nLa tribu Blazer ofrecerá su lealtad a la primera tribu cuyos guerreros logren mantener su templo sin sufrir bajas durante un tiempo."
+ },
+ {
+  "id": 134,
+  "type": "text",
+  "en": "\u0004All Aegis installations are destroyed. Control interface disabled.",
+  "tr": "\u0004Todas las instalaciones de Aegis han sido destruidas. Interfaz de control desactivada."
+ },
+ {
+  "id": 135,
+  "type": "text",
+  "en": "\u0004Our Warriors gained control over Aegis!\n\u0004Its robotic defences will now serve us.",
+  "tr": "\u0004¡Nuestros guerreros han tomado el control de Aegis!\n\u0004Sus defensas robóticas nos servirán ahora."
+ },
+ {
+  "id": 136,
+  "type": "text",
+  "en": "\u0004The foolish Blazer Tribe are now but lackeys of the Conclave. We cannot help\n\u0004them anymore.",
+  "tr": "\u0004La necia tribu Blazer no es ya más que lacaya del Cónclave. No podemos\n\u0004ayudarla más."
+ },
+ {
+  "id": 137,
+  "type": "text",
+  "en": "\u0004The pathetic Furinax abandon our cause and now fight alongside the damned Conclave.",
+  "tr": "\u0004Los patéticos Furinax abandonan nuestra causa y combaten ahora junto al maldito Cónclave."
+ },
+ {
+  "id": 141,
+  "type": "text",
+  "en": "          \u0004Fenix has been killed, never to rise again.",
+  "tr": "          \u0004Fénix ha caído, para no volver a levantarse jamás."
+ },
+ {
+  "id": 144,
+  "type": "briefing_objectives",
+  "en": "- Destroy all Conclave Nexii\n- Fenix, Zeratul and Tassadar must \n  survive.",
+  "tr": "- Destruir todos los nexos del Cónclave.\n- Fénix, Zeratul y Tassadar deben \n  sobrevivir."
+ },
+ {
+  "id": 151,
+  "type": "transmission",
+  "en": "          HINT\n               Locate a central hub of the Aegis robotic defense systems \n               and keep four Probes in its vicinity before the Conclave does,\n               to secure its use for your Templar.",
+  "tr": "CONSEJO\nLocaliza un centro de mando de los sistemas de defensa robóticos de Aegis y mantén cuatro sondas en sus inmediaciones antes de que lo haga el Cónclave, para asegurar su uso a tus templarios."
+ },
+ {
+  "id": 152,
+  "type": "unit_name",
+  "en": "Protoss High Templar",
+  "tr": "Alto templario protoss"
+ },
+ {
+  "id": 153,
+  "type": "transmission",
+  "en": "          HINT\n               Disillusioned with Judicators' disregard for the lowest caste, the Furinax\n               are willing to take up arms against their oppressors. They will fight the\n               Conclave as long as their revolt is not pacified.\n               \u0004If Furinax remain allied with Tassadar's forces until the end,\n               \u0004they will appear as an ally in the following map.",
+  "tr": "CONSEJO\nDesencantados con el desprecio de los Judicators hacia la casta más baja, los Furinax están dispuestos a alzarse en armas contra sus opresores. Combatirán al Cónclave mientras su revuelta no sea sofocada.\n\u0004Si los Furinax siguen aliados con las fuerzas de Tassadar hasta el final,\n\u0004aparecerán como aliados en el siguiente mapa."
+ },
+ {
+  "id": 154,
+  "type": "text",
+  "en": "\u0004Aegis is now controlled by the Conclave.",
+  "tr": "\u0004Aegis está ahora controlado por el Cónclave."
+ },
+ {
+  "id": 155,
+  "type": "text",
+  "en": "                    \u0004Two veteran Scouts from Tassadar's Tarsonis fleet join your cause.",
+  "tr": "                    \u0004Dos exploradores veteranos de la flota de Tassadar en Tarsonis se unen a tu causa."
+ },
+ {
+  "id": 156,
+  "type": "text",
+  "en": "                    \u0004A veteran Scout from Tassadar's Tarsonis fleet joins your cause.",
+  "tr": "                    \u0004Un explorador veterano de la flota de Tassadar en Tarsonis se une a tu causa."
+ }
+]

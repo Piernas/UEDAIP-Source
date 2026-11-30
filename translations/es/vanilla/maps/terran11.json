@@ -1,0 +1,267 @@
+[
+ {
+  "id": 1,
+  "type": "text",
+  "en": "          Kerrigan has been killed.",
+  "tr": "          Kerrigan ha muerto.",
+  "ref": "     Kerrigan ha muerto."
+ },
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "T11) New Gettysburg",
+  "tr": "T11) New Gettysburg",
+  "ref": "T11) New Gettysburg"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "Destroy all enemy buildings.",
+  "tr": "Destruye todos los edificios enemigos.",
+  "ref": "Destroy all enemy buildings."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "New Gettysburg Space Port",
+  "tr": "Puerto espacial de New Gettysburg",
+  "ref": "no usado"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Expeditionary Force",
+  "tr": "Fuerza expedicionaria",
+  "ref": "Fuerza expedicionaria."
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Sons of Korhal",
+  "tr": "Hijos de Korhal",
+  "ref": "Hijos de Korhal"
+ },
+ {
+  "id": 10,
+  "type": "transmission",
+  "en": "          ADVISOR\n               Receiving incoming transmission:",
+  "tr": "AYUDANTE\nRecibiendo transmisión entrante:",
+  "ref": "AYUDANTE\nRecibiendo transmisión entrante..."
+ },
+ {
+  "id": 12,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               This is Kerrigan. We've neutralized the \n               Protoss, but there's a wave of Zerg \n               advancing on this position. We need \n               immediate evac.",
+  "tr": "KERRIGAN\nAquí Kerrigan. Hemos neutralizado a los protoss, pero una oleada de zerg avanza hacia esta posición. Necesitamos evacuación inmediata.",
+  "ref": "KERRIGAN\nAquí Kerrigan. Neutralizamos a los protoss, pero los zerg avanzan hacia esta posición. ¡Evacuación! ¡Ahora!"
+ },
+ {
+  "id": 15,
+  "type": "transmission",
+  "en": "          MENGSK\n               Belay that order. We're moving out.",
+  "tr": "MENGSK\nIgnoren esa orden. Nos vamos.",
+  "ref": "MENGSK\nIgnoren esa orden. Nos vamos."
+ },
+ {
+  "id": 18,
+  "type": "transmission",
+  "en": "          RAYNOR\n               What? You're not just gonna leave them?",
+  "tr": "RAYNOR\n¿Qué? ¿No vas a dejarlos tirados sin más?",
+  "ref": "RAYNOR\n¿Qué? ¿Los dejas tirados?"
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          MENGSK\n               All ships prepare to move away from \n               Tarsonis on my mark.",
+  "tr": "MENGSK\nQue todas las naves se alejen de Tarsonis a mi señal.",
+  "ref": "MENGSK\nQue todas las naves se alejen de Tarsonis a mi señal."
+ },
+ {
+  "id": 20,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Uh, boys? How about that evac?",
+  "tr": "KERRIGAN\n¿Eh, chicos? ¿Qué hay de esa evacuación?",
+  "ref": "KERRIGAN\n¡Eh, tíos! ¿Y esa evacuación?"
+ },
+ {
+  "id": 21,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Damn you, Arcturus! Don't do this.",
+  "tr": "RAYNOR\n¡Maldito seas, Arcturus! No lo hagas.",
+  "ref": "RAYNOR\n¡Maldita sea, Arcturus! ¡No lo hagas!"
+ },
+ {
+  "id": 22,
+  "type": "transmission",
+  "en": "          MENGSK\n               It's done. Helmsman, signal the fleet, and \n               take us out of orbit. Now!",
+  "tr": "MENGSK\nEstá hecho. ¡Timonel! Dé la señal a la flota y sáquenos de órbita. ¡Ahora!",
+  "ref": "MENGSK\nEstá hecho. ¡Timonel! Reúna a la flota y sáquenos de órbita. ¡Ahora!"
+ },
+ {
+  "id": 23,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Commander? Jim? What the hell's going on \n               up there-",
+  "tr": "KERRIGAN\n¿Comandante? ¿Jim? ¿Qué demonios pasa ahí arriba...?",
+  "ref": "KERRIGAN\n¿Comandante? ¿Jim? Qué coño pasa ahí arriba..."
+ },
+ {
+  "id": 24,
+  "type": "text",
+  "en": "          The Protoss have managed to warp too many Stargate facilities.",
+  "tr": "          Los protoss han logrado invocar demasiados puertos estelares.",
+  "ref": "- Destruir las fuerzas protoss.\n- Todos los edificios zerg \n  deben sobrevivir.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 25,
+  "type": "briefing_transmission",
+  "en": "I've picked up several dozen Protoss warships descending upon Tarsonis. They seem to be heading on a direct course to the primary Zerg Hive.",
+  "tr": "Hemos registrado la presencia de varias docenas de naves de guerra protoss descendiendo hacia Tarsonis. Parecen dirigirse en rumbo directo a la colmena zerg principal.",
+  "ref": "Hemos registrado la presencia de varias docenas de naves de guerra protoss descendiendo hacia Tarsonis. Parecen dirigirse rumbo a la colmena zerg principal."
+ },
+ {
+  "id": 26,
+  "type": "briefing_transmission",
+  "en": "If they engage the Zerg, the Confederates may escape. Commander, send Lieutenant Kerrigan with a strike force to engage the Protoss. Captain Raynor and General Duke will stay behind with the command ship.",
+  "tr": "Si se enfrentan a los zerg, los confederados podrían escaparse. Comandante, envíe a la teniente Kerrigan con una fuerza de ataque para plantar cara a los protoss. El capitán Raynor y el general Duke se quedarán en la retaguardia con la nave de mando.",
+  "ref": "Si se enfrentan a los zerg, los confederados podrían escaparse. Comandante, envíe a la teniente Kerrigan con un destacamento a luchar contra los protoss. El capitán Raynor y el general Duke se quedarán en la retaguardia con la nave de mando."
+ },
+ {
+  "id": 27,
+  "type": "briefing_transmission",
+  "en": "First you sell out every person on this world to the Zerg, then you ask us to go up against the Protoss? And you're goin' to send Kerrigan down there with no backup?",
+  "tr": "Primero vendes a todos los habitantes de este mundo a los zerg, ¿y ahora nos pides que luchemos contra los protoss? ¿Y encima vas a mandar a Kerrigan ahí abajo sin refuerzos?",
+  "ref": "Primero dejas a la gente de este mundo a merced de los zerg, ¿y ahora nos pides que luchemos contra los protoss? ¿Y encima quieres mandar a Kerrigan ahí abajo sin refuerzos?"
+ },
+ {
+  "id": 28,
+  "type": "briefing_transmission",
+  "en": "I have absolute confidence in Kerrigan's ability to hold off the Protoss.",
+  "tr": "Confío plenamente en la capacidad de Kerrigan para contener a los protoss.",
+  "ref": "Confío plenamente en la habilidad de Kerrigan para luchar contra los protoss."
+ },
+ {
+  "id": 29,
+  "type": "briefing_transmission",
+  "en": "This is bullshit. Kerrigan, are you reading this? ",
+  "tr": "Y una mierda. Kerrigan, ¿estás oyendo esto? ",
+  "ref": "Y una mierda. Kerrigan, ¿estás escuchando eso?"
+ },
+ {
+  "id": 30,
+  "type": "briefing_transmission",
+  "en": "I heard. I'm going down there. Arcturus knows what he's doing. I can't back out on him now.",
+  "tr": "Sí... Y voy a bajar. Arcturus sabe lo que hace. No voy a abandonarlo ahora.",
+  "ref": "Sí... Y voy a bajar. Arcturus sabe lo que hace. Y no voy a abandonarlo ahora."
+ },
+ {
+  "id": 31,
+  "type": "briefing_transmission",
+  "en": "Funny. I never thought of you as anyone's martyr.",
+  "tr": "Curioso... Nunca te había tenido por mártir de nadie.",
+  "ref": "Curioso... Nunca te había tenido por una mártir."
+ },
+ {
+  "id": 32,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Why are you doing this, Kerrigan? Look. I \n               know about your past. I mean, I've heard \n               the rumors. I know you were a part of those \n               experiments with the Zerg; that Mengsk \n               came and saved you, but you don't owe \n               him this! Hell, I've saved your butt\n               plenty of times.",
+  "tr": "RAYNOR\n¿Por qué haces esto, Kerrigan? Escucha, conozco tu pasado. Quiero decir que he oído los rumores. Sé que formabas parte de esos experimentos con los zerg; que Mengsk vino y te rescató. ¡Pero no le debes esto! ¡Joder, yo te he salvado el culo un montón de veces!",
+  "ref": "RAYNOR\n¿Por qué haces esto, Kerrigan? Escucha, conozco tu pasado. Quiero decir que he oído los rumores. Sé que tú formabas parte de esos experimentos con los zerg... y que Mengsk te rescató. ¡Pero no le debes nada! Joder, yo te he salvado el culo cantidad de veces y..."
+ },
+ {
+  "id": 36,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Jimmy, drop the knight-in-shining-armor routine. \n               It suits you sometimes. Just not ... not now. I don't \n               need to be rescued. I know what I'm doing. The \n               Protoss are coming to destroy the entire planet, not \n               just the Zerg. I know that because ... well I just know \n               it. I am a Ghost, remember? Once we've dealt with \n               the Protoss, we can  do something about the Zerg. \n               Arcturus will come around. I know he will.",
+  "tr": "KERRIGAN\nJimmy, deja ya el rollo del caballero andante. Te pega a veces, pero ahora no. No necesito que me rescaten, sé lo que hago. Los protoss vienen a destruir todo el planeta, no solo a los zerg. Lo sé porque... bueno, simplemente lo sé. Soy una fantasma, ¿recuerdas? Cuando nos hayamos ocupado de los protoss, podremos hacer algo con los zerg. Arcturus entrará en razón. Sé que lo hará.",
+  "ref": "KERRIGAN\nJimmy, deja ya el rollo del caballero andante. Reconozco que te pega, pero no es el momento. No necesito que me salven, sé lo que me hago. Los protoss destruirán todo el planeta, no solo a los zerg. Y lo sé porque... bueno, porque lo sé. Soy una fantasma, ¿recuerdas? Cuando acabemos con los protoss, ya veremos qué hacer con los zerg. Arcturus entrará en razón. Sé que lo hará."
+ },
+ {
+  "id": 37,
+  "type": "transmission",
+  "en": "          RAYNOR\n               I hope you're right, darlin'. Good huntin'!",
+  "tr": "RAYNOR\nEspero que tengas razón, muñeca... ¡Buena caza!",
+  "ref": "RAYNOR\nEspero que tengas razón, muñeca... ¡Buena caza!"
+ },
+ {
+  "id": 38,
+  "type": "transmission",
+  "en": "          MARINE\n               All right! Let's wax these critters!",
+  "tr": "SOLDADO\n¡Muy bien! ¡A darle cera a estos bichos!",
+  "ref": "SOLDADO\nMuy bien, ¡a dar cera a esas cosas!"
+ },
+ {
+  "id": 39,
+  "type": "transmission",
+  "en": "          MENGSK\n               Stay cool, Commander. Remember the\n               plan: the Zerg are to remain unharmed.",
+  "tr": "MENGSK\nTranquilo, Comandante. Recuerde el plan: los zerg no deben sufrir daño.",
+  "ref": "MENGSK\nComandante, tranquilo. Recuerde el plan: los zerg no deben sufrir daño."
+ },
+ {
+  "id": 68,
+  "type": "transmission",
+  "en": "          MARINE\n               General. After the Confederates abandoned these dockyards,\n               they left alotta ships unmanned and ripe for the takin'.\n               'Reckon a few trained Marines could man these tin cans.",
+  "tr": "SOLDADO\nGeneral. Después de que los confederados abandonaran estos astilleros, dejaron un montón de naves sin tripulación y listas para llevárselas. Me da que unos cuantos soldados adiestrados podrían manejar estas latas.",
+  "ref": "- Destruir la fuerza invasora protoss.\n- Todos los edificios zerg deben\n  sobrevivir.\n- Kerrigan debe sobrevivir."
+ },
+ {
+  "id": 71,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Protoss force.\n- Do not allow the Zerg to sustain critical damage.\n- Do not allow the Protoss to control a\n  Fleet Beacon and 4 Stargates.",
+  "tr": "- Destruir a la fuerza protoss.\n- No permitir que los zerg sufran daños críticos.\n- No permitir que los protoss controlen una\n    baliza de flota y 4 puertos estelares."
+ },
+ {
+  "id": 92,
+  "type": "leaderboard",
+  "en": "Stargates Controlled",
+  "tr": "Puertos estelares controlados"
+ },
+ {
+  "id": 93,
+  "type": "leaderboard",
+  "en": "Factories",
+  "tr": "Fábricas"
+ },
+ {
+  "id": 95,
+  "type": "text",
+  "en": "          The Zerg colony has sustained critical damage.",
+  "tr": "          La colonia zerg ha sufrido daños críticos."
+ },
+ {
+  "id": 110,
+  "type": "unit_name",
+  "en": "Zerg Pioneer Hatchery",
+  "tr": "Criadero pionero zerg"
+ },
+ {
+  "id": 113,
+  "type": "objectives",
+  "en": "TERRAN 11: \"NEW GETTYSBURG\"\n- Destroy the Protoss force.\n- Do not allow the Zerg to sustain critical damage.\nBONUS: Capture ships with Marines.",
+  "tr": "TERRAN 11: \"NEW GETTYSBURG\"\n- Destruir a la fuerza protoss.\n- No permitir que los zerg sufran daños críticos.\nOBJETIVO ADICIONAL: Capturar naves con soldados."
+ },
+ {
+  "id": 126,
+  "type": "transmission",
+  "en": "                  \u0004Zerg descending on New Gettysburg appear to be weakened from a past encounter.",
+  "tr": "                  \u0004Los zerg que descienden sobre New Gettysburg parecen debilitados por un encuentro anterior."
+ },
+ {
+  "id": 127,
+  "type": "objectives",
+  "en": "TERRAN 11: \"NEW GETTYSBURG\"\n- Destroy the Protoss force.\n- Do not allow the Zerg to sustain critical damage.",
+  "tr": "TERRAN 11: \"NEW GETTYSBURG\"\n- Destruir a la fuerza protoss.\n- No permitir que los zerg sufran daños críticos."
+ }
+]

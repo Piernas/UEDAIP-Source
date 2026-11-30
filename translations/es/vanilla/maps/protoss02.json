@@ -1,0 +1,207 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "P2) Into the Flames",
+  "tr": "P2) Fuego purificador",
+  "ref": "P2) Into the Flames"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Congratulations from Aldaris are interrupted by a surprise message from the exile Tassadar:  Destroy the Cerebrates and the Zerg will fall.",
+  "tr": "Las felicitaciones de Aldaris se ven interrumpidas por un mensaje inesperado del exiliado Tassadar: destruid a los cerebrados y los zerg caerán.",
+  "ref": "Congratulations from Aldaris are interrupted by a surprise message from the exile Tassadar:  Destroy the Cerebrates and the Zerg will fall."
+ },
+ {
+  "id": 3,
+  "type": "text",
+  "en": "          Fenix has been killed.",
+  "tr": "          Fénix ha muerto.",
+  "ref": "     Fénix ha muerto."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "unused",
+  "tr": "Sin usar",
+  "ref": "no usado"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor",
+  "ref": "no usado"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 9,
+  "type": "objectives",
+  "en": "PROTOSS 2: \"INTO THE FLAMES\"\n- Kill the Zerg Cerebrate.\n- Fenix must survive.\n- Fenix cannot lose all Gateways.",
+  "tr": "PROTOSS 2: \"FUEGO PURIFICADOR\"\n- Matar al cerebrado zerg.\n- Fénix debe sobrevivir.\n- Fénix no puede perder todos los accesos.",
+  "ref": "- Distraer a los zerg mientras Fénix\n  se coloca en posición.\n- Matar al cerebrado zerg.\n- Fénix debe sobrevivir."
+ },
+ {
+  "id": 11,
+  "type": "briefing_transmission",
+  "en": "En Taro Adun, Executor. Your defense of Antioch has restored my faith in the Templar caste. I admit that Tassadar's desertion had shaken my faith.",
+  "tr": "En Taro Adun, Ejecutor. Tu defensa de Antioch ha reavivado mi fe en la casta de los templarios. Admito que la deserción de Tassadar me había hecho perder la esperanza.",
+  "ref": "En Taro Adun, Ejecutor. Tu defensa de Antioch ha reavivado mi fe en la casta de los templarios. Admito que la deserción de Tassadar me había hecho perder la esperanza."
+ },
+ {
+  "id": 12,
+  "type": "briefing_transmission",
+  "en": "Indeed, Aldaris? I would hope that the Judicator would put more faith in their Templar brethren.",
+  "tr": "¿Es así, Aldaris? Esperaba que el Judicator tuviera en mejor concepto a sus hermanos templarios...",
+  "ref": "¿Es así, Aldaris? Esperaba que el Judicator tuviera en mejor concepto a sus hermanos templarios..."
+ },
+ {
+  "id": 13,
+  "type": "briefing_transmission",
+  "en": "Tassadar! Where have you been?",
+  "tr": "¿Tassadar? ¿Dónde has estado?",
+  "ref": "¿Tassadar? ¿Dónde has estado?"
+ },
+ {
+  "id": 14,
+  "type": "briefing_transmission",
+  "en": "Be silent, Judicator. There is no time to waste, and I have much to tell you. As you know, the Zerg vanished after the fall of the Terran world of Tarsonis, and though the Conclave bid me return home, I was compelled to remain.",
+  "tr": "Silencio, Judicator. No hay tiempo que perder, y tengo mucho que relatar. Como ya sabes, los zerg desaparecieron tras la caída del mundo terran Tarsonis. Y, aunque el Cónclave me ordenó regresar a casa, me sentí obligado a permanecer allí.",
+  "ref": "Silencio, Judicator. No hay tiempo que perder, y tengo mucho que relatar. Como ya sabes, los zerg desaparecieron tras la caída del mundo terran Tarsonis. Y, aunque el Cónclave me ordenó regresar a casa, me sentí obligado a permanecer allí."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "A powerful psionic call drew my attention to a remote, barren world named Char. Apparently, the call was answered by others as well. For upon Char, I encountered those who were once our brethren - the Dark Templar.",
+  "tr": "Una poderosa señal psiónica atrajo mi atención hacia un mundo árido llamado Char. Al parecer, la llamada también fue escuchada por otros, pues cuando llegué me encontré con aquellos que otrora fueran nuestros hermanos: los templarios tétricos.",
+  "ref": "Una poderosa señal psiónica atrajo mi atención hacia un mundo árido llamado Char. Al parecer, la llamada también fue escuchada por otros, pues cuando llegué me encontré con aquellos que otrora fueran nuestros hermanos: los templarios tétricos."
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "Consorting with the Fallen Ones is heresy!",
+  "tr": "¡Aliarse con los caídos es una herejía!",
+  "ref": "¡Aliarse con los caídos es una herejía!"
+ },
+ {
+  "id": 17,
+  "type": "briefing_transmission",
+  "en": "Enough! Hear me, Executor, for I have learned much from the Dark Templar Prelate, Zeratul.",
+  "tr": "¡Basta! Ejecutor, escúchame, pues mucho he aprendido de Zeratul, el prelado de los templarios tétricos.",
+  "ref": "¡Basta! Ejecutor, escúchame, pues mucho he aprendido de Zeratul, el prelado de los templarios tétricos."
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "The Overmind controls its minions through agents called Cerebrates. Strike down the Cerebrates, and the Swarms will surely fall.",
+  "tr": "La Supermente controla a sus huestes a través de unos agentes llamados \"cerebrados\". Destrúyelos y sus enjambres caerán.",
+  "ref": "La Supermente controla a sus huestes a través de unos agentes llamados \"cerebrados\". Destrúyelos y sus enjambres caerán."
+ },
+ {
+  "id": 23,
+  "type": "briefing_transmission",
+  "en": "Executor, Tassadar may be right. If you can keep the Zerg occupied,  my force may be able to penetrate their perimeter and slay the abomination.",
+  "tr": "Ejecutor, Tassadar puede tener razón. Si mantienes ocupados a los zerg, mis fuerzas podrán penetrar en su perímetro y acabar con la abominación.",
+  "ref": "Ejecutor, Tassadar tiene razón. Si mantienes ocupados a los zerg, mis fuerzas penetrarán en su perímetro y acabarán con la abominación."
+ },
+ {
+  "id": 24,
+  "type": "briefing_transmission",
+  "en": "I pray we can trust you, Tassadar. Already I can sense the taint of the Fallen Ones' influence on your mind. You must return to Aiur at once!",
+  "tr": "Rezo porque podamos confiar en ti, Tassadar. Ya siento la mácula de la corrupción de los caídos en tu mente. ¡Debes volver a Aiur enseguida!",
+  "ref": "Rezo porque podamos confiar en ti, Tassadar. Ya siento la mácula de la corrupción de los caídos en tu mente. ¡Debes volver a Aiur enseguida!"
+ },
+ {
+  "id": 25,
+  "type": "briefing_transmission",
+  "en": "My concern is for the safety of Aiur, not the judgments of the Conclave. I will return when the time is right.",
+  "tr": "Mi única preocupación es la seguridad de Aiur, no las sentencias del Cónclave. Volveré cuando llegue el momento.",
+  "ref": "Mi única preocupación es la seguridad de Aiur, no las sentencias del Cónclave. Volveré cuando llegue el momento."
+ },
+ {
+  "id": 26,
+  "type": "transmission",
+  "en": "          FENIX\n               I will remain behind and observe the effects \n               of our attack. Return to the Citadel. I shall \n               notify you when the Brood becomes erratic.",
+  "tr": "FÉNIX\nMe quedaré aquí para observar qué efecto surte nuestro ataque. Regresa a la ciudadela, te avisaré cuando la prole se vuelva errática.",
+  "ref": "FENIX\nMe quedaré aquí para observar qué efecto surte nuestro ataque. Regresa a la ciudadela, te avisaré cuando la prole se vuelva errática."
+ },
+ {
+  "id": 27,
+  "type": "text",
+  "en": "               Fenix will arrive after all Fenris Nydus Canals are destroyed.",
+  "tr": "               Fénix llegará cuando se destruyan todas las redes nydus de Fenris.",
+  "ref": "PROTOSS 2: \"FUEGO PURIFICADOR\"\n- Matar al cerebrado zerg.\n- Fénix debe sobrevivir."
+ },
+ {
+  "id": 28,
+  "type": "transmission",
+  "en": "          FENIX\n               Executor we are in position.  I await your orders.",
+  "tr": "FÉNIX\nEjecutor, estamos en posición. Espero tus órdenes.",
+  "ref": "FENIX\nEjecutor, estamos en posición, espero tus órdenes."
+ },
+ {
+  "id": 29,
+  "type": "briefing_objectives",
+  "en": "- Distract the Zerg while\n  Fenix gets into position.\n- Kill the Zerg Cerebrate.\n- Fenix must survive.\n- Fenix cannot lose all Gateways.",
+  "tr": "- Distraer a los zerg mientras Fénix\n  se coloca en posición.\n- Matar al cerebrado zerg.\n- Fénix debe sobrevivir.\n- Fénix no puede perder todos los accesos.",
+  "ref": "PROTOSS 2: \"FUEGO PURIFICADOR\"\n- Distraer a los zerg mientras Fénix se coloca\n  en posición.\n- Matar al cerebrado zerg.\n- Fénix debe sobrevivir."
+ },
+ {
+  "id": 43,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 46,
+  "type": "force",
+  "en": "Vanguard of Aiur",
+  "tr": "Vanguardia de Aiur",
+  "ref": "PISTA\nConstruye una batería de escudo para recargar los escudos de tus unidades."
+ },
+ {
+  "id": 47,
+  "type": "text",
+  "en": "          TIP\n               You must build Scarabs for your Reavers\n               before you can attack with them.",
+  "tr": "          CONSEJO\n               Debes construir alfazaques para tus\n               conceptores antes de poder atacar con ellos.",
+  "ref": "     PISTA\n     Debes construir alfazaques para tus\n     \nconceptores para poder atacar con ellos.\n"
+ },
+ {
+  "id": 89,
+  "type": "text",
+  "en": "          You have received control over Fenix's Reavers and Robotics Facilities.",
+  "tr": "          Has recibido el control de los conceptores y las instalaciones robóticas de Fénix."
+ },
+ {
+  "id": 90,
+  "type": "text",
+  "en": "          Fenix will arrive shortly.\n          You can now warp-in Reavers.",
+  "tr": "          Fénix llegará en breve.\n          Ya puedes invocar conceptores."
+ },
+ {
+  "id": 95,
+  "type": "text",
+  "en": "Fenix lost his production capabilities.",
+  "tr": "Fénix ha perdido su capacidad de producción."
+ },
+ {
+  "id": 97,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar."
+ },
+ {
+  "id": 98,
+  "type": "objectives",
+  "en": "PROTOSS 2: \"INTO THE FLAMES\"\n- Destroy all Teal Nyduses to\nmake way for Fenix\n- Kill the Zerg Cerebrate.\n- Fenix must survive.\n- Fenix cannot lose all Gateways.",
+  "tr": "PROTOSS 2: \"FUEGO PURIFICADOR\"\n- Destruir todas las redes nydus\nverdeazuladas para dar paso a Fénix.\n- Matar al cerebrado zerg.\n- Fénix debe sobrevivir.\n- Fénix no puede perder todos los accesos."
+ }
+]

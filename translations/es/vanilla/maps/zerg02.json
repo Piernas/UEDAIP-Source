@@ -1,0 +1,119 @@
+[
+ {
+  "id": 4,
+  "type": "map_name",
+  "en": "Z2) Egression",
+  "tr": "Z2) Egresión",
+  "ref": "Z2) Egression"
+ },
+ {
+  "id": 5,
+  "type": "map_name",
+  "en": "Move the Chrysalis to the launch area.",
+  "tr": "Lleva la crisálida hasta la zona de lanzamiento.",
+  "ref": "Move the Chrysalis to the launch area."
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "unused",
+  "tr": "no usado",
+  "ref": "no usado"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg",
+  "ref": "Enjambre zerg"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Expeditionary Force",
+  "tr": "Fuerza expedicionaria",
+  "ref": "Fuerza expedicionaria"
+ },
+ {
+  "id": 10,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               The Chrysalis is in danger! Recover it \n               before all is lost!",
+  "tr": "DAGGOTH\n¡La crisálida está en peligro! Recupérala antes de que sea demasiado tarde.",
+  "ref": "DAGGOTH\n¡La crisálida está en peligro! Recupérala antes de que sea demasiado tarde."
+ },
+ {
+  "id": 12,
+  "type": "briefing_objectives",
+  "en": "- Bring the Chrysalis to the\n  beacon.\n",
+  "tr": "- Llevar la crisálida hasta la\n  baliza.\n",
+  "ref": "- Llevar la crisálida hasta la baliza."
+ },
+ {
+  "id": 13,
+  "type": "briefing_transmission",
+  "en": "I am well pleased young Cerebrate, and so long as my prize remains intact, I shall remain pleased. Thus, its life and yours shall be made as one. As it prospers, so shall you. For you are part of the Swarm. If ever your flesh should fail, that flesh shall be made anew. That is my covenant with all Cerebrates.",
+  "tr": "Estoy muy satisfecho, joven cerebrado, y así seguiré siempre que mi obra maestra siga intacta. Por ese motivo, su vida y la tuya deberán ser una. A medida que la crisálida prospere, así lo harás tú, porque formas parte del Enjambre. Si tu cuerpo quedara inutilizable, volvería a recomponerlo para ti. Ese es mi pacto con todos mis cerebrados.",
+  "ref": "Estoy muy satisfecho, joven cerebrado, y así seguiré siempre que mi obra maestra siga intacta. Por ese motivo, su vida y la tuya deberán ser una. A medida que la crisálida prospere, así lo harás tú, porque formas parte del Enjambre. Si tu cuerpo quedara inutilizable, volvería a recomponerlo para ti. Ese es mi pacto con todos mis cerebrados."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "Now you have grown strong enough to bear the rigors of warp travel with the Swarm. Thus we shall make our exit from this blasted world and secure the Chrysalis within the Hive cluster, upon the planet Char.",
+  "tr": "Ahora ya eres lo bastante fuerte para soportar las inclemencias del viaje por el espacio profundo con el Enjambre. Saldremos de este mundo condenado y protegeremos la crisálida con la colmena en el planeta Char.",
+  "ref": "Ahora ya eres lo bastante fuerte para soportar las inclemencias del viaje por el espacio profundo con el Enjambre. Saldremos de este mundo condenado y protegeremos la crisálida con la colmena en el planeta Char."
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "Remnants of the Protoss fleet still linger within this planet's orbit. They will attempt to block our exodus at every turn.",
+  "tr": "Una parte de la flota protoss sigue patrullando por la órbita de este planeta. Seguro que intenta frustrar nuestros intentos de huida cada vez que se le presente la oportunidad.",
+  "ref": "Una parte de la flota protoss sigue patrullando por la órbita de este planeta. Seguro que intenta frustrar nuestros intentos de huida cada vez que se le presente la oportunidad."
+ },
+ {
+  "id": 18,
+  "type": "briefing_transmission",
+  "en": "My Brood shall aid you, Cerebrate, should you require assistance.",
+  "tr": "Cerebrado, si necesitas ayuda, mi prole te la concederá.",
+  "ref": "Cerebrado, si necesitas ayuda, mi prole te la concederá."
+ },
+ {
+  "id": 19,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe.",
+  "ref": "\n\n     Fin del informe."
+ },
+ {
+  "id": 24,
+  "type": "text",
+  "en": "          The Chrysalis has been destroyed.",
+  "tr": "          La crisálida ha sido destruida.",
+  "ref": "     La crisálida ha sido destruida."
+ },
+ {
+  "id": 25,
+  "type": "transmission",
+  "en": "          ZASZ\n               Prepare yourself, Cerebrate. Your first jump\n               through warp space could be... unsettling.",
+  "tr": "ZASZ\nPrepárate, cerebrado. Tu primer viaje por el espacio profundo podría ser... perturbador.",
+  "ref": "ZASZ\nPrepárate, cerebrado. Tu primer viaje por el espacio profundo podría ser... perturbador."
+ },
+ {
+  "id": 54,
+  "type": "objectives",
+  "en": "ZERG 2: \"EGRESSION\"\n- Bring the Chrysalis to the beacon.\nBONUS:\n- Leave the Protoss without a Nexus to cripple them in the future",
+  "tr": "ZERG 2: \"ÉXODO\"\n- Llevar la crisálida hasta la baliza.\nOBJETIVO ADICIONAL:\n- Dejar a los protoss sin nexos para debilitarlos en el futuro"
+ },
+ {
+  "id": 55,
+  "type": "transmission",
+  "en": "          BONUS OBJECTIVES\n               Leave the Protoss with no Nexus before\n               warping to cripple them in a future encounter.",
+  "tr": "OBJETIVO ADICIONAL\nDeja a los protoss sin nexos antes de saltar al espacio profundo para debilitarlos en un futuro enfrentamiento."
+ },
+ {
+  "id": 177,
+  "type": "transmission",
+  "en": "          DAGGOTH\n               Do with my minions as you will Cerebrate.\n               They will serve you unquestioningly. Go and\n               bring swift wrath to all who would oppose\n               the Swarm.",
+  "tr": "DAGGOTH\nHaz lo que quieras con mis esbirros, cerebrado. Su obediencia es incondicional. Ve y haz que la furia del Enjambre caiga sobre nuestros enemigos.",
+  "ref": "DAGGOTH\nHaz lo que quieras con mis esbirros, cerebrado. Su obediencia es incondicional. Ve y haz que la furia del Enjambre caiga sobre nuestros enemigos."
+ }
+]
