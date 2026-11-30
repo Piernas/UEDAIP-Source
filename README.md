@@ -187,8 +187,9 @@ matrix.
 
 ## Limitations
 
-- Rewritten '.scx' maps store the changed files uncompressed, so they grow (Beyond01:
-  3.5 -> 4.1 MB). Tested in game (Beyond01). Not tested: whether a '.scx' under
+- Rewritten '.scx' maps keep the old copy of the changed files as unused space, so they
+  grow a little (the new ones are zlib-compressed: Beyond01 3.53 -> 3.64 MB, all 21
+  maps +1.6 MB). Tested in game (Beyond01). Not tested: whether a '.scx' under
   'locales/<locale>/Assets/' replaces the English one.
 - Maps with several string sections are reported and skipped ('STR ' and 'STRx' are
   supported).

@@ -53,11 +53,13 @@ def replace_files(data, files):
     """Return a copy of the MPQ archive `data` (an .scx/.scm map, MPQ format 0 at offset 0)
     where each existing file in {name: new bytes} has the new content.
 
-    Conservative on purpose: the new contents are stored uncompressed and unencrypted
-    (flags = exists only), which every MPQ reader supports, and the other files, the hash
-    table and the (listfile) are left byte for byte as they were. The new data and a new
-    block table are written where the old block table was (or appended at the end), and
-    the header is updated. Files must already exist in the archive."""
+    The new contents are stored unencrypted and compressed sector by sector with zlib
+    (compression mask 0x02, as the maps' own briefing.ini / rez txt already are; a sector
+    that does not shrink is stored as is). The other files, the hash table and the
+    (listfile) are left byte for byte as they were. The new data and a new block table
+    are written where the old block table was (or appended at the end), and the header
+    is updated. The old copies stay in the archive as unused space (removing them would
+    mean moving and re-encrypting other files). Files must already exist in the archive."""
     m = MPQ(data=data)
     assert m.base == 0, 'MPQ not at offset 0'
     hsize, asize, ver, shift, hpos, bpos, hcnt, bcnt = struct.unpack_from('<IIHHIIII', data, 4)
@@ -71,8 +73,13 @@ def replace_files(data, files):
             raise KeyError(f'{name} not in archive')
         while len(out) % 4:
             out += b'\0'
-        block[bi] = [len(out), len(content), len(content), 0x80000000]
-        out += content
+        stored = _compress_sectors(content, m.sector)
+        if stored is None:
+            block[bi] = [len(out), len(content), len(content), 0x80000000]
+            out += content
+        else:
+            block[bi] = [len(out), len(stored), len(content), 0x80000200]
+            out += stored
     while len(out) % 4:
         out += b'\0'
     new_bpos = len(out)
@@ -80,6 +87,25 @@ def replace_files(data, files):
     out += encrypt(bt, hs('(block table)', 3))
     struct.pack_into('<IIHHIIII', out, 4, hsize, len(out), ver, shift, hpos, new_bpos, hcnt, len(block))
     return bytes(out)
+
+
+def _compress_sectors(content, sector):
+    """Sector table + sectors, each zlib-compressed with a 0x02 mask byte, or raw when
+    compressing does not make it smaller. None if the whole thing would not shrink."""
+    if not content:
+        return None
+    secs = []
+    for i in range(0, len(content), sector):
+        raw = content[i:i + sector]
+        z = b'\x02' + zlib.compress(raw, 9)
+        secs.append(z if len(z) < len(raw) else raw)
+    pos = (len(secs) + 1) * 4
+    offs = [pos]
+    for s in secs:
+        pos += len(s)
+        offs.append(pos)
+    stored = struct.pack('<%dI' % len(offs), *offs) + b''.join(secs)
+    return stored if len(stored) < len(content) else None
 
 # ---------------- explode (blast.c) ----------------
 _LIT = [11,124,8,7,28,7,188,13,76,4,10,8,12,10,12,10,8,23,8,9,7,6,7,8,7,6,55,8,23,24,12,11,7,9,11,12,6,7,22,5,

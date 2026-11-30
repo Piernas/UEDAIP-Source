@@ -62,10 +62,12 @@ Packaged maps (.scx/.scm, e.g. campaign/packaged maps, the whole beyond branch) 
 archives (format v0). mpq.py reads them (hash and block tables are encrypted with the
 keys of "(hash table)" / "(block table)"; scenario.chk is usually compressed and
 encrypted with a key derived from its name). To write, apply.py does not rebuild the
-archive: replace_files() appends the new scenario.chk, briefing.ini and rez/*.txt
-UNCOMPRESSED and UNENCRYPTED after the existing data, points their block-table entries
+archive: replace_files() appends the new scenario.chk, briefing.ini and rez/*.txt after
+the existing data (unencrypted, zlib-compressed per sector with mask 0x02, the same
+method the maps already use for their briefing.ini), points their block-table entries
 there and writes a new block table; the hash table and every other file (wavs...) stay
-byte for byte. SC:R loads such a map fine (tested with Beyond01).
+byte for byte, and the old copies remain as unused space. SC:R loads such a map fine
+(tested with Beyond01).
 
 
 2. INTERFACE TEXT (rez/)
