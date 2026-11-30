@@ -139,9 +139,10 @@ locales/NOLA/Assets/rez/stat_txt.json works.
 Tested in game (SC:R 1.23.10 in Spanish, mod launched with samase): with the mod in
 English and the translation only under locales/esES/Assets/<same path>, all of these
 load in Spanish: maps (scenario.chk), briefing.ini, rez/*.txt, pre_mission*.txt,
-stat_txt.xml, tips_txt.xml, RC3.json, GLUHIST and samase/mtl.ini. Not tested yet:
-network.xml. Exception: mtl.dll reads its ARMOR_TYPE_n/DAMAGE_TYPE_n keys only from the
-main rez/stat_txt.
+stat_txt.xml, tips_txt.xml, RC3.json, GLUHIST, network.xml and samase/mtl.ini.
+Exceptions: mtl.dll reads its ARMOR_TYPE_n/DAMAGE_TYPE_n keys only from the main
+rez/stat_txt; and packaged .scx maps are never read from the mod at all (they are
+played from <StarCraft>/Maps), so translated ones must be handed out as files.
 
 So one build can carry several languages. apply.py --layout locale writes exactly that
 (your files untouched, translation added under locales/<locale>/Assets/), and the CI

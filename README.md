@@ -120,7 +120,8 @@ game in Spanish, mod launched with samase):
 | 'campaign/**/rez/pre_mission*.txt' (vanilla load screens) | yes |
 | 'rez/RC3.json' (campaign menu) | yes |
 | 'rez/GLUHIST.*' (mission list) | yes |
-| 'rez/network.xml' (side names) | not tested yet |
+| 'rez/network.xml' (side names, campaign warnings) | yes |
+| 'campaign/packaged maps/*.scx' | n/a: the game never reads them from the mod (see Testing in game) |
 | stat_txt keys read by mtl.dll ('ARMOR_TYPE_n'...) | no: mtl reads the main 'rez/stat_txt' |
 
 ## Testing in game
@@ -145,6 +146,9 @@ campaign menu: the three expansion slots load Blizzard's Brood War missions
 open Custom from the campaign screen and pick **Use Map Settings** as game type; in Melee
 the triggers don't run (no briefing, transmissions or objectives). Loaded this way the
 game skips the map's own load screen ('rez/pre_mission.txt' inside the '.scx').
+The map browser only shows '<StarCraft>/Maps' (and the replay/save folders), never the
+'.scx' files inside the mod, so a translated packaged map has to be handed out as a
+file to copy there: the 'locale' layout cannot carry it.
 
 ## Pitfalls found
 
@@ -196,8 +200,10 @@ tables cover everything again. Locally: 'python -I tools/todo.py --branch bw'.
 
 - Rewritten '.scx' maps keep the old copy of the changed files as unused space, so they
   grow a little (the new ones are zlib-compressed: Beyond01 3.53 -> 3.64 MB, all 21
-  maps +1.6 MB). Tested in game (Beyond01). Not tested: whether a '.scx' under
-  'locales/<locale>/Assets/' replaces the English one.
+  maps +1.6 MB). Tested in game (Beyond01).
+- Packaged maps are played from '<StarCraft>/Maps', not from the mod: in the 'locale'
+  layout their translated copies are written but the game won't pick them up; they
+  have to be distributed as separate files.
 - Maps with several string sections are reported and skipped ('STR ' and 'STRx' are
   supported).
 - Voice lines that are new in the mod have no localized dub.
