@@ -115,8 +115,11 @@ game in Spanish, mod launched with samase):
 | 'rez/*.txt' (load screens, epilogues) | yes |
 | 'rez/stat_txt.xml', 'rez/tips_txt.xml' | yes |
 | 'samase/mtl.ini' (unit panel tooltips) | yes |
-| 'campaign/**/rez/pre_mission*.txt' (vanilla load screens) | not tested yet |
-| 'rez/RC3.json', 'rez/GLUHIST.*', 'rez/network.xml' | not tested yet |
+| 'campaign/**/rez/pre_mission*.txt' (vanilla load screens) | yes |
+| 'rez/RC3.json' (campaign menu) | yes |
+| 'rez/GLUHIST.*' (mission list) | yes |
+| 'rez/network.xml' (side names) | not tested yet |
+| stat_txt keys read by mtl.dll ('ARMOR_TYPE_n'...) | no: mtl reads the main 'rez/stat_txt' |
 
 ## Testing in game
 
