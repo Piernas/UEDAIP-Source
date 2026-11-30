@@ -2,13 +2,17 @@ UEDAIP - how the Spanish translation is scripted
 ================================================
 
 Everything is plain Python 3 (standard library only), working on the UEDAIP-Source
-repo (branch x64). The translated result lives in a separate branch; the scripts can
-rebuild it from scratch at any time.
+repo (branches x64 and vanilla). The translated result lives in separate branches; the
+scripts can rebuild it from scratch at any time.
+Code and tables: github.com/Piernas/UEDAIP-Source, branch 'translation' (README.md
+has the usage; this file explains the formats).
 
 Pipeline:
   1. extract  : read the visible text out of every file into JSON tables
-  2. translate: fill the "es" field of each table (official Blizzard text when possible)
-  3. apply    : restore each file from the git commit (original English) and inject
+                (official.py: with Blizzard's official text as "ref";
+                 extract.py: any mod, without the game)
+  2. translate: fill the "tr" field of each table (official Blizzard text when possible)
+  3. apply    : take each file from the git commit (original English) and inject
                 the tables. Deterministic, so it can run again after every update.
 
 
@@ -38,7 +42,7 @@ used by text-showing actions:
 Locations, switch names, trigger comments, wav paths etc. are left untouched.
 
 Each mission gets a JSON table:
-  [{"id": 27, "type": "transmision", "en": "...", "es": "...", "ref": "..."}, ...]
+  [{"id": 27, "type": "transmission", "en": "...", "tr": "...", "ref": "..."}, ...]
 
 The injector rebuilds the STR section in UTF-8, keeping every string ID, so triggers
 are not modified at all. Before replacing a string it checks that "en" still equals
@@ -52,18 +56,33 @@ Notes:
   - SC:R reads UTF-8 in map strings (Blizzard's own localized campaign maps are UTF-8),
     so accents and Hangul are fine.
   - The biggest translated STR section is ~24 KB, far from the 64 KB limit of STR.
+    Maps that already use STRx (vanilla terran01) are rebuilt as STRx.
 
 
 2. INTERFACE TEXT (rez/)
 ------------------------
-  rez/stat_txt.xml, rez/tips_txt.xml : replace <value> by <id>
+  rez/stat_txt.xml, tips_txt.xml,    : replace <value> by <id>
+  GLUHIST.xml, network.xml             (GLUHIST.json, its twin, gets the same values)
   rez/RC3.json                       : replace "Value" by "Key" (raw text, keeping the
                                        \\u0004-style escapes exactly as in the file)
   rez/*.txt (ESTT01X, epilogX, ...)  : replace whole lines
-  staredit/briefing.ini              : replace the text after "name ="
+  campaign/**/rez/pre_mission*.txt   : same (vanilla's per-mission load screens)
+  staredit/briefing.ini              : replace the text after "name =" (the dropdown is
+                                       140 UI units wide: about 23 characters)
+  samase/mtl.ini                     : term replacements inside "text =" tooltips
+                                       (Damage -> Daño, Cooldown(Frames) -> ...)
 
 Hotkey/control characters are kept as they are (e.g. "u\x07\x03U\x01nburrow" ->
 "d\x07\x03D\x01esenterrarse").
+
+mtl.dll looks up ARMOR_TYPE_1-3 and DAMAGE_TYPE_1-4 in stat_txt for {armor_type} and
+{damage_type} and falls back to the English word, so those keys are appended to the
+translated stat_txt.xml.
+
+Careful with backslashes in stat_txt: samase converts stat_txt.xml to JSON at start-up,
+and a stray "\" makes that JSON invalid; mtl.dll then shows ??? for every name. Blizzard's
+own esES stat_txt.json has one ("Ragnasaurio\\00Planeta de ceniza", a literal \00
+instead of \u0000); the scripts treat it as a separator.
 
 
 3. REUSING BLIZZARD'S OFFICIAL TRANSLATION (the CASC part)
@@ -103,13 +122,20 @@ pipeline works by swapping esES for koKR.
 4. LOCALE "LAYERS"
 ------------------
 StarCraft.exe contains the path formats "locales/%s/%s" and "locales/%s/assets/%s",
-and as far as I can tell the game looks for the localized path first, which would be
-why your locales/NOLA/Assets/rez/stat_txt.json works.
+and the game looks for the localized path first, which is why your
+locales/NOLA/Assets/rez/stat_txt.json works.
 
-What I do now is a single-language build: the branch replaces the base files. In
-principle, shipping translated files under locales/koKR/Assets/... (and esES, etc.)
-inside the mod would give one build with several languages, since the game does the
-same lookup. I have NOT tested that for maps (scenario.chk) yet, only reasoned about it.
+Tested in game (SC:R 1.23.10 in Spanish, mod launched with samase): with the mod in
+English and the translation only under locales/esES/Assets/<same path>, all of these
+load in Spanish: maps (scenario.chk), briefing.ini, rez/*.txt, pre_mission*.txt,
+stat_txt.xml, tips_txt.xml, RC3.json, GLUHIST and samase/mtl.ini. Not tested yet:
+network.xml. Exception: mtl.dll reads its ARMOR_TYPE_n/DAMAGE_TYPE_n keys only from the
+main rez/stat_txt.
+
+So one build can carry several languages. apply.py --layout locale writes exactly that
+(your files untouched, translation added under locales/<locale>/Assets/), and the CI
+publishes it as es-bw-locale / es-vanilla-locale. The voice copies (section 5) cannot
+be hidden from a locale folder; they have to be removed from the mod itself.
 
 
 5. VOICES (why non-English players hear English)
@@ -119,18 +145,19 @@ campaign/**/staredit/wav/*.wav. These copies take priority over the game's local
 dubs (locales/xxXX/Assets/campaign/.../*.ogg), so Spanish/French/German/Korean...
 players hear English even for lines the game has dubbed.
 
-Brood War branch, counting the sounds referenced by triggers and briefings:
-  - 422 are byte-identical to the English SD files (SD/campaign/.../*.wav, same MD5
-    as the CASC ckey)
-  - 124 more have the original name and exactly the same duration as the original
-    (re-encoded copies)
-  - ~114 are genuinely new lines (no dub exists; they stay as they are)
+Copies that have a localized .ogg (tools/voices.py compares every sound of the mod
+with the game's files read from CASC):
+  - x64 (Brood War): 537 = 415 byte-identical to the English SD files (same MD5 as
+    the CASC ckey) + 122 with the original name and the same duration to the
+    hundredth of a second (re-encoded copies). Pull request #5.
+  - vanilla: 384 = 381 byte-identical + 3 re-encoded. Pull request #6.
 
-Deleting the copies that have a localized .ogg (536 files in total) makes the game fall
-back to its own localized audio. The mod also gets lighter. I can send the exact list.
+Deleting them makes the game fall back to its own localized audio (and the mod gets
+lighter). Genuinely new lines have no dub and stay as they are.
 
-Separately, 57 hero responses under sound/ (Fenix, Tassadar, Archon, Duke tank,
-Duran) are different recordings from the originals, so I kept them on purpose.
+Kept on purpose: 57 hero responses under sound/ in x64 (Fenix, Tassadar, Archon, Duke
+tank, Duran) and 8 sounds in vanilla (z3m02uza, ZDnPss00-06) are different recordings
+with the original names.
 
 
 6. USING AN AI
@@ -147,8 +174,12 @@ review and testing in game.
 
 7. CI
 -----
-Since "apply" = "restore from commit + inject tables", a GitHub Action on pushes to x64
-can rebuild the translated branch and print the list of strings whose English changed
-(entries skipped by the injector). The only manual input is the translation tables.
-The official reference texts come from a local game install, so they would be
-extracted once and stored next to the tables.
+Since "apply" = "take from commit + inject tables", a GitHub Action
+(.github/workflows/rebuild.yml in the 'translation' branch) rebuilds the translated
+branches every day, on demand and when the tables change: es-bw / es-vanilla (Spanish
+only, voice copies removed) and es-bw-locale / es-vanilla-locale (your branch plus
+locales/esES). It clones your repo without Git LFS content (only .wav/.anim/.grp are in
+LFS and the translation never needs them), commits only when something changed, and
+lists the strings whose English changed in the run summary. The official reference
+texts come from a local game install; they are extracted once and stored next to the
+tables.
