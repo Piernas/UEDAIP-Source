@@ -66,9 +66,22 @@ python -I tools/voices.py           --lang ko --branch bw --write-remove
 # translate: fill "tr" in translations/ko/bw/maps/*.json, stat_txt.json, tips_txt.json...
 python -I tools/check.py translations/ko/bw/maps/*.json
 
-# apply to the checkout and test in game (samase --no-debug <UEDAIP-Source>)
-python -I tools/apply.py --lang ko --branch bw
+# apply to the checkout and test in game (samase --no-debug --fake-gpu-mem <UEDAIP-Source>)
+python -I tools/apply.py --lang ko --branch bw                   # overwrite the English files
+python -I tools/apply.py --lang ko --branch bw --layout locale   # or add locales/koKR/Assets/...
 ```
+
+Two layouts:
+- 'replace' (default): the English files are overwritten and the voice copies in
+  'remove.json' are deleted. The result is a mod in that language only.
+- 'locale': the English files are untouched; translated copies go to
+  'locales/<locale>/Assets/<same path>' (maps, briefing.ini, rez/). The game loads them
+  only when it runs in that language (tested with esES), so every language can ship
+  inside the same mod. 'remove.json' cannot be applied this way: those voice copies
+  have to be removed from the mod itself.
+
+'--fake-gpu-mem' is needed when launching through samase: without it the game may
+report too little video memory and grey out the HD graphics option.
 
 Table rules (enforced by 'check.py'):
 - transmissions are written 'NAME\ntext' in one line; they are re-wrapped with the
@@ -80,8 +93,9 @@ Table rules (enforced by 'check.py'):
 
 'rebuild.yml' runs daily, on demand and when tables change. It clones upstream **without
 Git LFS content**, applies the translation and commits the result to an output branch
-('es-bw', ...) only when something changed. The run summary lists the strings whose
-English changed upstream. Add languages/branches to the matrix.
+only when something changed: 'es-bw' (replace layout) and 'es-bw-locale' (locale
+layout: upstream plus 'locales/esES/'). The run summary lists the strings whose English
+changed upstream. Add languages/branches/layouts to the matrix.
 
 ## Limitations
 

@@ -35,9 +35,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { lang: es, branch: bw, upstream_ref: x64, out_branch: es-bw }
-          # - { lang: es, branch: vanilla, upstream_ref: vanilla, out_branch: es-vanilla }
-          # - { lang: ko, branch: bw, upstream_ref: x64, out_branch: ko-bw }
+          # layout replace: English overwritten + voice copies removed (Spanish-only mod)
+          # layout locale:  translation added under locales/esES/Assets, English untouched
+          #                 (can be merged into the mod; the game picks it by language)
+          - { lang: es, branch: bw, upstream_ref: x64, layout: replace, out_branch: es-bw }
+          - { lang: es, branch: bw, upstream_ref: x64, layout: locale, out_branch: es-bw-locale }
+          # - { lang: es, branch: vanilla, upstream_ref: vanilla, layout: replace, out_branch: es-vanilla }
+          # - { lang: ko, branch: bw, upstream_ref: x64, layout: locale, out_branch: ko-bw-locale }
     env:
       UPSTREAM: https://github.com/BoneHorror/UEDAIP-Source.git
       GIT_LFS_SKIP_SMUDGE: '1'   # keep LFS files as pointers
@@ -62,7 +66,7 @@ jobs:
         env:
           UEDAIP_REPO: ${{ github.workspace }}/UEDAIP-Source
         run: |
-          python -I tools-repo/tools/apply.py --lang "${{ matrix.lang }}" --branch "${{ matrix.branch }}" --report report.md
+          python -I tools-repo/tools/apply.py --lang "${{ matrix.lang }}" --branch "${{ matrix.branch }}" --layout "${{ matrix.layout }}" --report report.md
           cat report.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit to ${{ matrix.out_branch }} if changed
@@ -74,7 +78,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git checkout -q -b "${{ matrix.out_branch }}"
           git add -A
-          git commit -q -m "Translation ${{ matrix.lang }} (${{ matrix.branch }}) on top of upstream $up"
+          git commit -q -m "Translation ${{ matrix.lang }} (${{ matrix.branch }}, ${{ matrix.layout }}) on top of upstream $up"
           out="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
           if git fetch -q "$out" "${{ matrix.out_branch }}" 2>/dev/null && \
              [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$(git rev-parse 'HEAD^{tree}')" ] && \

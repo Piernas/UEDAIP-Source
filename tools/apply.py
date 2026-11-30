@@ -1,10 +1,19 @@
 """Apply a translation to the UEDAIP-Source checkout.
 
-  python -I apply.py [--lang es] [--branch bw] [--report report.md] [--strict]
+  python -I apply.py [--lang es] [--branch bw] [--layout replace|locale]
+                     [--report report.md] [--strict]
 
-Every file that has a translation is first restored from the git commit (HEAD, i.e. the
+Every file that has a translation is first taken from the git commit (HEAD, i.e. the
 mod's original English) and then the tables are applied, so the result is always the
 same and the script can be re-run after any mod update.
+
+--layout replace (default): the English files are overwritten with the translation and
+  the files in remove.json are deleted. Gives a mod that is only in that language.
+--layout locale: the English files are left untouched and the translated copies are
+  written to locales/<locale>/Assets/<same path> (e.g. locales/esES/Assets/rez/...).
+  The game loads them only when it runs in that language, so several languages can
+  ship inside the same mod. remove.json is not applied (a locale folder cannot hide
+  a file of the mod; those copies have to be removed from the mod itself).
 
 translations/<lang>/<branch>/
   maps/<mission>.json      string tables for campaign/**/<mission>/staredit/scenario.chk
@@ -21,9 +30,11 @@ translations/<lang>/<branch>/
 --strict exits with code 1 if anything was skipped or not found.
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # works with python -I
-import glob, json, os, subprocess, sys
+import glob, json, os, shutil, subprocess, sys
 
 import config, chk_text, rez_text
+
+LOCALE_DIR = None        # set by --layout locale: locales/<locale>/Assets inside the repo
 
 
 def git(*args, **kw):
@@ -31,7 +42,23 @@ def git(*args, **kw):
 
 
 def restore(rel):
-    git('checkout', 'HEAD', '--', rel)
+    """English file from HEAD, ready to be translated; returns the path to write to."""
+    if LOCALE_DIR is None:
+        git('checkout', 'HEAD', '--', rel)
+        return os.path.join(config.REPO, rel)
+    # --filters: same line endings as a checkout of the file on this machine
+    data = git('cat-file', '--filters', f'HEAD:{rel}', capture_output=True).stdout
+    path = os.path.join(config.REPO, LOCALE_DIR, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'wb') as f:
+        f.write(data)
+    return path
+
+
+def unused(path):
+    """A file restored but with nothing to translate: drop the locale copy."""
+    if LOCALE_DIR is not None:
+        os.remove(path)
 
 
 def tracked():
@@ -53,16 +80,29 @@ def main():
     p = config.parser(__doc__.splitlines()[0])
     p.add_argument('--report')
     p.add_argument('--strict', action='store_true')
+    p.add_argument('--layout', choices=('replace', 'locale'), default='replace',
+                   help='replace: overwrite the English files (default); '
+                        'locale: write to locales/<locale>/Assets/')
     a = p.parse_args()
     tr = config.tr_dir(a.lang, a.branch)
     if not os.path.isdir(tr):
         raise SystemExit(f'no translation at {tr}')
+    global LOCALE_DIR
+    if a.layout == 'locale':
+        LOCALE_DIR = os.path.join('locales', config.locale(a.lang), 'Assets')
+        # start from a clean locale folder (only this language; other locales untouched)
+        shutil.rmtree(os.path.join(config.REPO, 'locales', config.locale(a.lang)), ignore_errors=True)
     files = tracked()
+    if LOCALE_DIR is not None:
+        files = [f for f in files if not f.lower().startswith('locales/')]
     problems, log = [], []
 
     def say(s):
         print(s)
         log.append(s)
+
+    def rel_out(path):
+        return os.path.relpath(path, config.REPO).replace(os.sep, '/')
 
     for table in sorted(glob.glob(os.path.join(tr, 'maps', '*.json'))):
         mission = os.path.splitext(os.path.basename(table))[0]
@@ -70,9 +110,9 @@ def main():
         if len(hits) != 1:
             problems.append(f'maps/{mission}: {len(hits)} maps found in the repo')
             continue
-        restore(hits[0])
-        done, skipped = chk_text.apply(os.path.join(config.REPO, hits[0]), table)
-        say(f'{hits[0]}: {done} strings')
+        path = restore(hits[0])
+        done, skipped = chk_text.apply(path, table)
+        say(f'{rel_out(path)}: {done} strings')
         if skipped:
             problems.append(f'{mission}: English changed, not applied: ids {skipped}')
 
@@ -82,26 +122,28 @@ def main():
         if len(hits) != 1:
             problems.append(f'briefing/{mission}: {len(hits)} files found')
             continue
-        restore(hits[0])
-        say(f'{hits[0]}: {rez_text.lines_apply(os.path.join(config.REPO, hits[0]), load(table))} lines')
+        path = restore(hits[0])
+        say(f'{rel_out(path)}: {rez_text.lines_apply(path, load(table))} lines')
 
     lines = os.path.join(tr, 'rez_lines.json')
     if os.path.exists(lines):
         t = {k: v for k, v in load(lines).items() if not k.startswith('_')}
         for rel in [f for f in files if f.lower().startswith('rez/') and f.lower().endswith('.txt')]:
-            restore(rel)
-            n = rez_text.lines_apply(os.path.join(config.REPO, rel), t)
+            path = restore(rel)
+            n = rez_text.lines_apply(path, t)
             if n:
-                say(f'{rel}: {n} lines')
+                say(f'{rel_out(path)}: {n} lines')
+            else:
+                unused(path)
 
     for table in sorted(glob.glob(os.path.join(tr, 'rez_json', '*.json'))):
         hits = find(files, 'rez/' + os.path.basename(table))
         if len(hits) != 1:
             problems.append(f'rez_json/{os.path.basename(table)}: {len(hits)} files found')
             continue
-        restore(hits[0])
-        n, missing = rez_text.json_apply(os.path.join(config.REPO, hits[0]), load(table))
-        say(f'{hits[0]}: {n} strings')
+        path = restore(hits[0])
+        n, missing = rez_text.json_apply(path, load(table))
+        say(f'{rel_out(path)}: {n} strings')
         if missing:
             problems.append(f'{hits[0]}: keys not found {missing}')
 
@@ -114,14 +156,16 @@ def main():
         table = {}
         for x in parts:                  # own translation overrides the official one
             table.update(load(x))
-        restore(hits[0])
-        n, missing = rez_text.xml_apply(os.path.join(config.REPO, hits[0]), table)
-        say(f'{hits[0]}: {n} strings')
+        path = restore(hits[0])
+        n, missing = rez_text.xml_apply(path, table)
+        say(f'{rel_out(path)}: {n} strings')
         if missing:
             problems.append(f'{hits[0]}: ids not found {missing}')
 
     rem = os.path.join(tr, 'remove.json')
-    if os.path.exists(rem):
+    if os.path.exists(rem) and LOCALE_DIR is not None:
+        say('remove.json not applied (locale layout): those files must be removed from the mod itself')
+    elif os.path.exists(rem):
         n = 0
         for rel in load(rem):
             if rel.startswith('_'):
@@ -136,7 +180,7 @@ def main():
         print('WARNING', x)
     if a.report:
         with open(a.report, 'w', encoding='utf-8') as f:
-            f.write(f'## UEDAIP translation ({a.lang}, {a.branch})\n\n')
+            f.write(f'## UEDAIP translation ({a.lang}, {a.branch}, {a.layout})\n\n')
             f.write('### Needs attention\n\n' + ('\n'.join(f'- {x}' for x in problems) if problems else 'Nothing: every string applied.') + '\n\n')
             f.write('<details><summary>Applied</summary>\n\n```\n' + '\n'.join(log) + '\n```\n</details>\n')
     if a.strict and problems:
