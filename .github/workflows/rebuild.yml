@@ -7,6 +7,9 @@
 #   2. runs tools/apply.py (restore English from the commit + inject the tables)
 #   3. commits the result to an output branch of this repo, only if it changed
 #   4. writes a summary with the strings whose English changed upstream (to retranslate)
+#   5. (replace layout only) keeps one issue per language/branch up to date with what
+#      needs a translator: strings whose English changed, new strings, new maps, files
+#      not found (tools/todo.py + the apply report). Closed when nothing is left.
 #
 # Things that need the game installed (official.py, voices.py) are run locally; their
 # results are committed under translations/.
@@ -23,6 +26,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: rebuild-translations
@@ -71,6 +75,60 @@ jobs:
         run: |
           python -I tools-repo/tools/apply.py --lang "${{ matrix.lang }}" --branch "${{ matrix.branch }}" --layout "${{ matrix.layout }}" --report report.md
           cat report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: List new strings to translate
+        if: matrix.layout == 'replace'
+        env:
+          UEDAIP_REPO: ${{ github.workspace }}/UEDAIP-Source
+        run: |
+          python -I tools-repo/tools/todo.py --lang "${{ matrix.lang }}" --branch "${{ matrix.branch }}" --report todo.md
+          { echo '### New in the mod (no translation yet)'; echo; cat todo.md; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Update the "needs attention" issue
+        if: matrix.layout == 'replace'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -e
+          title="Translation needs attention: ${{ matrix.lang }}/${{ matrix.branch }}"
+          num=$(gh issue list --state open --limit 100 --json number,title \
+                --jq "map(select(.title == \"$title\"))[0].number // empty")
+          up=$(git -C UEDAIP-Source rev-parse --short HEAD)
+          run="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if grep -q 'Nothing: every string applied.' report.md && grep -q 'Nothing new to translate.' todo.md; then
+            if [ -n "$num" ]; then
+              gh issue close "$num" --comment "Everything is translated again (upstream $up, run $run)."
+            fi
+            exit 0
+          fi
+          {
+            echo "Upstream \`${{ matrix.upstream_ref }}\` at $up. Run: $run"
+            echo
+            echo '## Not applied (English changed, or file/key not found)'
+            echo
+            sed -n '/^### Needs attention/,/^<details>/p' report.md | sed '1d;$d'
+            echo
+            echo '## New in the mod (no translation yet)'
+            echo
+            cat todo.md
+            echo
+            echo '---'
+            echo 'Fill the tables in `translations/${{ matrix.lang }}/${{ matrix.branch }}/` (run `tools/extract.py` or'
+            echo '`tools/official.py maps` locally to add the new entries), push, and this issue closes by itself.'
+          } > issue.md
+          if [ -n "$num" ]; then
+            # only when the list changed (the first line, upstream + run link, always does):
+            # every comment is an e-mail
+            gh issue view "$num" --json body --jq .body | tr -d '\r' | sed '1d' | sed -e '$a\' > old.md
+            sed '1d' issue.md | sed -e '$a\' > new.md
+            if ! diff -qBw new.md old.md > /dev/null; then
+              gh issue edit "$num" --body-file issue.md
+              gh issue comment "$num" --body "The list changed (upstream $up)."
+            fi
+          else
+            gh issue create --title "$title" --body-file issue.md
+          fi
 
       - name: Commit to ${{ matrix.out_branch }} if changed
         working-directory: UEDAIP-Source

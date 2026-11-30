@@ -185,6 +185,13 @@ only when something changed: 'es-bw', 'es-vanilla' and 'es-beyond' (replace layo
 lists the strings whose English changed upstream. Add languages/branches/layouts to the
 matrix.
 
+It also keeps one issue per language/branch, "Translation needs attention: es/bw", with
+what needs a translator: strings whose English changed, and what is new in the mod
+(new strings, maps, load-screen lines, stat_txt entries...; found by 'tools/todo.py',
+which runs 'extract.py' on a temporary copy of the tables). The issue is opened (an
+e-mail to the repo owner), updated only when the list changes, and closed when the
+tables cover everything again. Locally: 'python -I tools/todo.py --branch bw'.
+
 ## Limitations
 
 - Rewritten '.scx' maps keep the old copy of the changed files as unused space, so they
