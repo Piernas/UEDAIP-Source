@@ -1,0 +1,68 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Beyond07 - Meandering Shadows",
+  "tr": "Beyond07 - Sombras errantes"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "The new threat forces Zeratul to make a tough decision",
+  "tr": "La nueva amenaza obliga a Zeratul a tomar una decisión difícil"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Nerazim Invasion Fleet",
+  "tr": "Flota de invasión nerazim"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Taar",
+  "tr": "Taar"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Char Zerg",
+  "tr": "Zerg de Char"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "unused",
+  "tr": "sin usar"
+ },
+ {
+  "id": 22,
+  "type": "text",
+  "en": "Zeratul's remains were analyzed by the Taar High Council.",
+  "tr": "Los restos de Zeratul fueron analizados por el Alto Consejo taar."
+ },
+ {
+  "id": 32,
+  "type": "objectives",
+  "en": "BEYOND 7 - MEANDERING SHADOWS\n- Secure at least two Warp Gates\n- Zeratul must survive\n(Secured Warp Gates do not have any enemies nearby and\nhave at least 2 friendly buildings nearby)",
+  "tr": "BEYOND 7 - SOMBRAS ERRANTES\n- Asegurar al menos dos portales de distorsión\n- Zeratul debe sobrevivir\n(Los portales asegurados no tienen enemigos cerca y\ntienen al menos 2 edificios aliados cerca)"
+ },
+ {
+  "id": 35,
+  "type": "briefing_objectives",
+  "en": "- Secure at least two Warp Gates\n- Zeratul must survive\n(Secured Warp Gates do not have any enemies nearby and\nhave at least 2 friendly buildings nearby)",
+  "tr": "- Asegurar al menos dos portales de distorsión\n- Zeratul debe sobrevivir\n(Los portales asegurados no tienen enemigos cerca y\ntienen al menos 2 edificios aliados cerca)"
+ },
+ {
+  "id": 45,
+  "type": "text",
+  "en": "With Warp Gates secured, our warriors can breathe a sigh of relief.",
+  "tr": "Con los portales de distorsión asegurados, nuestros guerreros pueden respirar aliviados."
+ },
+ {
+  "id": 46,
+  "type": "text",
+  "en": "With most Warp Gates in ruin, the Nerazim scatter haphazardly \nwith no hope of reinforcements.",
+  "tr": "Con la mayoría de los portales de distorsión en ruinas, los nerazim se dispersan sin orden\nni esperanza de refuerzos."
+ }
+]

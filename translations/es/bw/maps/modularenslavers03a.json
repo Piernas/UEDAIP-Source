@@ -1,0 +1,122 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Mission 3a: Assault on Aiur",
+  "tr": "Misión 3a: Asalto a Aiur"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nVeteran Level Campaign\n\nSchezar has fled to his secret fortress. It is judgement time for him, but the Protoss are in the way.",
+  "tr": "(USE MAP SETTINGS)\nVeteran Level Campaign\n\nSchezar ha huido a su fortaleza secreta. Ha llegado la hora de juzgarlo, pero los protoss se interponen."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Conclave",
+  "tr": "Cónclave"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Schezar's Scavangers",
+  "tr": "Carroñeros de Schezar"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Dominion Taskforce",
+  "tr": "Fuerza de intervención del Dominio"
+ },
+ {
+  "id": 18,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Temple.\n- Eliminate Schezar's Scavengers\n  and all his minions.\n- All Heroes are expendable.",
+  "tr": "- Destruir el templo.\n- Eliminar a los carroñeros de Schezar\n  y a todos sus esbirros.\n- Se pueden sacrificar todos los héroes."
+ },
+ {
+  "id": 19,
+  "type": "objectives",
+  "en": "- Destroy the Temple.\n- Eliminate Schezar's Scavengers\n  and all his minions.\n- All heroes are expendable.",
+  "tr": "- Destruir el templo.\n- Eliminar a los carroñeros de Schezar\n  y a todos sus esbirros.\n- Se pueden sacrificar todos los héroes."
+ },
+ {
+  "id": 23,
+  "type": "briefing_transmission",
+  "en": "EMPEROR MENGSK:\n\n\"Excellent work in destroying the Cerebrate, Commander. Now, Schezar and his henchmen should be easy to take out...\"",
+  "tr": "EMPERADOR MENGSK:\n\n\"Excelente trabajo al destruir al cerebrado, Comandante. Ahora Schezar y sus secuaces deberían ser fáciles de eliminar...\""
+ },
+ {
+  "id": 24,
+  "type": "briefing_transmission",
+  "en": "ALDARIS:\n\n\"So, Terran Commander, you have decided to abandon my brethren to a criminal of your society? The Conclave has heard of your actions and has ruled that your lives are forfeit! Surrender now or die a painful death.\"\n\n\n",
+  "tr": "ALDARIS:\n\n\"Así que, Comandante terran, ¿ha decidido abandonar a mis hermanos en manos de un criminal de su sociedad? ¡El Cónclave se ha enterado de sus actos y ha dictaminado que sus vidas están perdidas! Ríndanse ahora o morirán dolorosamente.\"\n\n\n"
+ },
+ {
+  "id": 26,
+  "type": "briefing_transmission",
+  "en": "EMPEROR MENGSK:\n\nSurrender? I think not. \n\n\"It is because of the Protoss that Schezar was able to control a Cerebrate. He has journeyed here to Aiur to plunder one of your temples to gain control of the technology that enables him to control the Cerebrates. We will do whatever it takes to destroy him and the temple.\"\n\n\n\n\n",
+  "tr": "EMPERADOR MENGSK:\n\n¿Rendirnos? Ni hablar. \n\n\"Es gracias a los protoss que Schezar pudo controlar a un cerebrado. Ha viajado hasta Aiur para saquear uno de sus templos y hacerse con la tecnología que le permite controlar a los cerebrados. Haremos lo que haga falta para destruirlo a él y al templo.\"\n\n\n\n\n"
+ },
+ {
+  "id": 27,
+  "type": "briefing_transmission",
+  "en": "ALDARIS:\n\n\"Very well Commander, the Conclave will not rest until all Terrans have been expunged from Aiur soil, we will not....\"\n\n",
+  "tr": "ALDARIS:\n\n\"Muy bien, Comandante, el Cónclave no descansará hasta que todos los terran hayan sido expulsados del suelo de Aiur, no...\"\n\n"
+ },
+ {
+  "id": 28,
+  "type": "briefing_transmission",
+  "en": "EMPEROR MENGSK:\n\n\"View Screen Off.\"\n\n\"Don't these guys ever shut up? Ok. Commander, it looks like the Protoss are going to get in our way. Here are your orders: Destroy the Protoss Temple. Once the Temple is razed, the Protoss will be unable to bring in reinforcements. You will then engage Schezar and his lackeys. Remember Commander, we are counting on you.\"\n\n\n\n\n",
+  "tr": "EMPERADOR MENGSK:\n\n\"Pantalla apagada.\"\n\n\"¿Es que estos tipos nunca se callan? Bien, Comandante, parece que los protoss se van a interponer en nuestro camino. Estas son sus órdenes: destruya el templo protoss. Una vez arrasado el templo, los protoss no podrán traer refuerzos. Después, enfréntese a Schezar y a sus lacayos. Recuerde, Comandante, contamos con usted.\"\n\n\n\n\n"
+ },
+ {
+  "id": 29,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing\n",
+  "tr": "\n\n          Fin del informe\n"
+ },
+ {
+  "id": 31,
+  "type": "text",
+  "en": "DEFEAT - Lost all units",
+  "tr": "DERROTA - Todas las unidades perdidas"
+ },
+ {
+  "id": 34,
+  "type": "text",
+  "en": "          Tom Kazansky was killed.",
+  "tr": "          Tom Kazansky ha muerto."
+ },
+ {
+  "id": 35,
+  "type": "text",
+  "en": "          The Magellan was destroyed.",
+  "tr": "          El Magellan ha sido destruido."
+ },
+ {
+  "id": 57,
+  "type": "objectives",
+  "en": "- Destroy the Protoss Temple.\n- Eliminate Schezar's Scavengers\n  (destroy all enemy Terran production)\n- All Heroes are expendable.",
+  "tr": "- Destruir el templo protoss.\n- Eliminar a los carroñeros de Schezar\n  (destruir toda la producción terran enemiga)\n- Se pueden sacrificar todos los héroes."
+ },
+ {
+  "id": 58,
+  "type": "text",
+  "en": "          The Warp Field has been destabilized.  The\n          Protoss are now crippled by the loss of their\n          precious Temple.",
+  "tr": "          El campo de distorsión se ha desestabilizado. Los\n          protoss han quedado debilitados por la pérdida de su\n          preciado templo."
+ },
+ {
+  "id": 59,
+  "type": "text",
+  "en": "VICTORY - all Terran production and Protoss Temple destroyed",
+  "tr": "VICTORIA - Toda la producción terran y el templo protoss destruidos"
+ }
+]

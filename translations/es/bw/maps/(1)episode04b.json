@@ -1,0 +1,146 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Episode 4B: Turnabout",
+  "tr": "Episodio 4B: Giro inesperado"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nIt's the end of the line for Alan Schezar!",
+  "tr": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\n¡Se acabó el camino para Alan Schezar!"
+ },
+ {
+  "id": 11,
+  "type": "force",
+  "en": "Recall Arbiter",
+  "tr": "Árbitro de llamada"
+ },
+ {
+  "id": 12,
+  "type": "force",
+  "en": "Zerg Forces",
+  "tr": "Fuerzas zerg"
+ },
+ {
+  "id": 13,
+  "type": "force",
+  "en": "Schezar  Force",
+  "tr": "Fuerza de Schezar"
+ },
+ {
+  "id": 14,
+  "type": "force",
+  "en": "Protoss Assault Force",
+  "tr": "Fuerza de asalto protoss"
+ },
+ {
+  "id": 36,
+  "type": "unit_name",
+  "en": "Schezar",
+  "tr": "Schezar"
+ },
+ {
+  "id": 55,
+  "type": "objectives",
+  "en": " - Kill Schezar",
+  "tr": " - Matar a Schezar"
+ },
+ {
+  "id": 57,
+  "type": "text",
+  "en": "    SCHEZAR:\n\n        Wait!\n\n        Don't kill me! You've destroyed my Mech, now hear me out!\n\n\n",
+  "tr": "    SCHEZAR:\n\n        ¡Esperad!\n\n        ¡No me matéis! Habéis destruido mi mecha, ahora escuchadme.\n\n\n"
+ },
+ {
+  "id": 63,
+  "type": "text",
+  "en": "    ZERATUL:\n\n        We have activated the frequency tracker; Schezar's location should appear on your scanners.\n",
+  "tr": "    ZERATUL:\n\n        Hemos activado el rastreador de frecuencia; la posición de Schezar debería aparecer en tus escáneres.\n"
+ },
+ {
+  "id": 122,
+  "type": "text",
+  "en": "    SCHEZAR:\n\n        I've done my share of dirty deeds. I won't kid about that. I even worked\n        with that freak, Ulrezaj... But lately he's been goin' absolutely nuts! ",
+  "tr": "    SCHEZAR:\n\n        He hecho mi buena ración de trabajos sucios, no voy a negarlo. Incluso trabajé\n        con ese monstruo de Ulrezaj... ¡Pero últimamente se ha vuelto completamente loco! "
+ },
+ {
+  "id": 123,
+  "type": "text",
+  "en": "    SCHEZAR:\n\n        If you let me live, I'll tell you everything you want to know about him! But\n        first, you need to keep me from being silenced by the Zerg.",
+  "tr": "    SCHEZAR:\n\n        ¡Si me dejáis vivir, os contaré todo lo que queráis saber sobre él! Pero\n        antes tenéis que evitar que los zerg me silencien."
+ },
+ {
+  "id": 124,
+  "type": "text",
+  "en": "    SCHEZAR:\n\n        You can bet your scaly asses that they'll be huntin' for me now. Hell, I'll \n        even let you command my troops if it helps our chances!",
+  "tr": "    SCHEZAR:\n\n        Podéis apostar vuestros escamosos traseros a que ahora me van a perseguir. ¡Demonios, hasta\n        dejaré que mandéis a mis tropas si eso mejora nuestras posibilidades!"
+ },
+ {
+  "id": 127,
+  "type": "text",
+  "en": "    NEW MISSION OBJECTIVE\n\n       -  Destroy all Zerg buildings with the help of your new Terran allies\n",
+  "tr": "    OBJETIVO ADICIONAL DE LA MISIÓN\n\n       -  Destruir todos los edificios zerg con la ayuda de tus nuevos aliados terran\n"
+ },
+ {
+  "id": 128,
+  "type": "objectives",
+  "en": "- Destroy all Zerg buildings with the help of your new Terran allies\n",
+  "tr": "- Destruir todos los edificios zerg con la ayuda de tus nuevos aliados terran\n"
+ },
+ {
+  "id": 136,
+  "type": "text",
+  "en": "    ARBITER:\n\n        Prepare for Insertion.\n",
+  "tr": "    ÁRBITRO:\n\n        Preparados para la inserción.\n"
+ },
+ {
+  "id": 137,
+  "type": "briefing",
+  "en": "\n    Enslavers - Dark Vengeance\n\n       Episode 4B: Turnabout",
+  "tr": "\n    Esclavizadores - Venganza tétrica\n\n       Episodio 4B: Giro inesperado"
+ },
+ {
+  "id": 138,
+  "type": "briefing_objectives",
+  "en": "\n - Kill Schezar",
+  "tr": "\n - Matar a Schezar"
+ },
+ {
+  "id": 139,
+  "type": "briefing",
+  "en": "Zeratul:\n\n\"Executor, I am aware that the High Templar find no honor in the prospect of assassination.  However, the time has come to finally rid ourselves of an old enemy. To do so, you must rely upon the Dark Templar tenets of subterfuge and stealth.  \n\nThe villainous Terran, Schezar, whom we have fought against in the past, has finally been found.  We tracked him and his private army to an icy lair on the planet Braxis. \nNow we must settle our debt with him... in blood. \n\nHis combined Terran and Zerg forces are too strong for a frontal assault and that leaves us with a single dangerous option. You, along with a small covert force of Dark Templar, will be inserted as close to his base as we dare. After carefully making your way to his main compound, you must terminate him.\"\n",
+  "tr": "Zeratul:\n\n\"Ejecutor, sé que los altos templarios no ven honor alguno en el asesinato. Sin embargo, ha llegado el momento de librarnos por fin de un viejo enemigo. Para ello, deberás recurrir a los preceptos de los templarios tétricos: el engaño y el sigilo.  \n\nHemos encontrado por fin al villano terran Schezar, contra quien ya hemos luchado en el pasado. Hemos seguido el rastro de él y de su ejército privado hasta una guarida helada en el planeta Braxis. \nAhora debemos saldar nuestra deuda con él... con sangre. \n\nSus fuerzas combinadas de terran y zerg son demasiado fuertes para un asalto frontal, y eso nos deja una única opción peligrosa. Tú, junto con una pequeña fuerza encubierta de templarios tétricos, serás insertado lo más cerca de su base que nos atrevamos. Tras abrirte paso con cuidado hasta su complejo principal, deberás acabar con él.\"\n"
+ },
+ {
+  "id": 141,
+  "type": "briefing",
+  "en": "Zeratul: \n\n\"En Taro Tassadar.\"",
+  "tr": "Zeratul: \n\n\"En Taro Tassadar.\""
+ },
+ {
+  "id": 142,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 167,
+  "type": "text",
+  "en": "    ARBITER:\n\n        Insertion Complete\n",
+  "tr": "    ÁRBITRO:\n\n        Inserción completada\n"
+ },
+ {
+  "id": 168,
+  "type": "text",
+  "en": "\n        Warning!\n        We have detected a heavily defended checkpoint just ahead...\n",
+  "tr": "\n        ¡Atención!\n        Hemos detectado un puesto de control fuertemente defendido justo delante...\n"
+ },
+ {
+  "id": 171,
+  "type": "unit_name",
+  "en": "Unfinished EMP Generator",
+  "tr": "Generador EMP sin terminar"
+ }
+]

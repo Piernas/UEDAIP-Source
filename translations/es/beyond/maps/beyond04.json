@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Beyond04",
+  "tr": "Beyond04"
+ },
+ {
+  "id": 2,
+  "type": "force",
+  "en": "UED Stragglers",
+  "tr": "Rezagados del DUT"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "unused",
+  "tr": "sin usar"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Experiments?",
+  "tr": "¿Experimentos?"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran"
+ },
+ {
+  "id": 11,
+  "type": "unit_name",
+  "en": "New Folsom Prison",
+  "tr": "Prisión de Nueva Folsom"
+ },
+ {
+  "id": 20,
+  "type": "map_name",
+  "en": "Make your way through a Dominion Platform that doesn't seem to be up to security standard.",
+  "tr": "Ábrete paso por una plataforma del Dominio que no parece cumplir los estándares de seguridad."
+ },
+ {
+  "id": 21,
+  "type": "briefing",
+  "en": "Briefing prompt - my idea was that this is a lead-up to the \"into the wolves' den\"\nmission (UED stragglers landing on Korhal to send a long-range message)\nThe UED found this platform that appears to not be connected to dominion\nsecurity networks properly, and you need to set up camp here.\n\nWhile on the platform (in-mission), it turns out that the platform was cut off because\nDominion appears to be experimenting on the Zerg here; infesting prisoners, and \napparently seeing if they can control them. If you destroy Red's science facility in\nthe Zerg base, the Zerg go amok and fight everyone.\n\nThe main objective is killing red; after that, we prepare for Korhal covert landing.",
+  "tr": "Texto del informe: mi idea es que sirva de preámbulo a la misión \"En la boca del lobo\"\n(rezagados del DUT que aterrizan en Korhal para enviar un mensaje de largo alcance).\nEl DUT encuentra esta plataforma, que parece no estar bien conectada a las redes\nde seguridad del Dominio, y hay que montar un campamento aquí.\n\nDurante la misión en la plataforma resulta que estaba aislada porque\nel Dominio parece experimentar con los zerg: infesta a prisioneros\ny comprueba si puede controlarlos. Si destruyes las instalaciones científicas de Rojo en\nla base zerg, los zerg enloquecen y combaten contra todos.\n\nEl objetivo principal es matar a Rojo; después nos preparamos para el aterrizaje encubierto en Korhal."
+ },
+ {
+  "id": 29,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 4:\"BLACKSTONE\"\n- Destroy all enemy Science Facilities and Starports",
+  "tr": "UEDAIP BEYOND 4:\"BLACKSTONE\"\n- Destruir todas las instalaciones científicas y puertos estelares enemigos"
+ },
+ {
+  "id": 44,
+  "type": "text",
+  "en": "Bonus objectives:\n- Destroy the Science Facility that directs the Zerg\n- Destroy the prison that holds research subjects for the Dominion",
+  "tr": "Objetivos adicionales:\n- Destruir las instalaciones científicas que dirigen a los zerg\n- Destruir la prisión que retiene a los sujetos de investigación del Dominio"
+ },
+ {
+  "id": 45,
+  "type": "text",
+  "en": "The Zerg are now feral.",
+  "tr": "Los zerg se han vuelto salvajes."
+ },
+ {
+  "id": 46,
+  "type": "text",
+  "en": "The Zerg are now unable to infest any more prisoners.",
+  "tr": "Los zerg ya no pueden infestar a más prisioneros."
+ }
+]

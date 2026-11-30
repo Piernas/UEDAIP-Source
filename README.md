@@ -94,8 +94,10 @@ Re-running it keeps what is already translated. 'apply.py' skips empty entries, 
 table can be applied while it is being filled in, and the 'locale' layout only writes
 files that have at least one translated string.
 
-Assumptions: maps are unpacked 'campaign/**/<mission>/staredit/scenario.chk' with unique
-mission folder names; packaged '.scx'/'.scm' maps are only listed.
+Maps can be unpacked ('campaign/**/<mission>/staredit/scenario.chk', mission = folder
+name) or packaged ('campaign/**/*.scx' / '.scm', mission = file name in lower case);
+mission names must be unique within a branch. Inside a packaged map, 'staredit/briefing.ini'
+and 'rez/*.txt' are translated too.
 
 Two layouts:
 - 'replace' (default): the English files are overwritten and the voice copies in
@@ -137,6 +139,13 @@ samase64.exe --no-debug --fake-gpu-mem <path to UEDAIP-Source>
   even on a card with plenty of memory. Without HD the mod shows its classic SD sprites,
   whose colours depend on the tileset palette.
 
+Packaged maps (the 'beyond' missions, the extra '.scx' campaigns of BW) are not in the
+campaign menu: the three expansion slots load Blizzard's Brood War missions
+('arr/mapdata.dat' is unchanged). To test one, copy it to '<StarCraft>/Maps/<folder>',
+open Custom from the campaign screen and pick **Use Map Settings** as game type; in Melee
+the triggers don't run (no briefing, transmissions or objectives). Loaded this way the
+game skips the map's own load screen ('rez/pre_mission.txt' inside the '.scx').
+
 ## Pitfalls found
 
 - **A stray backslash in 'stat_txt' breaks samase's mtl.dll.** samase converts
@@ -170,15 +179,17 @@ Table rules (enforced by 'check.py'):
 
 'rebuild.yml' runs daily, on demand and when tables change. It clones upstream **without
 Git LFS content**, applies the translation and commits the result to an output branch
-only when something changed: 'es-bw' and 'es-vanilla' (replace layout), 'es-bw-locale'
-and 'es-vanilla-locale' (locale layout: upstream plus 'locales/esES/'). The run summary
+only when something changed: 'es-bw', 'es-vanilla' and 'es-beyond' (replace layout),
+'es-bw-locale', 'es-vanilla-locale' and 'es-beyond-locale' (locale layout: upstream plus
+'locales/esES/'). The run summary
 lists the strings whose English changed upstream. Add languages/branches/layouts to the
 matrix.
 
 ## Limitations
 
-- Maps packaged as '.scx' ('campaign/packaged maps', the whole 'beyond' branch) are not
-  translated yet (needs an MPQ writer).
+- Rewritten '.scx' maps store the changed files uncompressed, so they grow (Beyond01:
+  3.5 -> 4.1 MB). Tested in game (Beyond01). Not tested: whether a '.scx' under
+  'locales/<locale>/Assets/' replaces the English one.
 - Maps with several string sections are reported and skipped ('STR ' and 'STRx' are
   supported).
 - Voice lines that are new in the mod have no localized dub.

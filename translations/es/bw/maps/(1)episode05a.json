@@ -1,0 +1,152 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Episode 5A: Showdown",
+  "tr": "Episodio 5A: Ajuste de cuentas"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nDestroy Alan Schezar and his Nefarious EMP device.",
+  "tr": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nDestruye a Alan Schezar y su nefasto dispositivo EMP."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Unused",
+  "tr": "Sin usar"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "The Fist of Ulrezaj",
+  "tr": "El Puño de Ulrezaj"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Schezar's Scavengers",
+  "tr": "Carroñeros de Schezar"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Protoss Invasion Force",
+  "tr": "Fuerza de invasión protoss"
+ },
+ {
+  "id": 8,
+  "type": "unit_name",
+  "en": "EMP Device",
+  "tr": "Dispositivo EMP"
+ },
+ {
+  "id": 9,
+  "type": "unit_name",
+  "en": "Alan Schezar",
+  "tr": "Alan Schezar"
+ },
+ {
+  "id": 13,
+  "type": "transmission",
+  "en": "          ZERATUL:\n              That's the last we will see of Alan Schezar.",
+  "tr": "ZERATUL:\nEs lo último que veremos de Alan Schezar."
+ },
+ {
+  "id": 15,
+  "type": "objectives",
+  "en": "-Destroy the EMP device\n-The EMP device will activate and drain your shields every ten minutes until it is destroyed\n",
+  "tr": "-Destruir el dispositivo EMP\n-El dispositivo EMP se activará y drenará tus escudos cada diez minutos hasta que sea destruido\n"
+ },
+ {
+  "id": 21,
+  "type": "briefing",
+  "en": "\n    Enslavers - Dark Vengeance\n\n       Episode 5A: Showdown\n",
+  "tr": "\n    Esclavizadores - Venganza tétrica\n\n       Episodio 5A: Ajuste de cuentas\n"
+ },
+ {
+  "id": 22,
+  "type": "briefing_objectives",
+  "en": "- Destroy the EMP device.\n- Find and kill Alan Schezar.\n- The EMP device will activate and \n  drain your shields every ten \n  minutes until it is destroyed.\n",
+  "tr": "- Destruir el dispositivo EMP.\n- Encontrar y matar a Alan Schezar.\n- El dispositivo EMP se activará y \n  drenará tus escudos cada diez \n  minutos hasta que sea destruido.\n"
+ },
+ {
+  "id": 23,
+  "type": "text",
+  "en": "*** EMP DEVICE ACTIVATED, OUR SHIELDS ARE DOWN ***",
+  "tr": "*** DISPOSITIVO EMP ACTIVADO, NUESTROS ESCUDOS HAN CAÍDO ***"
+ },
+ {
+  "id": 24,
+  "type": "text",
+  "en": "*** We have ten minutes until they can reactivate it ***",
+  "tr": "*** Disponemos de diez minutos antes de que puedan reactivarlo ***"
+ },
+ {
+  "id": 27,
+  "type": "transmission",
+  "en": "          ZERATUL:\n              With Schezar's death, the Terrans seem to \n              have surrendered.",
+  "tr": "ZERATUL:\nCon la muerte de Schezar, los terran parecen haberse rendido."
+ },
+ {
+  "id": 28,
+  "type": "objectives",
+  "en": "-Find and kill Alan Schezar\n",
+  "tr": "-Encontrar y matar a Alan Schezar\n"
+ },
+ {
+  "id": 63,
+  "type": "transmission",
+  "en": "          ZERATUL:\n              With the destruction of the EMP device, our\n              shields will stay functional.  All that remains is\n              to find and destroy Alan Schezar.",
+  "tr": "ZERATUL:\nCon la destrucción del dispositivo EMP, nuestros escudos seguirán funcionando. Solo queda encontrar y destruir a Alan Schezar."
+ },
+ {
+  "id": 64,
+  "type": "objectives",
+  "en": "- Destroy the EMP device.\n- Find and kill Alan Schezar.\n- The EMP device will activate and \n  drain your shields every ten \n  minutes until it is destroyed.\n",
+  "tr": "- Destruir el dispositivo EMP.\n- Encontrar y matar a Alan Schezar.\n- El dispositivo EMP se activará y \n  drenará tus escudos cada diez \n  minutos hasta que sea destruido.\n"
+ },
+ {
+  "id": 86,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"It seems that while we were destroying the warped Khaydarin crystals, Ulrezaj and Schezar were hatching a second diabolical plot. They have positioned an orbital space station over Shakuras that emanates powerful energy waves which are disrupting our communications and draining our planet's energy shields.\"\n",
+  "tr": "ZERATUL:\n\n\"Parece que, mientras destruíamos los cristales Khaydarin deformados, Ulrezaj y Schezar urdían un segundo plan diabólico. Han situado una estación espacial orbital sobre Shakuras que emite poderosas ondas de energía, las cuales interfieren en nuestras comunicaciones y drenan los escudos de energía de nuestro planeta.\"\n"
+ },
+ {
+  "id": 87,
+  "type": "briefing",
+  "en": "ULREZAJ:\n\n\"I hope that my EMP device is not causing you discomfort, oh mighty Zeratul. I harbor no ill will towards you, specifically. I wish only to drive the foul Protoss of Aiur from our world. Their presence has brought nothing but misery and suffering to the Dark Templar, and now we coddle them to our breast. For so long as I draw breath, I will insure that Shakuras will remain free from their corruption.\" \n",
+  "tr": "ULREZAJ:\n\n\"Espero que mi dispositivo EMP no te esté causando molestias, poderoso Zeratul. No albergo rencor hacia ti en particular. Solo deseo expulsar de nuestro mundo a los viles protoss de Aiur. Su presencia solo ha traído miseria y sufrimiento a los templarios tétricos, y ahora los acogemos en nuestro seno. Mientras me quede aliento, me aseguraré de que Shakuras siga libre de su corrupción.\" \n"
+ },
+ {
+  "id": 88,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"I too, once held the same hatreds, but I have fought alongside our brethren from Aiur, Ulrezaj. They are as noble in spirit as we are. Set aside your anger and prejudice and accept that our race is finally united in peace.\"\n",
+  "tr": "ZERATUL:\n\n\"Yo también abrigué en su día los mismos odios, pero he luchado junto a nuestros hermanos de Aiur, Ulrezaj. Son tan nobles de espíritu como nosotros. Deja a un lado tu ira y tus prejuicios y acepta que nuestra raza está por fin unida en paz.\"\n"
+ },
+ {
+  "id": 89,
+  "type": "briefing",
+  "en": "ULREZAJ:\n\n\"The wounds they have inflicted upon us are beyond forgiveness, Zeratul, and such scars never truly heal. These Protoss will finally pay for their crimes in full. Schezar, commence the attack!\"\n",
+  "tr": "ULREZAJ:\n\n\"Las heridas que nos han infligido no tienen perdón, Zeratul, y esas cicatrices nunca cierran del todo. Estos protoss pagarán por fin por sus crímenes. ¡Schezar, comienza el ataque!\"\n"
+ },
+ {
+  "id": 90,
+  "type": "briefing",
+  "en": "SCHEZAR:\n\n\"Yes, Lord Ulrezaj! EMP device set to full power.\"\n",
+  "tr": "SCHEZAR:\n\n\"¡Sí, Señor Ulrezaj! Dispositivo EMP a máxima potencia.\"\n"
+ },
+ {
+  "id": 91,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n*sigh* \n\n\"It seems that there shall be no compromises.  \n\nExecutor, you must take your forces and destroy the EMP generator. The Templar inform me that the EMP generator only sends out pulses every ten minutes, so your troops will have time to recharge their shields after each activation. The EMP waves appear to have little effect on the shields of Ulrezaj's forces on his station, so you will be at a disadvantage until the generator is destroyed. You may very well find shield batteries of great help in your assault.\n\nYou must also find and destroy Ulrezaj's lieutenant, Schezar, and kill him. He has murdered many of our comrades. He must be made to pay for his crimes against our race.\"\n",
+  "tr": "ZERATUL:\n\n*suspiro* \n\n\"Parece que no habrá compromiso posible.  \n\nEjecutor, debes llevar a tus fuerzas y destruir el generador EMP. Los templarios me informan de que el generador solo emite pulsos cada diez minutos, así que tus tropas tendrán tiempo de recargar los escudos tras cada activación. Las ondas EMP parecen tener poco efecto sobre los escudos de las fuerzas de Ulrezaj en su estación, así que estarás en desventaja hasta que el generador sea destruido. Es muy posible que las baterías de escudo te sean de gran ayuda en el asalto.\n\nTambién debes encontrar y destruir al lugarteniente de Ulrezaj, Schezar, y matarlo. Ha asesinado a muchos de nuestros camaradas. Debe pagar por sus crímenes contra nuestra raza.\"\n"
+ },
+ {
+  "id": 92,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ }
+]

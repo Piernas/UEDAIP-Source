@@ -1,0 +1,104 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Beyond09 - Ouroboros",
+  "tr": "Beyond09 - Ouroboros"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "The end begins the same way it ended.",
+  "tr": "El final empieza igual que terminó."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Taar Assault",
+  "tr": "Asalto taar"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor"
+ },
+ {
+  "id": 12,
+  "type": "objectives",
+  "en": "BEYOND 9: \"OUROBOROS\"\n- Destroy the Zerg Primal Cerebrate\n--- OR ---\n- Destroy all Taar Psi Dominators\n(your choice will impact future missions)",
+  "tr": "BEYOND 9: \"OUROBOROS\"\n- Destruir al cerebrado primigenio zerg\n--- O ---\n- Destruir todos los dominadores psiónicos taar\n(tu decisión afectará a misiones futuras)"
+ },
+ {
+  "id": 13,
+  "type": "briefing_objectives",
+  "en": "- Use Zeratul to destroy the \n  Zerg Cerebrates.\n- Zeratul and Fenix must survive.",
+  "tr": "- Usar a Zeratul para destruir a los \n  cerebrados zerg.\n- Zeratul y Fénix deben sobrevivir."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "En Taro Adun, Executor! My gratitude to you, for having secured my release, knows no bounds. By all the gods, we may win yet! The time has come to let loose the fury of the Dark Templar. Zeratul, perhaps the time has come to tell our friends of the foe we face.",
+  "tr": "¡En Taro Adun, Ejecutor! Mi gratitud por haber conseguido mi liberación no tiene límites. ¡Por todos los dioses, aún podemos vencer! Ha llegado la hora de desatar la furia de los templarios tétricos. Zeratul, quizá ya es hora de contar a nuestros amigos a qué enemigo nos enfrentamos."
+ },
+ {
+  "id": 16,
+  "type": "briefing_transmission",
+  "en": "Indeed. When I slew the Cerebrate on Char, I touched briefly with the essence of the Overmind. In that instant, my mind was filled with its thoughts, and I tell you now our worst fears have come true. ",
+  "tr": "En efecto. Cuando maté al cerebrado en Char, entré brevemente en contacto con la esencia de la Supermente. En ese instante mi mente se llenó de sus pensamientos y os digo ahora que nuestros peores temores se han hecho realidad. "
+ },
+ {
+  "id": 19,
+  "type": "briefing_transmission",
+  "en": "The Zerg were indeed created by the ancient Xel'Naga, the same beings that empowered us in our infancy. But the Overmind grew beyond their constraints, and has at last come to finish the experiments they began so long ago.",
+  "tr": "Es cierto que los zerg fueron creados por los antiguos xel'naga, los mismos seres que nos dieron poder en nuestra infancia. Pero la Supermente superó sus restricciones y por fin ha venido a terminar los experimentos que ellos iniciaron hace tanto tiempo."
+ },
+ {
+  "id": 20,
+  "type": "briefing_transmission",
+  "en": "So you see my friends, we fight not only to save Aiur, but all creation! If we fall to the Zerg then the Overmind will run rampant throughout the stars, consuming all sentience-all life. It is up to us to put an end to this madness, once and for all. ",
+  "tr": "Así que ya veis, amigos míos, que no luchamos solo para salvar Aiur, ¡sino toda la creación! Si caemos ante los zerg, la Supermente campará a sus anchas por las estrellas, consumiendo toda sensibilidad, toda vida. Nos corresponde a nosotros poner fin a esta locura de una vez por todas. "
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "Our forces shall engage the primary Zerg Hive clusters in an attempt to weaken their defenses. Once their numbers have thinned out, Zeratul and his companions can infiltrate the clusters and assassinate the Cerebrates. Adun willing, the Cerebrates' deaths will distract the Overmind long enough for us to assault it directly.",
+  "tr": "Nuestras fuerzas atacarán los principales grupos de colmenas zerg para debilitar sus defensas. Cuando su número haya disminuido, Zeratul y sus compañeros podrán infiltrarse en los grupos y asesinar a los cerebrados. Si Adun quiere, la muerte de los cerebrados distraerá a la Supermente el tiempo suficiente para que la asaltemos directamente."
+ },
+ {
+  "id": 22,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe."
+ },
+ {
+  "id": 26,
+  "type": "briefing_objectives",
+  "en": "To be determined.",
+  "tr": "Por determinar."
+ },
+ {
+  "id": 56,
+  "type": "text",
+  "en": "          With both Cerebrates slain, the Protoss make their way to the Overmind's\n          impact zone.",
+  "tr": "          Con los dos cerebrados muertos, los protoss se dirigen a la zona de impacto\n          de la Supermente."
+ },
+ {
+  "id": 70,
+  "type": "force",
+  "en": "Renegade Zerg",
+  "tr": "Zerg renegados"
+ },
+ {
+  "id": 71,
+  "type": "force",
+  "en": "Taar High Council",
+  "tr": "Alto Consejo taar"
+ },
+ {
+  "id": 104,
+  "type": "text",
+  "en": "With the Yggrasil dead, the Zerg need more time to evolve their Primal Cerebrate.",
+  "tr": "Con el Yggrasil muerto, los zerg necesitan más tiempo para evolucionar a su cerebrado primigenio."
+ }
+]

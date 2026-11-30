@@ -1,0 +1,146 @@
+[
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Protoss Rescue Force",
+  "tr": "Fuerza de rescate protoss"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Renegade Swarm",
+  "tr": "Enjambre renegado"
+ },
+ {
+  "id": 8,
+  "type": "force",
+  "en": "Mysterious Protoss Force",
+  "tr": "Fuerza protoss misteriosa"
+ },
+ {
+  "id": 9,
+  "type": "force",
+  "en": "Protoss Rescue Force",
+  "tr": "Fuerza de rescate protoss"
+ },
+ {
+  "id": 22,
+  "type": "briefing",
+  "en": "\n    Enslavers - Dark Vengeance\n\n      Episode 1:   The Rescue\n\n\n",
+  "tr": "\n    Esclavizadores - Venganza tétrica\n\n      Episodio 1:   El rescate\n\n\n"
+ },
+ {
+  "id": 23,
+  "type": "briefing_objectives",
+  "en": "- Destroy the renegade Zerg forces.",
+  "tr": "- Destruir las fuerzas zerg renegadas."
+ },
+ {
+  "id": 26,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"Greetings, Executor.\"\n\n\"We have survived the onslaught of the Swarm, but as always our victory comes with a price. Many of our fellow warriors still remain marooned upon Aiur. Since the Warp Gate has been destroyed, we must travel to our ruined homeworld and rescue our wounded brethren. To facilitate their safe transport, we must place their remains within Dragoons.\"\n\n",
+  "tr": "ZERATUL:\n\n\"Salud, Ejecutor.\"\n\n\"Hemos sobrevivido al ataque del Enjambre, pero, como siempre, nuestra victoria tiene un precio. Muchos de nuestros guerreros siguen atrapados en Aiur. Como el Portal de distorsión ha sido destruido, debemos viajar hasta nuestro arruinado mundo natal y rescatar a nuestros hermanos heridos. Para transportarlos con seguridad, hemos de colocar sus restos dentro de dragones.\"\n\n"
+ },
+ {
+  "id": 27,
+  "type": "briefing",
+  "en": "MASTER OF THE TRIBUNAL:\n\n\"Your task will not be easy, Executor. A number of renegade Zerg broods have taken root upon Aiur.  You must recover the three stasis cells that hold the remains of our brethren and scour the nearby area of Zerg.\"\n",
+  "tr": "MAESTRO DEL TRIBUNAL:\n\n\"Tu tarea no será fácil, Ejecutor. Varias proles zerg renegadas han echado raíces en Aiur. Debes recuperar las tres células de estasis que contienen los restos de nuestros hermanos y limpiar de zerg la zona cercana.\"\n"
+ },
+ {
+  "id": 28,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"Good luck! Executor.\"\n\n\"En Taro Adun.\"\n",
+  "tr": "ZERATUL:\n\n\"¡Buena suerte, Ejecutor!\"\n\n\"En Taro Adun.\"\n"
+ },
+ {
+  "id": 29,
+  "type": "text",
+  "en": "Unidentified Protoss shuttle arriving!",
+  "tr": "¡Llega una lanzadera protoss sin identificar!"
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          Dark Templar:\n              Your fallen brethren shall embrace the void!",
+  "tr": "Templario tétrico:\n¡Vuestros hermanos caídos abrazarán el vacío!"
+ },
+ {
+  "id": 32,
+  "type": "briefing",
+  "en": "\n\n           End of Briefing.",
+  "tr": "\n\n           Fin del informe."
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          Zealot:\n              You are surrounded.  Cease your attacks or be destroyed!",
+  "tr": "Fanático:\nEstás rodeado. ¡Cesa tus ataques o serás destruido!"
+ },
+ {
+  "id": 38,
+  "type": "transmission",
+  "en": "          Dark Templar:\n              We surrender!  For now...",
+  "tr": "Templario tétrico:\n¡Nos rendimos! Por ahora..."
+ },
+ {
+  "id": 47,
+  "type": "transmission",
+  "en": "          Shuttle:\n              Prisoners are on board Executor, returning to Shakuras.",
+  "tr": "Lanzadera:\nLos prisioneros están a bordo, Ejecutor. Regresamos a Shakuras."
+ },
+ {
+  "id": 49,
+  "type": "unit_name",
+  "en": "Eredas",
+  "tr": "Eredas"
+ },
+ {
+  "id": 50,
+  "type": "transmission",
+  "en": "          Arbiter:\n              Dark Templar are attacking the Stasis Cells.   Preparing to \n              recall reinforcements.",
+  "tr": "Árbitro:\nLos templarios tétricos están atacando las células de estasis. Preparando la\nllamada de refuerzos."
+ },
+ {
+  "id": 51,
+  "type": "transmission",
+  "en": "          Shuttle:\n              We are moving in to pick up the prisoners Executor!",
+  "tr": "Lanzadera:\n¡Nos acercamos para recoger a los prisioneros, Ejecutor!"
+ },
+ {
+  "id": 52,
+  "type": "transmission",
+  "en": "          Shuttle:\n              Only one Stasis Cell remains, Executor.",
+  "tr": "Lanzadera:\nSolo queda una célula de estasis, Ejecutor."
+ },
+ {
+  "id": 54,
+  "type": "transmission",
+  "en": "          Eredas:\n              My thanks for restoring me!",
+  "tr": "Eredas:\n¡Gracias por liberarme!"
+ },
+ {
+  "id": 67,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nUEDAIP Level Single Player Campaign\n\nSave your fallen comrades.   ",
+  "tr": "(USE MAP SETTINGS)\nUEDAIP Level Single Player Campaign\n\nSalva a tus camaradas caídos.   "
+ },
+ {
+  "id": 68,
+  "type": "map_name",
+  "en": "Episode 1: The Rescue",
+  "tr": "Episodio 1: El rescate"
+ },
+ {
+  "id": 99,
+  "type": "transmission",
+  "en": "          Eredas:\n              I am Eredas. As ever, I pledge myself to the service of Aiur.",
+  "tr": "Eredas:\nSoy Eredas. Como siempre, me comprometo a servir a Aiur."
+ },
+ {
+  "id": 160,
+  "type": "unit_name",
+  "en": "Stasis Cell",
+  "tr": "Célula de estasis"
+ }
+]

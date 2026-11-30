@@ -1,0 +1,260 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "UEDAIP Beyond 5 - Into the Wolves' Den",
+  "tr": "UEDAIP Beyond 5 - En la boca del lobo"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "It's time to bully Mengsk.\n(map by Nekron)",
+  "tr": "Es hora de intimidar a Mengsk.\n(mapa de Nekron)"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "UED Stragglers",
+  "tr": "Rezagados del DUT"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Terran Dominion",
+  "tr": "Dominio terran"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Augustgrad",
+  "tr": "Augustgrad"
+ },
+ {
+  "id": 58,
+  "type": "transmission",
+  "en": "CARGO TRANSPORT:\nResources delivered, sir!",
+  "tr": "TRANSPORTE DE CARGA:\n¡Recursos entregados, señor!"
+ },
+ {
+  "id": 77,
+  "type": "objectives",
+  "en": "INTO THE WOLVES' DEN\n- Drive the Siege Tank into an Industrial Cache\n- Avoid suspicion",
+  "tr": "EN LA BOCA DEL LOBO\n- Llevar el tanque de asedio hasta un depósito industrial\n- Evitar sospechas"
+ },
+ {
+  "id": 78,
+  "type": "text",
+  "en": "Uvarov was eliminated before finishing his mission.",
+  "tr": "Uvarov fue eliminado antes de terminar su misión."
+ },
+ {
+  "id": 81,
+  "type": "leaderboard",
+  "en": "Transmission Progress",
+  "tr": "Progreso de la transmisión"
+ },
+ {
+  "id": 82,
+  "type": "briefing_transmission",
+  "en": "UVAROV\nUED's Lycanthrope commando Uvarov reporting in. Adjutant, give me our status.",
+  "tr": "UVAROV\nAquí Uvarov, comando licántropo del DUT. Ayudante, deme un informe de nuestra situación."
+ },
+ {
+  "id": 88,
+  "type": "briefing_objectives",
+  "en": "(to be determined...)",
+  "tr": "(por determinar...)"
+ },
+ {
+  "id": 89,
+  "type": "text",
+  "en": "INTO THE WOLVES' DEN:\n- Reach one of the revealed Terran beacons with your transport\n- Follow Dominon personnel orders as required to avoid suspicion",
+  "tr": "EN LA BOCA DEL LOBO:\n- Llegar con tu transporte a una de las balizas terran reveladas\n- Seguir las órdenes del personal del Dominio cuando sea necesario para no levantar sospechas"
+ },
+ {
+  "id": 93,
+  "type": "briefing_objectives",
+  "en": "INTO THE WOLVES' DEN\n- Bring the convoy to one of the safe spots\n- Don't alert Dominion personnel before deploying the convoy",
+  "tr": "EN LA BOCA DEL LOBO\n- Llevar el convoy a uno de los puntos seguros\n- No alertar al personal del Dominio antes de desplegar el convoy"
+ },
+ {
+  "id": 105,
+  "type": "briefing_transmission",
+  "en": "ADJUTANT\nReporting from Korhal, Agent #267 located in a secret Directorate undeground shelter.\nThe expeditionary fleet appears to be gone, lost to Kerrigan's swarm after Operation Omega.\nNo capital vessel signatures can be located. Mission critically endangered.\n",
+  "tr": "AYUDANTE\nInforme desde Korhal: el agente n.º 267 se encuentra en un refugio subterráneo secreto del Directorio.\nLa flota expedicionaria parece haber desaparecido, perdida ante el enjambre de Kerrigan tras la Operación Omega.\nNo se localiza ninguna señal de buques capitales. Misión en grave peligro.\n"
+ },
+ {
+  "id": 106,
+  "type": "briefing_transmission",
+  "en": "Still no contact... This is dire. My duty is to see that Earth hears the truth.\nKorhal is equipped with long-range communications that, with some of our technology, might just be able to reach Earth. That might just be our only hope.",
+  "tr": "Sigue sin haber contacto... Esto es grave. Mi deber es conseguir que la Tierra conozca la verdad.\nKorhal cuenta con comunicaciones de largo alcance que, con parte de nuestra tecnología, quizá consigan llegar a la Tierra. Puede que sea nuestra única esperanza."
+ },
+ {
+  "id": 107,
+  "type": "briefing_transmission",
+  "en": "We don't have any SCVs. We should start by raiding a Dominion industrial cache. They don't know about us yet, we should be able to use a civilian transport to get close enough to one...",
+  "tr": "No tenemos ningún VCE. Deberíamos empezar asaltando un depósito industrial del Dominio. Todavía no saben de nuestra existencia, así que deberíamos poder acercarnos a uno con un transporte civil..."
+ },
+ {
+  "id": 109,
+  "type": "transmission",
+  "en": "          DOMINION MARINE\n               This area is off limits. Turn back.",
+  "tr": "SOLDADO DEL DOMINIO\nEsta zona está prohibida. Dé media vuelta."
+ },
+ {
+  "id": 110,
+  "type": "leaderboard",
+  "en": "Suspicion level (0-100)",
+  "tr": "Nivel de sospecha (0-100)"
+ },
+ {
+  "id": 111,
+  "type": "text",
+  "en": "(all Dominion personnel is now hostile)",
+  "tr": "(todo el personal del Dominio es ahora hostil)"
+ },
+ {
+  "id": 112,
+  "type": "objectives",
+  "en": "INTO THE WOLVES' DEN\n- Drive the Siege Tank into an Industrial Cache",
+  "tr": "EN LA BOCA DEL LOBO\n- Llevar el tanque de asedio hasta un depósito industrial"
+ },
+ {
+  "id": 113,
+  "type": "transmission",
+  "en": "          DOMINION MARINE\n               Now you've done it...",
+  "tr": "SOLDADO DEL DOMINIO\nYa la has liado..."
+ },
+ {
+  "id": 114,
+  "type": "text",
+  "en": "The UED infiltration was short-lived.",
+  "tr": "La infiltración del DUT duró poco."
+ },
+ {
+  "id": 120,
+  "type": "transmission",
+  "en": "          DOMINION INTERCOM\n               Some of our personnel has been reported missing. Dispatching a team to investigate.",
+  "tr": "INTERCOMUNICADOR DEL DOMINIO\nSe ha informado de la desaparición de parte de nuestro personal. Enviando un equipo a investigar."
+ },
+ {
+  "id": 121,
+  "type": "transmission",
+  "en": "          DOMINION INTERCOM\n               Receiving multiple casualty reports. Something's going on.",
+  "tr": "INTERCOMUNICADOR DEL DOMINIO\nRecibimos varios informes de bajas. Está ocurriendo algo."
+ },
+ {
+  "id": 123,
+  "type": "transmission",
+  "en": "          DOMINION INTERCOM\n               One of our supply facilities has mysteriously burned down...",
+  "tr": "INTERCOMUNICADOR DEL DOMINIO\nUna de nuestras instalaciones de suministros ha ardido misteriosamente..."
+ },
+ {
+  "id": 124,
+  "type": "transmission",
+  "en": "          DOMINION INTERCOM\n               One of our production facilities has been destroyed, dispatching teams to investigate.",
+  "tr": "INTERCOMUNICADOR DEL DOMINIO\nUna de nuestras instalaciones de producción ha sido destruida; enviando equipos a investigar."
+ },
+ {
+  "id": 129,
+  "type": "transmission",
+  "en": "      UVAROV\n           SCVs acquired! This will definitely put us on Dominion's radar --\n           and we're still far from getting that transmission off.\n           But, no matter. They are undisciplined colonists, not soldiers.\n           They will fall just as they did before. For the Directorate!",
+  "tr": "UVAROV\n¡VCE conseguidos! Esto sin duda nos pondrá en el radar del Dominio, y todavía estamos lejos de poder enviar esa transmisión. Pero no importa. Son colonos indisciplinados, no soldados. Caerán igual que antes. ¡Por el Directorio!"
+ },
+ {
+  "id": 142,
+  "type": "transmission",
+  "en": "      UVAROV\n           I've reached the primary comms terminal. Bypassing their\n           primitive encryptions now...",
+  "tr": "UVAROV\nHe llegado al terminal de comunicaciones principal. Burlando ahora sus primitivos cifrados..."
+ },
+ {
+  "id": 143,
+  "type": "transmission",
+  "en": "      UVAROV\n           Alright, I'm in. Uploading all available intelligence data and\n           the Admiral's last report. This will take some time. Keep them\n           off me while the data streams.",
+  "tr": "UVAROV\nMuy bien, estoy dentro. Subiendo todos los datos de inteligencia disponibles y el último informe del almirante. Esto llevará algo de tiempo. Manténgalos alejados de mí mientras se transmiten los datos."
+ },
+ {
+  "id": 145,
+  "type": "transmission",
+  "en": "      UVAROV\n          We're getting too far away from the relay, be careful!",
+  "tr": "UVAROV\n¡Nos estamos alejando demasiado del repetidor, tenga cuidado!"
+ },
+ {
+  "id": 147,
+  "type": "transmission",
+  "en": "     DOMINION MARINE\n           Commander, the unauthorized transmission just cut out!\n           He's moved away from the terminal!\n           We have his position! All units, move in! Pin him down!",
+  "tr": "     SOLDADO DEL DOMINIO\n           ¡Comandante, la transmisión no autorizada se ha cortado!\n           ¡Se ha alejado del terminal!\n           ¡Tenemos su posición! ¡Todas las unidades, al ataque! ¡Inmovilícenlo!"
+ },
+ {
+  "id": 148,
+  "type": "transmission",
+  "en": "     UVAROV\n           Done. The transmission is complete.\n           Earth will finally know what happened here. They will know\n           what became of the fleet... and of Admiral DuGalle.",
+  "tr": "     UVAROV\n           Hecho. La transmisión está completa.\n           La Tierra por fin sabrá lo que ocurrió aquí. Sabrá qué fue\n           de la flota... y del almirante DuGalle."
+ },
+ {
+  "id": 151,
+  "type": "transmission",
+  "en": "          DOMINION MARINE\n               Did anyone schedule a delivery?",
+  "tr": "SOLDADO DEL DOMINIO\n¿Alguien ha encargado una entrega?"
+ },
+ {
+  "id": 152,
+  "type": "transmission",
+  "en": "          DOMINION MARINE\n               Are you lost, boy?",
+  "tr": "SOLDADO DEL DOMINIO\n¿Te has perdido, chaval?"
+ },
+ {
+  "id": 153,
+  "type": "transmission",
+  "en": "          DOMINION MARINE\n               Did resource shipments come in early? I gotta ask the boys...",
+  "tr": "SOLDADO DEL DOMINIO\n¿Han llegado antes los envíos de recursos? Tengo que preguntárselo a los chicos..."
+ },
+ {
+  "id": 158,
+  "type": "transmission",
+  "en": "          DOMINION GHOST\n               What manners...",
+  "tr": "FANTASMA DEL DOMINIO\nQué modales..."
+ },
+ {
+  "id": 159,
+  "type": "unit_name",
+  "en": "Long-Distance Comms Array",
+  "tr": "Matriz de comunicaciones de larga distancia"
+ },
+ {
+  "id": 161,
+  "type": "transmission",
+  "en": "          DOMINION GHOST\n               You won't be needing these flamethrowers around here, colonials.\n               Leave them by the warehouse slightly northeast from here.",
+  "tr": "FANTASMA DEL DOMINIO\nNo vais a necesitar estos lanzallamas por aquí, colonos. Dejadlos en el almacén que hay un poco al nordeste de aquí."
+ },
+ {
+  "id": 164,
+  "type": "objectives",
+  "en": "INTO THE WOLVES' DEN\n- Bring Uvarov to the Communications Center and send a transmission\n- Uvarov must survive",
+  "tr": "EN LA BOCA DEL LOBO\n- Llevar a Uvarov al Centro de Comunicaciones y enviar una transmisión\n- Uvarov debe sobrevivir"
+ },
+ {
+  "id": 166,
+  "type": "transmission",
+  "en": "          DOMINION MARINE\n               You can't be here.",
+  "tr": "SOLDADO DEL DOMINIO\nNo puedes estar aquí."
+ },
+ {
+  "id": 167,
+  "type": "transmission",
+  "en": "          DOMINION MARINE\n               Intruders!",
+  "tr": "SOLDADO DEL DOMINIO\n¡Intrusos!"
+ },
+ {
+  "id": 171,
+  "type": "transmission",
+  "en": "          DOMINION INTERCOM\n               Possible hostiles. Dispatching additional teams to investigate.",
+  "tr": "INTERCOMUNICADOR DEL DOMINIO\nPosibles hostiles. Enviando equipos adicionales a investigar."
+ }
+]

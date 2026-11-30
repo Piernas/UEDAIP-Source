@@ -1,0 +1,176 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Episode 5B: Dark Vengeance",
+  "tr": "Episodio 5B: Venganza tétrica"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Ulrezaj's Force",
+  "tr": "Fuerza de Ulrezaj"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Protoss Strike Force",
+  "tr": "Fuerza de ataque protoss"
+ },
+ {
+  "id": 19,
+  "type": "transmission",
+  "en": "          MARINE  \n              He murdered the boss!\n              Lets go get that crazy Dark Archon!",
+  "tr": "SOLDADO  \n¡Ha asesinado al jefe!\n¡Vamos a por ese Arconte tétrico loco!"
+ },
+ {
+  "id": 26,
+  "type": "objectives",
+  "en": "- Destroy the Warp Gate\n- Bring Crystals to your beacon to \n  weaken the waves of zerg. ",
+  "tr": "- Destruir el portal de distorsión\n- Lleva cristales a tu baliza para \n  debilitar las oleadas de zerg. "
+ },
+ {
+  "id": 30,
+  "type": "text",
+  "en": "          ULREZAJ                                          \n              Schezar, you are no longer of any use to me or my plans, and\n              now you dare to help my hated enemy. Your time is at an end.",
+  "tr": "          ULREZAJ                                          \n              Schezar, ya no me sirves de nada ni a mí ni a mis planes, y\n              ahora te atreves a ayudar a mi odiado enemigo. Tu hora ha llegado."
+ },
+ {
+  "id": 41,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nDestroy Ulrezaj's Warp Gate and halt the Zerg invasion!",
+  "tr": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\n¡Destruye el portal de distorsión de Ulrezaj y detén la invasión zerg!"
+ },
+ {
+  "id": 42,
+  "type": "briefing",
+  "en": "\n    Enslavers - Dark Vengeance\n\n    Episode 5B: Dark Vengeance\n",
+  "tr": "\n    Esclavizadores - Venganza tétrica\n\n    Episodio 5B: Venganza tétrica\n"
+ },
+ {
+  "id": 43,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Warp Gate\n- Bring Crystals to your beacon to \n  weaken the waves of zerg. ",
+  "tr": "- Destruir el portal de distorsión\n- Lleva cristales a tu baliza para \n  debilitar las oleadas de zerg. "
+ },
+ {
+  "id": 162,
+  "type": "text",
+  "en": "          *** CRYSTAL DESTROYED ***",
+  "tr": "          *** CRISTAL DESTRUIDO ***"
+ },
+ {
+  "id": 164,
+  "type": "text",
+  "en": "          *** CRYSTAL DESTROYED ***",
+  "tr": "          *** CRISTAL DESTRUIDO ***"
+ },
+ {
+  "id": 165,
+  "type": "text",
+  "en": "          *** CRYSTAL DESTROYED ***",
+  "tr": "          *** CRISTAL DESTRUIDO ***"
+ },
+ {
+  "id": 166,
+  "type": "text",
+  "en": "          *** CRYSTAL DESTROYED ***",
+  "tr": "          *** CRISTAL DESTRUIDO ***"
+ },
+ {
+  "id": 190,
+  "type": "text",
+  "en": "          *** CRYSTAL DESTROYED ***",
+  "tr": "          *** CRISTAL DESTRUIDO ***"
+ },
+ {
+  "id": 204,
+  "type": "text",
+  "en": "          ZERATUL\n              Executor, our Observers have located the five warped crystals.\n              You must bring back and destroy the crystals before Ulrezaj does\n              unspeakable things to the Zerg here.",
+  "tr": "          ZERATUL\n              Ejecutor, nuestros observadores han localizado los cinco cristales deformados.\n              Debes traerlos y destruirlos antes de que Ulrezaj haga\n              cosas indescriptibles con los zerg de aquí."
+ },
+ {
+  "id": 209,
+  "type": "transmission",
+  "en": "          SCHEZAR\n              Ulrezaj, you bastard!\n              I hope you rot in hell for this!",
+  "tr": "          SCHEZAR\n              ¡Ulrezaj, canalla!\n              ¡Ojalá te pudras en el infierno por esto!"
+ },
+ {
+  "id": 218,
+  "type": "transmission",
+  "en": "          MARINE\n               Holy crap! That aint your average Zergling, Bob!\n               That thing's a killer! Hope there aren't any more of them!",
+  "tr": "          SOLDADO\n               ¡Madre mía! ¡Ese no es un zergling normal, Bob!\n               ¡Esa cosa es una máquina de matar! ¡Ojalá no haya más como esa!"
+ },
+ {
+  "id": 224,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"Finally, Alan Schezar, you stand before us. Your crimes against both our people and the Terrans are considerable. You know we cannot just..\"\n",
+  "tr": "ZERATUL:\n\n\"Por fin, Alan Schezar, te presentas ante nosotros. Tus crímenes contra nuestro pueblo y contra los terran son considerables. Sabes que no podemos limitarnos a...\"\n"
+ },
+ {
+  "id": 225,
+  "type": "briefing",
+  "en": "SCHEZAR:\n\n\"I know who I am, and I don't need any morality lessons from you. Ulrezaj paid me well to break him out of your prison and so I did. He was fairly reasonable for a Protoss, if not a bit fanatical. Yet, after he and his three cohorts merged together to become the Dark Archon, Ulrezaj's fanaticism became madness. He kept me surrounded by his Zerg and even rigged my Goliath to blow if I made so much as a move against him. Fortunately for me, one of your boys made a lucky shot and disabled the self-destruct mechanism before destroying the rest of my Goliath.\"\n",
+  "tr": "SCHEZAR:\n\n\"Sé quién soy y no necesito lecciones de moral de vosotros. Ulrezaj me pagó bien por sacarlo de vuestra prisión, y eso hice. Era bastante razonable para ser un protoss, aunque algo fanático. Pero, después de fusionarse con sus tres compinches para convertirse en el arconte tétrico, el fanatismo de Ulrezaj se convirtió en locura. Me mantenía rodeado de sus zerg e incluso preparó mi goliat para que explotara si hacía el más mínimo movimiento contra él. Por suerte para mí, uno de los vuestros acertó un disparo afortunado y desactivó el mecanismo de autodestrucción antes de destruir el resto de mi goliat.\"\n"
+ },
+ {
+  "id": 226,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"What does Ulrezaj plan?\"\n",
+  "tr": "ZERATUL:\n\n\"¿Qué planea Ulrezaj?\"\n"
+ },
+ {
+  "id": 227,
+  "type": "briefing",
+  "en": "SCHEZAR:\n\n\"Well, my part of the plan was to bring the captured EMP device to the station that's orbiting Shakuras. Ulrezaj was going to disrupt your communications and shields with the EMP device, and use the chaos to drop his genetically enhanced Zerg upon Shakuras. He hoped that the Dark Templar would run and hide in their secret places, while the Templar from Aiur would be caught out in the open. Without the EMP device I imagine he will still follow though with the other half of the plan and drop his enhanced Zerg to run amok across your world.\"\n\n",
+  "tr": "SCHEZAR:\n\n\"Pues mi parte del plan consistía en llevar el dispositivo EMP capturado a la estación que orbita Shakuras. Ulrezaj iba a interferir vuestras comunicaciones y escudos con el dispositivo EMP y aprovechar el caos para lanzar a sus zerg mejorados genéticamente sobre Shakuras. Esperaba que los templarios tétricos corrieran a esconderse en sus refugios secretos, mientras que los templarios de Aiur quedarían al descubierto. Sin el dispositivo EMP, imagino que seguirá adelante con la otra mitad del plan y soltará a sus zerg mejorados para que arrasen vuestro mundo.\"\n\n"
+ },
+ {
+  "id": 228,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"He is mad!\"\n",
+  "tr": "ZERATUL:\n\n\"¡Está loco!\"\n"
+ },
+ {
+  "id": 229,
+  "type": "briefing",
+  "en": "SCHEZAR:\n\n\"Yup, he sure is. He'll be bringing new Zerg onto his space station via a Warp Gate that's connected to his base on Char. Once the Zerg reach his space station he will be moving them to his genetics stations where the warped Khaydarin crystals will transform them into more powerful strains. They will be enhanced with so much Dark Templar energy, that they'll probably be able to resist the effects of the Xel'Naga temple on Shakuras.\" \n",
+  "tr": "SCHEZAR:\n\n\"Sí, ya lo creo. Traerá nuevos zerg a su estación espacial mediante un portal de distorsión conectado a su base en Char. Una vez que los zerg lleguen a la estación, los llevará a sus estaciones de genética, donde los cristales Khaydarin deformados los transformarán en cepas más poderosas. Estarán tan mejorados con energía de templario tétrico que probablemente podrán resistir los efectos del templo xel'naga de Shakuras.\" \n"
+ },
+ {
+  "id": 230,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"You are beyond trusting, Schezar, but since our own forces are so diminished, we will need all the help we can get in order to stop Ulrezaj's mad plan. If you join your forces with ours we will merely banish you rather than execute you as many would like. I cannot imagine Ulrezaj would take you back into his fold after your betrayal here.\"\n",
+  "tr": "ZERATUL:\n\n\"No eres digno de confianza, Schezar, pero, como nuestras propias fuerzas están tan mermadas, necesitaremos toda la ayuda posible para detener el loco plan de Ulrezaj. Si unes tus fuerzas a las nuestras, nos limitaremos a desterrarte en lugar de ejecutarte, como querrían muchos. No imagino que Ulrezaj vaya a readmitirte en su redil tras tu traición.\"\n"
+ },
+ {
+  "id": 231,
+  "type": "briefing",
+  "en": "SCHEZAR:\n\n\"True enough. My forces will join with yours for this assault and then I'll leave this blasted sector for good. I'm not feelin' very safe around here anymore.\"\n",
+  "tr": "SCHEZAR:\n\n\"Bien cierto. Mis fuerzas se unirán a las vuestras para este asalto y luego abandonaré este maldito sector para siempre. Ya no me siento muy seguro por aquí.\"\n"
+ },
+ {
+  "id": 232,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"Commence the attack, Executor. Bring the Khaydarin crystals back to your base to destroy them. Then when you have weakened the Zerg presence enough with the crystals' destruction, you can move in to destroy the Warp Gate itself.\"\n",
+  "tr": "ZERATUL:\n\n\"Comienza el ataque, Ejecutor. Lleva los cristales Khaydarin a tu base para destruirlos. Cuando hayas debilitado lo bastante la presencia zerg con su destrucción, podrás avanzar y destruir el propio portal de distorsión.\"\n"
+ },
+ {
+  "id": 233,
+  "type": "briefing",
+  "en": "\n\n          End Of Briefing",
+  "tr": "\n\n          Fin del informe."
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Beyond 2 - Growing Shadows",
+  "tr": "Beyond 2 - Sombras crecientes"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Ulrezaj's Cult goes on some errands",
+  "tr": "El culto de Ulrezaj sale a hacer unos recados"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Ulrezaj's Fist",
+  "tr": "Puño de Ulrezaj"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Kel-Morian Combine",
+  "tr": "Asociación Kel-Morian"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "unused",
+  "tr": "sin usar"
+ },
+ {
+  "id": 30,
+  "type": "transmission",
+  "en": "          CULTIST\n               Zerg genetic sample gathered.",
+  "tr": "CULTISTA\nMuestra genética zerg recogida."
+ },
+ {
+  "id": 31,
+  "type": "unit_name",
+  "en": "Zerg Biomass",
+  "tr": "Biomasa zerg"
+ },
+ {
+  "id": 32,
+  "type": "transmission",
+  "en": "          CULTIST\n               We have gathered one of the Terran data discs.",
+  "tr": "CULTISTA\nHemos reunido uno de los discos de datos terran."
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "          CULTIST\n               We have prevented the Terrans from using their navigation and \n               communication networks. They no longer have the ability to field \n               any more Battlecruisers to the platform for the duration of our infiltration.",
+  "tr": "CULTISTA\nHemos impedido que los terran usen sus redes de navegación y comunicación. Ya no podrán enviar más cruceros de batalla a la plataforma mientras dure nuestra infiltración."
+ },
+ {
+  "id": 36,
+  "type": "transmission",
+  "en": "          CULTIST\n               Data disc succesfully retrieved.",
+  "tr": "CULTISTA\nDisco de datos recuperado con éxito."
+ },
+ {
+  "id": 41,
+  "type": "transmission",
+  "en": "          CULTIST\n               We can no longer operate on the platform now that the struggle \n               between Terran and Zerg has ended...",
+  "tr": "CULTISTA\nYa no podemos operar en la plataforma ahora que ha terminado la lucha entre terran y zerg..."
+ },
+ {
+  "id": 43,
+  "type": "transmission",
+  "en": "          CULTIST\n               We have obtained everything that you've requested, Lord Ulrezaj.\n               We will be making our return shortly.",
+  "tr": "CULTISTA\nHemos obtenido todo lo que nos pidió, señor Ulrezaj. Emprenderemos el regreso en breve."
+ },
+ {
+  "id": 44,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 2:\"GROWING SHADOWS\"\n- Obtain two Zerg genetic samples\n- Obtain two data discs detailing the Kel-Morian EMP project\n(Must be unguarded and collected with a Ground unit)\n- Complete the objectives before one side wins",
+  "tr": "UEDAIP BEYOND 2:\"SOMBRAS CRECIENTES\"\n- Obtener dos muestras genéticas zerg\n- Obtener dos discos de datos con detalles del proyecto EMP kel-moriano\n(Deben estar sin vigilancia y recogerse con una unidad terrestre)\n- Completar los objetivos antes de que un bando gane"
+ },
+ {
+  "id": 45,
+  "type": "transmission",
+  "en": "          CULTIST\n               We have no forces left to continue the mission. May Ulrezaj have mercy...",
+  "tr": "CULTISTA\nNo nos quedan fuerzas para continuar la misión. Que Ulrezaj tenga piedad..."
+ },
+ {
+  "id": 47,
+  "type": "transmission",
+  "en": "          CULTIST\n               Comrades, there is a powerful support vessel set out for your position\n               - the Fury-class Carrier. We have not yet managed to activate its launch\n               bays, but it nonetheless houses a powerful shield generator\n               that may provide some reprieve for our noble warriors.",
+  "tr": "CULTISTA\nCamaradas, hay un potente buque de apoyo en camino hacia su posición: el portanaves de clase Furia. Todavía no hemos logrado activar sus hangares de lanzamiento, pero aun así alberga un potente generador de escudo que podría dar un respiro a nuestros nobles guerreros."
+ },
+ {
+  "id": 68,
+  "type": "unit_name",
+  "en": "Power Source",
+  "tr": "Fuente de energía"
+ },
+ {
+  "id": 70,
+  "type": "text",
+  "en": "                              \u0004New unit received!",
+  "tr": "                              \u0004¡Nueva unidad recibida!"
+ },
+ {
+  "id": 77,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 2:\"GROWING SHADOWS\"\n- Obtain two Zerg genetic samples\n- Obtain two data discs detailing the Kel-Morian EMP project\n(Must be unguarded and collected with a Ground unit)\n- Complete the objectives before one side wins\nBONUS OBJECTIVES:\n- Access the Kel-Morian Defense Network",
+  "tr": "UEDAIP BEYOND 2:\"SOMBRAS CRECIENTES\"\n- Obtener dos muestras genéticas zerg\n- Obtener dos discos de datos con detalles del proyecto EMP kel-moriano\n(Deben estar sin vigilancia y recogerse con una unidad terrestre)\n- Completar los objetivos antes de que un bando gane\nOBJETIVOS ADICIONALES:\n- Acceder a la red de defensa kel-moriana"
+ },
+ {
+  "id": 80,
+  "type": "transmission",
+  "en": "          CULTIST\n               We have acquired a Zerg genetic sample.",
+  "tr": "CULTISTA\nHemos adquirido una muestra genética zerg."
+ },
+ {
+  "id": 83,
+  "type": "briefing_objectives",
+  "en": "END OF BRIEFING",
+  "tr": "FIN DEL INFORME"
+ },
+ {
+  "id": 84,
+  "type": "briefing",
+  "en": "- Obtain two Zerg genetic samples\n- Obtain two data discs detailing the Kel-Morian EMP project\n(Must be unguarded and collected with a Ground unit)\n- Complete the objectives before one side wins\nBONUS OBJECTIVES:\n- Access the Kel-Morian Defense Network",
+  "tr": "- Obtener dos muestras genéticas zerg\n- Obtener dos discos de datos con detalles del proyecto EMP kel-moriano\n(Deben estar sin vigilancia y recogerse con una unidad terrestre)\n- Completar los objetivos antes de que un bando gane\nOBJETIVOS ADICIONALES:\n- Acceder a la red de defensa kel-moriana"
+ },
+ {
+  "id": 97,
+  "type": "briefing_transmission",
+  "en": "Welcome, Comrades! The time is nigh to sow the seeds of our vengeance ... No longer will we remain complacent as the Khalai refugees flood into our Homeworld, and no longer will we look idly by as the Templar befoul our holy land. But, we are yet few in numbers, and weak in blades. Few are as faithful as to follow us into the flames. We must look outwards! To this end, the brightest of our followers have formed a devious plan: We shall infiltrate alien strongholds, and use their weapons against the Templar. As the strife of conflict has ravaged our homelands and put fear into the hearts of our closest brethren, our enemies have been developing weapons potent not only against each other, but also capable of corroding Templar plating and poisoning our very flesh. We must gain access to material that could be used to re-create those armaments for our aims. \n\nYou will be dispatched, my faithful, to a space platform floating over a Terran planet. There, make use of the conflict ongoing between these aliens, and secure several data discs and genetic samples that will be instrumental for our cause.\nConsider that, not all of you may be blessed to return alive - but your sacrifice will aid in driving our hated oppressors from our homes!\n",
+  "tr": "¡Bienvenidos, camaradas! Ha llegado el momento de sembrar las semillas de nuestra venganza... Ya no seguiremos de brazos cruzados mientras los refugiados khalai inundan nuestro mundo natal, ni miraremos sin hacer nada mientras los templarios mancillan nuestra tierra sagrada. Pero aún somos pocos y nuestras espadas son débiles. Pocos tienen la fe suficiente para seguirnos hasta las llamas. ¡Debemos mirar hacia fuera! Con este fin, los más brillantes de nuestros seguidores han trazado un plan astuto: nos infiltraremos en fortalezas alienígenas y usaremos sus armas contra los templarios. Mientras la contienda ha asolado nuestras tierras y sembrado el miedo en el corazón de nuestros hermanos más cercanos, nuestros enemigos han desarrollado armas potentes no solo unos contra otros, sino también capaces de corroer el blindaje templario y envenenar nuestra propia carne. Debemos obtener material que sirva para recrear esas armas con nuestros fines. \n\nSerán enviados, mis fieles, a una plataforma espacial que flota sobre un planeta terran. Allí aprovecharán el conflicto que enfrenta a esos alienígenas y se harán con varios discos de datos y muestras genéticas que serán fundamentales para nuestra causa.\nTengan en cuenta que no todos tendrán la dicha de regresar con vida, pero su sacrificio ayudará a expulsar de nuestros hogares a nuestros odiados opresores.\n"
+ },
+ {
+  "id": 98,
+  "type": "briefing_transmission",
+  "en": "We serve at your will, Lord Ulrezaj. For Shakuras!",
+  "tr": "Estamos a su servicio, señor Ulrezaj. ¡Por Shakuras!"
+ }
+]

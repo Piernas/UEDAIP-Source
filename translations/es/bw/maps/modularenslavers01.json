@@ -1,0 +1,80 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Mission 1: Schezar's Scavengers",
+  "tr": "Misión 1: Los carroñeros de Schezar"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nVeteran Level Campaign\n\nAllen Schezar and his band of smugglers are out of control.  Find them and see what they're up to.  Use of deadly force is authorized.",
+  "tr": "(USE MAP SETTINGS)\nVeteran Level Campaign\n\nAllen Schezar y su banda de contrabandistas están fuera de control. Encuéntrelos y averigüe qué se traen entre manos. Se autoriza el uso de la fuerza letal."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Schezar's Scavengers",
+  "tr": "Carroñeros de Schezar"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Unused",
+  "tr": "Sin usar"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Dominion Taskforce",
+  "tr": "Fuerza de intervención del Dominio"
+ },
+ {
+  "id": 12,
+  "type": "briefing_objectives",
+  "en": "- Locate and Destroy Schezar's\n  force.\n- Eliminate any Zerg in the area.",
+  "tr": "- Localizar y destruir las fuerzas de\n  Schezar.\n- Eliminar a los zerg de la zona."
+ },
+ {
+  "id": 15,
+  "type": "briefing_transmission",
+  "en": "EMPEROR MENGSK:\n\n\"Commander, an important matter has come to my attention. The infamous pirate, Allen Schezar, has turned up again. It looks like he's plotting some new smuggling scam. It's my wish for you to move in and find out what he's up to. His personal militia is as crafty as he is, so stay on your toes.\"",
+  "tr": "EMPERADOR MENGSK:\n\n\"Comandante, ha llegado a mi conocimiento un asunto importante. El infame pirata Allen Schezar ha vuelto a aparecer. Parece que está tramando una nueva estafa de contrabando. Deseo que se infiltre y averigüe qué se propone. Su milicia personal es tan astuta como él, así que no baje la guardia.\""
+ },
+ {
+  "id": 17,
+  "type": "transmission",
+  "en": "          MENGSK:\n              Commander, we've found Schezar's base.  Almost looks like \n              it's being protected by those spore colonies... I wonder what\n              the hell he's up to.",
+  "tr": "MENGSK:\nComandante, hemos encontrado la base de Schezar. Casi parece que la protegen esas colonias de esporas... Me pregunto qué demonios se trae entre manos."
+ },
+ {
+  "id": 19,
+  "type": "briefing_transmission",
+  "en": "EMPEROR MENGSK:\n\n\"Oh, and by the way, intelligence has reported some scattered Zerg sightings in the area. If you encounter them, you may retaliate with whatever force you deem fit. \"",
+  "tr": "EMPERADOR MENGSK:\n\n\"Ah, y una cosa más: los servicios de inteligencia han informado de avistamientos zerg dispersos por la zona. Si se los encuentra, puede responder con las fuerzas que considere oportunas.\""
+ },
+ {
+  "id": 23,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe"
+ },
+ {
+  "id": 26,
+  "type": "objectives",
+  "en": "- Locate and destroy Schezar's force.\n- Eliminate any Zerg in the area.",
+  "tr": "- Localizar y destruir las fuerzas de Schezar.\n- Eliminar a los zerg de la zona."
+ },
+ {
+  "id": 29,
+  "type": "transmission",
+  "en": "          MENGSK:\n              What the... It looks like the Zerg have infested this entire city! \n              Why the hell hasn't anyone done anything about this!  Schezar's\n              gotta' be mad to be operating out here!",
+  "tr": "MENGSK:\n¡Pero qué...! ¡Parece que los zerg han infestado toda esta ciudad! ¿¡Cómo es que nadie ha hecho nada al respecto!? ¡Schezar tiene que estar loco para operar aquí!"
+ }
+]

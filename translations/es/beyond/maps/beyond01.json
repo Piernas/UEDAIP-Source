@@ -1,0 +1,398 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Combining Forces",
+  "tr": "Unión de fuerzas"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "UEDAIP bT1 - Maporino 2022 Submission\nMade by Nekron",
+  "tr": "UEDAIP bT1 - Participación en Maporino 2022\nCreado por Nekron"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Raynor's Raiders",
+  "tr": "Asaltantes de Raynor"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Kel-Morian Combine",
+  "tr": "Asociación Kel-Morian"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Unused",
+  "tr": "Sin usar"
+ },
+ {
+  "id": 55,
+  "type": "transmission",
+  "en": "\u0004You found some resources!\n\u0005They will be shared between Raiders and the Combine.",
+  "tr": "\u0004¡Has encontrado recursos!\n\u0005Se repartirán entre los Asaltantes y la Asociación."
+ },
+ {
+  "id": 58,
+  "type": "transmission",
+  "en": "          BOARD MEMBER\n               Excellent. Your soldiers should now be able to unlock all remaining\n               installations in their proximity, or access a Command Center\n               to transmit the codes to all of them at once.",
+  "tr": "MIEMBRO DEL CONSEJO\nExcelente. Sus soldados ya deberían poder desbloquear todas las instalaciones restantes de las inmediaciones, o acceder a un centro de mando para transmitir los códigos a todas a la vez."
+ },
+ {
+  "id": 66,
+  "type": "unit_name",
+  "en": "Fence",
+  "tr": "Valla"
+ },
+ {
+  "id": 77,
+  "type": "transmission",
+  "en": "          BOARD MEMBER\n               The door mechanism probably shut down when the Zerg\n               reached a Power Plant to the southeast - if the area were to be clear,\n               our engineers could try to repower it.",
+  "tr": "MIEMBRO DEL CONSEJO\nEl mecanismo de la puerta probablemente se apagó cuando los zerg llegaron a una central eléctrica al sureste. Si la zona quedara despejada, nuestros ingenieros podrían intentar reactivarlo."
+ },
+ {
+  "id": 80,
+  "type": "transmission",
+  "en": "          BOARD MEMBER\n               Looks like an old zoo that was abandoned when the Zerg encroached\n               on this city - it is of no strategic significance...",
+  "tr": "MIEMBRO DEL CONSEJO\nParece un antiguo zoo que fue abandonado cuando los zerg invadieron esta ciudad. No tiene importancia estratégica..."
+ },
+ {
+  "id": 92,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 1:\"COMBINING FORCES\"\n- Explore the surrounding area\nBONUS OBJECTIVES:\n- Pick up scattered resources",
+  "tr": "UEDAIP BEYOND 1:\"UNIÓN DE FUERZAS\"\n- Explorar la zona circundante\nOBJETIVOS ADICIONALES:\n- Recoger los recursos dispersos"
+ },
+ {
+  "id": 94,
+  "type": "transmission",
+  "en": "          RAYNOR\n              Look out, Zerg at 9 o'clock!",
+  "tr": "RAYNOR\n¡Cuidado, zerg a las nueve en punto!"
+ },
+ {
+  "id": 112,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 1:\"COMBINING FORCES\"\n- Explore the surrounding area\n- Unlock the Morian installations\nBONUS OBJECTIVES:\n- Pick up scattered resources",
+  "tr": "UEDAIP BEYOND 1:\"UNIÓN DE FUERZAS\"\n- Explorar la zona circundante\n- Desbloquear las instalaciones kel-morianas\nOBJETIVOS ADICIONALES:\n- Recoger los recursos dispersos"
+ },
+ {
+  "id": 117,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 1:\"COMBINING FORCES\"\n- Rescue a Command Center\nBONUS OBJECTIVES:\n- Pick up scattered resources",
+  "tr": "UEDAIP BEYOND 1:\"UNIÓN DE FUERZAS\"\n- Rescatar un centro de mando\nOBJETIVOS ADICIONALES:\n- Recoger los recursos dispersos"
+ },
+ {
+  "id": 118,
+  "type": "text",
+  "en": "          \u0004(GHOSTS UNLOCKED)",
+  "tr": "          \u0004(FANTASMAS DESBLOQUEADOS)"
+ },
+ {
+  "id": 119,
+  "type": "transmission",
+  "en": "          RAYNOR\n               It could be used to shelter civilians.\n               Is there a way for us to get it functional again?",
+  "tr": "RAYNOR\nPodría servir de refugio para los civiles. ¿Hay alguna forma de volver a ponerlo en marcha?"
+ },
+ {
+  "id": 122,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 1:\"COMBINING FORCES\"\n- Eliminate the Zerg\n(destroy all production structures)",
+  "tr": "UEDAIP BEYOND 1:\"UNIÓN DE FUERZAS\"\n- Eliminar a los zerg\n(destruir todas las estructuras de producción)"
+ },
+ {
+  "id": 123,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 1:\"COMBINING FORCES\"\n- Explore the surrounding area\n- Unlock the Morian installations\nBONUS OBJECTIVES:\n- Pick up scattered resources\n- Secure a Power Plant to unlock the Zoo",
+  "tr": "UEDAIP BEYOND 1:\"UNIÓN DE FUERZAS\"\n- Explorar la zona circundante\n- Desbloquear las instalaciones kel-morianas\nOBJETIVOS ADICIONALES:\n- Recoger los recursos dispersos\n- Asegurar una central eléctrica para desbloquear el zoo"
+ },
+ {
+  "id": 127,
+  "type": "transmission",
+  "en": "No vultures left; the Combine does not have enough minerals to produce more.",
+  "tr": "No quedan buitres; la Asociación no tiene minerales suficientes para producir más."
+ },
+ {
+  "id": 129,
+  "type": "transmission",
+  "en": "NEW MISSION OBJECTIVES:\n- Eliminate the Zerg\n(destroy all production structures)",
+  "tr": "OBJETIVOS ADICIONALES DE LA MISIÓN:\n- Eliminar a los zerg\n(destruir todas las estructuras de producción)"
+ },
+ {
+  "id": 130,
+  "type": "transmission",
+  "en": "\u0004You received a Vulture!",
+  "tr": "\u0004¡Has recibido un buitre!"
+ },
+ {
+  "id": 134,
+  "type": "transmission",
+  "en": "          RAYNOR\n               The records shown to me by the Council indicate that there should be \n               a military installation to the northwest... It's worth checkin' if there's \n               something our boys can use there, provided the area's safe.",
+  "tr": "RAYNOR\nLos registros que me mostró el Consejo indican que debería haber una instalación militar al noroeste... Merece la pena echar un vistazo por si hay algo que nuestros muchachos puedan aprovechar, siempre que la zona sea segura."
+ },
+ {
+  "id": 136,
+  "type": "transmission",
+  "en": "You have lost all buildings.",
+  "tr": "Has perdido todos los edificios."
+ },
+ {
+  "id": 137,
+  "type": "transmission",
+  "en": "You have lost all units.",
+  "tr": "Has perdido todas las unidades."
+ },
+ {
+  "id": 138,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Our eggheads are tellin' me that the Zerg Kerrigan left here seem quite peculiar -\n               eliminating any one of their bases should knock out a few strains outta the fight.",
+  "tr": "RAYNOR\nMis cerebritos me dicen que los zerg que dejó aquí Kerrigan son bastante peculiares: eliminar cualquiera de sus bases debería sacar del combate a unas cuantas cepas."
+ },
+ {
+  "id": 139,
+  "type": "transmission",
+  "en": "          RAYNOR\n               The Combine will need time to deploy their forces. For now, we will need to\n               search the area and see if there's any resources we can recover - as well\n               as figure out where to setup our base. Raiders roll!",
+  "tr": "RAYNOR\nLa Asociación necesitará tiempo para desplegar sus fuerzas. Por ahora tenemos que registrar la zona y ver si podemos recuperar algún recurso, además de decidir dónde montar nuestra base. ¡Asaltantes, en marcha!"
+ },
+ {
+  "id": 140,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nAs if this filth was ever worth calling a \"commander\"...",
+  "tr": "MIEMBRO DEL CONSEJO\nComo si esta escoria mereciera que se la llame \"comandante\"..."
+ },
+ {
+  "id": 141,
+  "type": "briefing_objectives",
+  "en": "Objectives will be revealed at a later stage.",
+  "tr": "Los objetivos se revelarán más adelante."
+ },
+ {
+  "id": 142,
+  "type": "transmission",
+  "en": "\u0004Upgraded Vehicle Plating!\n\u0005(Researched by Kel-Morians from the saved Armory)",
+  "tr": "\u0004¡Blindaje de vehículos mejorado!\n\u0005(Investigado por los kel-morianos gracias al arsenal rescatado)"
+ },
+ {
+  "id": 143,
+  "type": "transmission",
+  "en": "\u0004Zoo bonus unlocked!\n\u0005Raiders and the Combine receive a free infantry upgrade level.",
+  "tr": "\u0004¡Bonificación del zoo desbloqueada!\n\u0005Los Asaltantes y la Asociación reciben un nivel gratuito de mejora de infantería."
+ },
+ {
+  "id": 144,
+  "type": "briefing",
+  "en": "Several weeks after Kerrigan's triumph on Char Aleph...\nRaynor's Raiders' flagship drifts in orbit over Moria.",
+  "tr": "Varias semanas después del triunfo de Kerrigan en Char Aleph...\nLa nave insignia de los Asaltantes de Raynor flota en órbita sobre Moria."
+ },
+ {
+  "id": 145,
+  "type": "transmission",
+  "en": "         RAYNOR\n               Let your people know that the zoo is open",
+  "tr": "RAYNOR\nAvise a los suyos de que el zoo está abierto."
+ },
+ {
+  "id": 146,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nCommander Raynor. To what do we owe the pleasure?",
+  "tr": "MIEMBRO DEL CONSEJO\nComandante Raynor. ¿A qué debemos el placer?"
+ },
+ {
+  "id": 147,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nNo, he's right... We receive reports of Zerg creeping up further and further almost daily in the recent weeks. It's not inconceivable that they could overpower us - and we have already suffered heavy losses...",
+  "tr": "MIEMBRO DEL CONSEJO\nNo, tiene razón... En las últimas semanas recibimos informes casi a diario de zerg que se acercan cada vez más. No es inconcebible que lleguen a superarnos, y ya hemos sufrido graves pérdidas..."
+ },
+ {
+  "id": 149,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nI'm listening.",
+  "tr": "MIEMBRO DEL CONSEJO\nLe escucho."
+ },
+ {
+  "id": 150,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nWhile your offer may sound interesting,\nCommander, I'm afraid we might not have the necessary budget...\nWe already employ several mercenary forces to keep the Zerg in check.",
+  "tr": "MIEMBRO DEL CONSEJO\nSi bien su oferta puede sonar interesante, comandante, me temo que quizá no dispongamos del presupuesto necesario... Ya empleamos a varias fuerzas mercenarias para mantener a raya a los zerg."
+ },
+ {
+  "id": 151,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nThis is ridiculous.",
+  "tr": "MIEMBRO DEL CONSEJO\nEsto es ridículo."
+ },
+ {
+  "id": 152,
+  "type": "briefing_transmission",
+  "en": "RAYNOR\nYou don't have to. Me and my boys are crafty enough - we know how to get by. We've been raiding Dominion transports --",
+  "tr": "RAYNOR\nNo tienen por qué pagarnos. Mis muchachos y yo somos lo bastante astutos y sabemos arreglárnoslas. Hemos estado asaltando transportes del Dominio --"
+ },
+ {
+  "id": 153,
+  "type": "briefing_transmission",
+  "en": "RAYNOR\n-- and have enough supplies and cash to cover our needs.",
+  "tr": "RAYNOR\n-- y tenemos suministros y dinero de sobra para cubrir nuestras necesidades."
+ },
+ {
+  "id": 154,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nNo, we have not. You watched on as the Zerg infested our cities, Raynor.",
+  "tr": "MIEMBRO DEL CONSEJO\nNo, desde luego que no. Usted se limitó a mirar mientras los zerg infestaban nuestras ciudades, Raynor."
+ },
+ {
+  "id": 155,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nGreat, so these terrorists are also pirates.",
+  "tr": "MIEMBRO DEL CONSEJO\nEstupendo, así que estos terroristas también son piratas."
+ },
+ {
+  "id": 158,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nThe council has decided, Commander. We will agree to your offer.",
+  "tr": "MIEMBRO DEL CONSEJO\nEl consejo ha tomado una decisión, comandante. Aceptamos su oferta."
+ },
+ {
+  "id": 159,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nNot just watched - the Raiders blockaded Moria during the invasion. We ran out of ammunition to defend ourselves, out people ran out of food to eat. We should shoot your ships down right here and now.",
+  "tr": "MIEMBRO DEL CONSEJO\nNo solo miró: los Asaltantes bloquearon Moria durante la invasión. Nos quedamos sin munición para defendernos y nuestra gente se quedó sin comida. Deberíamos derribar sus naves aquí y ahora."
+ },
+ {
+  "id": 160,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nI cannot believe you condone a deal with this snake.",
+  "tr": "MIEMBRO DEL CONSEJO\nNo puedo creer que usted apruebe un trato con esta serpiente."
+ },
+ {
+  "id": 161,
+  "type": "transmission",
+  "en": "          BOARD MEMBER\n               Commander Raynor - stellar work. The Zerg hive clusters in this area are now\n               completely dysfunctional. In a couple of days we should be able to fortify this zone, \n               and setup supply bases for our airforce.",
+  "tr": "MIEMBRO DEL CONSEJO\nComandante Raynor, excelente trabajo. Los grupos de colmenas zerg de esta zona están ahora totalmente inutilizados. En un par de días deberíamos poder fortificar la zona y montar bases de suministros para nuestras fuerzas aéreas."
+ },
+ {
+  "id": 162,
+  "type": "briefing",
+  "en": "---END OF BRIEFING---",
+  "tr": "---FIN DEL INFORME---"
+ },
+ {
+  "id": 165,
+  "type": "transmission",
+  "en": "          RAYNOR\n               I'll see what we can do.",
+  "tr": "RAYNOR\nVeremos qué podemos hacer."
+ },
+ {
+  "id": 167,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Our long-range sensors are detecting increased aerial Zerg activity\n               near one of the hive clusters - make sure that we're prepared\n               to intercept 'em before they'd have a go at the Combine forces.",
+  "tr": "RAYNOR\nNuestros sensores de largo alcance detectan un aumento de actividad aérea zerg cerca de uno de los grupos de colmenas. Asegurémonos de estar preparados para interceptarlos antes de que ataquen a las fuerzas de la Asociación."
+ },
+ {
+  "id": 168,
+  "type": "transmission",
+  "en": "          RAYNOR\n               There's a bunch of old high-tech equipment here. We should be able to\n               use this to train Ghosts. ",
+  "tr": "RAYNOR\nAquí hay un montón de equipo antiguo de alta tecnología. Deberíamos poder usarlo para adiestrar fantasmas."
+ },
+ {
+  "id": 169,
+  "type": "transmission",
+  "en": "          BOARD MEMBER\n               Of course.",
+  "tr": "MIEMBRO DEL CONSEJO\nPor supuesto."
+ },
+ {
+  "id": 174,
+  "type": "transmission",
+  "en": "          RAYNOR\n               If we can get our hands on those codes, we can make this our main base of operations.",
+  "tr": "RAYNOR\nSi conseguimos esos códigos, podremos convertir esto en nuestra base principal de operaciones."
+ },
+ {
+  "id": 181,
+  "type": "transmission",
+  "en": "\u0004Unlocked Vulture Speed!\n\u0005(Only for newly created Vultures)",
+  "tr": "\u0004¡Velocidad del buitre desbloqueada!\n\u0005(Solo para los buitres que se creen a partir de ahora)"
+ },
+ {
+  "id": 187,
+  "type": "transmission",
+  "en": "You are unable to obtain a base.",
+  "tr": "No es posible obtener una base."
+ },
+ {
+  "id": 189,
+  "type": "transmission",
+  "en": "          BOARD MEMBER\n               You may find abandoned military installations scattered throughout the area.\n               We're unable to access most of them - your men will need to locate an old \n               Science Facility that has the access keys on physical storage.",
+  "tr": "MIEMBRO DEL CONSEJO\nEs posible que encuentre instalaciones militares abandonadas repartidas por la zona. No podemos acceder a la mayoría de ellas: sus hombres tendrán que localizar unas viejas instalaciones científicas que guardan las claves de acceso en un soporte físico."
+ },
+ {
+  "id": 190,
+  "type": "briefing_transmission",
+  "en": "RAYNOR\nGreetings, councilors. Although this is not our first meeting, I know that we haven't quite started on good terms.",
+  "tr": "RAYNOR\nSaludos, consejeros. Aunque no es nuestro primer encuentro, sé que no empezamos con muy buen pie."
+ },
+ {
+  "id": 191,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nA business proposal? Don't make me laugh.\nSurely, my fellow councilmen will not stand for this...",
+  "tr": "MIEMBRO DEL CONSEJO\n¿Una propuesta de negocios? No me haga reír. Seguro que mis compañeros no lo permitirán..."
+ },
+ {
+  "id": 192,
+  "type": "transmission",
+  "en": "          RAYNOR\n               We have already alerted the Swarm, and the Kel-Morians\n               don't seem to be of much help.\n               We will have to prep for everything the Zerg can throw at us - \n               and well, hopefully my darlin' didn't leave us any nasty surprises...",
+  "tr": "RAYNOR\nYa hemos alertado al Enjambre y los kel-morianos no parecen de gran ayuda. Tendremos que prepararnos para todo lo que los zerg puedan lanzarnos y, bueno, ojalá mi querida no nos haya dejado ninguna desagradable sorpresa..."
+ },
+ {
+  "id": 196,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nThat is superb indeed. What do you say, \nfellow councilors? Should we put this deal up for a vote?",
+  "tr": "MIEMBRO DEL CONSEJO\nEso sí que es espléndido. ¿Qué dicen, compañeros consejeros? ¿Sometemos este acuerdo a votación?"
+ },
+ {
+  "id": 215,
+  "type": "briefing_transmission",
+  "en": "RAYNOR\nMuch appreciated. I will prepare our ships for landing.",
+  "tr": "RAYNOR\nSe lo agradezco. Prepararé nuestras naves para el aterrizaje."
+ },
+ {
+  "id": 216,
+  "type": "briefing_transmission",
+  "en": "BOARD MEMBER\nIt's not the first one I've met, councilor. And... I feel that this snake can yet be ours to have.",
+  "tr": "MIEMBRO DEL CONSEJO\nNo es la primera que conozco, consejero. Y... creo que esta serpiente todavía puede acabar siendo nuestra."
+ },
+ {
+  "id": 217,
+  "type": "briefing_transmission",
+  "en": "RAYNOR\nYeah, like I said - the circumstances could've been better. I come to you folks in good faith, though -\nI have a business proposal that I hope\nmay be beneficial to all of us.",
+  "tr": "RAYNOR\nSí, como decía, las circunstancias podrían haber sido mejores. Pero vengo a ustedes de buena fe: tengo una propuesta de negocios que, espero, nos beneficie a todos."
+ },
+ {
+  "id": 220,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Careful! There's an infested just ahead. We may be able to use\n               its explosion to damage this Sunken Colony...",
+  "tr": "RAYNOR\n¡Cuidado! Hay un infestado justo delante. Quizá podamos aprovechar su explosión para dañar esta colonia hundida..."
+ },
+ {
+  "id": 221,
+  "type": "briefing_transmission",
+  "en": "RAYNOR\nI know the Zerg - and I know they haven't been just been snoozin' off on your planet.\nEven if they appear dormant now, they're \njust biding their time until they can infest everything in their reach.\nI want to offer you my men, and my firepower - in exchange for amnesty and a roof over our heads.",
+  "tr": "RAYNOR\nConozco a los zerg, y sé que no se han limitado a dormitar en su planeta. Aunque ahora parezcan inactivos, solo esperan el momento de infestar todo lo que tengan a su alcance. Les ofrezco mis hombres y mi potencia de fuego a cambio de una amnistía y un techo sobre nuestras cabezas."
+ },
+ {
+  "id": 222,
+  "type": "text",
+  "en": "          \u0004BONUS OBJECTIVE\n               Kill Zerg near a Power Plant in the southeast to unlock the zoo.\n               If there are at least 5 Civilians taking shelter in the zoo after you got a base, \n               you will receive one Infantry Upgrade level to signify the morale boost.\n",
+  "tr": "          \u0004OBJETIVO ADICIONAL\n               Mata zerg cerca de una central eléctrica del sureste para desbloquear el zoo.\n               Si, tras conseguir una base, hay al menos 5 civiles refugiados en el zoo,\n               recibirás un nivel de mejora de infantería como señal de moral alta.\n"
+ },
+ {
+  "id": 224,
+  "type": "transmission",
+  "en": "          RAYNOR\n               Yeah. Remember though, this is not over -\n               We need to keep pushin', keep the Zerg on the back foot.",
+  "tr": "RAYNOR\nSí. Pero recuerden que esto no ha terminado: tenemos que seguir presionando y mantener a los zerg contra las cuerdas."
+ }
+]

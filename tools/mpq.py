@@ -1,4 +1,5 @@
-"""Minimal read-only MPQ v1 reader (scx/scm maps) + PKWARE DCL explode (port of zlib blast.c)."""
+"""Minimal MPQ v1 reader (scx/scm maps) + PKWARE DCL explode (port of zlib blast.c),
+and replace_files() to put new contents into an existing map."""
 import struct, zlib, bz2
 
 # ---------------- crypt ----------------
@@ -34,6 +35,51 @@ def decrypt(data, key):
         s2 = (v + s2 + (s2 << 5) + 3) & 0xFFFFFFFF
         vals[i] = v
     return struct.pack('<%dI' % n, *vals) + data[n * 4:]
+
+def encrypt(data, key):
+    n = len(data) // 4
+    vals = list(struct.unpack('<%dI' % n, data[:n * 4]))
+    s2 = 0xEEEEEEEE
+    for i in range(n):
+        s2 = (s2 + _ct[0x400 + (key & 0xFF)]) & 0xFFFFFFFF
+        v = vals[i]
+        vals[i] = (v ^ (key + s2)) & 0xFFFFFFFF
+        key = ((((~key) << 0x15) + 0x11111111) | (key >> 0x0B)) & 0xFFFFFFFF
+        s2 = (v + s2 + (s2 << 5) + 3) & 0xFFFFFFFF
+    return struct.pack('<%dI' % n, *vals) + data[n * 4:]
+
+
+def replace_files(data, files):
+    """Return a copy of the MPQ archive `data` (an .scx/.scm map, MPQ format 0 at offset 0)
+    where each existing file in {name: new bytes} has the new content.
+
+    Conservative on purpose: the new contents are stored uncompressed and unencrypted
+    (flags = exists only), which every MPQ reader supports, and the other files, the hash
+    table and the (listfile) are left byte for byte as they were. The new data and a new
+    block table are written where the old block table was (or appended at the end), and
+    the header is updated. Files must already exist in the archive."""
+    m = MPQ(data=data)
+    assert m.base == 0, 'MPQ not at offset 0'
+    hsize, asize, ver, shift, hpos, bpos, hcnt, bcnt = struct.unpack_from('<IIHHIIII', data, 4)
+    assert ver == 0, f'MPQ format {ver} not supported'
+    block = [list(b) for b in m.block]
+    end = bpos if bpos + bcnt * 16 == len(data) and bpos > hpos else len(data)
+    out = bytearray(data[:end])
+    for name, content in files.items():
+        bi = m.find(name)
+        if bi is None:
+            raise KeyError(f'{name} not in archive')
+        while len(out) % 4:
+            out += b'\0'
+        block[bi] = [len(out), len(content), len(content), 0x80000000]
+        out += content
+    while len(out) % 4:
+        out += b'\0'
+    new_bpos = len(out)
+    bt = b''.join(struct.pack('<IIII', *b) for b in block)
+    out += encrypt(bt, hs('(block table)', 3))
+    struct.pack_into('<IIHHIIII', out, 4, hsize, len(out), ver, shift, hpos, new_bpos, hcnt, len(block))
+    return bytes(out)
 
 # ---------------- explode (blast.c) ----------------
 _LIT = [11,124,8,7,28,7,188,13,76,4,10,8,12,10,12,10,8,23,8,9,7,6,7,8,7,6,55,8,23,24,12,11,7,9,11,12,6,7,22,5,

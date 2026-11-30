@@ -1,0 +1,146 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Episode 4A: Desperate Measures",
+  "tr": "Episodio 4A: Medidas desesperadas"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nDestroy the warped Khaydarin Crystals.",
+  "tr": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nDestruye los cristales Khaydarin deformados."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Ulrezaj's Forces",
+  "tr": "Fuerzas de Ulrezaj"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Zerg Swarms",
+  "tr": "Enjambres zerg"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Zerg Swarms",
+  "tr": "Enjambres zerg"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Protoss Strike Force",
+  "tr": "Fuerza de ataque protoss"
+ },
+ {
+  "id": 38,
+  "type": "briefing",
+  "en": "\n    Enslavers - Dark Vengeance\n\n  Episode 4A: Desperate Measures\n",
+  "tr": "\n    Esclavizadores - Venganza tétrica\n\n  Episodio 4A: Medidas desesperadas\n"
+ },
+ {
+  "id": 39,
+  "type": "briefing_objectives",
+  "en": " - Bring your Dark Archon to all \n   five Khaydarin Crystals.\n - The Dark Archon must survive.",
+  "tr": " - Lleva a tu arconte tétrico hasta los \n   cinco cristales Khaydarin.\n - El arconte tétrico debe sobrevivir."
+ },
+ {
+  "id": 40,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"Executor, the Judicator scholars have examined the Khaydarin Crystal you brought back from Korhal. What they found could destroy us all.\"\n",
+  "tr": "ZERATUL:\n\n\"Ejecutor, los eruditos Judicator han examinado el cristal Khaydarin que trajiste de Korhal. Lo que han descubierto podría destruirnos a todos.\"\n"
+ },
+ {
+  "id": 41,
+  "type": "briefing",
+  "en": "HIGH TEMPLAR:\n\n\"The Crystal you recovered is not the same one that was stolen during Ulrezaj's escape from Shakuras. Somehow Ulrezaj has replicated the Khaydarin Crystals using a strange fusion of both Zerg and Dark Templar energies. It is possible that Ulrezaj could be using these crystals to seize control of Zerg Broods on Char, or some other nefarious scheme. \n\nThe false Crystals emanate strong psionic emissions, thus we will be able to use this crystal to home in on the locations of the others.\"",
+  "tr": "ALTO TEMPLARIO:\n\n\"El cristal que recuperaste no es el mismo que fue robado durante la fuga de Ulrezaj de Shakuras. De algún modo, Ulrezaj ha replicado los cristales Khaydarin mediante una extraña fusión de energías zerg y de templarios tétricos. Es posible que los use para hacerse con el control de proles zerg en Char, o para algún otro plan nefasto. \n\nLos cristales falsos emiten fuertes emisiones psiónicas, así que podremos usar este cristal para localizar los demás.\""
+ },
+ {
+  "id": 42,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"Our numbers are too few to mount a full scale assault against Ulrezaj or the Zerg, but we must still find a way to destroy the false crystals before Ulrezaj can use them. In order to destroy the Crystals, you must escort a Dark Archon to each Crystal. Only the psychic fury of the Dark Archon will be able to shatter these profane mockeries of our power.\n\nExecutor, you must gather an elite force to provide an escort for the Dark Archon. We will feint an attack nearby to draw the enemy's defenses away from the area, but the rest is up to you. A single Arbiter will recall your force onto the surface of the planet, and from there you must weave your way through the remaining defenders to reach each crystal. Our Observers will maintain their position near you, but no other reinforcements are available.\n\nEn Taro Tassadar, Executor!\"",
+  "tr": "ZERATUL:\n\n\"Somos demasiado pocos para lanzar un asalto a gran escala contra Ulrezaj o los zerg, pero aun así debemos encontrar la manera de destruir los cristales falsos antes de que Ulrezaj pueda usarlos. Para destruirlos, debes escoltar a un arconte tétrico hasta cada cristal. Solo la furia psíquica del arconte tétrico podrá hacer añicos estas profanas parodias de nuestro poder.\n\nEjecutor, debes reunir una fuerza de élite que escolte al arconte tétrico. Simularemos un ataque cercano para alejar las defensas enemigas de la zona, pero el resto depende de ti. Un solo árbitro recordará a tu fuerza a la superficie del planeta y, desde allí, deberás abrirte paso entre los defensores restantes hasta llegar a cada cristal. Nuestros observadores mantendrán su posición cerca de ti, pero no dispondrás de más refuerzos.\n\n¡En Taro Tassadar, Ejecutor!\""
+ },
+ {
+  "id": 43,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing.",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 46,
+  "type": "text",
+  "en": "   ZERATUL:\n\n      \"Executor, the Observers near you have been able to triangulate\n       the locations of the five false Khaydarin Crystals.\"",
+  "tr": "   ZERATUL:\n\n      \"Ejecutor, los observadores que tienes cerca han podido triangular\n       la posición de los cinco cristales Khaydarin falsos.\""
+ },
+ {
+  "id": 48,
+  "type": "text",
+  "en": "   ZERATUL:\n\n      \"While we cannot send you reinforcements on this mission, the\n       Dark Archon can force Zerg units to aid you. Use Mind Control\n       wisely. It could be the difference between success and failure.\"",
+  "tr": "   ZERATUL:\n\n      \"Aunque no podemos enviarte refuerzos en esta misión, el\n       arconte tétrico puede obligar a unidades zerg a ayudarte. Usa el control\n       mental con sabiduría. Puede marcar la diferencia entre el éxito y el fracaso.\""
+ },
+ {
+  "id": 50,
+  "type": "text",
+  "en": "   ZERATUL:\n\n       \"Executor, the destruction of this Crystal has thrown this Zerg Hive\n        Cluster into a strange state of hibernation. Destroying the other \n        Crystals should have a similar effect on their nearby Hives.\"",
+  "tr": "   ZERATUL:\n\n       \"Ejecutor, la destrucción de este cristal ha sumido a este grupo de\n        colmenas zerg en un extraño estado de hibernación. Destruir los otros\n        cristales debería tener un efecto similar en las colmenas cercanas.\""
+ },
+ {
+  "id": 187,
+  "type": "unit_name",
+  "en": "Dark Templar Hero",
+  "tr": "Templario tétrico héroe"
+ },
+ {
+  "id": 188,
+  "type": "unit_name",
+  "en": "Scout Hero",
+  "tr": "Explorador héroe"
+ },
+ {
+  "id": 189,
+  "type": "unit_name",
+  "en": "High Templar Hero",
+  "tr": "Alto templario héroe"
+ },
+ {
+  "id": 190,
+  "type": "unit_name",
+  "en": "Dragoon Hero",
+  "tr": "Dragón héroe"
+ },
+ {
+  "id": 191,
+  "type": "unit_name",
+  "en": "Dark Archon Hero",
+  "tr": "Arconte tétrico héroe"
+ },
+ {
+  "id": 192,
+  "type": "text",
+  "en": "    ZERATUL:\n\n       \"Executor, our decoy attack was successful, but we had to disengage\n        before too many Protoss warrior lost their lives. You have \n        approximately one hour before the Zerg defenders return.\"",
+  "tr": "    ZERATUL:\n\n       \"Ejecutor, nuestro ataque de distracción ha tenido éxito, pero hemos\n        tenido que retirarnos antes de perder demasiados guerreros protoss.\n        Dispones de aproximadamente una hora antes de que los defensores zerg regresen.\""
+ },
+ {
+  "id": 193,
+  "type": "text",
+  "en": "    NEW MISSION OBJECTIVE:\n\n        - The mission must be completed within 60 minutes.",
+  "tr": "    OBJETIVO ADICIONAL DE LA MISIÓN:\n\n        - La misión debe completarse en 60 minutos."
+ },
+ {
+  "id": 194,
+  "type": "objectives",
+  "en": " - Bring your Dark Archon to all five Khaydarin\n   Crystals.\n - The Dark Archon must survive.\n - The mission must be completed within 60\n   minutes.",
+  "tr": " - Lleva a tu arconte tétrico hasta los cinco\n   cristales Khaydarin.\n - El arconte tétrico debe sobrevivir.\n - La misión debe completarse en 60\n   minutos."
+ },
+ {
+  "id": 215,
+  "type": "objectives",
+  "en": " - Bring your Dark Archon to all five Khaydarin \n   Crystals.\n - The Dark Archon must survive.",
+  "tr": " - Lleva a tu arconte tétrico hasta los cinco \n   cristales Khaydarin.\n - El arconte tétrico debe sobrevivir."
+ }
+]

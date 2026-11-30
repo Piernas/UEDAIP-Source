@@ -1,0 +1,200 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Beyond06",
+  "tr": "Beyond06"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Spooky scary alliens",
+  "tr": "Extraterrestres de miedo"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Ruins",
+  "tr": "Ruinas"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Feral Zerg",
+  "tr": "Zerg salvajes"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Taar",
+  "tr": "Taar"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Fleet of the Executor",
+  "tr": "Flota del Ejecutor"
+ },
+ {
+  "id": 24,
+  "type": "briefing_transmission",
+  "en": "Zeratul, my friend... We have to do this. We have to restore faith for our people. In exile, without our home, I fear that a void is forming, that may yet cloud all of Khala.",
+  "tr": "Zeratul, amigo mío... Tenemos que hacerlo. Tenemos que devolver la fe a nuestro pueblo. En el exilio, sin nuestro hogar, temo que se esté formando un vacío que podría nublar todo el Khala."
+ },
+ {
+  "id": 28,
+  "type": "text",
+  "en": "         Artanis' dream of Unity was shattered.",
+  "tr": "         El sueño de unidad de Artanis se hizo añicos."
+ },
+ {
+  "id": 29,
+  "type": "text",
+  "en": "          Zeratul was consumed.",
+  "tr": "          Zeratul fue consumido."
+ },
+ {
+  "id": 30,
+  "type": "briefing_objectives",
+  "en": "- Destroy all Hatcheries, Lairs and Hives",
+  "tr": "- Destruir todos los criaderos, guaridas y colmenas"
+ },
+ {
+  "id": 31,
+  "type": "objectives",
+  "en": "RECLAMATION OF AIUR\n- Destroy all Hatcheries, Lairs and Hives",
+  "tr": "RECONQUISTA DE AIUR\n- Destruir todos los criaderos, guaridas y colmenas"
+ },
+ {
+  "id": 38,
+  "type": "text",
+  "en": "NEW MISSION OBJECTIVES:\n- Destroy Taar Dominators",
+  "tr": "OBJETIVOS ADICIONALES DE LA MISIÓN:\n- Destruir los dominadores taar"
+ },
+ {
+  "id": 39,
+  "type": "transmission",
+  "en": "          SCOUT\n               It's an ambush! Unknown zerg strain is pumping out spawn from underground!\n               It is flooding both us and the feral Zerg alike! Yet they do not seem to respond\n               to its attacks in full force.",
+  "tr": "EXPLORADOR\n¡Es una emboscada! ¡Una cepa zerg desconocida está generando engendros desde el subsuelo! ¡Nos inunda tanto a nosotros como a los zerg salvajes! Sin embargo, estos no parecen responder con toda su fuerza a sus ataques."
+ },
+ {
+  "id": 40,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Steel yourselves, warriors! This can not be allowed to continue. The feral Zerg\n               are no longer our primary concern...",
+  "tr": "ZERATUL\n¡Templad el ánimo, guerreros! No podemos permitir que esto continúe. Los zerg salvajes ya no son nuestra principal preocupación..."
+ },
+ {
+  "id": 44,
+  "type": "objectives",
+  "en": "RECLAMATION OF AIUR\n- Destroy two Taar Psionic Dominators in the northern part of the map",
+  "tr": "RECONQUISTA DE AIUR\n- Destruir dos dominadores psiónicos taar en la parte norte del mapa"
+ },
+ {
+  "id": 49,
+  "type": "transmission",
+  "en": "          SCOUT\n               Praetor Artanis, be wary; something appears amiss. We're receiving reports\n               from other attack groups that the Zerg numbers are dwindling through no\n               feat of our own.",
+  "tr": "EXPLORADOR\nPretor Artanis, tenga cuidado; algo no va bien. Otros grupos de ataque informan de que el número de zerg está disminuyendo sin que hayamos hecho nada."
+ },
+ {
+  "id": 50,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               We just lost contact with some of our warriors. It might not be related, but we\n               should proceed with caution.",
+  "tr": "TEMPLARIO TÉTRICO\nAcabamos de perder el contacto con algunos de nuestros guerreros. Puede que no tenga relación, pero deberíamos proceder con cautela."
+ },
+ {
+  "id": 54,
+  "type": "transmission",
+  "en": "          ARBITER\n               We are sensing psionic emanations that may be controlling these new strains.\n               They originate from a large zerg Hive on an island to the north.",
+  "tr": "ÁRBITRO\nPercibimos emanaciones psiónicas que podrían estar controlando estas nuevas cepas. Provienen de una gran colmena zerg situada en una isla al norte."
+ },
+ {
+  "id": 55,
+  "type": "transmission",
+  "en": "          ZERATUL\n               We should focus on locating and eliminating their source, before the flood\n               of zerg spawn overpowers us.",
+  "tr": "ZERATUL\nDeberíamos centrarnos en localizar y eliminar su origen antes de que la marea de engendros zerg nos supere."
+ },
+ {
+  "id": 59,
+  "type": "briefing",
+  "en": "\n\n         End of Briefing.",
+  "tr": "\n\n         Fin del informe."
+ },
+ {
+  "id": 60,
+  "type": "transmission",
+  "en": "          ZERATUL\n               What was that... Creature? It's reminiscent of Duran's experiment...",
+  "tr": "ZERATUL\n¿Qué era esa... criatura? Recuerda al experimento de Duran..."
+ },
+ {
+  "id": 61,
+  "type": "transmission",
+  "en": "          ARTANIS\n               I felt a slight presence from that being, and yet it appears to have been\n               feeding off zerg biomass. This is unsettling. What does the terran Duran\n               have to do with all of this, and what are these creatures on Aiur?",
+  "tr": "ARTANIS\nSentí una leve presencia en ese ser y, sin embargo, parece que se alimentaba de biomasa zerg. Es inquietante. ¿Qué tiene que ver el terran Duran con todo esto, y qué son estas criaturas en Aiur?"
+ },
+ {
+  "id": 62,
+  "type": "transmission",
+  "en": "          ZERATUL\n               We may yet find that this is a most cruel twist of fate, and cleansing Aiur\n               of zerg will do us no good. We have to turn our attention towards this new threat.",
+  "tr": "ZERATUL\nPuede que descubramos que esto es un giro del destino de lo más cruel y que limpiar Aiur de zerg no nos servirá de nada. Debemos centrar nuestra atención en esta nueva amenaza."
+ },
+ {
+  "id": 63,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR\n               Strike squads are reporting that Zerg are exiting the traumatic lull that\n               they've been frozen in ever since the Overmind's death.\n               It might be that our attack here is enough of a shock that some primitive\n               zerg instinct is forcing them to try and regroup around whatever intelligence\n               they may find.",
+  "tr": "TEMPLARIO TÉTRICO\nLos pelotones de ataque informan de que los zerg están saliendo del letargo traumático en el que estaban sumidos desde la muerte de la Supermente. Puede que nuestro ataque sea una sacudida tan fuerte que algún instinto zerg primitivo los empuje a reagruparse en torno a cualquier inteligencia que encuentren."
+ },
+ {
+  "id": 64,
+  "type": "transmission",
+  "en": "          HIGH TEMPLAR\n               Surely this proves that our reclamation is near. En Taro Adun, warriors!",
+  "tr": "ALTO TEMPLARIO\nSin duda esto demuestra que la reconquista está cerca. ¡En Taro Adun, guerreros!"
+ },
+ {
+  "id": 65,
+  "type": "transmission",
+  "en": "          ZERATUL\n               Let us hope... But I feel that not everything is as it seems.",
+  "tr": "ZERATUL\nEsperemos... Pero siento que no todo es lo que parece."
+ },
+ {
+  "id": 66,
+  "type": "briefing_objectives",
+  "en": "- Destroy all Zerg Hatcheries, Lairs and Hives",
+  "tr": "- Destruir todos los criaderos, guaridas y colmenas zerg"
+ },
+ {
+  "id": 68,
+  "type": "briefing_transmission",
+  "en": "I... Understand, young Artanis. I fear that my bretheren may not be as lenient, but I can see the path that you strive to follow. It seems treacherous and narrow, and yet despite all of your setbacks you continue marching on.",
+  "tr": "Lo comprendo, joven Artanis. Temo que mis hermanos no sean tan indulgentes, pero veo el camino que se esfuerza por seguir. Parece traicionero y estrecho y, aun así, a pesar de todos sus reveses, usted sigue avanzando."
+ },
+ {
+  "id": 69,
+  "type": "briefing_transmission",
+  "en": "Indeed. It is only my faith in our people, in our unity that drives me to continue on. And I hope that Aiur can become a new beacon for that unity - a new home for Templar and Nerazim alike.",
+  "tr": "En efecto. Solo mi fe en nuestro pueblo y en nuestra unidad me impulsa a seguir adelante. Y espero que Aiur pueda convertirse en un nuevo faro de esa unidad: un nuevo hogar para templarios y nerazim por igual."
+ },
+ {
+  "id": 70,
+  "type": "briefing_transmission",
+  "en": "I can only hope that your vision will materialize. I shall begin preparing our warriors...",
+  "tr": "Solo puedo esperar que su visión se haga realidad. Empezaré a preparar a nuestros guerreros..."
+ },
+ {
+  "id": 71,
+  "type": "briefing",
+  "en": "(some weeks later, in orbit over Aiur)",
+  "tr": "(unas semanas después, en órbita sobre Aiur)"
+ },
+ {
+  "id": 72,
+  "type": "briefing_transmission",
+  "en": "Hear me, my bretheren! Now is the time to strike. With Terran fleets confined to their worlds and Kerrigan's Zerg not standing in our way, on Aiur is merely a hive of mindless beasts that we ought to slaugher. Today we fight to purify our ancestral land! Today we are no longer refugees, we no longer live in fear, and we run from our destiny no longer. We fight, and we will WIN. EN TARO TASSADAR! ",
+  "tr": "¡Escuchadme, hermanos! Ha llegado el momento de atacar. Con las flotas terran confinadas en sus mundos y los zerg de Kerrigan sin interponerse en nuestro camino, en Aiur solo queda una colmena de bestias sin mente a las que debemos aniquilar. ¡Hoy luchamos por purificar nuestra tierra ancestral! Hoy ya no somos refugiados, ya no vivimos con miedo y ya no huimos de nuestro destino. Luchamos y VENCEREMOS. ¡EN TARO TASSADAR! "
+ },
+ {
+  "id": 73,
+  "type": "briefing_transmission",
+  "en": "EN TARO TASSADAR!",
+  "tr": "¡EN TARO TASSADAR!"
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Beyond 03 - Greener Pastures",
+  "tr": "Beyond 03 - Pastos más verdes"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Kerrigan visits an old friend",
+  "tr": "Kerrigan visita a un viejo amigo"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Force 2",
+  "tr": "Fuerza 2"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Feral Zerg",
+  "tr": "Zerg salvajes"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4"
+ },
+ {
+  "id": 77,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 3:\"GREENER PASTURES\"\n- Investigate nearby Feral Zerg to discover why Kerrigan cannot control them",
+  "tr": "UEDAIP BEYOND 3:\"PASTOS MÁS VERDES\"\n- Investigar a los zerg salvajes cercanos para descubrir por qué Kerrigan no puede controlarlos"
+ },
+ {
+  "id": 79,
+  "type": "objectives",
+  "en": "UEDAIP BEYOND 3:\"GREENER PASTURES\"\n- Destroy all Psi Dominators",
+  "tr": "UEDAIP BEYOND 3:\"PASTOS MÁS VERDES\"\n- Destruir todos los dominadores psiónicos"
+ },
+ {
+  "id": 81,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               This must be it! This construct is emanating some kind of signal that\n               coordinates the Zerg around it. It's like it's telling them to... Populate?",
+  "tr": "KERRIGAN\n¡Tiene que ser esto! Esta construcción emite una especie de señal que coordina a los zerg que la rodean. Es como si les ordenara... ¿poblar?"
+ },
+ {
+  "id": 82,
+  "type": "transmission",
+  "en": "NEW OBJECTIVES:\n- Destroy all Psionic Dominators",
+  "tr": "OBJETIVOS ADICIONALES DE LA MISIÓN:\n- Destruir todos los dominadores psiónicos"
+ },
+ {
+  "id": 91,
+  "type": "briefing",
+  "en": "--briefing text TBD",
+  "tr": "--texto del informe por determinar"
+ },
+ {
+  "id": 92,
+  "type": "briefing_objectives",
+  "en": "- Investigate nearby Feral Zerg to discover why Kerrigan cannot control them",
+  "tr": "- Investigar a los zerg salvajes cercanos para descubrir por qué Kerrigan no puede controlarlos"
+ },
+ {
+  "id": 93,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Incompetent fool! Maybe it was a mistake to get rid of my Cerebrate...",
+  "tr": "KERRIGAN\n¡Necio incompetente! Quizá fue un error deshacerme de mi cerebrado..."
+ },
+ {
+  "id": 94,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               Well done, broodmother. Although I still sense more of the strange\n               creatures we've met, the Overmind's corpse is ours. \n               Not for long, of course - now that  it's only a matter of time before I can \n               destroy it forever.",
+  "tr": "KERRIGAN\nBien hecho, madre de la prole. Aunque aún percibo más de las extrañas criaturas con las que nos hemos topado, el cadáver de la Supermente es nuestro. Pero no por mucho tiempo, claro: ahora es solo cuestión de tiempo que pueda destruirlo para siempre."
+ },
+ {
+  "id": 95,
+  "type": "transmission",
+  "en": "         MUTALISK\n               (screech)",
+  "tr": "MUTALISCO\n(chillido)"
+ },
+ {
+  "id": 98,
+  "type": "transmission",
+  "en": "         ULTRALISK\n               (roar)",
+  "tr": "ULTRALISCO\n(rugido)"
+ },
+ {
+  "id": 106,
+  "type": "transmission",
+  "en": "          KERRIGAN\n               It looks like the Overmind had one last surprise in its sleeve... This strain\n               does not look like anything I've seen in the Broods outside of Aiur. It might\n               be worth incorporating it into the Swarm.",
+  "tr": "KERRIGAN\nParece que la Supermente guardaba una última sorpresa... Esta cepa no se parece a nada que haya visto en las Proles fuera de Aiur. Quizá valga la pena incorporarla al Enjambre."
+ }
+]

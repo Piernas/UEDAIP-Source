@@ -1,0 +1,176 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Episode 2: Hung Jury",
+  "tr": "Episodio 2: Jurado dividido"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nThe Dark Templar who kill their brethren must pay the price for their treachery.",
+  "tr": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nLos templarios tétricos que matan a sus hermanos deben pagar por su traición."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Dark Templar Prisoners",
+  "tr": "Prisioneros templarios tétricos"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Not appearing in this map",
+  "tr": "No aparece en este mapa"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Terran Attackers",
+  "tr": "Atacantes terran"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "The Protoss Defenders",
+  "tr": "Defensores protoss"
+ },
+ {
+  "id": 9,
+  "type": "unit_name",
+  "en": "Eredas",
+  "tr": "Eredas"
+ },
+ {
+  "id": 11,
+  "type": "transmission",
+  "en": "          ZEALOT GUARD:\n              Ulrezaj and his minions are escaping!",
+  "tr": "GUARDIA FANÁTICO:\n¡Ulrezaj y sus esbirros se escapan!"
+ },
+ {
+  "id": 21,
+  "type": "transmission",
+  "en": "          ZERATUL:\n              Ulrezaj and his minions will have to remain in their cells\n              while we deal with these Terrans.  \n           ",
+  "tr": "ZERATUL:\nUlrezaj y sus esbirros tendrán que permanecer en sus celdas mientras nos ocupamos de estos terran.  \n           "
+ },
+ {
+  "id": 26,
+  "type": "transmission",
+  "en": "          ZEALOT GUARD:\n              We are being assaulted by a large Terran force!",
+  "tr": "GUARDIA FANÁTICO:\n¡Una gran fuerza terran nos está asaltando!"
+ },
+ {
+  "id": 28,
+  "type": "briefing",
+  "en": "\n    Enslavers - Dark Vengeance\n\n      Episode 2:   Hung Jury\n\n\n",
+  "tr": "\n    Esclavizadores - Venganza tétrica\n\n      Episodio 2:   Jurado dividido\n\n\n"
+ },
+ {
+  "id": 29,
+  "type": "briefing_objectives",
+  "en": "- Destroy the Terrans.",
+  "tr": "- Destruir a los terran."
+ },
+ {
+  "id": 30,
+  "type": "briefing",
+  "en": "EREDAS:\n\n\"I regret that I was unable to defend Aiur as I slept within my cryogenic chamber. I can scarcely believe that our homeworld is lost to us, let alone the fact that we have sided with the outcast Dark Templar. Fate has been whimsical of late.\"\n",
+  "tr": "EREDAS:\n\n\"Lamento no haber podido defender Aiur mientras dormía en mi cámara criogénica. Apenas puedo creer que hayamos perdido nuestro mundo natal, y menos aún que nos hayamos puesto del lado de los templarios tétricos, a quienes desterramos. El destino se ha mostrado caprichoso últimamente.\"\n"
+ },
+ {
+  "id": 31,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"These are strange times, Eredas. Stranger still, that we must now judge our own brethren for seeking to undo the peace that we have achieved.\"\n",
+  "tr": "ZERATUL:\n\n\"Son tiempos extraños, Eredas. Y más extraño aún es que ahora debamos juzgar a nuestros propios hermanos por intentar destruir la paz que hemos alcanzado.\"\n"
+ },
+ {
+  "id": 32,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"Ulrezaj, you and your three cohorts have desecrated the holy Stasis Cells and murdered the fallen Protoss warriors which they housed. You have proven yourselves to be traitors against the Protoss race and you will be held accountable for your heinous crimes.\"\n\n\n\n",
+  "tr": "ZERATUL:\n\n\"Ulrezaj, tú y tus tres compañeros habéis profanado las sagradas células de estasis y asesinado a los guerreros protoss caídos que albergaban. Habéis demostrado ser traidores a la raza protoss y responderéis de vuestros atroces crímenes.\"\n\n\n\n"
+ },
+ {
+  "id": 33,
+  "type": "briefing",
+  "en": "ULREZAJ:\n\n\"Crimes,  Zeratul, are a matter of perspective. As far as we are concerned, killing high-born Templar is an act of righteous justice! Let the rulers of Aiur feel what it's like to be hunted and driven from their homes! Let them suffer as we Dark Templar have suffered at their hands!\"\n",
+  "tr": "ULREZAJ:\n\n\"Los crímenes, Zeratul, dependen del punto de vista. Para nosotros, matar a los templarios de alto linaje es un acto de justicia. ¡Que los gobernantes de Aiur sientan lo que es ser perseguidos y expulsados de sus hogares! ¡Que sufran como hemos sufrido los templarios tétricos por su culpa!\"\n"
+ },
+ {
+  "id": 35,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"Still you cling to the old hatreds. When will you realize tha-\"\n\n\n",
+  "tr": "ZERATUL:\n\n\"Aún os aferráis a los viejos odios. ¿Cuándo comprenderéis que...\"\n\n\n"
+ },
+ {
+  "id": 42,
+  "type": "transmission",
+  "en": "         EREDAS:\n              Your Rescue of my old battered form from the Stasis Cell\n              gladdens my heart.   My mind and body are yours to command.",
+  "tr": "EREDAS:\nHaberme rescatado de la célula de estasis, viejo y maltrecho, me alegra el corazón. Mi mente y mi cuerpo están a tus órdenes."
+ },
+ {
+  "id": 43,
+  "type": "briefing",
+  "en": "ULREZAJ:\n\n\"It is you who are the traitor! You call yourself a Dark Templar, and yet you sit in judgement of our actions!\"\n",
+  "tr": "ULREZAJ:\n\n\"¡El traidor eres tú! ¡Te haces llamar templario tétrico y, sin embargo, te sientas a juzgar nuestros actos!\"\n"
+ },
+ {
+  "id": 44,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"I alone shall not pass judgement. What has the Tribunal determined?\"\n\n\n",
+  "tr": "ZERATUL:\n\n\"No seré yo solo quien emita juicio. ¿Qué ha decidido el Tribunal?\"\n\n\n"
+ },
+ {
+  "id": 45,
+  "type": "briefing",
+  "en": "MASTER OF THE TRIBUNAL:\n\n\"We find these Dark Templar guilty of murder and treason against our people.\"\n",
+  "tr": "MAESTRO DEL TRIBUNAL:\n\n\"Declaramos a estos templarios tétricos culpables de asesinato y traición contra nuestro pueblo.\"\n"
+ },
+ {
+  "id": 54,
+  "type": "transmission",
+  "en": "          EREDAS:\n              Shall we move to find this pitiful terran force in the canyons?",
+  "tr": "EREDAS:\n¿Vamos a buscar a esa lamentable fuerza terran en los cañones?"
+ },
+ {
+  "id": 70,
+  "type": "unit_name",
+  "en": "Prison Stasis Cell",
+  "tr": "Célula de estasis de la prisión"
+ },
+ {
+  "id": 87,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"The Tribunal has spoken.  According to our ancient traditions, you shall be subject to....\"\n\n\n\n",
+  "tr": "ZERATUL:\n\n\"El Tribunal ha hablado. Según nuestras antiguas tradiciones, quedaréis sujetos a...\"\n\n\n\n"
+ },
+ {
+  "id": 88,
+  "type": "briefing",
+  "en": "ZEALOT GUARD:\n\n\"Zeratul, an unidentified terran force of substantial size has been observed in the canyons!\"\n",
+  "tr": "GUARDIA FANÁTICO:\n\n\"¡Zeratul, se ha avistado en los cañones una fuerza terran sin identificar de gran tamaño!\"\n"
+ },
+ {
+  "id": 89,
+  "type": "briefing",
+  "en": "ZERATUL:\n\n\"Dispatch your forces to the canyons immediately Executor, we shall deal with these traitorous terrorists upon your return.\"\n",
+  "tr": "ZERATUL:\n\n\"Envía tus fuerzas a los cañones de inmediato, Ejecutor. Nos ocuparemos de estos terroristas traidores a tu regreso.\"\n"
+ },
+ {
+  "id": 90,
+  "type": "transmission",
+  "en": "          ZEALOT GUARD:\n              The Jail is under attack!",
+  "tr": "GUARDIA FANÁTICO:\n¡La prisión está siendo atacada!"
+ },
+ {
+  "id": 92,
+  "type": "text",
+  "en": "          Eredas has been killed.",
+  "tr": "          Eredas ha muerto."
+ },
+ {
+  "id": 94,
+  "type": "briefing",
+  "en": "\n\n           End of Briefing.",
+  "tr": "\n\n           Fin del informe."
+ }
+]

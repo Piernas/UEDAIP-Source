@@ -1,0 +1,38 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "B04-2 Darkest Depths",
+  "tr": "B04-2 Las profundidades más oscuras"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Duran putcha in a pickle!",
+  "tr": "¡Duran se ha metido en un buen lío!"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "UED Stragglers",
+  "tr": "Rezagados del DUT"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Protoss Warband",
+  "tr": "Banda de guerra protoss"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "unused",
+  "tr": "sin usar"
+ }
+]

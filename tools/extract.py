@@ -6,7 +6,8 @@ For other mods, or for languages where the official translation is not wanted. R
 the checkout (UEDAIP_REPO) at its git commit and creates/updates
 translations/<lang>/<branch>/:
 
-  maps/<mission>.json      every visible string of campaign/**/staredit/scenario.chk,
+  maps/<mission>.json      every visible string of campaign/**/staredit/scenario.chk
+                           (and of the .scx/.scm maps),
                            with "tr" empty (adds "ref" only if official/ exists)
   <name>.pending.json      every string of rez/<name>.xml (stat_txt, tips_txt...) that
                            has letters; translate them into <name>.json {id: text}
@@ -17,7 +18,8 @@ Existing translations are kept. apply.py skips empty entries, so the tables can 
 applied while they are still being filled in. Other files that contain text are only
 listed at the end (rez/*.json like RC3.json, samase/*.ini tooltips): those are
 translated by hand with rez_json/<name>.json and ini_terms.json (see README).
-Maps must be unpacked scenario.chk files; packaged .scx maps are listed, not read.
+Packaged maps (campaign/**/<name>.scx/.scm) are read too: maps/<name>.json for their
+scenario.chk, briefing/<name>.json and rez_lines.json for the texts inside them.
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # works with python -I
 import html, json, re, subprocess
@@ -87,12 +89,35 @@ def main():
 
     # load screens, epilogues, per-mission screens
     keys = []
+
+    def add_lines(text):
+        for l in text.replace('\r\n', '\n').split('\n'):
+            if l.strip() and not l.lstrip().startswith('</') and LETTERS.search(l) and l not in keys:
+                keys.append(l)
+
     for f in files:
         fl = f.lower()
         if fl.endswith('.txt') and (fl.startswith('rez/') or (fl.startswith('campaign/') and '/rez/' in fl)):
-            for l in show(f).split('\n'):
-                if l.strip() and not l.lstrip().startswith('</') and LETTERS.search(l) and l not in keys:
-                    keys.append(l)
+            add_lines(show(f))
+
+    # texts inside packaged maps (.scx/.scm): staredit\briefing.ini, rez\*.txt
+    from mpq import MPQ
+    for mission, rel in official.map_list(files):
+        if rel.lower().endswith('.chk'):
+            continue
+        data = subprocess.run(['git', '-C', config.REPO, 'show', 'HEAD:' + rel], capture_output=True, check=True).stdout
+        m = MPQ(data=data)
+        for name in (m.read('(listfile)') or b'').decode('latin-1').split():
+            low = name.lower()
+            if m.find(name) is None:
+                continue
+            if low == 'staredit\\briefing.ini':
+                text = m.read(name).decode('utf-8-sig', 'replace').replace('\r\n', '\n')
+                bkeys = [l[7:].strip() for l in text.split('\n') if l.startswith('name = ')]
+                todo = merge_keys(os.path.join(out, 'briefing', f'{mission}.json'), bkeys)
+                print(f'{rel} ({name}): {len(bkeys)} lines, {todo} to translate')
+            elif low.startswith('rez\\') and low.endswith('.txt'):
+                add_lines(m.read(name).decode('utf-8-sig', 'replace'))
     if keys:
         todo = merge_keys(os.path.join(out, 'rez_lines.json'), keys)
         print(f'rez_lines.json: {len(keys)} lines, {todo} to translate')
@@ -102,13 +127,10 @@ def main():
              and not f.lower().endswith('.ui.json') and '"Value"' in show(f)]
     tips = [f for f in files if f.lower().startswith('samase/') and f.lower().endswith('.ini')
             and re.search(r'(?m)^\s*text\s*=', show(f))]
-    scx = [f for f in files if f.lower().endswith(('.scx', '.scm'))]
     if other:
         print('Key/Value json with text (translate with rez_json/<name>.json):', ', '.join(other))
     if tips:
         print('samase tooltips (translate with ini_terms.json):', ', '.join(tips))
-    if scx:
-        print(f'{len(scx)} packaged maps (.scx/.scm) not read: unpack them to scenario.chk first')
 
 
 if __name__ == '__main__':

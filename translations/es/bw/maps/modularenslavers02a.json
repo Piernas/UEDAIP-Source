@@ -1,0 +1,116 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Mission 2a: Playing with Fire",
+  "tr": "Misión 2a: Jugando con fuego"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Zerg Swarm",
+  "tr": "Enjambre zerg"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Schezar's Scavengers",
+  "tr": "Carroñeros de Schezar"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Dominion Taskforce",
+  "tr": "Fuerza de intervención del Dominio"
+ },
+ {
+  "id": 18,
+  "type": "transmission",
+  "en": "          MOJO:\n               Fools!  Your fellow Schezar and his troops are even\n               now on their way to Aiur!  Once they arrive there they\n               will attempt to find our sacred Khaydarin Amulets that\n               will allow them to dominate more cerebrates.  You have\n               doomed us all!\n",
+  "tr": "MOJO:\n¡Necios! ¡Vuestro compatriota Schezar y sus tropas se dirigen en este mismo instante a Aiur! En cuanto lleguen, intentarán encontrar nuestros sagrados amuletos Khaydarin, que les permitirán dominar a más cerebrados. ¡Nos habéis condenado a todos!"
+ },
+ {
+  "id": 20,
+  "type": "briefing_objectives",
+  "en": "- Disobey a direct order and \n  rescue the Protoss units...\n             - or-\n- Don't trust the Protoss and just\n  destroy the Zerg Cerebrate once \n  and for all.\n- Kazansky and Magellan must \n  survive.\n",
+  "tr": "- Desobedecer una orden directa y \n  rescatar a las unidades protoss...\n             - o -\n- No fiarse de los protoss y destruir \n  de una vez por todas al cerebrado \n  zerg.\n- Kazansky y Magellan deben \n  sobrevivir.\n"
+ },
+ {
+  "id": 21,
+  "type": "briefing_transmission",
+  "en": "EMPEROR MENGSK:\n\n\"Commander, we may have a problem. Intelligence reports that the base we destroyed wasn't Schezar's primary stronghold. We've received satellite images of a larger, heavily fortified base to the southeast. Now this may sound impossible, but we have identified a Zerg Cerebrate near the base. It looks like Schezar has found a way to control the creature and it's minions.\"\n\n\"Obviously we cannot allow a second rate smuggler to have control of his own Brood. Your orders are to terminate Schezar's pet Cerebrate with extreme prejudice.\"\n",
+  "tr": "EMPERADOR MENGSK:\n\n\"Comandante, puede que tengamos un problema. Los servicios de inteligencia informan de que la base que destruimos no era el principal bastión de Schezar. Hemos recibido imágenes de satélite de una base más grande y fuertemente fortificada al sudeste. Puede parecer imposible, pero hemos identificado un cerebrado zerg cerca de la base. Parece que Schezar ha encontrado la manera de controlar a la criatura y a sus esbirros.\"\n\n\"Es evidente que no podemos permitir que un contrabandista de segunda controle su propia prole. Sus órdenes son eliminar al cerebrado mascota de Schezar con el máximo rigor.\"\n"
+ },
+ {
+  "id": 22,
+  "type": "briefing_transmission",
+  "en": "EMPEROR MENGSK:\n\n\"To furthur assist you, I am assigning two of our best officers to your commmand.\"\n\n\"First, let me introduce, Tom Kazansky, the best Wraith pilot in the fleet.\"",
+  "tr": "EMPERADOR MENGSK:\n\n\"Para ayudarle, pongo a sus órdenes a dos de nuestros mejores oficiales.\"\n\n\"Primero, le presento a Tom Kazansky, el mejor piloto de espectros de la flota.\""
+ },
+ {
+  "id": 23,
+  "type": "objectives",
+  "en": "- Disobey a direct order and rescue \n  the Protoss units...\n             - or-\n- Don't trust the Protoss and just \n  destroy the  Zerg cereabrate once\n  and for all.\n- Tom Kazansky and Magellan must survive.",
+  "tr": "- Desobedecer una orden directa y rescatar \n  a las unidades protoss...\n             - o -\n- No fiarse de los protoss y destruir \n  de una vez por todas al cerebrado\n  zerg.\n- Tom Kazansky y Magellan deben sobrevivir."
+ },
+ {
+  "id": 24,
+  "type": "briefing_transmission",
+  "en": "TOM KAZANSKY:\n\n\"I have heard much about you Commander, I look forward to working with you.\"\n\n",
+  "tr": "TOM KAZANSKY:\n\n\"He oído hablar mucho de usted, Comandante. Estoy deseando trabajar a sus órdenes.\"\n\n"
+ },
+ {
+  "id": 25,
+  "type": "briefing_transmission",
+  "en": "EMPEROR MENGSK:\n\n\"And second, this is Magellan, a cybernetic construct. Listen to him closely Commander, for he has one of the finest scientific minds in the Terran Dominion.\"",
+  "tr": "EMPERADOR MENGSK:\n\n\"Y segundo, este es Magellan, una construcción cibernética. Escúchelo con atención, Comandante, pues posee una de las mejores mentes científicas del Dominio terran.\""
+ },
+ {
+  "id": 26,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nVeteran Level Campaign\n\nSchezar has found a way to control a  Zerg cerebrate, you must kill it.  But the Protoss have something else in mind.",
+  "tr": "(USE MAP SETTINGS)\nVeteran Level Campaign\n\nSchezar ha encontrado la forma de controlar a un cerebrado zerg y debe matarlo. Pero los protoss tienen otros planes."
+ },
+ {
+  "id": 29,
+  "type": "force",
+  "en": "Allen Schezar",
+  "tr": "Allen Schezar"
+ },
+ {
+  "id": 30,
+  "type": "briefing_transmission",
+  "en": "MAGELLAN:\n\n\"Salutations Commander.\" \n\n\"I am picking up a transmission on the hyper-waveform emitter...I am patching it in.\"\n\n",
+  "tr": "MAGELLAN:\n\n\"Saludos, Comandante.\" \n\n\"Estoy captando una transmisión en el emisor de hiperondas... La transmito.\"\n\n"
+ },
+ {
+  "id": 31,
+  "type": "briefing_transmission",
+  "en": "MOJO:\n\n\"Terran Commander, I am Mojo, Praetor of the Protoss forces on Aiur. I have been captured by a group of Terran criminals under the command of one Allen Schezar. I require your assistance.\"\n\n\"Do not attack the Zerg Cerebrate! Should you destroy the creature, its minions will run amok and overrun both of our forces, and your enemies will simply find another Cerebrate to dominate. If you help free me and my brethren, we will help you put an end to this madness once and for all.\"\n\n\n\n",
+  "tr": "MOJO:\n\n\"Comandante terran, soy Mojo, pretor de las fuerzas protoss en Aiur. Me ha capturado un grupo de criminales terran bajo el mando de un tal Allen Schezar. Necesito su ayuda.\"\n\n\"¡No ataque al cerebrado zerg! Si lo destruye, sus esbirros se desatarán y arrasarán a ambas fuerzas, y sus enemigos simplemente encontrarán otro cerebrado al que dominar. Si nos ayuda a liberarme a mí y a mis hermanos, nosotros le ayudaremos a poner fin a esta locura de una vez por todas.\"\n\n\n\n"
+ },
+ {
+  "id": 32,
+  "type": "briefing_transmission",
+  "en": "EMPEROR MENGSK:\n\n\"Belay that request Commander. You have your orders, destroy the Zerg Cerebrate. After the danger is past, we may be able to assist the Protoss.\"",
+  "tr": "EMPERADOR MENGSK:\n\n\"Anule esa petición, Comandante. Tiene sus órdenes: destruya al cerebrado zerg. Cuando haya pasado el peligro, quizá podamos ayudar a los protoss.\""
+ },
+ {
+  "id": 33,
+  "type": "text",
+  "en": "          Tom Kazansky has been killed.",
+  "tr": "          Tom Kazansky ha muerto."
+ },
+ {
+  "id": 34,
+  "type": "text",
+  "en": "          The Magellan has been destroyed.",
+  "tr": "          El Magellan ha sido destruido."
+ },
+ {
+  "id": 35,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing\n",
+  "tr": "\n\n          Fin del informe\n"
+ }
+]

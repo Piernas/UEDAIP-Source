@@ -1,0 +1,1893 @@
+[
+ {
+  "id": "FIRST_UNIT_STRING_10",
+  "en": "UED EMP Soldier",
+  "ref": "Gui Montag"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_13",
+  "en": "Spider Mine",
+  "ref": "Minas araña del buitre"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_16",
+  "en": "UED Phantom",
+  "ref": "Sarah Kerrigan"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_17",
+  "en": "UED Todesritter",
+  "ref": "Alan Schezar"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_18",
+  "en": "Todesritter Turret",
+  "ref": "Alan Turret"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_19",
+  "en": "UED Scorpion",
+  "ref": "Jim Raynor"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_21",
+  "en": "UED Skywing",
+  "ref": "Tom Kazansky"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_22",
+  "en": "Terran Science Vessel",
+  "ref": "Magellan"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_23",
+  "en": "UED Panzer",
+  "ref": "Edmund Duke"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_24",
+  "en": "Schmalturm Turret",
+  "ref": "Torreta de Duke"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_25",
+  "en": "UED Panzer",
+  "ref": "Edmund Duke"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_26",
+  "en": "Schmalturm Turret",
+  "ref": "Torreta de Duke"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_29",
+  "en": "Terran Battlecruiser",
+  "ref": "Norad II"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_34",
+  "en": "UED Medic",
+  "ref": "Médico terran"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_56",
+  "en": "UED Steel Legionnaire",
+  "ref": "Kukulza"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_58",
+  "en": "UED Valkyrie",
+  "ref": "Valkiria terran"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_74",
+  "en": "Protoss Revenant",
+  "ref": "Templario tétrico"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_75",
+  "en": "Ulrezaj's Shade",
+  "ref": "Zeratul"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_76",
+  "en": "Ulrezaj's Revenge",
+  "ref": "Tassadar/Zeratul"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_77",
+  "en": "UED Valhalla",
+  "ref": "Fénix"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_79",
+  "en": "Protoss High Templar",
+  "ref": "Tassadar"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_80",
+  "en": "Ulrezaj's Fist",
+  "ref": "Mojo"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_81",
+  "en": "Ulrezaj's Horror",
+  "ref": "El Destructor"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_82",
+  "en": "Ulrezaj's Wrath",
+  "ref": "Gantrithor"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_86",
+  "en": "Protoss Arbiter",
+  "ref": "Danimoth"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_87",
+  "en": "Ulrezaj's Mind",
+  "ref": "Aldaris"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_88",
+  "en": "Ulrezaj's Risen",
+  "ref": "Artanis"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_92",
+  "en": "Protoss Hornet",
+  "ref": "Sin usar"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_98",
+  "en": "Ulrezaj's Cloud",
+  "ref": "Raszagal"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_100",
+  "en": "Lieutenant Uvarov",
+  "ref": "Alexei Stukov"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_102",
+  "en": "Ulrezaj's Hand",
+  "ref": "Gerard DuGalle"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_150",
+  "en": "Taar Psi Dominator",
+  "ref": "Crisálida madura"
+ },
+ {
+  "id": "FIRST_UNIT_STRING_201",
+  "en": "Overmind's Remains",
+  "ref": "Crisálida de la Supermente"
+ },
+ {
+  "id": "STR_KERRIGAN_GHOST_GUN",
+  "en": "Sitruc Laser Rifle",
+  "ref": "Fusil de francotirador C-10"
+ },
+ {
+  "id": "STR_RAYNOR_VULTURE_GRENADE",
+  "en": "\"Venom\" Laser",
+  "ref": "Granada de fragmentación"
+ },
+ {
+  "id": "STR_SCHEZAR_GOLIATH_GUN",
+  "en": "Gatling Guns",
+  "ref": "Dobles cañones automáticos"
+ },
+ {
+  "id": "STR_KAZANSKI_WRAITH_MISSILE",
+  "en": "HEAT Rockets",
+  "ref": "Misiles géminis"
+ },
+ {
+  "id": "STR_KAZANSKI_WRAITH_LASER",
+  "en": "Charon Rockets",
+  "ref": "Láseres explosivos"
+ },
+ {
+  "id": "STR_MONTAG_FIREBAT_FLAME",
+  "en": "Shock Repeater",
+  "ref": "Lanzallamas"
+ },
+ {
+  "id": "STR_DUKE_SIEGE_CANNON",
+  "en": "105mm KwK L/28",
+  "ref": "Cañón de impacto arcolux"
+ },
+ {
+  "id": "STR_FENIX_DRAGOON_CANNON",
+  "en": "Phase Bomb",
+  "ref": "Disruptor de fase"
+ },
+ {
+  "id": "STR_TZ_ARCHON_PSI",
+  "en": "Wunderwaffe",
+  "ref": "Onda de choque psiónica"
+ },
+ {
+  "id": "STR_SHUTTLE_GUN",
+  "en": "Anti-matter Torpedoes",
+  "ref": "Sin usar"
+ },
+ {
+  "id": "STR_CARGO_MISSILE",
+  "en": "Repeater Cannon",
+  "ref": "Misiles"
+ },
+ {
+  "id": "STR_GUNSHIP_BOMB",
+  "en": "Neutron Discharge",
+  "ref": "Bombas"
+ },
+ {
+  "id": "STR_RSRCH_MINES",
+  "en": "m\u0004Research Spider \u0003M\u0001ines\n(Vulture and Scorpion ability)",
+  "ref": "m\u0004Investigar \u0003m\u0001inas araña\n(habilidad del buitre)"
+ },
+ {
+  "id": "STR_RSRCH_MAN_CLOAK",
+  "en": "c\u0004Research Personnel \u0003C\u0001loaking\n(Sniper ability)",
+  "ref": "i\u0004Investigar \u0003i\u0001nvisibilidad personal\n(habilidad del fantasma)"
+ },
+ {
+  "id": "STR_USESTIM",
+  "en": "t\u0003Use S\u0003t\u0001im Packs\nHalves attack cooldown, increases movement speed by 50% for 296 frames",
+  "ref": "u\u0003\u0003U\u0001sar paquetes de estimulantes"
+ },
+ {
+  "id": "STR_USEMAGNA",
+  "en": "l\u0003\u0003L\u0001ockdown\nImmobilizes target Mechanical unit for 408 frames. Damages mechanical parts, dealing 20 health damage over the effect duration",
+  "ref": "b\u0003\u0003B\u0001loquear"
+ },
+ {
+  "id": "STR_SCANNERSWEEP",
+  "en": "s\u0003\u0003S\u0001canner Sweep (Detector)\nReveals target area for a few seconds",
+  "ref": "s\u0003Barrido de e\u0003s\u0001cáner (detector)"
+ },
+ {
+  "id": "STR_DEFMTX",
+  "en": "d\u0003Activate \u0003D\u0001efensive Matrix\nProtects the target unit from 250 damage over 1344 frames",
+  "ref": "d\u0003Activar matriz \u0003d\u0001efensiva"
+ },
+ {
+  "id": "STR_USEEMP",
+  "en": "e\u0003Activate \u0003E\u0001MP Shockwave\nRemoves Shields and Energy of units in an area around the detonation",
+  "ref": "e\u0003Activar onda de choque \u0003E\u0001MP"
+ },
+ {
+  "id": "STR_IRRADIATE",
+  "en": "i\u0003\u0003I\u0001rradiate\nDeals 250 damage over 600 frames to Biological units in an area around the target",
+  "ref": "i\u0003\u0003I\u0001rradiar"
+ },
+ {
+  "id": "STR_YAMATO",
+  "en": "y\u0003\u0003Y\u0001amato Gun\nDeals 260 + 130 Explosive damage in a very small area around a unit",
+  "ref": "y\u0003Cañón \u0003y\u0001amato"
+ },
+ {
+  "id": "STR_INFBROOD",
+  "en": "b\u0003Spawn \u0003B\u0001roodlings\nInstantly kills target Biological or Mechanical unit to spawn two Broodlings",
+  "ref": "i\u0003Engendrar cr\u0003í\u0001as"
+ },
+ {
+  "id": "STR_PLAGUE",
+  "en": "w\u0003Dark S\u0003w\u0001arm\nCreates an area of impenetrable Fog that Ranged units cannot attack into",
+  "ref": "j\u0003En\u0003j\u0001ambre tétrico"
+ },
+ {
+  "id": "STR_PARASITE",
+  "en": "r\u0003Pa\u0003r\u0001asite\nTarget unit shares its vision with your Brood",
+  "ref": "s\u0003Pará\u0003s\u0001ito"
+ },
+ {
+  "id": "STR_BLOODBOIL",
+  "en": "g\u0003Pla\u0003g\u0001ue\nDegenerates 295 Health over 600 frames for units infested in an area",
+  "ref": "P\u0003\u0003P\u0001laga"
+ },
+ {
+  "id": "STR_CONSUME",
+  "en": "c\u0003\u0003C\u0001onsume\nSacrifices a Zerg unit to gain 50 Energy",
+  "ref": "c\u0003\u0003C\u0001onsumir"
+ },
+ {
+  "id": "STR_KERRIGAN_CONSUME",
+  "en": "u\u0003Cons\u0003u\u0001me\nSacrifices a Zerg unit to gain 50 Energy",
+  "ref": "n\u0003Co\u0003n\u0001sumir"
+ },
+ {
+  "id": "STR_ENSNARE",
+  "en": "e\u0003\u0003E\u0001nsnare\nCovers units with sticky goo in an area, slowing their movement speed by 50% and increasing their cooldowns by 25%\n(Rounded down, lasts 600 frames)",
+  "ref": "x\u0003Atrapar"
+ },
+ {
+  "id": "STR_INFBROOD_REQ",
+  "en": "Spawn Broodlings:\n   Evolve at Queen's Nest\n   Can't be used if controlling more than 64 Broodlings",
+  "ref": "Engendrar crías:\nEvolucionar en el nido de la reina"
+ },
+ {
+  "id": "STR_CONSUME_REQ",
+  "en": "Consume:\n     Evolve at Defiler Mound",
+  "ref": "Consumir:\nEvolucionar en el túmulo del corruptor"
+ },
+ {
+  "id": "STR_PSISTORM",
+  "en": "t\u0003Psionic S\u0003t\u0001orm\nDeals up to 135 area damage over time\n(9 every 7 frames, lasts 120 frames)",
+  "ref": "o\u0003T\u0003o\u0001rmenta psiónica"
+ },
+ {
+  "id": "STR_HALLUCINATION",
+  "en": "l\u0003Ha\u0003l\u0001lucination\nCreates two fragile Hallucinations of the target unit",
+  "ref": "l\u0003A\u0003l\u0001ucinación"
+ },
+ {
+  "id": "STR_RECALL",
+  "en": "r\u0003\u0003R\u0001ecall\nRecalls units from an Area to the Caster after a small delay",
+  "ref": "l\u0003\u0003L\u0001lamada"
+ },
+ {
+  "id": "STR_STASIS",
+  "en": "t\u0003S\u0003t\u0001asis Field\nFreezes units in time within an area, after a small delay;\nlasts 1056 frames",
+  "ref": "s\u0003Campo de e\u0003s\u0001tasis"
+ },
+ {
+  "id": "STR_T_ARMOR",
+  "en": "Terran Infantry Armour",
+  "ref": "Armadura de infantería terran"
+ },
+ {
+  "id": "STR_P_SHIELDS",
+  "en": "Plasma Shields",
+  "ref": "Escudos de plasma protoss"
+ },
+ {
+  "id": "STR_WRAITH_WEAPON",
+  "en": "Dragon Catalyst",
+  "ref": "Láseres explosivos"
+ },
+ {
+  "id": "STR_SCARAB_DAMAGE",
+  "en": "Scarab, Probe and Hornet Damage",
+  "ref": "Daño de los alfazaques"
+ },
+ {
+  "id": "STR_UP_Z_PLATING",
+  "en": "c\u0002Evolve Flyer \u0003C\u0001arapace and Regen",
+  "ref": "c\u0002Evolucionar \u0003c\u0001aparazón de las unidades voladoras"
+ },
+ {
+  "id": "STR_UP_P_PLATING",
+  "en": "a\u0002Upgrade Pl\u0003a\u0001ting",
+  "ref": "h\u0002Mejorar \u0003b\u0001lindaje de unidades aéreas"
+ },
+ {
+  "id": "STR_UP_MARINE_GUN_RANGE",
+  "en": "u\u0002Research \u0003U\u0001-238 Shells\n(Increases Marine attack range)",
+  "ref": "u\u0002Investigar proyectiles \u0003U\u0001-238\n(aumenta el alcance del ataque de los soldados)"
+ },
+ {
+  "id": "STR_UP_VULTURE_SPEED",
+  "en": "i\u0002Research \u0003I\u0001on Thrusters\n(Faster Vulture and Scorpion movement)",
+  "ref": "i\u0002Investigar propulsores de \u0003i\u0001ones\n(mayor velocidad de movimiento del buitre)"
+ },
+ {
+  "id": "STR_UP_WRAITH_WEAPON",
+  "en": "d\u0002Research \u0003D\u0001ragon Catalyst\n(Increases Yamato damage by +130)",
+  "ref": "x\u0002Investigar láseres e\u0003x\u0001plosivos\n(arma del espectro)"
+ },
+ {
+  "id": "STR_UP_GHOST_SIGHT",
+  "en": "o\u0002Research \u0003O\u0001cular Implants\n(Increase Sniper sight and attack range, Ghost ammo explosion damage)",
+  "ref": "o\u0002Investigar implantes \u0003o\u0001culares\n(aumenta el rango de visión del fantasma)"
+ },
+ {
+  "id": "STR_UP_QUEEN_ENERGY",
+  "en": "g\u0002Evolve \u0003G\u0001amete Meiosis\n(Increased Queen energy capacity and regen)",
+  "ref": "g\u0002Desarrollar meiosis de \u0003g\u0001ametos\n(+50 a la energía de la reina)"
+ },
+ {
+  "id": "STR_UP_DEFILER_ENERGY",
+  "en": "m\u0002Evolve \u0003M\u0001etasynaptic Node\n(Increased Defiler energy capacity)",
+  "ref": "m\u0002Evolucionar nodo \u0003m\u0001etasináptico\n(+50 a la energía del corruptor)"
+ },
+ {
+  "id": "STR_UP_DRAGOON_ATTACK_RANGE",
+  "en": "s\u0002Develop \u0003S\u0001ingularity Charge\n(Increase Dragoon attack range, Revenant attack speed)",
+  "ref": "s\u0002Desarrollar carga de \u0003s\u0001ingularidad\n(aumenta el alcance del ataque del dragón)"
+ },
+ {
+  "id": "STR_UP_SCARAB_DAMAGE",
+  "en": "s\u0002Upgrade Robotic\u0003s\u0001 Damage\n(Increases damage of Probes, Hornets and Reavers)",
+  "ref": "s\u0002Aumentar el daño de los alfazaque\u0003s\u0001\n"
+ },
+ {
+  "id": "STR_UP_TEMPLAR_ENERGY",
+  "en": "k\u0002Develop \u0003K\u0001haydarin Amulet\n(+50 Templar energy, +3 Templar damage)",
+  "ref": "k\u0002Desarrollar amuleto \u0003K\u0001haydarin\n(+50 a la energía del templario)"
+ },
+ {
+  "id": "STR_UP_SCOUT_SIGHT",
+  "en": "a\u0002Develop \u0003A\u0001pial Sensors\n(Increase Scout sight range and attack speed)",
+  "ref": "a\u0002Desarrollar sensores \u0003a\u0001picales\n(mayor rango de visión del explorador)"
+ },
+ {
+  "id": "STR_UP_ARBITER_ENERGY",
+  "en": "k\u0002Develop \u0003K\u0001haydarin Core\n(+50 Arbiter energy, +1 Arbiter damage)",
+  "ref": "k\u0002Desarrollar núcleo \u0003K\u0001haydarin\n(+50 a la energía del árbitro)"
+ },
+ {
+  "id": "STR_UP_PAIRARMOR_REQ",
+  "en": "Plating L1 Requires:\n   Nothing",
+  "ref": "Blindaje aéreo nivel 1:\nSin requisitos"
+ },
+ {
+  "id": "STR_UP_PAIRARMOR_REQ_1",
+  "en": "Plating L2 Requires:\n   Fleet Beacon",
+  "ref": "Blindaje aéreo nivel 2:\nRequiere baliza de flota"
+ },
+ {
+  "id": "STR_UP_PAIRARMOR_REQ_2",
+  "en": "Plating L3 Requires:\n   Fleet Beacon",
+  "ref": "Blindaje aéreo nivel 3:\nRequiere baliza de flota"
+ },
+ {
+  "id": "STR_UP_PSHIELDS_REQ_1",
+  "en": "Shields L2 Require:\n   Cybernetics Core or Armory",
+  "ref": "Escudos nivel 2:\nRequiere núcleo cibernético"
+ },
+ {
+  "id": "STR_UP_PSHIELDS_REQ_2",
+  "en": "Shields L3 Require:\n   Cybernetics Core or Armory",
+  "ref": "Escudos nivel 3:\nRequiere núcleo cibernético"
+ },
+ {
+  "id": "STR_UP_PSHIELDS_REQ_19",
+  "en": "Infested Slave",
+  "ref": "Marshal"
+ },
+ {
+  "id": "STR_GANTRITHOR_RANK",
+  "en": "Cultist",
+  "ref": "Tassadar"
+ },
+ {
+  "id": "STR_MAKE_Z_ZERGLING",
+  "en": "z\u0001Morph to \u0003Z\u0001erglings\n(Rabid prowler strain)",
+  "ref": "z\u0001Metamorfosear en \u0003z\u0001ergling"
+ },
+ {
+  "id": "STR_MAKE_Z_HYDRALISK",
+  "en": "h\u0001Morph to \u0003H\u0001ydralisk\n(Multi-purpose warrior strain)",
+  "ref": "h\u0001Metamorfosear en \u0003h\u0001idralisco"
+ },
+ {
+  "id": "STR_MAKE_Z_ULTRALISK",
+  "en": "u\u0001Morph to \u0003U\u0001ltralisk\n(Chitinous behemoth strain)",
+  "ref": "u\u0001Metamorfosear en \u0003u\u0001ltralisco"
+ },
+ {
+  "id": "STR_MAKE_Z_DRONE",
+  "en": "d\u0001Morph to \u0003D\u0001rone\n(Worker strain)",
+  "ref": "o\u0001Metamorfosear en zángan\u0003o\u0001"
+ },
+ {
+  "id": "STR_MAKE_Z_OVERLORD",
+  "en": "o\u0001Morph to \u0003O\u0001verlord\n(Supply unit, detector and basic transport)",
+  "ref": "s\u0001Metamorfosear en \u0003s\u0001uperamo"
+ },
+ {
+  "id": "STR_MAKE_Z_MUTALID",
+  "en": "m\u0001Morph to \u0003M\u0001utalisk\n(Agile multi-purpose flyer strain)",
+  "ref": "m\u0001Metamorfosear en \u0003m\u0001utalisco"
+ },
+ {
+  "id": "STR_GUARDIAN_ASPECT",
+  "en": "g\u0005\u0003G\u0001uardian Aspect\n(Anti-ground siege strain)",
+  "ref": "g\u0001Evolución en \u0003g\u0001uardián"
+ },
+ {
+  "id": "STR_MAKE_Z_QUEEN",
+  "en": "q\u0001Morph to \u0003Q\u0001ueen\n(Support caster strain)",
+  "ref": "r\u0001Metamorfosear en \u0003r\u0001eina"
+ },
+ {
+  "id": "STR_MAKE_Z_DEFILER",
+  "en": "f\u0001Morph to De\u0003f\u0001iler\n(Area control caster strain)",
+  "ref": "c\u0001Metamorfosear en \u0003c\u0001orruptor"
+ },
+ {
+  "id": "STR_MAKE_Z_AVENGER",
+  "en": "s\u0001Morph to \u0003S\u0001courge\n(Suicidal anti-air strain)",
+  "ref": "t\u0001Metamorfosear en hos\u0003t\u0001igador"
+ },
+ {
+  "id": "STR_MAKE_Z_INFESTED",
+  "en": "i\u0001Train \u0003I\u0001nfested Terran\n(Suicidal anti-ground unit that explodes on death)",
+  "ref": "t\u0001Adiestrar \u0003t\u0001erran"
+ },
+ {
+  "id": "STR_MAKE_T_MARINE",
+  "en": "m\u0001Train \u0003M\u0001arine\n(Basic multi-purpose infantry)",
+  "ref": "s\u0001Adiestrar \u0003s\u0001oldado"
+ },
+ {
+  "id": "STR_MAKE_T_GHOST",
+  "en": "g\u0001Train \u0003G\u0001host\n(Specialist infantry that can cloak and launch Nukes)",
+  "ref": "f\u0001Adiestrar \u0003f\u0001antasma"
+ },
+ {
+  "id": "STR_MAKE_T_FIREBAT",
+  "en": "f\u0001Train \u0003F\u0001irebat\n(Armored infantry that can quickly dispatch small units in CQC)",
+  "ref": "m\u0001Adiestrar \u0003m\u0001urciélago de fuego"
+ },
+ {
+  "id": "STR_MAKE_T_VULTURE",
+  "en": "v\u0001Build \u0003V\u0001ulture\n(Speedy raider vehicle that can lay mines)",
+  "ref": "b\u0001Construir \u0003b\u0001uitre"
+ },
+ {
+  "id": "STR_MAKE_T_GOLIATH",
+  "en": "g\u0001Build \u0003G\u0001oliath\n(Multi-purpose mecha)",
+  "ref": "g\u0001Construir \u0003g\u0001oliat"
+ },
+ {
+  "id": "STR_MAKE_T_TANK",
+  "en": "t\u0001Build Siege \u0003T\u0001ank\n(Fragile siege vehicle)",
+  "ref": "t\u0001Construir \u0003t\u0001anque de asedio"
+ },
+ {
+  "id": "STR_MAKE_T_SCV",
+  "en": "s\u0001Build \u0003S\u0001CV\n(Basic worker unit)",
+  "ref": "v\u0001Construir \u0003V\u0001CE"
+ },
+ {
+  "id": "STR_MAKE_T_WRAITH",
+  "en": "w\u0001Build \u0003W\u0001raith\n(Agile multi-purpose fighter that can cloak)",
+  "ref": "e\u0001Construir \u0003e\u0001spectro"
+ },
+ {
+  "id": "STR_MAKE_T_VESSEL",
+  "en": "v\u0001Build Science \u0003V\u0001essel\n(Fragile specialist caster)",
+  "ref": "c\u0001Construir nave \u0003c\u0001ientífica"
+ },
+ {
+  "id": "STR_MAKE_T_DROPSHIP",
+  "en": "d\u0001Build \u0003D\u0001ropship\n(Basic transport spaceship)",
+  "ref": "v\u0001Construir nave de e\u0003v\u0001acuación"
+ },
+ {
+  "id": "STR_MAKE_T_BCRUISER",
+  "en": "b\u0001Build \u0003B\u0001attlecruiser\n(Slow and massive combat support battleship)",
+  "ref": "r\u0001Construir c\u0003r\u0001ucero de batalla"
+ },
+ {
+  "id": "STR_MAKE_T_NUKE",
+  "en": "n\u0001Arm \u0003N\u0001uclear Silo\n(Deals 500 or 2/3rds of max HP (whichever is higher) damage on explosion)",
+  "ref": "n\u0001Armar silo \u0003n\u0001uclear"
+ },
+ {
+  "id": "STR_MAKE_P_OBSERVER",
+  "en": "o\u0001Build \u0003O\u0001bserver\n(Invisible robotic detector)",
+  "ref": "o\u0001Construir \u0003o\u0001bservador"
+ },
+ {
+  "id": "STR_MAKE_P_PROBE",
+  "en": "p\u0001Build \u0003P\u0001robe\n(Basic robotic worker)",
+  "ref": "s\u0001Construir \u0003s\u0001onda"
+ },
+ {
+  "id": "STR_MAKE_P_ZEALOT",
+  "en": "z\u0001Warp in \u0003Z\u0001ealot\n(Bulky melee infantry, counts as both Khalai and Nerazim)",
+  "ref": "f\u0001Invocar \u0003f\u0001anático"
+ },
+ {
+  "id": "STR_MAKE_P_DRAGOON",
+  "en": "d\u0001Warp in \u0003D\u0001ragoon\n(Multi-purpose ranged warrior used by the Khalai)",
+  "ref": "d\u0001Invocar \u0003d\u0001ragón"
+ },
+ {
+  "id": "STR_MAKE_P_TEMPLAR",
+  "en": "t\u0001Warp in High \u0003T\u0001emplar\n(Khalai support caster, can merge into Archons)",
+  "ref": "t\u0001Invocar alto \u0003t\u0001emplario"
+ },
+ {
+  "id": "STR_MAKE_P_SHUTTLE",
+  "en": "s\u0001Build \u0003S\u0001huttle\n(Basic robotic transport)",
+  "ref": "l\u0001Construir \u0003l\u0001anzadera"
+ },
+ {
+  "id": "STR_MAKE_P_SCOUT",
+  "en": "s\u0001Warp in \u0003S\u0001cout\n(Khalai heavy fighter spaceship)",
+  "ref": "e\u0001Invocar \u0003e\u0001xplorador"
+ },
+ {
+  "id": "STR_MAKE_P_ARBITER",
+  "en": "a\u0001Warp in \u0003A\u0001rbiter\n(Advanced Khalai support caster that cloaks nearby units, regenerates own shields and energy on attack)",
+  "ref": "a\u0001Invocar \u0003á\u0001rbitro"
+ },
+ {
+  "id": "STR_MAKE_P_CARRIER",
+  "en": "c\u0001Warp in \u0003C\u0001arrier\n(Huge Khalai spaceships that can support planetary battles via mass-produced robotic fighter units)",
+  "ref": "t\u0001Invocar por\u0003t\u0001anaves"
+ },
+ {
+  "id": "STR_MAKE_P_INTERCEPTOR",
+  "en": "i\u0001Build \u0003I\u0001nterceptor\n(Small robotic fighter)",
+  "ref": "i\u0001Construir \u0003i\u0001nterceptores"
+ },
+ {
+  "id": "STR_MAKE_P_REAVER",
+  "en": "v\u0001Build Rea\u0003v\u0001er\n(Slow robotic artillery crawler)",
+  "ref": "c\u0001Construir \u0003c\u0001onceptor"
+ },
+ {
+  "id": "STR_MAKE_P_SCARAB",
+  "en": "r\u0001Build Sca\u0003r\u0001ab\n(Explosive robotic ammunition with a collision avoidance system)",
+  "ref": "z\u0001Construir alfa\u0003z\u0001aque"
+ },
+ {
+  "id": "STR_BLD_HATCHERY",
+  "en": "h\u0001Mutate into \u0003H\u0001atchery\n(Produces Larvae capable of morphing into different Zerg strains)",
+  "ref": "c\u0001Mutar en \u0003c\u0001riadero"
+ },
+ {
+  "id": "STR_BLD_CREEP_COLONY",
+  "en": "c\u0001Mutate into \u0003C\u0001reep Colony\n(Morphs into defensive structures. Can be placed off-creep.)",
+  "ref": "b\u0001Mutar en colonia de \u0003b\u0001iomateria"
+ },
+ {
+  "id": "STR_BLD_ZEXTRACTOR",
+  "en": "e\u0001Mutate into \u0003E\u0001xtractor\n(Vespene harvesting structure)",
+  "ref": "e\u0001Mutar en \u0003e\u0001xtractor"
+ },
+ {
+  "id": "STR_BLD_SPAWNING",
+  "en": "s\u0001Mutate into \u0003S\u0001pawning Pool\n(Allows morphing Zerglings from Larvae)",
+  "ref": "r\u0001Mutar en \u0003r\u0001eserva de reproducción"
+ },
+ {
+  "id": "STR_BLD_EVO_CHAMBER",
+  "en": "v\u0001Mutate into E\u0003v\u0001olution Chamber\n(Contains ground Zerg evolutions)",
+  "ref": "m\u0001Mutar en cá\u0003m\u0001ara de evolución"
+ },
+ {
+  "id": "STR_BLD_HYDRA_DEN",
+  "en": "d\u0001Mutate into Hydralisk \u0003D\u0001en\n(Allows morphing Hydralisks from Larvae)",
+  "ref": "g\u0001Mutar en \u0003g\u0001uarida del hidralisco"
+ },
+ {
+  "id": "STR_BLD_NYDUS",
+  "en": "n\u0001Mutate into \u0003N\u0001ydus Canal\n(Zerg underground travel network)",
+  "ref": "r\u0001Mutar en \u0003r\u0001ed nydus"
+ },
+ {
+  "id": "STR_BLD_SPIRE",
+  "en": "s\u0001Mutate into \u0003S\u0001pire\n(Allows morphing Scourge and Mutalisks from Larvae. Contains flyer evolutions.)",
+  "ref": "e\u0001Mutar en \u0003e\u0001spiral"
+ },
+ {
+  "id": "STR_BLD_NEST",
+  "en": "q\u0001Mutate into \u0003Q\u0001ueen's Nest\n(Allows morphing Queens from Larvae)",
+  "ref": "n\u0001Mutar en \u0003n\u0001ido de la reina"
+ },
+ {
+  "id": "STR_BLD_ULTRA_CAVERN",
+  "en": "u\u0001Mutate into \u0003U\u0001ltralisk Cavern\n(Allows morphing Ultralisks from Larvae)",
+  "ref": "u\u0001Mutar en caverna del \u0003u\u0001ltralisco"
+ },
+ {
+  "id": "STR_BLD_DEFILER_MOUND",
+  "en": "d\u0001Mutate into \u0003D\u0001efiler Mound\n(Allows morphing Defilers from Larvae)",
+  "ref": "t\u0001Mutar en \u0003t\u0001úmulo del corruptor"
+ },
+ {
+  "id": "STR_BLD_LAIR",
+  "en": "l\u0001Mutate into \u0003L\u0001air\n(Enables Zerg to morph advanced structures)",
+  "ref": "g\u0001Mutar en \u0003g\u0001uarida"
+ },
+ {
+  "id": "STR_BLD_HIVE",
+  "en": "h\u0001Mutate into \u0003H\u0001ive\n(Enables Zerg to morph more advanced structures)",
+  "ref": "c\u0001Mutar en \u0003c\u0001olmena"
+ },
+ {
+  "id": "STR_BLD_GREATERSPIRE",
+  "en": "g\u0001Mutate into \u0003G\u0001reater Spire\n(Allows Mutalisks to morph into Devourers and Guardians)",
+  "ref": "e\u0001Mutar en \u0003e\u0001spiral mayor"
+ },
+ {
+  "id": "STR_BLD_SPORE_COLONY",
+  "en": "e\u0001Mutate into Spor\u0003e\u0001 Colony\n(Anti-air defensive structure)",
+  "ref": "s\u0001Mutar en colonia de e\u0003s\u0001poras"
+ },
+ {
+  "id": "STR_BLD_SUNKEN_COLONY",
+  "en": "u\u0001Mutate into S\u0003u\u0001nken Colony\n(Anti-ground defensive structure)",
+  "ref": "h\u0001Mutar en colonia \u0003h\u0001undida"
+ },
+ {
+  "id": "STR_BLD_NEXUS",
+  "en": "n\u0001Warp in \u0003N\u0001exus\n(Structure that warps in Probes)",
+  "ref": "n\u0001Invocar \u0003n\u0001exo"
+ },
+ {
+  "id": "STR_BLD_PYLON",
+  "en": "p\u0001Warp in \u0003P\u0001ylon\n(Provides supply, as well as power for nearby buildings)",
+  "ref": "p\u0001Invocar \u0003p\u0001ilón"
+ },
+ {
+  "id": "STR_BLD_ASSIMILATOR",
+  "en": "a\u0001Warp in \u0003A\u0001ssimilator\n(Vespene-harvesting structure)",
+  "ref": "a\u0001Invocar \u0003a\u0001similador"
+ },
+ {
+  "id": "STR_BLD_GATEWAY",
+  "en": "g\u0001Warp in \u0003G\u0001ateway\n(Structure that warps in Protoss infantry units)",
+  "ref": "s\u0001Invocar acce\u0003s\u0001o"
+ },
+ {
+  "id": "STR_BLD_FORGE",
+  "en": "f\u0001Warp in \u0003F\u0001orge\n(Structure that upgrades Protoss infantry weapons and protection)",
+  "ref": "f\u0001Invocar \u0003f\u0001orja"
+ },
+ {
+  "id": "STR_BLD_PHOTON",
+  "en": "c\u0001Warp in Photon \u0003C\u0001annon\n(Versatile defensive structure)",
+  "ref": "c\u0001Invocar \u0003c\u0001añón de fotones"
+ },
+ {
+  "id": "STR_BLD_CYBER_CORE",
+  "en": "y\u0001Warp in C\u0003y\u0001bernetics Core\n(Structure that upgrades Protoss plating and air weapons)",
+  "ref": "o\u0001Invocar núcle\u0003o\u0001 cibernético"
+ },
+ {
+  "id": "STR_BLD_SHIELDBATT",
+  "en": "b\u0001Warp in Shield \u0003B\u0001attery\n(Structure that can restore shields of nearby units. More effective when near multiple Pylons.)",
+  "ref": "b\u0001Invocar \u0003b\u0001atería de escudo"
+ },
+ {
+  "id": "STR_BLD_ROBOTICS",
+  "en": "r\u0001Warp in \u0003R\u0001obotics Facility\n(Structure that warps in Robotic units)",
+  "ref": "r\u0001Invocar instalación \u0003r\u0001obótica"
+ },
+ {
+  "id": "STR_BLD_OBSERVATORY",
+  "en": "o\u0001Warp in \u0003O\u0001bservatory\n(Allows warping Observers)",
+  "ref": "o\u0001Invocar \u0003o\u0001bservatorio"
+ },
+ {
+  "id": "STR_BLD_CITADEL",
+  "en": "c\u0001Warp in \u0003C\u0001itadel of Adun\n(Allows upgrading Khalai units and Zealots)",
+  "ref": "c\u0001Invocar \u0003c\u0001iudadela de Adun"
+ },
+ {
+  "id": "STR_BLD_ARCHIVES",
+  "en": "t\u0001Warp in \u0003T\u0001emplar Archives\n(Allows warping Templar)",
+  "ref": "t\u0001Invocar archivos \u0003t\u0001emplarios"
+ },
+ {
+  "id": "STR_BLD_STARGATE",
+  "en": "s\u0001Warp in \u0003S\u0001targate\n(Structure that warps in Protoss ships)",
+  "ref": "p\u0001Invocar \u0003p\u0001uerto estelar"
+ },
+ {
+  "id": "STR_BLD_FLEET_BEACON",
+  "en": "f\u0001Warp in \u0003F\u0001leet Beacon\n(Allows warping Carriers)",
+  "ref": "f\u0001Invocar baliza de \u0003f\u0001lota"
+ },
+ {
+  "id": "STR_BLD_TRIBUNAL",
+  "en": "a\u0001Warp in \u0003A\u0001rbiter Tribunal\n(Allows warping Arbiters)",
+  "ref": "a\u0001Invocar tribunal del \u0003á\u0001rbitro"
+ },
+ {
+  "id": "STR_BLD_ROBOTICS_BAY",
+  "en": "b\u0001Warp in Robotics Support \u0003B\u0001ay\n(Allows upgrading Robotic units and warping Reavers)",
+  "ref": "b\u0001Invocar \u0003b\u0001ahía de apoyo robótico"
+ },
+ {
+  "id": "STR_BLD_TCOMMANDCTR",
+  "en": "c\u0001Build \u0003C\u0001ommand Center\n(Builds SCVs, can have an attachment)",
+  "ref": "c\u0001Construir \u0003c\u0001entro de mando"
+ },
+ {
+  "id": "STR_BLD_DEPOT",
+  "en": "s\u0001Build \u0003S\u0001upply Depot\n(Salvageable supply structure)",
+  "ref": "d\u0001Construir \u0003d\u0001epósitos de suministros"
+ },
+ {
+  "id": "STR_BLD_REFINERY",
+  "en": "r\u0001Build \u0003R\u0001efinery\n(Allows for Vespene harvesting)",
+  "ref": "r\u0001Construir \u0003r\u0001efinería"
+ },
+ {
+  "id": "STR_BLD_BARRACKS",
+  "en": "b\u0001Build \u0003B\u0001arracks\n(Trains infantry units)",
+  "ref": "b\u0001Construir \u0003b\u0001arracón"
+ },
+ {
+  "id": "STR_BLD_ENGINEERING",
+  "en": "e\u0001Build \u0003E\u0001ngineering Bay\n(Researches Infantry upgrades)",
+  "ref": "i\u0001Construir bahía de \u0003i\u0001ngeniería"
+ },
+ {
+  "id": "STR_BLD_TURRET",
+  "en": "t\u0001Build Missile \u0003T\u0001urret\n(Anti-air defensive structure)",
+  "ref": "t\u0001Construir \u0003t\u0001orreta de misiles"
+ },
+ {
+  "id": "STR_BLD_ACADEMY",
+  "en": "a\u0001Build \u0003A\u0001cademy\n(Researches advanced Infantry tech)",
+  "ref": "m\u0001Construir acade\u0003m\u0001ia"
+ },
+ {
+  "id": "STR_BLD_PILLBOX",
+  "en": "u\u0001Build B\u0003u\u0001nker\n(Fits and protects up to 4 Infantry units)",
+  "ref": "u\u0001Construir b\u0003ú\u0001nker"
+ },
+ {
+  "id": "STR_BLD_FACTORY",
+  "en": "f\u0001Build \u0003F\u0001actory\n(Assembles vehicles)",
+  "ref": "f\u0001Construir \u0003f\u0001ábrica"
+ },
+ {
+  "id": "STR_BLD_TSTARPORT",
+  "en": "s\u0001Build \u0003S\u0001tarport\n(Assembles starships)",
+  "ref": "p\u0001Construir \u0003p\u0001uerto estelar"
+ },
+ {
+  "id": "STR_BLD_SCIENCE_FAC",
+  "en": "i\u0001Build Sc\u0003i\u0001ence Facility\n(Researches advanced tech)",
+  "ref": "i\u0001Construir \u0003i\u0001nstalaciones científicas"
+ },
+ {
+  "id": "STR_BLD_ARMORY",
+  "en": "a\u0001Build \u0003A\u0001rmory\n(Researches Vehicle and Ship upgrades)",
+  "ref": "a\u0001Construir \u0003a\u0001rsenal"
+ },
+ {
+  "id": "STR_BLD_COMSAT",
+  "en": "c\u0001Build \u0003C\u0001omsat Station\n(Can be used to briefly reveal distant areas and cloaked units)",
+  "ref": "c\u0001Construir estación de tele\u0003c\u0001omunicaciones"
+ },
+ {
+  "id": "STR_BLD_SILO",
+  "en": "n\u0001Build \u0003N\u0001uclear Silo\n(Can store Nuclear Missiles to be used by Ghosts)",
+  "ref": "n\u0001Construir silo \u0003n\u0001uclear"
+ },
+ {
+  "id": "STR_BLD_DOCKS",
+  "en": "c\u0001Build \u0003C\u0001ontrol Tower\n(Contains components needed for advanced Ship construction)",
+  "ref": "c\u0001Construir torre de \u0003c\u0001ontrol"
+ },
+ {
+  "id": "STR_BLD_COVERT_OPS",
+  "en": "c\u0001Build \u0003C\u0001overt Ops\n(Contains components needed for Sniper training)",
+  "ref": "s\u0001Construir instalación de operaciones \u0003s\u0001ecretas"
+ },
+ {
+  "id": "STR_BLD_PHYSICS",
+  "en": "p\u0001Build \u0003P\u0001hysics Lab\n(Contains components needed for battleship construction)",
+  "ref": "l\u0001Construir \u0003l\u0001aboratorio de física"
+ },
+ {
+  "id": "STR_BLD_MACHINE",
+  "en": "c\u0001Build Ma\u0003c\u0001hine Shop\n(Contains components needed for advanced Vehicle construction)",
+  "ref": "q\u0001Construir taller de ma\u0003q\u0001uinaria"
+ },
+ {
+  "id": "AI_TERRAN_12T",
+  "en": "a\u0001Build UED P\u0003a\u0001nzer\n(Bulky slow-firing support vehicle)",
+  "ref": "Terran 12 - Ciudad tanque"
+ },
+ {
+  "id": "AI_CUSTOM_PROTOSS",
+  "en": "h\u0001Build \u0003H\u0001ornet\n(Light multi-purpose robotic flyer that ignores armor)",
+  "ref": "Nivel personal protoss"
+ },
+ {
+  "id": "AI_PROTOSS_LO",
+  "en": "Hornet Requires:\nStargate",
+  "ref": "Campaña protoss fácil"
+ },
+ {
+  "id": "AI_PROTOSS_MED",
+  "en": "UED Panzer Requires:\nAttached Machine Shop",
+  "ref": "Campaña protoss media"
+ },
+ {
+  "id": "AI_PROTOSS_HI",
+  "en": "Kukulza Requires:\nSpire",
+  "ref": "Campaña protoss difícil"
+ },
+ {
+  "id": "AI_PROTOSS_AREA",
+  "en": "a\u0001Morph Kukulz\u0003a\u0001\n(Powerful Mutalisk strain with an empowered Glaive Wurm)",
+  "ref": "Ciudad de Área campaña protoss"
+ },
+ {
+  "id": "AI_PROTOSS_1",
+  "en": "Revenant Requires:\nCybernetics Core\nCitadel of Adun",
+  "ref": "Protoss 1 - Ciudad zerg"
+ },
+ {
+  "id": "AI_PROTOSS_2",
+  "en": "e\u0001Warp in R\u0003e\u0001venant\n(Resurrected Dark Templar warrior hidden in shadows, has a powerful melee attack)",
+  "ref": "Protoss 2 - Ciudad zerg"
+ },
+ {
+  "id": "AI_PROTOSS_3",
+  "en": "UED Todesritter Requires:\nArmory",
+  "ref": "Protoss 3 - No usado"
+ },
+ {
+  "id": "AI_PROTOSS_3R",
+  "en": "e\u0001Build UED Todesritt\u0003e\u0001r\n(Heavy, slow moving mech that can use Charon Rockets)",
+  "ref": "Protoss 3 - Ciudad zerg Aire"
+ },
+ {
+  "id": "AI_PROTOSS_3G",
+  "en": "s\u0001Build UED \u0003S\u0001corpion\n(Slow firing raider unit that can lay mines)",
+  "ref": "Protoss 3 - Ciudad zerg tierra"
+ },
+ {
+  "id": "AI_PROTOSS_4",
+  "en": "UED EMP Soldier Requires:\nAcademy",
+  "ref": "Protoss 4 - Ciudad zerg"
+ },
+ {
+  "id": "AI_PROTOSS_4B",
+  "en": "UED Phantom Requires:\nAcademy, Covert Ops",
+  "ref": "Protoss 4 - Ciudad zerg (¿no usado?)"
+ },
+ {
+  "id": "AI_PROTOSS_5I",
+  "en": "a\u0001Train UED Steel Legionn\u0003a\u0001ire\n(Unrelenting, heavy infantry units)",
+  "ref": "Protoss 5 - Ciudad isla zerg"
+ },
+ {
+  "id": "AI_PROTOSS_5B",
+  "en": "t\u0001Train UED Phan\u0003t\u0001om\n(Elite sniper unit that can become invisible but can't access Nukes)",
+  "ref": "Protoss 5 - Ciudad base  zerg"
+ },
+ {
+  "id": "AI_PROTOSS_6",
+  "en": "e\u0001Train UED \u0003E\u0001MP Soldier\n(Frontline infantry that releases an EMP blast on death)",
+  "ref": "Protoss 6 - Incompleto"
+ },
+ {
+  "id": "AI_PROTOSS_7",
+  "en": "UED Valhalla Requires:\nScience Facility\nAttached Control Tower",
+  "ref": "Protoss 7 - Ciudad protoss izquierda"
+ },
+ {
+  "id": "AI_PROTOSS_7B",
+  "en": "s\u0001Build UED \u0003S\u0001kywing\n(Light rocket fighter that can use Charon Rockets, Detector)",
+  "ref": "Protoss 7 - Ciudad protoss derecha"
+ },
+ {
+  "id": "AI_PROTOSS_7S",
+  "en": "a\u0001Build UED V\u0003a\u0001lhalla\n(Experimental capital ship)",
+  "ref": "Protoss 7 - Santuario protoss"
+ },
+ {
+  "id": "AI_PROTOSS_8",
+  "en": "Dragon Catalyst Requires:\nYamato Gun Research",
+  "ref": "Protoss 8 - Ciudad protoss izquierda"
+ },
+ {
+  "id": "AI_PROTOSS_8B",
+  "en": "k\u0007xxExtension of the Swarm\nWhen burrowed and at full energy, the Spawnsire births 4 Broodlings that seek out enemies in random directions, at the cost of 10 Energy.",
+  "ref": "Protoss 8 - Ciudad protoss derecha"
+ },
+ {
+  "id": "AI_PROTOSS_8D",
+  "en": "Spawnsire Requires:\n   Hive",
+  "ref": "Protoss 8 - Defensores protoss"
+ },
+ {
+  "id": "AI_PROTOSS_9",
+  "en": "n\u0001Birth Spaw\u0003n\u0001sire\n(Slow strain able to breed Broodlings)",
+  "ref": "Protoss 9 - zerg Tierra"
+ },
+ {
+  "id": "AI_ZERG_2",
+  "en": "Khalai",
+  "ref": "Zerg 2 - Ciudad protoss"
+ },
+ {
+  "id": "AI_ZERG_3",
+  "en": "Robotic",
+  "ref": "Zerg 3 - Ciudad terran"
+ },
+ {
+  "id": "AI_ZERG_4",
+  "en": "Nerazim",
+  "ref": "Zerg 4 - Ciudad terran derecha"
+ },
+ {
+  "id": "AI_ZERG_4S",
+  "en": "Khalai / Nerazim",
+  "ref": "Zerg 4 - Ciudad terran inferior"
+ },
+ {
+  "id": "AI_ZERG_10TL",
+  "en": "k\u0007xxCrystal Transducers\nArbiters regenerate a small amount of Shields and Energy when attacking",
+  "ref": "Zerg 10 - Esmeralda izquierdo (Ataque)"
+ },
+ {
+  "id": "AI_ZERG_10TR",
+  "en": "k\u0007xxPrecision Aim\nSkywing Targeting Lasers deal 4+1 Normal damage, benefit from Vehicle Weapons upgrades",
+  "ref": "Zerg 10 - Esmeralda derecho (Apoyo)"
+ },
+ {
+  "id": "AI_ZERG_10YL",
+  "en": "k\u0007xxNeutron Discharge\nRevenants deal 45+3 single-target Explosive Damage when attacking units in Melee range\nRevenants regain 8 Shields whenever they use Neutron Discharge",
+  "ref": "Zerg 10 - Amarillo izquierdo (Apoyo)"
+ },
+ {
+  "id": "AI_ZERG_10YR",
+  "en": "k\u0007xxReactive Regeneration\nSunken Colonies regenerate at double the rate of other Zerg buildings when Tissue Mending is researched",
+  "ref": "Zerg 10 - Amarillo derecho (Ataque)"
+ },
+ {
+  "id": "AI_ZERG_10R",
+  "en": "k\u0007xxAlways Strikes Twice\nValhalla attacks benefit from Plasma Shield upgrades, recover part of their damage as Shields, and deal their damage in two increments",
+  "ref": "Zerg 10 - protoss rojo"
+ },
+ {
+  "id": "AI_DEFAULT_STAGING",
+  "en": "k\u0007xxDelayed Payload\nGhosts' rounds deal 3 additional true damage shortly after penetrating their targets.\nResearching Ocular Implants lets Ghosts identify weakspots in their targets' armor (+2 damage)",
+  "ref": "Ajustar área de estacionamiento por defecto"
+ },
+ {
+  "id": "AI_SUICIDE_MISSION",
+  "en": "k\u0007xxHEAT Ammunition\nPanzer attacks deal additional 28+2 normal damage against their primary target\nPanzers can benefit from an upgrade that enables their shields and attack 20% faster on full shields",
+  "ref": "Enviar todas las unidades a misiones suicidas estratégicas"
+ },
+ {
+  "id": "AI_SUICIDE_RANDOM",
+  "en": "k\u0007xxUnholy Champion\nTodesritters attack faster the longer they keep attacking ground targets, and shoot continuously while moving towards their target",
+  "ref": "Enviar todas las unidades a misiones suicidas aleatorias"
+ },
+ {
+  "id": "AI_DECLARE_ENEMY",
+  "en": "k\u0007xxDestiny\nEMP Troopers explode on death, depleting nearby units' shields and energy",
+  "ref": "Ajustar jugador a enemigo"
+ },
+ {
+  "id": "AI_DECLARE_ALLY",
+  "en": "k\u0007xxRocket Pods\nThis unit can use Charon Rockets after they are unlocked by Advanced Rocketry",
+  "ref": "Ajustar jugador a aliado"
+ },
+ {
+  "id": "AI_MOVE_TEMPLAR",
+  "en": "k\u0007xxVolatile Growth\nHunter Killers rapidly regenerate their tissues, and spew bursts of acid goblets",
+  "ref": "Mover Templarios Tétricos a la región"
+ },
+ {
+  "id": "AI_BECOME_RESCUE",
+  "en": "k\u0007xxShadow Mending\nZeratul can use void energies to mend the tissues and platings of nearby warriors",
+  "ref": "Cambiar jugador-ordenador a rescate pasivo"
+ },
+ {
+  "id": "AI_ENTER_A_BUNKER",
+  "en": "k\u0007xxForged in Flames\nFenix can adapt to various combat conditions by using different weapons based on range, and inspires nearby units to attack faster",
+  "ref": "Entrar en el bunker más próximo"
+ },
+ {
+  "id": "AI_VALUE_THIS_AREA",
+  "en": "k\u0007xxFear\nThis unit horrifies some nearby enemies, slowing their attack speed",
+  "ref": "Valorar esta área más."
+ },
+ {
+  "id": "AI_CLEAR_COMBAT",
+  "en": "k\u0007xxUnchained\nAll disables and slows last half as long on this unit",
+  "ref": "Eliminar anteriores datos de combate"
+ },
+ {
+  "id": "AI_DEBUG_1",
+  "en": "Ensnare:\n   Research at Covert Ops",
+  "ref": "Debug Script 1 (general)"
+ },
+ {
+  "id": "AI_DEBUG_2",
+  "en": "e\u0004Research \u0003E\u0001nsnare\n(Phantom ability)",
+  "ref": "Debug Script 2 (general)"
+ },
+ {
+  "id": "AI_DEBUG_3",
+  "en": "Hallucination:\n   Research at Science Facility",
+  "ref": "Debug Script 3 (general)"
+ },
+ {
+  "id": "AI_DEBUG_4",
+  "en": "h\u0004Research \u0003H\u0001allucination\n(Valhalla ability)",
+  "ref": "Debug Script 4 (general)"
+ },
+ {
+  "id": "AI_DEBUG_5",
+  "en": "Psionic Storm:\n   Develop at Science Facility",
+  "ref": "Debug Script 5 (general)"
+ },
+ {
+  "id": "AI_DEBUG_1_LOC",
+  "en": "p\u0004Research \u0003P\u0001sionic Storm\n(Valhalla ability)",
+  "ref": "Debug Script 1 (posición)"
+ },
+ {
+  "id": "AI_DEBUG_2_LOC",
+  "en": "a\u0007S\u0003a\u0001lvage\n(IMMEDIATELY DESTROYS this unit and refunds 25% of its mineral cost)",
+  "ref": "Debug Script 2 (posición)"
+ },
+ {
+  "id": "STR_HEAL",
+  "en": "a\u0003He\u0003a\u0001l\nHeals 2 HP per 1 Energy for the affected Organic unit",
+  "ref": "a\u0003S\u0003a\u0001nar"
+ },
+ {
+  "id": "STR_CURE",
+  "en": "r\u0003\u0003R\u0001estoration\nRemoves all negative debuffs from the target unit",
+  "ref": "e\u0003R\u0003e\u0001stauración"
+ },
+ {
+  "id": "STR_MYOPIA",
+  "en": "f\u0003Optical \u0003F\u0001lare\nReduces target units' Vision Range to 1, prevents it from Detecting",
+  "ref": "i\u0003Bengala ópt\u0003i\u0001ca"
+ },
+ {
+  "id": "STR_DISRUPTOR",
+  "en": "d\u0003\u0003D\u0001isruption Web\nCreates a weapon-disabling zone on the ground",
+  "ref": "d\u0003Red de \u0003d\u0001isrupción"
+ },
+ {
+  "id": "STR_MINDCONTROL",
+  "en": "c\u0003Mind \u0003C\u0001ontrol\nDominates the target unit to fight for you",
+  "ref": "c\u0003\u0003C\u0001ontrol mental"
+ },
+ {
+  "id": "STR_PSYFEEDBACK",
+  "en": "f\u0003\u0003F\u0001eedback\nShocks the target Caster, removing all Energy and dealing that much damage",
+  "ref": "e\u0003R\u0003e\u0001troalimentación"
+ },
+ {
+  "id": "STR_USEPARALIZE",
+  "en": "e\u0003Ma\u0003e\u0001lstrom\nIncapacitates Organic units in an area for 176 frames",
+  "ref": "v\u0003\u0003V\u0001órtice"
+ },
+ {
+  "id": "STR_MISSILE_BOOST",
+  "en": "Advanced Rocketry",
+  "ref": "Acelerador caronte"
+ },
+ {
+  "id": "STR_UP_MEDIC_ENERGY",
+  "en": "d\u0002Research Ca\u0003d\u0001uceus Reactor\n(Provides Medics with rapid regeneration below 25 energy, limits max energy to 100)",
+  "ref": "d\u0002Investigar reactor ca\u0003d\u0001uceo\n(+50 a la energía de la médico)"
+ },
+ {
+  "id": "STR_UP_T_MISSILE_BOOST",
+  "en": "c\u0002Research Advanced Ro\u0003c\u0001ketry\n(Enhances units that use rockets)",
+  "ref": "c\u0002Investigar a\u0003c\u0001eleradores caronte\n(aumenta el alcance de los misiles del goliat)"
+ },
+ {
+  "id": "STR_UP_Z_ULTRA_SPEED",
+  "en": "a\u0002Evolve \u0003A\u0001nabolic Synthesis\n(Faster Ultralisk Movement\nFaster Ultralisk regen on creep)",
+  "ref": "s\u0002Evolucionar \u0003s\u0001íntesis anabolizante\n(aumenta la velocidad de movimiento del ultralisco)"
+ },
+ {
+  "id": "STR_UP_DARCHON_ENERGY",
+  "en": "t\u0002Develop Argus \u0003T\u0001alisman\n(+50 Dark Archon max energy \nHP and Mana Regen for Nerazim\nDecreased Khalai Shield Regen)",
+  "ref": "t\u0002Desarrollar \u0003t\u0001alismán argus\n(+50 a la energía del arconte tétrico)"
+ },
+ {
+  "id": "STR_UP_T_MISSILE_BOOST_REQ",
+  "en": "Research Charon Rocket Battery:\n   Requires Armory",
+  "ref": "Investigar acelerador caronte:\nRequiere arsenal"
+ },
+ {
+  "id": "STR_DEVOURER_ASPECT",
+  "en": "d\u0005\u0003D\u0001evourer Aspect\n(Anti-air support strain)",
+  "ref": "d\u0005Evolución en \u0003d\u0001evorador"
+ },
+ {
+  "id": "STR_MAKE_Z_LURKER",
+  "en": "l\u0001Morph to \u0003L\u0001urker\n(Ambusher strain)",
+  "ref": "o\u0001Metam\u0003o\u0001rfosear en merodeador"
+ },
+ {
+  "id": "STR_MAKE_T_MEDIC",
+  "en": "c\u0001Train Medi\u0003c\u0001\n(Support healer caster)",
+  "ref": "c\u0001Adiestrar médi\u0003c\u0001o"
+ },
+ {
+  "id": "STR_MAKE_T_FRIGATE",
+  "en": "y\u0001Build Valk\u0003y\u0001rie\n(Anti-air area control frigate)",
+  "ref": "i\u0001Construir valk\u0003i\u0001ria"
+ },
+ {
+  "id": "STR_MAKE_P_CORSAIR",
+  "en": "o\u0001Warp in C\u0003o\u0001rsair\n(Anti-air area denial fighter)",
+  "ref": "o\u0001Invocar c\u0003o\u0001rsario"
+ },
+ {
+  "id": "STR_MAKE_P_DTEMPLAR",
+  "en": "k\u0001Warp in Dar\u0003k\u0001 Templar\n(Invisible Nerazim warrior)",
+  "ref": "r\u0001Invocar templario tét\u0003r\u0001ico"
+ },
+ {
+  "id": "STR_MEDIC_REQ",
+  "en": "UED Medic Requires:\n   Academy",
+  "ref": "Médico:\nRequiere academia"
+ },
+ {
+  "id": "STR_FRIGATE_REQ",
+  "en": "UED Valkyrie Requires:\n   Attached Control Tower\n   Armory",
+  "ref": "Valkiria:\nRequiere torre de control acoplada y\narsenal"
+ },
+ {
+  "id": "STR_FIRST_TERRAN_RANK_17",
+  "en": "Infested Slave",
+  "ref": "Marshal"
+ },
+ {
+  "id": "AI_PROTOSS_B1A",
+  "en": "DO NOT CHANGE - MTL Color upgrade for Taar",
+  "ref": "Brood Wars protoss 1 - Ciudad A"
+ },
+ {
+  "id": "AI_PROTOSS_B7C",
+  "en": "Plasma Overcharge",
+  "ref": "Brood Wars protoss 7 - Ciudad C"
+ },
+ {
+  "id": "AI_PROTOSS_B7D",
+  "en": "Viscous Bile",
+  "ref": "Brood Wars protoss 7 - Ciudad D"
+ },
+ {
+  "id": "AI_PROTOSS_B7E",
+  "en": "Murderous Reflexes",
+  "ref": "Brood Wars protoss 7 - Ciudad E"
+ },
+ {
+  "id": "AI_PROTOSS_B7F",
+  "en": "Parting Gift",
+  "ref": "Brood Wars protoss 7 - Ciudad F"
+ },
+ {
+  "id": "AI_PROTOSS_B8A",
+  "en": "Targeting Laser",
+  "ref": "Brood Wars protoss 8 - Ciudad A"
+ },
+ {
+  "id": "AI_PROTOSS_B8B",
+  "en": "Psychic Mind-Lance",
+  "ref": "Brood Wars protoss 8 - Ciudad B"
+ },
+ {
+  "id": "AI_PROTOSS_B8C",
+  "en": "Poly-Organic Skin",
+  "ref": "Brood Wars protoss 8 - Ciudad C"
+ },
+ {
+  "id": "AI_PROTOSS_B8D",
+  "en": "Disintegration Beam",
+  "ref": "Brood Wars protoss 8 - Ciudad D"
+ },
+ {
+  "id": "AI_PROTOSS_B8E",
+  "en": "Plasma Plume",
+  "ref": "Brood Wars protoss 8 - Ciudad E"
+ },
+ {
+  "id": "AI_PROTOSS_B8F",
+  "en": "Bio-Scythe",
+  "ref": "Brood Wars protoss 8 - Ciudad F"
+ },
+ {
+  "id": "AI_TERRAN_B1A",
+  "en": "Plasma Bolt",
+  "ref": "Brood Wars terran 1 - Ciudad A"
+ },
+ {
+  "id": "AI_TERRAN_B1B",
+  "en": "Mucus Sack",
+  "ref": "Brood Wars terran 1 - Ciudad B"
+ },
+ {
+  "id": "AI_TERRAN_B1C",
+  "en": "Explosive Fetus",
+  "ref": "Brood Wars terran 1 - Ciudad C"
+ },
+ {
+  "id": "AI_TERRAN_B7B",
+  "en": "e\u0001Warp in Ulrezaj's Revenge [\u0003E\u0001]\n(Melee warrior, a sacrificial cultist that explodes on death)",
+  "ref": "Brood Wars terran 7 - Ciudad B"
+ },
+ {
+  "id": "AI_TERRAN_B7C",
+  "en": "s\u0001Warp in Ulrezaj's Shade [\u0003S\u0001]\n(Melee assassin, effective against shielded targets)",
+  "ref": "Brood Wars terran 7 - Ciudad C"
+ },
+ {
+  "id": "AI_TERRAN_B7D",
+  "en": "f\u0001Warp in Ulrezaj's Fist [\u0003F\u0001]\n(Agile Close Air Support fighter)",
+  "ref": "Brood Wars terran 7 - Ciudad D"
+ },
+ {
+  "id": "AI_TERRAN_B7E",
+  "en": "w\u0001Warp in Ulrezaj's Wrath [\u0003W\u0001]\n(Powerful support ship that restores shields for allied units)",
+  "ref": "Brood Wars terran 7 - Ciudad E"
+ },
+ {
+  "id": "AI_TERRAN_B7F",
+  "en": "d\u0001Warp in Ulrezaj's Mind [\u0003D\u0001]\n(Specialist vessel, capable of using powerful mind-twisting abilities)",
+  "ref": "Brood Wars terran 7 - Ciudad F"
+ },
+ {
+  "id": "AI_TERRAN_B8A",
+  "en": "c\u0001Warp in Ulrezaj's Cloud [\u0003C\u0001]\n(Maneuverable Air-to-Air starfighter)",
+  "ref": "Brood Wars terran 8 - Ciudad A"
+ },
+ {
+  "id": "AI_TERRAN_B8B",
+  "en": "a\u0001Build Ulrezaj's Horror [\u0003A\u0001]\n(A twisted siege machine capable of teleportation and regeneration)",
+  "ref": "Brood Wars terran 8 - Ciudad B"
+ },
+ {
+  "id": "AI_TERRAN_B8C",
+  "en": "a\u0001Warp in Ulrezaj's Risen [\u0003A\u0001]\n(Powerful strider, equipped with all-purpose AoE weaponry)",
+  "ref": "Brood Wars terran 8 - Ciudad C"
+ },
+ {
+  "id": "AI_TERRAN_B8D",
+  "en": "d\u0001Warp in Ulrezaj's Hand [\u0003D\u0001]\n(Mastermind caster that burns energy of nearby enemy specialists)",
+  "ref": "Brood Wars terran 8 - Ciudad D"
+ },
+ {
+  "id": "AI_TERRAN_B8E",
+  "en": "a\u0001Warp in Ulrezaj's Black Talon [\u0003A\u0001]\n(Powerful capital ship, armed with heavy weaponry and variety of destructive abilities)",
+  "ref": "Brood Wars terran 8 - Ciudad E"
+ },
+ {
+  "id": "AI_TERRAN_B8F",
+  "en": "Ulrezaj's Shade Requires:\n   Templar Archives",
+  "ref": "Brood Wars terran 8 - Ciudad F"
+ },
+ {
+  "id": "AI_ZERG_B1A",
+  "en": "Ulrezaj's Wrath Requires:\n   Fleet Beacon",
+  "ref": "Brood Wars zerg 1 - Ciudad A"
+ },
+ {
+  "id": "AI_ZERG_B1B",
+  "en": "Ulrezaj's Mind Requires:\n   Arbiter Tribunal",
+  "ref": "Brood Wars zerg 1 - Ciudad B"
+ },
+ {
+  "id": "AI_ZERG_B1C",
+  "en": "Ulrezaj's Horror Requires:\n   Robotics Support Bay",
+  "ref": "Brood Wars zerg 1 - Ciudad C"
+ },
+ {
+  "id": "AI_ZERG_B1D",
+  "en": "Ulrezaj's Risen Requires:\n   Cybernetics Core",
+  "ref": "Brood Wars zerg 1 - Ciudad D"
+ },
+ {
+  "id": "AI_ZERG_B1E",
+  "en": "Ulrezaj's Hand Requires:\n   Templar Archives",
+  "ref": "Brood Wars zerg 1 - Ciudad E"
+ },
+ {
+  "id": "AI_ZERG_B1F",
+  "en": "Ulrezaj's Black Talon Requires:\n   Fleet Beacon\n   Only one Black Talon can be deployed at a time",
+  "ref": "Brood Wars zerg 1 - Ciudad F"
+ },
+ {
+  "id": "AI_ZERG_B2A",
+  "en": "Anti-matter Missile Batteries",
+  "ref": "Brood Wars zerg 2 - Ciudad A"
+ },
+ {
+  "id": "AI_ZERG_B2B",
+  "en": "e\u0004Develop EMP Shockwave [\u0003E\u0001]\n(Ulrezaj's Wrath ability)",
+  "ref": "Brood Wars zerg 2 - Ciudad B"
+ },
+ {
+  "id": "AI_ZERG_B2C",
+  "en": "EMP Shockwave:\n   Develop at Fleet Beacon",
+  "ref": "Brood Wars zerg 2 - Ciudad C"
+ },
+ {
+  "id": "AI_ZERG_B2D",
+  "en": "k\u0007xxThe Last Commandment\n\u0003This warrior is equipped with energy capacitors that will be detonated when it is mortally wounded, dealing 45(+3) AoE explosive damage.\u0001",
+  "ref": "Brood Wars zerg 2 - Ciudad D"
+ },
+ {
+  "id": "AI_ZERG_B2E",
+  "en": "k\u0007xxRelentless Assault\n\u0003Horrors are equipped with a short-range warp device that can quickly relocate them between firing positions.\u0001",
+  "ref": "Brood Wars zerg 2 - Ciudad E"
+ },
+ {
+  "id": "AI_ZERG_B2F",
+  "en": "k\u0007xxBest of Both Worlds\n\u0003Utilizing Terran EMP technology, Shades deal 50 additional damage to Plasma Shields with every attack.\u0001",
+  "ref": "Brood Wars zerg 2 - Ciudad F"
+ },
+ {
+  "id": "AI_ZERG_B3A",
+  "en": "k\u0007xxNo Respite\n\u0003The \"Wrath\" class of carriers houses a portable shield battery unit that rapidly restores shields for nearby allies.\u0001",
+  "ref": "Brood Wars zerg 3 - Ciudad A"
+ },
+ {
+  "id": "AI_ZERG_B3B",
+  "en": "k\u0007xxBeacon of Decay\n\u0003Ulrezaj's hatred emanates from this unit and rends the flesh of nearby psionics, burning their energy in a large area.\u0001",
+  "ref": "Brood Wars zerg 3 - Ciudad B"
+ },
+ {
+  "id": "AI_ZERG_B3C",
+  "en": "k\u0007xxSingularity Overcharge\n\u0003Singularity Charge gives special effects to Risen: At level 1, they receive extra range and fire two extra bullets. At level 2, they also launch a powerful AoE bomb, that deals 13(+1) explosive damage.\u0001",
+  "ref": "Brood Wars zerg 3 - Ciudad C"
+ },
+ {
+  "id": "AI_ZERG_B5A",
+  "en": "Pressurized Fuel Injectors",
+  "ref": "Brood Wars zerg 5 - Ciudad A"
+ },
+ {
+  "id": "AI_ZERG_B5B",
+  "en": "f\u0002Research Pressurized \u0003F\u0001uel Injectors\n(Increased Firebat range)",
+  "ref": "Brood Wars zerg 5 - Ciudad B"
+ },
+ {
+  "id": "AI_ZERG_B5C",
+  "en": "Anti-Rubble Force Fields",
+  "ref": "Brood Wars zerg 5 - Ciudad C"
+ },
+ {
+  "id": "AI_ZERG_B5D",
+  "en": "Pinnacle Carrier upgrades are exclusive.",
+  "ref": "Brood Wars zerg 5 - Ciudad D"
+ },
+ {
+  "id": "AI_ZERG_B5E",
+  "en": "Unity of Energy",
+  "ref": "Brood Wars zerg 5 - Ciudad E"
+ },
+ {
+  "id": "AI_ZERG_B5F",
+  "en": "Unity of Energy Requires:\n    Templar Archives",
+  "ref": "Brood Wars zerg 5 - Ciudad F"
+ },
+ {
+  "id": "AI_ZERG_B6A",
+  "en": "Warp Matrix Overdrive",
+  "ref": "Brood Wars zerg 6 - Ciudad A"
+ },
+ {
+  "id": "AI_ZERG_B6B",
+  "en": "Warp Matrix Overdrive Requires:\n    Arbiter Tribunal",
+  "ref": "Brood Wars zerg 6 - Ciudad B"
+ },
+ {
+  "id": "AI_ZERG_B6C",
+  "en": "Golden Might",
+  "ref": "Brood Wars zerg 6 - Ciudad C"
+ },
+ {
+  "id": "AI_ZERG_B6D",
+  "en": "Golden Might Requires:\n    Robotics Support Bay",
+  "ref": "Brood Wars zerg 6 - Ciudad D"
+ },
+ {
+  "id": "AI_ZERG_B6E",
+  "en": "Legacy of Shelak",
+  "ref": "Brood Wars zerg 6 - Ciudad E"
+ },
+ {
+  "id": "AI_ZERG_B6F",
+  "en": "Legacy of Shelak",
+  "ref": "Brood Wars zerg 6 - Ciudad F"
+ },
+ {
+  "id": "AI_ZERG_B7A",
+  "en": "Legacy of Shelak",
+  "ref": "Brood Wars zerg 7 - Ciudad A"
+ },
+ {
+  "id": "AI_ZERG_B7B",
+  "en": "r\u0002Evolve P\u0003r\u0001imed Claws\n(Zerglings now deal increased damage and heal on their first attack after unburrowing.",
+  "ref": "Brood Wars zerg 7 - Ciudad B"
+ },
+ {
+  "id": "AI_ZERG_B7C",
+  "en": "Primed Claws",
+  "ref": "Brood Wars zerg 7 - Ciudad C"
+ },
+ {
+  "id": "AI_ZERG_B7D",
+  "en": "Primed Claws Requires:\nLair\nBurrowing",
+  "ref": "Brood Wars zerg 7 - Ciudad D"
+ },
+ {
+  "id": "AI_ZERG_B7E",
+  "en": "v\u0002Evolve \u0003V\u0001iral Acid\n(Scourges now explode in an AoE, but deal Concussive damage.)",
+  "ref": "Brood Wars zerg 7 - Ciudad E"
+ },
+ {
+  "id": "AI_ZERG_B7F",
+  "en": "Viral Acid",
+  "ref": "Brood Wars zerg 7 - Ciudad F"
+ },
+ {
+  "id": "AI_ZERG_B8A",
+  "en": "Viral Acid Requires:\n    Greater Spire",
+  "ref": "Brood Wars zerg 8 - Ciudad A"
+ },
+ {
+  "id": "AI_ZERG_B8B",
+  "en": "r\u0002Research Ultragene\u0003r\u0001ative Brakes\n(Whenever Panzers move, they generate a temporary shield around themselves.)",
+  "ref": "Brood Wars zerg 8 - Ciudad B"
+ },
+ {
+  "id": "AI_ZERG_B8C",
+  "en": "Ultragenerative Brakes",
+  "ref": "Brood Wars zerg 8 - Ciudad C"
+ },
+ {
+  "id": "AI_ZERG_B8D",
+  "en": "Ultragenerative Brakes Require:\n\t\tStarport",
+  "ref": "Brood Wars zerg 8 - Ciudad D"
+ },
+ {
+  "id": "AI_ZERG_B8E",
+  "en": "p\u0002Research \u0003P\u0001olonium Batteries\n(EMP Troopers attack faster, get Irradiated after attacking)",
+  "ref": "Brood Wars zerg 8 - Ciudad E"
+ },
+ {
+  "id": "AI_ZERG_B8F",
+  "en": "Polonium Batteries",
+  "ref": "Brood Wars zerg 8 - Ciudad F"
+ },
+ {
+  "id": "AI_ZERG_B9A",
+  "en": "Polonium Batteries Require:\n    Factory",
+  "ref": "Brood Wars zerg 9 - Ciudad A"
+ },
+ {
+  "id": "AI_ZERG_B9B",
+  "en": "a\u0002Evolve Bone M\u0003a\u0001stery\n(New Broodlings don't expire, max 64 Broodlings.\nBroodlings move faster on Creep)",
+  "ref": "Brood Wars zerg 9 - Ciudad B"
+ },
+ {
+  "id": "AI_ZERG_B9C",
+  "en": "Bone Mastery",
+  "ref": "Brood Wars zerg 9 - Ciudad C"
+ },
+ {
+  "id": "AI_ZERG_B9D",
+  "en": "Bone Mastery Requires:\n    Spawn Broodlings\n\tHive",
+  "ref": "Brood Wars zerg 9 - Ciudad D"
+ },
+ {
+  "id": "AI_ZERG_B9E",
+  "en": "e\u0002Research Thund\u0003e\u0001r Boosters\n(EMP Troopers move faster, dash when targeting nearby units)",
+  "ref": "Brood Wars zerg 9 - Ciudad E"
+ },
+ {
+  "id": "AI_ZERG_B9F",
+  "en": "Thunder Boosters",
+  "ref": "Brood Wars zerg 9 - Ciudad F"
+ },
+ {
+  "id": "AI_ZERG_B10A",
+  "en": "Thunder Boosters Require:\n    Academy",
+  "ref": "Brood Wars zerg 10 - Ciudad A"
+ },
+ {
+  "id": "AI_ZERG_B10B",
+  "en": "g\u0002Research \u0003G\u0001otterdammerung\n(Enables Shield regen for Panzers\nPanzers shoot 20% faster on Full Shields)",
+  "ref": "Brood Wars zerg 10 - Ciudad B"
+ },
+ {
+  "id": "AI_ZERG_B10C",
+  "en": "Gotterdammerung",
+  "ref": "Brood Wars zerg 10 - Ciudad C"
+ },
+ {
+  "id": "AI_ZERG_B10D",
+  "en": "Gotterdammerung Requires:\n    Machine Shop",
+  "ref": "Brood Wars zerg 10 - Ciudad D"
+ },
+ {
+  "id": "AI_ZERG_B10E",
+  "en": "Research Charon Rocket Battery:\n   Requires Armory",
+  "ref": "Brood Wars zerg 10 - Ciudad E"
+ },
+ {
+  "id": "AI_ZERG_B10F",
+  "en": "Research Charon Rocket Battery:\n   Requires Armory",
+  "ref": "Brood Wars zerg 10 - Ciudad F"
+ },
+ {
+  "id": "AI_ZERG_LOX",
+  "en": "Lateral Spikes Require:\n    Lurker Aspect Research, Hive",
+  "ref": "Expansión Campaña zerg Fácil"
+ },
+ {
+  "id": "AI_ZERG_MEDX",
+  "en": "e\u0002Evolve Lat\u0003e\u0001ral Spikes\n(Lurkers move and burrow faster)",
+  "ref": "Expansión Campaña zerg Media"
+ },
+ {
+  "id": "AI_ZERG_HIX",
+  "en": "Bionanites",
+  "ref": "Expansión Campaña zerg Difícil"
+ },
+ {
+  "id": "AI_ZERG_AREAX",
+  "en": "Bionanites Require:\n    Stim Packs",
+  "ref": "Expansión Campaña zerg Ciudad de Area"
+ },
+ {
+  "id": "AI_PROTOSS_LOX",
+  "en": "b\u0002Research \u0003B\u0001ionanites\n(Nanites repair and heal units around Science Vessels at the cost of slowing down energy regen\nMultiple nanite fields interfere with eachother and damage other Vessels)",
+  "ref": "Expansión Campaña protoss Fácil"
+ },
+ {
+  "id": "AI_PROTOSS_MEDX",
+  "en": "Crystalline Cores",
+  "ref": "Expansión Campaña protoss Media"
+ },
+ {
+  "id": "AI_PROTOSS_HIX",
+  "en": "Crystalline Cores Require:\n\t\t Templar Archives",
+  "ref": "Expansión Campaña protoss Difícil"
+ },
+ {
+  "id": "AI_PROTOSS_AREAX",
+  "en": "r\u0002Develop C\u0003r\u0001ystaline Cores\n(Faster Robotic unit movement, Casters cannot gain or keep Energy)",
+  "ref": "Expansión Campaña protoss Ciudad de Area"
+ },
+ {
+  "id": "AI_TERRAN_LOX",
+  "en": "Tissue Mending",
+  "ref": "Expansión Campaña terran Fácil"
+ },
+ {
+  "id": "AI_TERRAN_MEDX",
+  "en": "One with the Khala",
+  "ref": "Expansión Campaña terran Media"
+ },
+ {
+  "id": "AI_TERRAN_HIX",
+  "en": "o\u0002Develop \u0003O\u0001ne with the Khala\n(Khalai units restore shields to nearby Khalai units after attacking, \nslower Nerazim shield regen and combat Robotics movement)",
+  "ref": "Expansión Campaña terran Difícil"
+ },
+ {
+  "id": "AI_TERRAN_SUPERX",
+  "en": "n\u0002Evolve Tissue Me\u0003n\u0001ding\n(Units and Colonies on Creep regenerate life faster\nbonus doubled for Burrowed units)",
+  "ref": "Expansión Campaña terran Demente"
+ },
+ {
+  "id": "AI_PROTOSS_SUPERX",
+  "en": "Staballoy Armor",
+  "ref": "Expansión Campaña protoss Demente"
+ },
+ {
+  "id": "AI_ZERG_SUPERX",
+  "en": "a\u0002Research Stab\u0003a\u0001lloy Armor\n(Mechanical unit regen)",
+  "ref": "Expansión Campaña zerg Demente"
+ },
+ {
+  "id": "AI_SET_COMMAND_TARGET",
+  "en": "Field Hospitals",
+  "ref": "Ajustar objetivo de mando genérico"
+ },
+ {
+  "id": "AI_SET_UNIT_PATROL",
+  "en": "d\u0002Research Fiel\u0003d\u0001 Hospitals\n(Bio regen aura for Barracks)",
+  "ref": "Hacer patrullar a estas unidades"
+ },
+ {
+  "id": "AI_ENTER_TRANSPORTSTR",
+  "en": "Acid Reabsorption",
+  "ref": "Entrar en transporte"
+ },
+ {
+  "id": "AI_EXIT_TRANSPORTSTR",
+  "en": "Acid Reabsorption Requires:\n   Hive",
+  "ref": "Salir de transporte"
+ },
+ {
+  "id": "AI_SHAREVISION_0",
+  "en": "a\u0002Evolve \u0003A\u0001cid Reabsorption\n(Faster Hydralisk Attack)",
+  "ref": "Activar visión compartida para jugador 1"
+ },
+ {
+  "id": "AI_SHAREVISION_1",
+  "en": "Voracity",
+  "ref": "Activar visión compartida para jugador 2"
+ },
+ {
+  "id": "AI_SHAREVISION_2",
+  "en": "Voracity Requires:\n   Defiler Mound",
+  "ref": "Activar visión compartida para jugador 3"
+ },
+ {
+  "id": "AI_SHAREVISION_3",
+  "en": "o\u0002Evolve V\u0003o\u0001racity\n(Ultralisks heal on attack, heal more on creep)",
+  "ref": "Activar visión compartida para jugador 4"
+ },
+ {
+  "id": "AI_SHAREVISION_4",
+  "en": "Panacea",
+  "ref": "Activar visión compartida para jugador 5"
+ },
+ {
+  "id": "AI_SHAREVISION_5",
+  "en": "Panacea Requires:\n\tStim Packs Research",
+  "ref": "Activar visión compartida para jugador 6"
+ },
+ {
+  "id": "AI_SHAREVISION_6",
+  "en": "n\u0002Research Pa\u0003n\u0001acea\n(Stimmed units regenerate Health over buff duration depending on Infantry Armor upgrades)",
+  "ref": "Activar visión compartida para jugador 7"
+ },
+ {
+  "id": "AI_SHAREVISION_7",
+  "en": "Advanced Mechanics",
+  "ref": "Activar visión compartida para jugador 8"
+ },
+ {
+  "id": "AI_UNSHAREVISION_0",
+  "en": "Advanced Mechanics Require:\n\tScience Facility",
+  "ref": "Desactivar visión compartida para jugador 1"
+ },
+ {
+  "id": "AI_UNSHAREVISION_1",
+  "en": "c\u0002Research Advan\u0003c\u0001ed Mechanics\n(Vultures attack faster, Goliaths move faster, Siege Tanks deploy faster)",
+  "ref": "Desactivar visión compartida para jugador 2"
+ },
+ {
+  "id": "AI_UNSHAREVISION_2",
+  "en": "Safety Protocols",
+  "ref": "Desactivar visión compartida para jugador 3"
+ },
+ {
+  "id": "AI_UNSHAREVISION_3",
+  "en": "a\u0002Research S\u0003a\u0001fety Protocols\n(Phantom, Scorpion, EMP Soldier, Skywing and Todesritter regenerate shields at a higher rate)",
+  "ref": "Desactivar visión compartida para jugador 4"
+ },
+ {
+  "id": "AI_UNSHAREVISION_4",
+  "en": "Parasitic Symbiosis",
+  "ref": "Desactivar visión compartida para jugador 5"
+ },
+ {
+  "id": "AI_UNSHAREVISION_5",
+  "en": "p\u0002Evolve \u0003P\u0001arasitic Symbiosis\n(Devourers spawn a Scourge on death)",
+  "ref": "Desactivar visión compartida para jugador 6"
+ },
+ {
+  "id": "AI_UNSHAREVISION_6",
+  "en": "Overclocking",
+  "ref": "Desactivar visión compartida para jugador 7"
+ },
+ {
+  "id": "AI_UNSHAREVISION_7",
+  "en": "Overclocking Requires:\n\tScience Facility",
+  "ref": "Desactivar visión compartida para jugador 8"
+ },
+ {
+  "id": "AI_NUKE_HERESTR",
+  "en": "o\u0002Research \u0003O\u0001verclocking\n(Wraiths consume energy on attack, attack faster above 25 energy)",
+  "ref": "Armas nucleares IA aquí"
+ },
+ {
+  "id": "AI_STR_JUNK_YARD_DOG",
+  "en": "Lateral Spikes",
+  "ref": "Ajustar orden de unidades a: Perro del depósito de chatarra"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-261",
+  "en": "Taar Atril"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-262",
+  "en": "Jim Raynor"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-263",
+  "en": "Norad II"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-264",
+  "en": "Confederate Battlecruiser"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-265",
+  "en": "Leviathan"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-266",
+  "en": "Graff Zeppelin"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-267",
+  "en": "Bismarck"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-268",
+  "en": "Stalingrad"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-269",
+  "en": "Zerg Broodling"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-270",
+  "en": "Infested Kerrigan"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-271",
+  "en": "Infested Kerrigan"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-272",
+  "en": "Zeratul"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-273",
+  "en": "Taar Xenowort"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-274",
+  "en": "Infested Siege Tank"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-275",
+  "en": "Infested Vulture"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-276",
+  "en": "Infested Goliath"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-277",
+  "en": "Zerg Spawnsire"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-278",
+  "en": "Kenji Yamamoto"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-279",
+  "en": "Taar Sy-Demon"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-280",
+  "en": "Taar Gray"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-281",
+  "en": "Taar Ortu"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-282",
+  "en": "Artanis"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-283",
+  "en": "Taar Saucer"
+ },
+ {
+  "id": "FIRST_UNIT_STRING-284",
+  "en": "Taar Gorrem"
+ }
+]

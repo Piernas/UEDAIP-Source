@@ -1,0 +1,188 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Untitled Scenario",
+  "tr": "Escenario sin título"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "Destroy all enemy buildings.",
+  "tr": "Destruye todos los edificios enemigos."
+ },
+ {
+  "id": 4,
+  "type": "unit_name",
+  "en": "UED Bunker",
+  "tr": "Búnker del DUT"
+ },
+ {
+  "id": 5,
+  "type": "unit_name",
+  "en": "UED Armory",
+  "tr": "Arsenal del DUT"
+ },
+ {
+  "id": 6,
+  "type": "unit_name",
+  "en": "UED Engineering Bay",
+  "tr": "Bahía de ingeniería del DUT"
+ },
+ {
+  "id": 7,
+  "type": "unit_name",
+  "en": "UED Science Facility",
+  "tr": "Instalaciones científicas del DUT"
+ },
+ {
+  "id": 8,
+  "type": "unit_name",
+  "en": "UED Starport",
+  "tr": "Puerto estelar del DUT"
+ },
+ {
+  "id": 9,
+  "type": "unit_name",
+  "en": "UED Factory",
+  "tr": "Fábrica del DUT"
+ },
+ {
+  "id": 10,
+  "type": "unit_name",
+  "en": "UED Academy",
+  "tr": "Academia del DUT"
+ },
+ {
+  "id": 11,
+  "type": "unit_name",
+  "en": "UED Refinery",
+  "tr": "Refinería del DUT"
+ },
+ {
+  "id": 12,
+  "type": "unit_name",
+  "en": "UED Supply Depot",
+  "tr": "Depósito de suministros del DUT"
+ },
+ {
+  "id": 13,
+  "type": "unit_name",
+  "en": "UED Command Center",
+  "tr": "Centro de mando del DUT"
+ },
+ {
+  "id": 14,
+  "type": "unit_name",
+  "en": "UED Barracks",
+  "tr": "Barracón del DUT"
+ },
+ {
+  "id": 15,
+  "type": "unit_name",
+  "en": "UED Valkyrie",
+  "tr": "Valkiria del DUT"
+ },
+ {
+  "id": 16,
+  "type": "unit_name",
+  "en": "UED Medic",
+  "tr": "Médico del DUT"
+ },
+ {
+  "id": 17,
+  "type": "unit_name",
+  "en": "UED Siege Tank",
+  "tr": "Tanque de asedio del DUT"
+ },
+ {
+  "id": 18,
+  "type": "unit_name",
+  "en": "UED Dropship",
+  "tr": "Nave de evacuación del DUT"
+ },
+ {
+  "id": 19,
+  "type": "unit_name",
+  "en": "UED Science Vessel",
+  "tr": "Nave científica del DUT"
+ },
+ {
+  "id": 20,
+  "type": "unit_name",
+  "en": "UED Wraith",
+  "tr": "Espectro del DUT"
+ },
+ {
+  "id": 21,
+  "type": "unit_name",
+  "en": "UED SCV",
+  "tr": "VCE del DUT"
+ },
+ {
+  "id": 22,
+  "type": "unit_name",
+  "en": "UED Siege Tank",
+  "tr": "Tanque de asedio del DUT"
+ },
+ {
+  "id": 23,
+  "type": "unit_name",
+  "en": "UED Goliath",
+  "tr": "Goliat del DUT"
+ },
+ {
+  "id": 24,
+  "type": "unit_name",
+  "en": "UED Ghost",
+  "tr": "Fantasma del DUT"
+ },
+ {
+  "id": 25,
+  "type": "unit_name",
+  "en": "UED Peacekeeper",
+  "tr": "Pacificador del DUT"
+ },
+ {
+  "id": 26,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4"
+ },
+ {
+  "id": 27,
+  "type": "force",
+  "en": "Fist of Ulrezaj",
+  "tr": "Puño de Ulrezaj"
+ },
+ {
+  "id": 28,
+  "type": "force",
+  "en": "UED Slave Brood",
+  "tr": "Prole esclava del DUT"
+ },
+ {
+  "id": 29,
+  "type": "force",
+  "en": "UED Refugees",
+  "tr": "Refugiados del DUT"
+ },
+ {
+  "id": 46,
+  "type": "objectives",
+  "en": "SHADOW MAGIC 1 - THE MOON RISES\n- Keller's Brood Cerebrate cannot die.\n- Keller Brood has to secure at least three fully operational hive clusters.\n- You need to have at least 2 Science Facilities per Hive or you will lose control over the Brood.\n\n(REMINDER: Cerebrates can only be killed by the Dark Templar)",
+  "tr": "SHADOW MAGIC 1 - LA LUNA SE ALZA\n- El cerebrado de la prole de Keller no puede morir.\n- La prole de Keller debe asegurar al menos tres grupos de colmenas totalmente operativos.\n- Necesitas al menos 2 instalaciones científicas por colmena o perderás el control de la prole.\n\n(RECORDATORIO: los cerebrados solo pueden ser asesinados por los templarios tétricos)"
+ },
+ {
+  "id": 57,
+  "type": "leaderboard",
+  "en": "Science Facilities",
+  "tr": "Instalaciones científicas"
+ },
+ {
+  "id": 58,
+  "type": "leaderboard",
+  "en": "Hives",
+  "tr": "Colmenas"
+ }
+]

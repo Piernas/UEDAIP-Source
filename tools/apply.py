@@ -16,7 +16,9 @@ same and the script can be re-run after any mod update.
   a file of the mod; those copies have to be removed from the mod itself).
 
 translations/<lang>/<branch>/
-  maps/<mission>.json      string tables for campaign/**/<mission>/staredit/scenario.chk
+  maps/<mission>.json      string tables for campaign/**/<mission>/staredit/scenario.chk,
+                           or for packaged maps campaign/**/<mission>.scx (the chk and the
+                           briefing.ini / rez/*.txt inside are rewritten with mpq.py)
   briefing/<mission>.json  {English: translation} for "name =" lines of briefing.ini
   rez_lines.json           {English line: translated line} for rez/*.txt and
                            campaign/**/rez/*.txt (per-mission screens)
@@ -35,9 +37,10 @@ translations/<lang>/<branch>/
 --strict exits with code 1 if anything was skipped or not found.
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # works with python -I
-import glob, json, os, shutil, subprocess, sys
+import glob, json, os, shutil, subprocess, sys, tempfile
 
-import config, chk_text, rez_text
+import config, chk_text, official, rez_text
+from mpq import MPQ, replace_files
 
 LOCALE_DIR = None        # set by --layout locale: locales/<locale>/Assets inside the repo
 
@@ -120,8 +123,13 @@ def main():
     def rel_out(path):
         return os.path.relpath(path, config.REPO).replace(os.sep, '/')
 
+    # packaged maps (.scx/.scm) are handled together with the texts inside them, below
+    packed = {m: rel for m, rel in official.map_list(files) if not rel.lower().endswith('.chk')}
+
     for table in sorted(glob.glob(os.path.join(tr, 'maps', '*.json'))):
         mission = os.path.splitext(os.path.basename(table))[0]
+        if mission in packed:
+            continue
         hits = find(files, f'/{mission}/staredit/scenario.chk')
         if len(hits) != 1:
             problems.append(f'maps/{mission}: {len(hits)} maps found in the repo')
@@ -136,6 +144,8 @@ def main():
 
     for table in sorted(glob.glob(os.path.join(tr, 'briefing', '*.json'))):
         mission = os.path.splitext(os.path.basename(table))[0]
+        if mission in packed:
+            continue
         hits = find(files, f'/{mission}/staredit/briefing.ini')
         if len(hits) != 1:
             problems.append(f'briefing/{mission}: {len(hits)} files found')
@@ -158,6 +168,47 @@ def main():
                 say(f'{rel_out(path)}: {n} lines')
             else:
                 unused(path)
+
+    # packaged maps: scenario.chk (maps/<name>.json), staredit\briefing.ini
+    # (briefing/<name>.json) and rez\*.txt (rez_lines.json) inside the archive
+    lines_table = filled(load(lines)) if os.path.exists(lines) else {}
+    for mission, rel in sorted(packed.items()):
+        mtable = os.path.join(tr, 'maps', mission + '.json')
+        btable = os.path.join(tr, 'briefing', mission + '.json')
+        path = restore(rel)
+        data = open(path, 'rb').read()
+        m = MPQ(data=data)
+        new, notes = {}, []
+        with tempfile.TemporaryDirectory() as td:
+            tmp = os.path.join(td, 'file')
+            if os.path.exists(mtable):
+                open(tmp, 'wb').write(m.read(official.SCX_CHK))
+                done, skipped = chk_text.apply(tmp, mtable)
+                if done:
+                    new[official.SCX_CHK] = open(tmp, 'rb').read()
+                notes.append(f'{done} strings')
+                if skipped:
+                    problems.append(f'{mission}: English changed, not applied: ids {skipped}')
+            for name in (m.read('(listfile)') or b'').decode('latin-1').split():
+                low = name.lower()
+                if low == 'staredit\\briefing.ini' and os.path.exists(btable):
+                    tab = filled(load(btable))
+                elif low.startswith('rez\\') and low.endswith('.txt'):
+                    tab = lines_table
+                else:
+                    continue
+                if not tab or m.find(name) is None:
+                    continue
+                open(tmp, 'wb').write(m.read(name))
+                n = rez_text.lines_apply(tmp, tab)
+                if n:
+                    new[name] = open(tmp, 'rb').read()
+                    notes.append(f'{name}: {n} lines')
+        if new:
+            open(path, 'wb').write(replace_files(data, new))
+            say(f'{rel_out(path)}: ' + ', '.join(notes))
+        else:
+            unused(path)
 
     for table in sorted(glob.glob(os.path.join(tr, 'rez_json', '*.json'))):
         hits = exact(files, 'rez/' + os.path.basename(table))

@@ -1,0 +1,152 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Shadow is the Light",
+  "tr": "La sombra es la luz"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "UEDAIP xE2",
+  "tr": "UEDAIP xE2"
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Dark Prelate Council",
+  "tr": "Consejo de prelados tétricos"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Cult of Ulrezaj",
+  "tr": "Culto de Ulrezaj"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Unused",
+  "tr": "Sin usar"
+ },
+ {
+  "id": 32,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR OIRAM\n               Let's skip the formalities. You know why you ended here, heretic.\n               Consorting with the madman Ulrezaj is a capital offense.\n               Any last words, Templar?",
+  "tr": "TEMPLARIO TÉTRICO OIRAM\nDejémonos de formalidades. Sabes por qué has acabado aquí, hereje. Confraternizar con el loco Ulrezaj es un delito capital. ¿Últimas palabras, templario?"
+ },
+ {
+  "id": 33,
+  "type": "transmission",
+  "en": "          ULREZAJ'S CULTIST\n               The Archbishop will forgive you..!",
+  "tr": "CULTISTA DE ULREZAJ\n¡El arzobispo te perdonará..!"
+ },
+ {
+  "id": 34,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR OIRAM\n               ...Execute him.",
+  "tr": "TEMPLARIO TÉTRICO OIRAM\n...Ejecutadlo."
+ },
+ {
+  "id": 35,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR OIRAM\n               WHAT IS THIS TR-",
+  "tr": "TEMPLARIO TÉTRICO OIRAM\n¿QUÉ ES ES-"
+ },
+ {
+  "id": 41,
+  "type": "transmission",
+  "en": "          DARK TEMPLAR IGIUL\n               Prelate! We need immediate help, the cultists are attacking us!",
+  "tr": "TEMPLARIO TÉTRICO IGIUL\n¡Prelado! Necesitamos ayuda inmediata, ¡los cultistas nos están atacando!"
+ },
+ {
+  "id": 46,
+  "type": "leaderboard",
+  "en": "Cargo Carriers Escaped",
+  "tr": "Portanaves de carga escapados"
+ },
+ {
+  "id": 48,
+  "type": "transmission",
+  "en": "\u0004Cargo Carrier sent out towards Warpgate!",
+  "tr": "\u0004¡Portanaves de carga enviado hacia el portal de distorsión!"
+ },
+ {
+  "id": 50,
+  "type": "transmission",
+  "en": "\u0004Cargo secured!",
+  "tr": "\u0004¡Carga asegurada!"
+ },
+ {
+  "id": 51,
+  "type": "transmission",
+  "en": "\u0004One of our Cargo Carriers has been destroyed.",
+  "tr": "\u0004Uno de nuestros portanaves de carga ha sido destruido."
+ },
+ {
+  "id": 52,
+  "type": "transmission",
+  "en": "\u0004All Cargo secured, victory!",
+  "tr": "\u0004¡Toda la carga asegurada, victoria!"
+ },
+ {
+  "id": 53,
+  "type": "transmission",
+  "en": "\u0004We lost too much cargo. Ulrezaj wins!",
+  "tr": "\u0004Hemos perdido demasiada carga. ¡Gana Ulrezaj!"
+ },
+ {
+  "id": 54,
+  "type": "unit_name",
+  "en": "Cargo Carrier",
+  "tr": "Portanaves de carga"
+ },
+ {
+  "id": 62,
+  "type": "briefing_objectives,objectives",
+  "en": "REVENGEANCE\n- Escort three Cargo Carriers to the Warpgate\n- Lose no more than three Cargo Carriers\n- Blue Stargate has to survive\nALTERNATE OBJECTIVE:\n- Destroy all enemy production",
+  "tr": "VENGANZA\n- Escoltar tres portanaves de carga hasta el portal de distorsión\n- No perder más de tres portanaves de carga\n- El puerto estelar azul debe sobrevivir\nOBJETIVO ALTERNATIVO:\n- Destruir toda la producción enemiga"
+ },
+ {
+  "id": 82,
+  "type": "transmission",
+  "en": "\u0004Our settlements were destroyed. Ulrezaj wins!",
+  "tr": "\u0004Nuestros asentamientos han sido destruidos. ¡Gana Ulrezaj!"
+ },
+ {
+  "id": 83,
+  "type": "transmission",
+  "en": "\u0004All our Carrier-warping Stargates are destroyed. Ulrezaj wins!",
+  "tr": "\u0004Todos los puertos estelares que invocan portanaves han sido destruidos. ¡Gana Ulrezaj!"
+ },
+ {
+  "id": 86,
+  "type": "transmission",
+  "en": "\u0004Ulrezaj's bases are destroyed, victory!",
+  "tr": "\u0004Las bases de Ulrezaj han sido destruidas. ¡Victoria!"
+ },
+ {
+  "id": 89,
+  "type": "briefing",
+  "en": "Welcome, prelate. It is good to see you, as much as we do not have much time for idle words. Our agents have captured a communique most troubling, that was distributed by the dark templar Ulrezaj to leaders of some of the Shakuras tribes... Let us hear it.",
+  "tr": "Bienvenido, prelado. Es un placer verle, aunque no tenemos tiempo para charlas ociosas. Nuestros agentes han capturado un comunicado de lo más preocupante, distribuido por el templario tétrico Ulrezaj a los líderes de algunas tribus de Shakuras... Escuchémoslo."
+ },
+ {
+  "id": 90,
+  "type": "briefing",
+  "en": "Comrades! Look upon the traitors! The \"high-born\" of Aiur, scrambling like insects in the dirt of their own making! They call themselves the masters of the Khala, yet they are nothing but slaves to a light that has long since abandoned them. Think back to the teachings from Ehlna - to the wisdom of the crystals - the true history that the Conclave sought to bury! They feared our knowledge, they feared our strength, so they cast us into the darkness. But we used that darkness to reinvent ourselves. And it has made us strong... It has made us vicious. Now, their backs are turned against us. As they bleed for Aiur, it is our sacred duty to guide history so that Aiur fulfills its purpose - as an eternal tomb of the Templar. This will not be a war, comrades; it will be pest control. A purge of the false light! Let us sever their last thread of hope, and reclaim Shakuras for those who never forgot.",
+  "tr": "¡Camaradas! ¡Mirad a los traidores! ¡Los \"bien nacidos\" de Aiur, correteando como insectos en la tierra que ellos mismos han ensuciado! Se autoproclaman maestros del Khala, y no son más que esclavos de una luz que los abandonó hace mucho. Recordad las enseñanzas de Ehlna, la sabiduría de los cristales, la verdadera historia que el Cónclave quiso enterrar. Temían nuestro conocimiento, temían nuestra fuerza, así que nos arrojaron a la oscuridad. Pero usamos esa oscuridad para reinventarnos. Y nos ha hecho fuertes... Nos ha hecho feroces. Ahora nos dan la espalda. Mientras sangran por Aiur, es nuestro deber sagrado guiar la historia para que Aiur cumpla su propósito: ser la eterna tumba de los templarios. Esto no será una guerra, camaradas; será un control de plagas. ¡Una purga de la falsa luz! Cortemos su último hilo de esperanza y reclamemos Shakuras para quienes nunca olvidaron."
+ },
+ {
+  "id": 91,
+  "type": "briefing",
+  "en": "Our intelligence suggests that Ulrezaj's is due to strike soon. He is misguided - and believes we ought stand alone against the Zerg. Let us stop his wrongdoing before it's too late.",
+  "tr": "Nuestra inteligencia indica que Ulrezaj atacará pronto. Está equivocado y cree que debemos hacer frente solos a los zerg. Detengamos su fechoría antes de que sea demasiado tarde."
+ },
+ {
+  "id": 92,
+  "type": "briefing_objectives",
+  "en": "- Stop Ulrezaj's agents before they can disrupt communications with Aiur",
+  "tr": "- Detener a los agentes de Ulrezaj antes de que puedan interrumpir las comunicaciones con Aiur"
+ }
+]

@@ -1,0 +1,200 @@
+[
+ {
+  "id": 1,
+  "type": "map_name",
+  "en": "Episode 3: Nemesis",
+  "tr": "Episodio 3: Némesis"
+ },
+ {
+  "id": 2,
+  "type": "map_name",
+  "en": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nUlrezaj and his minions must be recaptured at once.",
+  "tr": "(USE MAP SETTINGS)\nVeteran Level Single Player Campaign\n\nHay que recapturar de inmediato a Ulrezaj y sus esbirros."
+ },
+ {
+  "id": 4,
+  "type": "force",
+  "en": "Force 4",
+  "tr": "Fuerza 4"
+ },
+ {
+  "id": 5,
+  "type": "force",
+  "en": "Force 3",
+  "tr": "Fuerza 3"
+ },
+ {
+  "id": 6,
+  "type": "force",
+  "en": "Schezar's Scavengers",
+  "tr": "Carroñeros de Schezar"
+ },
+ {
+  "id": 7,
+  "type": "force",
+  "en": "Protoss Expeditionary Force",
+  "tr": "Fuerza expedicionaria protoss"
+ },
+ {
+  "id": 25,
+  "type": "briefing",
+  "en": "\n    Enslavers - Dark Vengeance\n\n         Episode 3: Nemesis",
+  "tr": "\n    Esclavizadores - Venganza tétrica\n\n         Episodio 3: Némesis"
+ },
+ {
+  "id": 26,
+  "type": "briefing_objectives",
+  "en": "- Destroy Schezar's Command \n   Centers\n             -OR-\n- Recover the Khaydarin Crystal \n   with a Probe",
+  "tr": "- Destruir los centros de mando \n   de Schezar\n             -O-\n- Recuperar el cristal Khaydarin \n   con una sonda"
+ },
+ {
+  "id": 28,
+  "type": "text",
+  "en": "  Mojo has been killed.",
+  "tr": "  Mojo ha muerto."
+ },
+ {
+  "id": 31,
+  "type": "objectives",
+  "en": "- Destroy Schezar's Command \n   Centers\n             -OR-\n- Recover the Khaydarin Crystal \n   with a Probe",
+  "tr": "- Destruir los centros de mando \n   de Schezar\n             -O-\n- Recuperar el cristal Khaydarin \n   con una sonda"
+ },
+ {
+  "id": 32,
+  "type": "briefing",
+  "en": "Zeratul:\n\n\"Executor, the traitorous Ulrezaj and his Dark Templar compatriots have escaped, but we shall not rest until they have paid for their crimes against our people.\n\nIn the chaos of their escape, Ulrezaj and his minions were able to steal one of our sacred Khaydarin Crystals. I do not know what possible use he could have for the Crystal, but we shall find and capture him nonetheless.\n\nMojo, one of our most experienced Scout commanders, will explain.\"",
+  "tr": "Zeratul:\n\n\"Ejecutor, el traidor Ulrezaj y sus compañeros templarios tétricos han escapado, pero no descansaremos hasta que paguen por sus crímenes contra nuestro pueblo.\n\nEn el caos de su huida, Ulrezaj y sus esbirros consiguieron robar uno de nuestros sagrados cristales Khaydarin. Ignoro qué uso puede darle, pero aun así lo encontraremos y lo capturaremos.\n\nMojo, uno de nuestros comandantes exploradores más experimentados, te lo explicará.\""
+ },
+ {
+  "id": 33,
+  "type": "briefing",
+  "en": "Mojo:\n\n\"The Khaydarin Crystal that Ulrezaj has stolen produces powerful psionic emanations, and we have used its psionic signature to find the rogue Dark Templar's hiding place.\n\nThe Terrans that aided Ulrezaj's escape have a small base on Korhal. Although it is unclear as to whether or not the Terran Dominion is still in residence on the planet, we have dispatched Observers ahead of our fleet to find a suitable location to land our forces. However, we have been made aware of an unforeseen complication.\n\nThere appears to be a Zerg brood guarding the Terran encampment.\"",
+  "tr": "Mojo:\n\n\"El cristal Khaydarin que ha robado Ulrezaj produce potentes emanaciones psiónicas, y su firma psiónica nos ha permitido localizar el escondite del templario tétrico renegado.\n\nLos terran que ayudaron a Ulrezaj a escapar tienen una pequeña base en Korhal. No está claro si el Dominio terran sigue presente en el planeta, así que hemos enviado observadores por delante de nuestra flota para hallar un lugar adecuado donde desembarcar a nuestras fuerzas. Sin embargo, nos han avisado de una complicación imprevista.\n\nParece que una prole zerg custodia el campamento terran.\""
+ },
+ {
+  "id": 34,
+  "type": "briefing",
+  "en": "Zeratul:\n\n\"What?\"",
+  "tr": "Zeratul:\n\n\"¿Qué?\""
+ },
+ {
+  "id": 35,
+  "type": "briefing",
+  "en": "Mojo:\n\n\"This is foul news, indeed. The presence of the Zerg leads me to wonder if we are not dealing with Alan Schezar once again. The villainous Terran previously used Protoss technology to enslave Zerg Broods to do his bidding. Ulrezaj may have helped Schezar to duplicate that feat again with the stolen Khaydarin Crystal.\"",
+  "tr": "Mojo:\n\n\"Son muy malas noticias. La presencia de los zerg me hace sospechar que volvemos a tratar con Alan Schezar. Ese villano terran ya usó en el pasado tecnología protoss para esclavizar a proles zerg y ponerlas a su servicio. Es posible que Ulrezaj haya ayudado a Schezar a repetir esa hazaña con el cristal Khaydarin robado.\""
+ },
+ {
+  "id": 36,
+  "type": "briefing",
+  "en": "Zeratul:\n\n\"Executor, this is no longer a simple matter of retrieving escaped criminals. This alliance of Ulrezaj, Schezar and enslaved Zerg broods must be shattered now before it poses any further threat to our security. Depart at once and either eliminate the Zerg threat by recovering the Khaydarin Crystal, or destroy Schezar's base on Korhal.\"",
+  "tr": "Zeratul:\n\n\"Ejecutor, ya no se trata solo de recuperar a unos criminales fugados. Esta alianza de Ulrezaj, Schezar y proles zerg esclavizadas debe romperse ahora, antes de que suponga una amenaza mayor para nuestra seguridad. Parte de inmediato y elimina la amenaza zerg recuperando el cristal Khaydarin o destruye la base de Schezar en Korhal.\""
+ },
+ {
+  "id": 37,
+  "type": "briefing",
+  "en": "\n\n          End of Briefing",
+  "tr": "\n\n          Fin del informe."
+ },
+ {
+  "id": 39,
+  "type": "text",
+  "en": "ZERATUL:\n\"Executor, our observers have triangulated the positions of our objectives.\"",
+  "tr": "ZERATUL:\n\"Ejecutor, nuestros observadores han triangulado la posición de tus objetivos.\""
+ },
+ {
+  "id": 40,
+  "type": "text",
+  "en": "ZERATUL:\n\"The emanations of the Khaydarin Crystal are strongest on an island to the Northwest of your position.\"",
+  "tr": "ZERATUL:\n\"Las emanaciones del cristal Khaydarin son más fuertes en una isla al noroeste de tu posición.\""
+ },
+ {
+  "id": 41,
+  "type": "text",
+  "en": "ZERATUL:\n\"We have also detected what we believe to be Schezar's main Command Centers to the Northeast.\"",
+  "tr": "ZERATUL:\n\"También hemos detectado lo que creemos que son los principales centros de mando de Schezar, al noreste.\""
+ },
+ {
+  "id": 42,
+  "type": "text",
+  "en": "ZERATUL:\n\"Good luck Executor. En Taro Adun.\"",
+  "tr": "ZERATUL:\n\"Buena suerte, Ejecutor. En Taro Adun.\""
+ },
+ {
+  "id": 45,
+  "type": "unit_name",
+  "en": "Base Commander",
+  "tr": "Comandante de la base"
+ },
+ {
+  "id": 65,
+  "type": "text",
+  "en": "The Khaydarin Crystal has been secured.",
+  "tr": "El cristal Khaydarin está asegurado."
+ },
+ {
+  "id": 66,
+  "type": "text",
+  "en": "ZERATUL:\n\"Excellent work, Executor. Let us depart this vile place.\nThis Khaydarin Crystal should lead us to Ulrezaj.\"",
+  "tr": "ZERATUL:\n\"Excelente trabajo, Ejecutor. Abandonemos este lugar infame.\nEste cristal Khaydarin debería llevarnos hasta Ulrezaj.\""
+ },
+ {
+  "id": 91,
+  "type": "transmission",
+  "en": "TERRAN BASE COMMANDER:\n\"We surrender! Schezar doesn't pay us enough for this kind of work!\nName your terms and spare us our lives.\"",
+  "tr": "COMANDANTE DE LA BASE TERRAN:\n\"¡Nos rendimos! ¡Schezar no nos paga lo bastante por este trabajo!\nImponga sus condiciones, pero respétenos la vida.\""
+ },
+ {
+  "id": 92,
+  "type": "text",
+  "en": "ZERATUL:\n\"Where are Ulrezaj and this human called Schezar?\"",
+  "tr": "ZERATUL:\n\"¿Dónde están Ulrezaj y ese humano llamado Schezar?\""
+ },
+ {
+  "id": 93,
+  "type": "transmission",
+  "en": "TERRAN BASE COMMANDER:\n\"I don't know anything about that Ulrezaj fellow, but I can tell you where Schezar's main base of operations lies. Just spare the lives of my men here.\"",
+  "tr": "COMANDANTE DE LA BASE TERRAN:\n\"No sé nada de ese tal Ulrezaj, pero puedo decirle dónde está la base de operaciones principal de Schezar. Solo perdone la vida de mis hombres.\""
+ },
+ {
+  "id": 94,
+  "type": "text",
+  "en": "ZERATUL:\n\"Terran Commander, your men may go. Pray that we do not meet on the battlefield again.\"",
+  "tr": "ZERATUL:\n\"Comandante terran, sus hombres pueden irse. Rece por que no volvamos a encontrarnos en el campo de batalla.\""
+ },
+ {
+  "id": 95,
+  "type": "text",
+  "en": "ZERATUL:\n\"Executor, if these humans do not know where Ulrezaj is hidden, then Schezar might. Let us depart this world at once.\"",
+  "tr": "ZERATUL:\n\"Ejecutor, si estos humanos no saben dónde se esconde Ulrezaj, quizá lo sepa Schezar. Abandonemos este mundo de inmediato.\""
+ },
+ {
+  "id": 96,
+  "type": "transmission",
+  "en": "TERRAN BASE COMMANDER:\n\"We surrender! Schezar doesn't pay us enough for this kind of work!\nName your terms and spare us our lives.\"",
+  "tr": "COMANDANTE DE LA BASE TERRAN:\n\"¡Nos rendimos! ¡Schezar no nos paga lo bastante por este trabajo!\nImponga sus condiciones, pero respétenos la vida.\""
+ },
+ {
+  "id": 97,
+  "type": "text",
+  "en": "ZERATUL:\n\"Where are Ulrezaj and this human called Schezar?\"",
+  "tr": "ZERATUL:\n\"¿Dónde están Ulrezaj y ese humano llamado Schezar?\""
+ },
+ {
+  "id": 98,
+  "type": "transmission",
+  "en": "TERRAN BASE COMMANDER:\n\"I don't know anything about that Ulrezaj fellow, but I can tell you where Schezar's main base of operations lies. Just spare the lives of my men here.\"",
+  "tr": "COMANDANTE DE LA BASE TERRAN:\n\"No sé nada de ese tal Ulrezaj, pero puedo decirle dónde está la base de operaciones principal de Schezar. Solo perdone la vida de mis hombres.\""
+ },
+ {
+  "id": 99,
+  "type": "text",
+  "en": "ZERATUL:\n\"Terran Commander, your men may go. Pray that we do not meet on the battlefield again.\"",
+  "tr": "ZERATUL:\n\"Comandante terran, sus hombres pueden irse. Rece por que no volvamos a encontrarnos en el campo de batalla.\""
+ },
+ {
+  "id": 100,
+  "type": "text",
+  "en": "ZERATUL:\n\"Executor, if these humans do not know where Ulrezaj is hidden, then Schezar might. Let us depart this world at once.\"",
+  "tr": "ZERATUL:\n\"Ejecutor, si estos humanos no saben dónde se esconde Ulrezaj, quizá lo sepa Schezar. Abandonemos este mundo de inmediato.\""
+ }
+]

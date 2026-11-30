@@ -86,3 +86,21 @@ nuevos del mod: La revuelta de Antiga, Día de Año Nuevo, Asimilación. Campañ
 | Hand of Daggoth / Fleet of the Matriarch | Mano de Daggoth / Flota de la Matriarca | |
 | Former Colonial Militia | Antigua milicia colonial | |
 | Zerg Pioneer Hatchery | Criadero pionero zerg | |
+
+## Mapas empaquetados (.scx) y rama beyond (30-nov-2026)
+Sin traducción oficial: traducidos desde cero. Recall (habilidad del árbitro) → **Llamada**
+(oficial; «Árbitro de llamada»).
+
+| Inglés | Castellano | Nota |
+|---|---|---|
+| Enslavers / Dark Vengeance | Esclavizadores / Venganza tétrica | campaña extra |
+| Schezar's Scavengers | Carroñeros de Schezar | |
+| Episode N | Episodio N | El rescate, Jurado dividido, Némesis, Medidas desesperadas, Giro inesperado, Ajuste de cuentas |
+| Combining Forces | Unión de fuerzas | beyond 1 (también en su pantalla de carga) |
+| Finale / Interbellum / The War | Final / Interbellum / La guerra | menú de beyond |
+| The Invasion / Shadowplay / Reflections | La invasión / Juego de sombras / Reflexiones | |
+| Peacekeeper | Pacificador del DUT | |
+| Feral Zerg / Primal Cerebrate / Spawnsire | Zerg salvajes / Cerebrado primigenio / Engendrador | |
+| Psi Dominator / Cultist / Board Member | Dominador psiónico / Cultista / Miembro del Consejo | |
+| Ulrezaj's Shade, Fist, Wrath… | Sombra, Puño, Ira… de Ulrezaj | |
+| Unidad «Hero» | «<unidad> héroe» | Dragón héroe |

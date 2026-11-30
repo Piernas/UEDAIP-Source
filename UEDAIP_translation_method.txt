@@ -2,7 +2,7 @@ UEDAIP - how the Spanish translation is scripted
 ================================================
 
 Everything is plain Python 3 (standard library only), working on the UEDAIP-Source
-repo (branches x64 and vanilla). The translated result lives in separate branches; the
+repo (branches x64, vanilla and beyond). The translated result lives in separate branches; the
 scripts can rebuild it from scratch at any time.
 Code and tables: github.com/Piernas/UEDAIP-Source, branch 'translation' (README.md
 has the usage; this file explains the formats).
@@ -57,6 +57,15 @@ Notes:
     so accents and Hangul are fine.
   - The biggest translated STR section is ~24 KB, far from the 64 KB limit of STR.
     Maps that already use STRx (vanilla terran01) are rebuilt as STRx.
+
+Packaged maps (.scx/.scm, e.g. campaign/packaged maps, the whole beyond branch) are MPQ
+archives (format v0). mpq.py reads them (hash and block tables are encrypted with the
+keys of "(hash table)" / "(block table)"; scenario.chk is usually compressed and
+encrypted with a key derived from its name). To write, apply.py does not rebuild the
+archive: replace_files() appends the new scenario.chk, briefing.ini and rez/*.txt
+UNCOMPRESSED and UNENCRYPTED after the existing data, points their block-table entries
+there and writes a new block table; the hash table and every other file (wavs...) stay
+byte for byte. SC:R loads such a map fine (tested with Beyond01).
 
 
 2. INTERFACE TEXT (rez/)

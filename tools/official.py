@@ -123,6 +123,30 @@ def flatten(s):
     return s
 
 
+SCX_CHK = 'staredit\\scenario.chk'
+
+
+def map_list(files):
+    """[(mission, path)] of the maps of a mod: unpacked campaign/**/<mission>/staredit/
+    scenario.chk, and packaged campaign/**/<name>.scx/.scm (mission = name, lowercase)."""
+    out = []
+    for rel in sorted(files):
+        low = rel.lower()
+        if low.endswith('/staredit/scenario.chk'):
+            out.append((rel.split('/')[-3].lower(), rel))
+        elif low.startswith('campaign/') and low.endswith(('.scx', '.scm')):
+            out.append((os.path.splitext(os.path.basename(rel))[0].lower(), rel))
+    return out
+
+
+def map_chk(rel, data):
+    """scenario.chk bytes of a map file (unpacked chk or .scx/.scm archive)."""
+    if rel.lower().endswith('.chk'):
+        return data
+    from mpq import MPQ
+    return MPQ(data=data).read(SCX_CHK)
+
+
 def maps(lang, branch):
     loc = config.locale(lang)
     out = os.path.join(config.tr_dir(lang, branch), 'maps')
@@ -135,9 +159,8 @@ def maps(lang, branch):
             if f.lower() == 'scenario.chk':
                 official[os.path.relpath(os.path.join(r, f), base).replace(os.sep, '/').lower()] = os.path.join(r, f)
     total = 0
-    for rel in sorted(l for l in ls.splitlines() if l.lower().endswith('/staredit/scenario.chk')):
-        mission = rel.split('/')[-3].lower()
-        _, _, vis = analyse(git_show(rel))
+    for mission, rel in map_list(ls.splitlines()):
+        _, _, vis = analyse(map_chk(rel, git_show(rel)))
         key = rel.lower()[len('campaign/'):]
         of = official.get(key)
         if not of:   # variants of a mission (vanilla: protoss06rtl, protoss06sd -> protoss06)
