@@ -49,7 +49,7 @@ jobs:
       GIT_LFS_SKIP_PUSH: '1'     # never upload LFS objects (we have none to upload)
     steps:
       - name: Checkout tools and tables
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: tools-repo
 
@@ -59,7 +59,7 @@ jobs:
           git clone --filter=blob:none --branch "${{ matrix.upstream_ref }}" "$UPSTREAM" UEDAIP-Source
           git -C UEDAIP-Source log -1 --format='upstream: %h %ci %s'
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 

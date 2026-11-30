@@ -84,6 +84,12 @@ def load(p):
     return json.load(open(p, encoding='utf-8'))
 
 
+def filled(table):
+    """Drop comments ('_...') and entries not translated yet (empty), so a table made by
+    extract.py can be applied while it is still being filled in."""
+    return {k: v for k, v in table.items() if v and not k.startswith('_')}
+
+
 def main():
     p = config.parser(__doc__.splitlines()[0])
     p.add_argument('--report')
@@ -121,6 +127,8 @@ def main():
         path = restore(hits[0])
         done, skipped = chk_text.apply(path, table)
         say(f'{rel_out(path)}: {done} strings')
+        if not done:
+            unused(path)
         if skipped:
             problems.append(f'{mission}: English changed, not applied: ids {skipped}')
 
@@ -131,11 +139,14 @@ def main():
             problems.append(f'briefing/{mission}: {len(hits)} files found')
             continue
         path = restore(hits[0])
-        say(f'{rel_out(path)}: {rez_text.lines_apply(path, load(table))} lines')
+        n = rez_text.lines_apply(path, filled(load(table)))
+        say(f'{rel_out(path)}: {n} lines')
+        if not n:
+            unused(path)
 
     lines = os.path.join(tr, 'rez_lines.json')
     if os.path.exists(lines):
-        t = {k: v for k, v in load(lines).items() if not k.startswith('_')}
+        t = filled(load(lines))
         # rez/*.txt and per-mission screens (vanilla: campaign/**/rez/pre_mission*.txt)
         for rel in [f for f in files if f.lower().endswith('.txt') and
                     (f.lower().startswith('rez/') or (f.lower().startswith('campaign/') and '/rez/' in f.lower()))]:
@@ -152,7 +163,7 @@ def main():
             problems.append(f'rez_json/{os.path.basename(table)}: {len(hits)} files found')
             continue
         path = restore(hits[0])
-        n, missing = rez_text.json_apply(path, load(table))
+        n, missing = rez_text.json_apply(path, filled(load(table)))
         say(f'{rel_out(path)}: {n} strings')
         if missing:
             problems.append(f'{hits[0]}: keys not found {missing}')
@@ -169,7 +180,7 @@ def main():
             continue
         table = {}
         for x in parts:                  # own translation overrides the official one
-            table.update(load(x))
+            table.update(filled(load(x)))
         path = restore(hits[0])
         n, missing = rez_text.xml_apply(path, table)
         say(f'{rel_out(path)}: {n} strings')
