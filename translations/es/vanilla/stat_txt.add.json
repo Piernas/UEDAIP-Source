@@ -1,0 +1,10 @@
+{
+ "_comment": "Keys that samase/mtl.dll looks up in stat_txt for {armor_type} and {damage_type} in the unit panel tooltips (github.com/neivv/mtl, src/status_screen.rs); without them it prints the English word.",
+ "ARMOR_TYPE_1": "Pequeño",
+ "ARMOR_TYPE_2": "Mediano",
+ "ARMOR_TYPE_3": "Grande",
+ "DAMAGE_TYPE_1": "Explosivo",
+ "DAMAGE_TYPE_2": "Conmoción",
+ "DAMAGE_TYPE_3": "Normal",
+ "DAMAGE_TYPE_4": "Ignora la armadura"
+}

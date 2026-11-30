@@ -46,6 +46,7 @@ translations/<lang>/
     stat_txt.official.json      official translation of unchanged stat_txt strings
     stat_txt.json               translation of strings the mod changed or added
     stat_txt.pending.json       work list: changed/added strings with "ref"
+    stat_txt.add.json           new keys for samase plugins (mtl.dll ARMOR_TYPE_n...)
     tips_txt.*, GLUHIST.*, network.*   same for the other rez/*.xml (vanilla has
                                 GLUHIST = mission list, network = side names)
     rez_json/RC3.json           {Key: raw value} for rez/RC3.json (campaign menu)
@@ -142,10 +143,13 @@ samase64.exe --no-debug --fake-gpu-mem <path to UEDAIP-Source>
   literal '\00' instead of '\u0000'); 'official.py' treats it as a separator.
 - **Per-mission load screens (vanilla).** Besides 'rez/*.txt', the vanilla branch has
   'campaign/<campaign>/<mission>/rez/pre_mission*.txt'; 'rez_lines.json' covers both.
-- **Fixed English words in mtl.dll.** The size and damage type in the tooltips
-  ('{armor_type}': Small/Medium/Large, '{damage_type}': Normal/Explosive/Concussive) are
-  written inside the plugin, not looked up in a string table ('ARMOR_TYPE_Small' etc. in
-  the binary are expression constants, not translation keys). They stay in English.
+- **Size and damage type in the tooltips.** mtl.dll (github.com/neivv/mtl,
+  src/status_screen.rs) looks up 'ARMOR_TYPE_1'-'3' and 'DAMAGE_TYPE_1'-'4' in stat_txt
+  for '{armor_type}' / '{damage_type}' and falls back to the English word (Small,
+  Medium, Large / Explosive, Concussive, Normal, Ignores armor). 'stat_txt.add.json' adds
+  those keys. They work only in the replace layout: mtl reads the main
+  'rez/stat_txt', not the one in 'locales/<locale>/' (so for a locale build the mod
+  itself would need the keys, with the English words as values).
 - **Briefing choice width.** The dropdown of 'briefing.ini' choices is 140 UI units wide:
   about 23 characters.
 - **Official names first.** Mission titles, campaign names ("Rebelión", "La
@@ -175,7 +179,8 @@ matrix.
 - Maps with several string sections are reported and skipped ('STR ' and 'STRx' are
   supported).
 - Voice lines that are new in the mod have no localized dub.
-- Unit size and damage type in the tooltips stay in English (see Pitfalls).
+- Unit size and damage type in the tooltips are translated only in the replace layout
+  (see Pitfalls).
 
 ## Credits
 

@@ -23,6 +23,8 @@ translations/<lang>/<branch>/
   stat_txt.official.json   official Blizzard translation (made by official.py)
   stat_txt.json            own translation of strings changed/added by the mod
   tips_txt.official.json, tips_txt.json   same for loading tips
+  stat_txt.add.json        {id: text} new entries appended to stat_txt.xml: keys that
+                           samase plugins look up (mtl.dll: ARMOR_TYPE_1-3, DAMAGE_TYPE_1-4)
   rez_json/<name>.json     {Key: raw value} for rez/<name>.json (RC3.json...)
   ini_terms.json           {"samase/mtl.ini": {"key": "text", "replace": [[en, tr]...]}}
                            term replacements inside 'key = value' lines (tooltips)
@@ -186,6 +188,10 @@ def main():
         say(f'{rel_out(path)}: {n} strings')
         if missing:
             problems.append(f'{hits[0]}: ids not found {missing}')
+        add = os.path.join(tr, f'{name}.add.json')
+        if os.path.exists(add):
+            new = rez_text.xml_add(path, filled(load(add)))
+            say(f'{rel_out(path)}: {len(new)} strings added')
         twin = exact(files, f'rez/{name}.json')   # not locales/*/Assets/rez/ (other languages)
         if len(twin) == 1 and not os.path.exists(os.path.join(tr, 'rez_json', f'{name}.json')):
             path = restore(twin[0])

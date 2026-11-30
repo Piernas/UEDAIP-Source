@@ -35,6 +35,25 @@ def xml_apply(path, table):
     return len(done), sorted(set(table) - done)
 
 
+def xml_add(path, table):
+    """Append {id: text} entries that the file does not have yet (keys that a samase
+    plugin looks up, e.g. mtl.dll's ARMOR_TYPE_1). Returns the ids added."""
+    raw = open(path, 'rb').read()
+    bom = raw.startswith(b'\xef\xbb\xbf')
+    x = raw.decode('utf-8-sig')
+    nl = '\r\n' if x.count('\r\n') > x.count('\n') / 2 else '\n'
+    have = set(re.findall(r'<id>([^<]*)</id>', x))
+    new = [i for i in table if i not in have]
+    if not new:
+        return []
+    block = ''.join(f'\t<string>{nl}        <id>{i}</id>{nl}        <value>{_esc(table[i])}</value>{nl}    </string>{nl}'
+                    for i in new)
+    end = x.rindex('</strings>')
+    x = x[:end] + block + x[end:]
+    open(path, 'wb').write((b'\xef\xbb\xbf' if bom else b'') + x.encode('utf-8'))
+    return new
+
+
 def json_apply(path, table):
     raw = open(path, 'rb').read()
     bom = raw.startswith(b'\xef\xbb\xbf')
