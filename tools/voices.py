@@ -85,12 +85,17 @@ def main():
         sd = low.get('sd/' + k)
         base = low.get(k)
         same = any(x and root[x] == md5 for x in (sd, base))
+        how = 'identical' if same else None
         if not same and sd:
             d0, d1 = duration(data), duration(c.read(sd))
             # re-encoded copies match to the hundredth; short hero lines can match by chance
             # with a looser tolerance
             same = bool(d0 and d1 and abs(d0 - d1) <= 0.02)
-        result.append({'path': rel, 'class': 'original' if same else 'changed', 'localized': localized})
+            how = 'same duration' if same else None
+        e = {'path': rel, 'class': 'original' if same else 'changed', 'localized': localized}
+        if how:
+            e['match'] = how
+        result.append(e)
     counts = {}
     for r in result:
         counts[r['class']] = counts.get(r['class'], 0) + 1
