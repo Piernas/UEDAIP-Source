@@ -1,0 +1,40 @@
+</COMMENT Establishing Shot for Terran Level 1x>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR5010.webm>
+</SOUND interstitials\sounds\scHD_Interstitial_Terran_Swipe.wav>
+</TEXTBOX>
+CAMPAÑA DEL DUT: EL PUÑO DE HIERRO
+
+Desde los inicios del conflicto en el sector Koprulu, el consejo de gobierno del Directorio de la Unión Terrestre ha seguido de cerca los movimientos de las colonias terran rebeldes. 
+Tras observar la creciente infestación zerg y el avance de los protoss en varias de ellas, el consejo de gobierno ha decidido volver a hacerse con el control del sector antes de que el asunto se les vaya de las manos. 
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR5020.webm>
+</TEXTBOX>
+Al descubrir la existencia de una nueva Supermente zerg en el planeta Char, el DUT ha decidido enviar a su mejor almirante, Gerard DuGalle, para que capture a la criatura. 
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR5030.webm>
+</SOUND interstitials\sounds\scHD_Interstitials_Terran_Swipe2.wav>
+</TEXTBOX>
+Como capitán de la flota del DUT y subordinado de DuGalle, tu misión es adentrarte en el Dominio terran y derrocar a su dictador, el emperador Mengsk I.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEOAUTOPROCEED interstitials\TR5035.webm>
+</SOUND interstitials\sounds\scHD_Interstitial_Terran_Out.wav>
+</PAGE>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 8000>
+</BACKGROUND glue\palpbx\XProtosB.pcx>
+</FONTCOLOR glue\palpbx\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"PRIMER ATAQUE" 
+
+Aleksander, buque insignia del DUT, órbita alta de Braxis (fortificación periférica del Dominio)
+</PAGE>

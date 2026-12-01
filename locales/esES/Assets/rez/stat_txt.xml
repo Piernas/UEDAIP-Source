@@ -1,0 +1,6803 @@
+<strings>
+    <string>
+        <id>FIRST_UNIT_STRING</id>
+        <value>Soldado terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_1</id>
+        <value>Fantasma terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_2</id>
+        <value>Buitre terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_3</id>
+        <value>Goliat terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_4</id>
+        <value>Torreta de Goliat</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_5</id>
+        <value>Tanque de asedio terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_6</id>
+        <value>Torreta de tanque</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_7</id>
+        <value>VCE terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_8</id>
+        <value>Espectro terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_9</id>
+        <value>Nave científica terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_10</id>
+        <value>Soldado EMP del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_11</id>
+        <value>Nave de evacuación terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_12</id>
+        <value>Crucero de batalla terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_13</id>
+        <value>Mina araña</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_14</id>
+        <value>Misil nuclear</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_15</id>
+        <value>Civil terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_16</id>
+        <value>Phantom del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_17</id>
+        <value>Todesritter del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_18</id>
+        <value>Torreta de Todesritter</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_19</id>
+        <value>Escorpión del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_20</id>
+        <value>Jim Raynor</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_21</id>
+        <value>Skywing del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_22</id>
+        <value>Nave científica terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_23</id>
+        <value>Panzer del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_24</id>
+        <value>Torreta Schmalturm</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_25</id>
+        <value>Panzer del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_26</id>
+        <value>Torreta Schmalturm</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_27</id>
+        <value>Arcturus Mengsk</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_28</id>
+        <value>Hyperion</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_29</id>
+        <value>Crucero de batalla terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_30</id>
+        <value>Tanque de asedio terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_31</id>
+        <value>Torreta de tanque</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_32</id>
+        <value>Murciélago de fuego terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_33</id>
+        <value>Barrido de escáner</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_34</id>
+        <value>Médico del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_35</id>
+        <value>Larva zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_36</id>
+        <value>Huevo zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_37</id>
+        <value>Zergling zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_38</id>
+        <value>Hidralisco zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_39</id>
+        <value>Ultralisco zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_40</id>
+        <value>Cría zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_41</id>
+        <value>Zángano zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_42</id>
+        <value>Superamo zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_43</id>
+        <value>Mutalisco zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_44</id>
+        <value>Guardián zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_45</id>
+        <value>Reina zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_46</id>
+        <value>Corruptor zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_47</id>
+        <value>Hostigador zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_48</id>
+        <value>Torrasque</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_49</id>
+        <value>Matriarca</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_50</id>
+        <value>Terran infestado</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_51</id>
+        <value>Kerrigan infestada</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_52</id>
+        <value>El Plagas</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_53</id>
+        <value>Cazador asesino</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_54</id>
+        <value>El Devorador</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_55</id>
+        <value>Kukulza</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_56</id>
+        <value>Legionario de acero del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_57</id>
+        <value>Yggdrasill</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_58</id>
+        <value>Valkiria del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_59</id>
+        <value>Crisálida</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_60</id>
+        <value>Corsario protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_61</id>
+        <value>Templario tétrico protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_62</id>
+        <value>Devorador zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_63</id>
+        <value>Arconte tétrico protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_64</id>
+        <value>Sonda protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_65</id>
+        <value>Fanático protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_66</id>
+        <value>Dragón protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_67</id>
+        <value>Alto templario protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_68</id>
+        <value>Arconte protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_69</id>
+        <value>Lanzadera protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_70</id>
+        <value>Explorador protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_71</id>
+        <value>Árbitro protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_72</id>
+        <value>Portanaves protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_73</id>
+        <value>Interceptor protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_74</id>
+        <value>Renacido protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_75</id>
+        <value>Sombra de Ulrezaj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_76</id>
+        <value>Venganza de Ulrezaj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_77</id>
+        <value>Valhalla del DUT</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_78</id>
+        <value>Fénix</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_79</id>
+        <value>Alto templario protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_80</id>
+        <value>Puño de Ulrezaj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_81</id>
+        <value>Horror de Ulrezaj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_82</id>
+        <value>Ira de Ulrezaj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_83</id>
+        <value>Conceptor protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_84</id>
+        <value>Observador protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_85</id>
+        <value>Alfazaque protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_86</id>
+        <value>Árbitro protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_87</id>
+        <value>Mente de Ulrezaj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_88</id>
+        <value>Resurgido de Ulrezaj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_89</id>
+        <value>Rinadón</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_90</id>
+        <value>Bengalaas</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_91</id>
+        <value>Sin usar</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_92</id>
+        <value>Avispón protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_93</id>
+        <value>Escántido</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_94</id>
+        <value>Kakaru</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_95</id>
+        <value>Ragnasaurio</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_96</id>
+        <value>Ursadon</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_97</id>
+        <value>Huevo de merodeador zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_98</id>
+        <value>Nube de Ulrezaj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_99</id>
+        <value>Samir Duran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_100</id>
+        <value>Teniente Uvarov</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_101</id>
+        <value>Punto de visión</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_102</id>
+        <value>Mano de Ulrezaj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_103</id>
+        <value>Merodeador zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_104</id>
+        <value>Duran infestado</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_105</id>
+        <value>Campo disruptor</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_106</id>
+        <value>Centro de mando terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_107</id>
+        <value>Estación de telecomunicaciones</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_108</id>
+        <value>Silo nuclear terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_109</id>
+        <value>Depósito de suministros terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_110</id>
+        <value>Refinería terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_111</id>
+        <value>Barracón terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_112</id>
+        <value>Academia terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_113</id>
+        <value>Fábrica terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_114</id>
+        <value>Puerto estelar terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_115</id>
+        <value>Torre de control terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_116</id>
+        <value>Instalaciones científicas terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_117</id>
+        <value>Centro de operaciones secretas</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_118</id>
+        <value>Laboratorio de física terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_119</id>
+        <value>Edificio terran sin usar</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_120</id>
+        <value>Taller de maquinaria terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_121</id>
+        <value>Edificio terran sin usar</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_122</id>
+        <value>Bahía de ingeniería terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_123</id>
+        <value>Arsenal terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_124</id>
+        <value>Torreta de misiles terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_125</id>
+        <value>Búnker terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_126</id>
+        <value>Norad II</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_127</id>
+        <value>Cañón de iones</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_128</id>
+        <value>Cristal Uraj</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_129</id>
+        <value>Cristal Khalis</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_130</id>
+        <value>Centro de mando infestado</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_131</id>
+        <value>Criadero zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_132</id>
+        <value>Guarida zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_133</id>
+        <value>Colmena zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_134</id>
+        <value>Red nydus zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_135</id>
+        <value>Guarida del hidralisco zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_136</id>
+        <value>Túmulo del corruptor zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_137</id>
+        <value>Espiral mayor zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_138</id>
+        <value>Nido de la reina zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_139</id>
+        <value>Cámara de evolución zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_140</id>
+        <value>Caverna del ultralisco zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_141</id>
+        <value>Espiral zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_142</id>
+        <value>Reserva de reproducción zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_143</id>
+        <value>Colonia de biomateria zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_144</id>
+        <value>Colonia de esporas zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_145</id>
+        <value>Edificio zerg sin usar</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_146</id>
+        <value>Colonia hundida zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_147</id>
+        <value>Supermente zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_148</id>
+        <value>Supermente zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_149</id>
+        <value>Extractor zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_150</id>
+        <value>Dominador psiónico taar</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_151</id>
+        <value>Cerebrado zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_152</id>
+        <value>Cerebrado zerg Daggoth</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_153</id>
+        <value>Edificio zerg sin usar 5</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_154</id>
+        <value>Nexo protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_155</id>
+        <value>Instalación robótica protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_156</id>
+        <value>Pilón protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_157</id>
+        <value>Asimilador protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_158</id>
+        <value>Protoss sin usar</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_159</id>
+        <value>Observatorio protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_160</id>
+        <value>Acceso protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_161</id>
+        <value>Protoss sin usar</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_162</id>
+        <value>Cañon de fotones protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_163</id>
+        <value>Ciudadela de Adun protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_164</id>
+        <value>Núcleo cibernético protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_165</id>
+        <value>Archivos templarios protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_166</id>
+        <value>Forja protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_167</id>
+        <value>Puerto estelar protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_168</id>
+        <value>Célula de estasis</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_169</id>
+        <value>Baliza de flota protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_170</id>
+        <value>Tribunal del árbitro protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_171</id>
+        <value>Bahía de apoyo robótico protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_172</id>
+        <value>Batería de escudo protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_173</id>
+        <value>Formación de cristal Khaydarin</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_174</id>
+        <value>Templo protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_175</id>
+        <value>Templo Xel'Naga</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_176</id>
+        <value>Minerales</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_177</id>
+        <value>Minerales</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_178</id>
+        <value>Minerales</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_179</id>
+        <value>Cueva</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_180</id>
+        <value>Derrumbamiento</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_181</id>
+        <value>Cantina</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_182</id>
+        <value>Plataforma minera</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_183</id>
+        <value>Centro de mando independiente</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_184</id>
+        <value>Puerto estelar independiente</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_185</id>
+        <value>Portal de salto</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_186</id>
+        <value>Ruinas</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_187</id>
+        <value>Formación de cristal Khaydarin</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_188</id>
+        <value>Géiser de vespeno</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_189</id>
+        <value>Portal de distorsión</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_190</id>
+        <value>Disruptor psiónico</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_191</id>
+        <value>Señal zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_192</id>
+        <value>Señal terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_193</id>
+        <value>Señal protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_194</id>
+        <value>Baliza zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_195</id>
+        <value>Baliza terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_196</id>
+        <value>Baliza protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_197</id>
+        <value>Baliza-bandera zerg</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_198</id>
+        <value>Baliza-bandera terran</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_199</id>
+        <value>Baliza-bandera protoss</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_200</id>
+        <value>Generador de energía</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_201</id>
+        <value>Restos de la Supermente</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_202</id>
+        <value>Enjambre tétrico</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_203</id>
+        <value>Trampa de misiles</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_204</id>
+        <value>Escotilla en el suelo (SIN USAR)</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_205</id>
+        <value>Puerta corrediza superior izq.</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_206</id>
+        <value>Puerta corrediza superior dch.</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_207</id>
+        <value>Portilla izquierda</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_208</id>
+        <value>Portilla derecha</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_209</id>
+        <value>Cañón escondido en el suelo</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_210</id>
+        <value>Trampa de misiles en muro izq.</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_211</id>
+        <value>Trampa de lanzallamas en muro izq.</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_212</id>
+        <value>Trampa de misiles en muro dch.</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_213</id>
+        <value>Trampa de lanzallamas en muro dch.</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_214</id>
+        <value>Posición inicial</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_215</id>
+        <value>Bandera</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_216</id>
+        <value>Crisálida</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_217</id>
+        <value>Emisor psiónico</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_218</id>
+        <value>Disco de datos</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_219</id>
+        <value>Cristal Khaydarin</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_220</id>
+        <value>Trozo de mineral</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_221</id>
+        <value>Trozo de mineral</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_222</id>
+        <value>Orbe de vespeno</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_223</id>
+        <value>Orbe de vespeno</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_224</id>
+        <value>Bolsa de vespeno</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_225</id>
+        <value>Bolsa de vespeno</value>
+    </string>
+    <string>
+        <id>FIRST_UNIT_STRING_226</id>
+        <value>Tanque de vespeno</value>
+    </string>
+    <string>
+        <id>LAST_UNIT_STRING</id>
+        <value>Tanque de vespeno</value>
+    </string>
+    <string>
+        <id>STR_MARINE_GUN</id>
+        <value>Fusil gauss</value>
+    </string>
+    <string>
+        <id>STR_RAYNOR_MARINE_GUN</id>
+        <value>Fusil gauss</value>
+    </string>
+    <string>
+        <id>STR_GHOST_GUN</id>
+        <value>Fusil de francotirador C-10</value>
+    </string>
+    <string>
+        <id>STR_KERRIGAN_GHOST_GUN</id>
+        <value>Fusil láser Sitruc</value>
+    </string>
+    <string>
+        <id>STR_VULTURE_GRENADE</id>
+        <value>Granada de fragmentación</value>
+    </string>
+    <string>
+        <id>STR_RAYNOR_VULTURE_GRENADE</id>
+        <value>Láser "Venom"</value>
+    </string>
+    <string>
+        <id>STR_GOLIATH_GUN</id>
+        <value>Dobles cañones automáticos</value>
+    </string>
+    <string>
+        <id>STR_GOLIATH_MISSILE</id>
+        <value>Misiles antiaéreos averno</value>
+    </string>
+    <string>
+        <id>STR_SCHEZAR_GOLIATH_GUN</id>
+        <value>Ametralladoras Gatling</value>
+    </string>
+    <string>
+        <id>STR_SCHEZAR_GOLIATH_MISSILE</id>
+        <value>Misiles antiaéreos averno</value>
+    </string>
+    <string>
+        <id>STR_TANK_CANNON</id>
+        <value>Cañón arcolux</value>
+    </string>
+    <string>
+        <id>STR_DUKE_TANK_CANNON</id>
+        <value>Cañón arcolux</value>
+    </string>
+    <string>
+        <id>STR_SCV_GUN</id>
+        <value>Cortador de fusión</value>
+    </string>
+    <string>
+        <id>STR_SCV_WELD</id>
+        <value>Cortador de fusión</value>
+    </string>
+    <string>
+        <id>STR_WRAITH_MISSILE</id>
+        <value>Misiles géminis</value>
+    </string>
+    <string>
+        <id>STR_WRAITH_LASER</id>
+        <value>Láseres explosivos</value>
+    </string>
+    <string>
+        <id>STR_KAZANSKI_WRAITH_MISSILE</id>
+        <value>Cohetes HEAT</value>
+    </string>
+    <string>
+        <id>STR_KAZANSKI_WRAITH_LASER</id>
+        <value>Cohetes caronte</value>
+    </string>
+    <string>
+        <id>STR_CRUISER_GND</id>
+        <value>Batería de láser AT</value>
+    </string>
+    <string>
+        <id>STR_CRUISER_AIR</id>
+        <value>Batería de láser AA</value>
+    </string>
+    <string>
+        <id>STR_NORAD_CRUISER_GND</id>
+        <value>Batería de láser AT</value>
+    </string>
+    <string>
+        <id>STR_NORAD_CRUISER_AIR</id>
+        <value>Batería de láser AA</value>
+    </string>
+    <string>
+        <id>STR_HYPERION_CRUISER_GND</id>
+        <value>Batería de láser AT</value>
+    </string>
+    <string>
+        <id>STR_HYPERION_CRUISER_AIR</id>
+        <value>Batería de láser AA</value>
+    </string>
+    <string>
+        <id>STR_FIREBAT_FLAME</id>
+        <value>Lanzallamas</value>
+    </string>
+    <string>
+        <id>STR_MONTAG_FIREBAT_FLAME</id>
+        <value>Repetidor de choque</value>
+    </string>
+    <string>
+        <id>STR_SIEGE_CANNON</id>
+        <value>Cañón de impacto arcolux</value>
+    </string>
+    <string>
+        <id>STR_DUKE_SIEGE_CANNON</id>
+        <value>105mm KwK L/28</value>
+    </string>
+    <string>
+        <id>STR_TURRET_MISSILE</id>
+        <value>Misil trueno</value>
+    </string>
+    <string>
+        <id>STR_NUKE</id>
+        <value>Ataque nuclear</value>
+    </string>
+    <string>
+        <id>STR_EMP_SHOCKWAVE</id>
+        <value>Onda de choque EMP</value>
+    </string>
+    <string>
+        <id>STR_ZERGLING_MELEE</id>
+        <value>Garras</value>
+    </string>
+    <string>
+        <id>STR_D_O_ZERGLING_MELEE</id>
+        <value>Garras</value>
+    </string>
+    <string>
+        <id>STR_INFKERR_MELEE</id>
+        <value>Garras</value>
+    </string>
+    <string>
+        <id>STR_HYDRA_SPINE</id>
+        <value>Espinas aguja</value>
+    </string>
+    <string>
+        <id>STR_HUNTER_HYDRA_SPINE</id>
+        <value>Espinas aguja</value>
+    </string>
+    <string>
+        <id>STR_ULTRA_MELEE</id>
+        <value>Cuchillas káiser</value>
+    </string>
+    <string>
+        <id>STR_TORRASQUE_ULTRA_MELEE</id>
+        <value>Cuchillas káiser</value>
+    </string>
+    <string>
+        <id>STR_BROOD_SPORE</id>
+        <value>Esporas tóxicas</value>
+    </string>
+    <string>
+        <id>STR_DRONE_SPINE</id>
+        <value>Espinas</value>
+    </string>
+    <string>
+        <id>STR_MUTALISK_ACID</id>
+        <value>Pulverización con ácido</value>
+    </string>
+    <string>
+        <id>STR_KUKULZA_MUTALISK_ACID</id>
+        <value>Pulverización con ácido</value>
+    </string>
+    <string>
+        <id>STR_GUARDIAN_SPINE</id>
+        <value>Esporas con ácido</value>
+    </string>
+    <string>
+        <id>STR_KUKULZA_GUARDIAN_SPINE</id>
+        <value>Esporas con ácido</value>
+    </string>
+    <string>
+        <id>STR_QUEEN_SPORE</id>
+        <value>Guja dragón</value>
+    </string>
+    <string>
+        <id>STR_MATRIARCH_QUEEN_SPORE</id>
+        <value>Guja dragón</value>
+    </string>
+    <string>
+        <id>STR_DEFILER_ACID</id>
+        <value>Veneno</value>
+    </string>
+    <string>
+        <id>STR_U_O_DEFILER_ACID</id>
+        <value>Veneno</value>
+    </string>
+    <string>
+        <id>STR_AVENGER_SPINE</id>
+        <value>Suicidio</value>
+    </string>
+    <string>
+        <id>STR_SCOLONY_SPORE</id>
+        <value>Esporas rastreadoras</value>
+    </string>
+    <string>
+        <id>STR_LURKER_TENTACLE</id>
+        <value>Tentáculo subterráneo</value>
+    </string>
+    <string>
+        <id>STR_INFESTED_SAP</id>
+        <value>Suicidio</value>
+    </string>
+    <string>
+        <id>STR_PROBE_GUN</id>
+        <value>Haz de partículas</value>
+    </string>
+    <string>
+        <id>STR_ZEALOT_MELEE</id>
+        <value>Cuchillas psi</value>
+    </string>
+    <string>
+        <id>STR_FENIX_ZEALOT_MELEE</id>
+        <value>Cuchillas psi</value>
+    </string>
+    <string>
+        <id>STR_DTEMPLAR_MELEE</id>
+        <value>Cuchillas de distorsión</value>
+    </string>
+    <string>
+        <id>STR_ZERATUL_MELEE</id>
+        <value>Cuchillas de distorsión</value>
+    </string>
+    <string>
+        <id>STR_DRAGOON_CANNON</id>
+        <value>Disruptor de fase</value>
+    </string>
+    <string>
+        <id>STR_FENIX_DRAGOON_CANNON</id>
+        <value>Bomba de fase</value>
+    </string>
+    <string>
+        <id>STR_TEMPLAR_GUN</id>
+        <value>Asalto psi</value>
+    </string>
+    <string>
+        <id>STR_TASSADAR_TEMPLAR_GUN</id>
+        <value>Asalto psi</value>
+    </string>
+    <string>
+        <id>STR_ARCHON_PSI</id>
+        <value>Onda de choque psiónica</value>
+    </string>
+    <string>
+        <id>STR_TZ_ARCHON_PSI</id>
+        <value>Wunderwaffe</value>
+    </string>
+    <string>
+        <id>STR_SHUTTLE_GUN</id>
+        <value>Torpedos de antimateria</value>
+    </string>
+    <string>
+        <id>STR_SCOUT_GUN</id>
+        <value>Arma láser de fotones dual</value>
+    </string>
+    <string>
+        <id>STR_SCOUT_MISSILE</id>
+        <value>Misiles antimateria</value>
+    </string>
+    <string>
+        <id>STR_MOJO_SCOUT_GUN</id>
+        <value>Arma láser de fotones dual</value>
+    </string>
+    <string>
+        <id>STR_MOJO_SCOUT_MISSILE</id>
+        <value>Misiles antimateria</value>
+    </string>
+    <string>
+        <id>STR_ARBITER_CANNON</id>
+        <value>Cañón disruptor de fase</value>
+    </string>
+    <string>
+        <id>STR_DANIMOTH_ARBITER_CANNON</id>
+        <value>Cañón disruptor de fase</value>
+    </string>
+    <string>
+        <id>STR_FIGHTER_GUN</id>
+        <value>Cañón de pulsos</value>
+    </string>
+    <string>
+        <id>STR_PHOTON_GUN_GND</id>
+        <value>Cañones de fotones STS</value>
+    </string>
+    <string>
+        <id>STR_PHOTON_GUN_AIR</id>
+        <value>Cañón de fotones TA</value>
+    </string>
+    <string>
+        <id>STR_SCARAB</id>
+        <value>Alfazaque</value>
+    </string>
+    <string>
+        <id>STR_CARGO_MISSILE</id>
+        <value>Cañón repetidor</value>
+    </string>
+    <string>
+        <id>STR_GUNSHIP_GUN</id>
+        <value>Baterías de láseres</value>
+    </string>
+    <string>
+        <id>STR_GUNSHIP_MISSILE</id>
+        <value>Misiles atormentador</value>
+    </string>
+    <string>
+        <id>STR_GUNSHIP_BOMB</id>
+        <value>Descarga de neutrones</value>
+    </string>
+    <string>
+        <id>STR_RAIDER_GUN</id>
+        <value>Rifle de asaltante</value>
+    </string>
+    <string>
+        <id>STR_BIKER_GRENADE</id>
+        <value>Granadas Flechette</value>
+    </string>
+    <string>
+        <id>STR_TRAP_GUN</id>
+        <value>Dobles cañones automáticos</value>
+    </string>
+    <string>
+        <id>STR_TRAP_MISSILE</id>
+        <value>Misiles antiaéreos averno</value>
+    </string>
+    <string>
+        <id>STR_TRAP_FLAME</id>
+        <value>Lanzallamas</value>
+    </string>
+    <string>
+        <id>STR_NO_WEAPON</id>
+        <value>Nombre de arma sin definir</value>
+    </string>
+    <string>
+        <id>STR_STIMPACK_TECH</id>
+        <value>Paquetes de estimulantes</value>
+    </string>
+    <string>
+        <id>STR_MAGNAPULSE</id>
+        <value>Bloqueo</value>
+    </string>
+    <string>
+        <id>STR_EMP_TECH</id>
+        <value>Onda de choque EMP</value>
+    </string>
+    <string>
+        <id>STR_MINES_TECH</id>
+        <value>Minas araña</value>
+    </string>
+    <string>
+        <id>STR_SCANNER_TECH</id>
+        <value>Barrido de escáner</value>
+    </string>
+    <string>
+        <id>STR_SIEGE_TECH</id>
+        <value>Tanque en modo asedio</value>
+    </string>
+    <string>
+        <id>STR_DEFMATRIX_TECH</id>
+        <value>Matriz defensiva</value>
+    </string>
+    <string>
+        <id>STR_IRRADIATE_TECH</id>
+        <value>Irradiar</value>
+    </string>
+    <string>
+        <id>STR_YAMATO_GUN</id>
+        <value>Cañón yamato</value>
+    </string>
+    <string>
+        <id>STR_SHIP_CLOAK_TECH</id>
+        <value>Campo de invisibilidad</value>
+    </string>
+    <string>
+        <id>STR_MAN_CLOAK_TECH</id>
+        <value>Invisibilidad personal</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_STIM</id>
+        <value>tInvestigar tecnología para paquetes de estimulantes
+(habilidad del soldado y del murciélago de fuego)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_MAGNA</id>
+        <value>bInvestigar bloqueo
+(habilidad del fantasma)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_EMP</id>
+        <value>eInvestigar onda de choque EMP
+(habilidad de la nave científica)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_MINES</id>
+        <value>mInvestigar minas araña
+(habilidad del buitre y del escorpión)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_SIEGE</id>
+        <value>sInvestigar tecnología del modo asedio
+(habilidad del tanque de asedio)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_DEFMTX</id>
+        <value>mInvestigar matriz defensiva
+(habilidad de la nave científica)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_IRRADIATE</id>
+        <value>iInvestigar irradiar
+(habilidad de la nave científica)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_YAMATO</id>
+        <value>yInvestigar cañón yamato
+(habilidad del crucero de batalla)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_SHIP_CLOAK</id>
+        <value>cInvestigar campo de invisibilidad
+(habilidad del espectro)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_MAN_CLOAK</id>
+        <value>iInvestigar invisibilidad personal
+(habilidad del francotirador)</value>
+    </string>
+    <string>
+        <id>STR_USESTIM</id>
+        <value>uUsar paquetes de estimulantes
+Reduce a la mitad el tiempo de recarga del ataque y aumenta un 50 % la velocidad de movimiento durante 296 fotogramas</value>
+    </string>
+    <string>
+        <id>STR_USEMAGNA</id>
+        <value>bBloquear
+Inmoviliza a la unidad mecánica objetivo durante 408 fotogramas. Daña sus piezas mecánicas e inflige 20 de daño a la salud mientras dura el efecto</value>
+    </string>
+    <string>
+        <id>STR_USEMINES</id>
+        <value>iUsar minas araña</value>
+    </string>
+    <string>
+        <id>STR_SCANNERSWEEP</id>
+        <value>sBarrido de escáner (detector)
+Revela la zona objetivo durante unos segundos</value>
+    </string>
+    <string>
+        <id>STR_SIEGE_MODE</id>
+        <value>oModo asedio</value>
+    </string>
+    <string>
+        <id>STR_TANK_MODE</id>
+        <value>oModo tanque</value>
+    </string>
+    <string>
+        <id>STR_DEFMTX</id>
+        <value>dActivar matriz defensiva
+Protege a la unidad objetivo de 250 de daño durante 1344 fotogramas</value>
+    </string>
+    <string>
+        <id>STR_USEEMP</id>
+        <value>eActivar onda de choque EMP
+Elimina los escudos y la energía de las unidades en una zona alrededor de la detonación</value>
+    </string>
+    <string>
+        <id>STR_IRRADIATE</id>
+        <value>iIrradiar
+Inflige 250 de daño durante 600 fotogramas a las unidades biológicas en una zona alrededor del objetivo</value>
+    </string>
+    <string>
+        <id>STR_YAMATO</id>
+        <value>yCañón yamato
+Inflige 260 + 130 de daño explosivo en una zona muy pequeña alrededor de una unidad</value>
+    </string>
+    <string>
+        <id>STR_CLOAK</id>
+        <value>cActivar invisibilidad</value>
+    </string>
+    <string>
+        <id>STR_DECLOAK</id>
+        <value>dDesactivar invisibilidad</value>
+    </string>
+    <string>
+        <id>STR_STIM_REQ</id>
+        <value>Paquete de estimulantes:
+Investigar en la academia</value>
+    </string>
+    <string>
+        <id>STR_MAGNA_REQ</id>
+        <value>Bloqueo:
+Investigar en el centro de operaciones secretas</value>
+    </string>
+    <string>
+        <id>STR_MINE_REQ</id>
+        <value>Minas araña:
+Investigar en el taller de maquinaria</value>
+    </string>
+    <string>
+        <id>STR_SIEGE_REQ</id>
+        <value>Modo asedio:
+Investigar en el taller de maquinaria</value>
+    </string>
+    <string>
+        <id>STR_DEFMTX_REQ</id>
+        <value>Matriz defensiva:
+Investigar en las instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_EMP_REQ</id>
+        <value>Onda de choque EMP:
+Investigar en las instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_IRRADIATE_REQ</id>
+        <value>Irradiar:
+Investigar en las instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_YAMATO_REQ</id>
+        <value>Cañón yamato:
+Investigar en el laboratorio de física</value>
+    </string>
+    <string>
+        <id>STR_SHIP_CLOAK_REQ</id>
+        <value>Campo de invisibilidad:
+Investigar en la torre de control</value>
+    </string>
+    <string>
+        <id>STR_MAN_CLOAK_REQ</id>
+        <value>Invisibilidad personal:
+Investigar en el centro de operaciones secretas</value>
+    </string>
+    <string>
+        <id>STR_BURROW_TECH</id>
+        <value>Enterrándose</value>
+    </string>
+    <string>
+        <id>STR_INFEST_TECH</id>
+        <value>Infestación</value>
+    </string>
+    <string>
+        <id>STR_BROODLING_TECH</id>
+        <value>Engendrar cría</value>
+    </string>
+    <string>
+        <id>STR_PLAGUE_TECH</id>
+        <value>Enjambre tétrico</value>
+    </string>
+    <string>
+        <id>STR_PARASITE_TECH</id>
+        <value>Parásito</value>
+    </string>
+    <string>
+        <id>STR_BLOODBOIL_TECH</id>
+        <value>Plaga</value>
+    </string>
+    <string>
+        <id>STR_CONSUME_TECH</id>
+        <value>Consumir</value>
+    </string>
+    <string>
+        <id>STR_ENSNARE_TECH</id>
+        <value>Atrapar</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_BURROW</id>
+        <value>eEvolucionar enterrarse
+(habilidad de unidades terrestres)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_INFEST</id>
+        <value>iEvolucionar infestación
+(habilidad de la reina)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_INFBROOD</id>
+        <value>cEvolucionar engendrar cría
+(habilidad de la reina)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_PLAGUE</id>
+        <value>jEvolucionar enjambre tétrico
+(habilidad del corruptor)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_PARASITE</id>
+        <value>rEvolucionar parásito
+(habilidad de la reina)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_BLOODBOIL</id>
+        <value>pEvolucionar plaga
+(habilidad del corruptor)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_ENSNARE</id>
+        <value>aEvolucionar atrapar
+(habilidad de la reina)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_CONSUME</id>
+        <value>cEvolucionar consumir
+(habilidad del corruptor)</value>
+    </string>
+    <string>
+        <id>STR_BURROW</id>
+        <value>eEnterrarse</value>
+    </string>
+    <string>
+        <id>STR_DEBURROW</id>
+        <value>dDesenterrarse</value>
+    </string>
+    <string>
+        <id>STR_INFEST</id>
+        <value>fInfestar un centro de mando terran</value>
+    </string>
+    <string>
+        <id>STR_INFBROOD</id>
+        <value>iEngendrar crías
+Mata al instante a la unidad biológica o mecánica objetivo para engendrar dos crías</value>
+    </string>
+    <string>
+        <id>STR_PLAGUE</id>
+        <value>jEnjambre tétrico
+Crea una zona de niebla impenetrable contra la que no pueden atacar las unidades a distancia</value>
+    </string>
+    <string>
+        <id>STR_PARASITE</id>
+        <value>sParásito
+La unidad objetivo comparte su visión con tu prole</value>
+    </string>
+    <string>
+        <id>STR_BLOODBOIL</id>
+        <value>PPlaga
+Degenera 295 de salud durante 600 fotogramas a las unidades infestadas en una zona</value>
+    </string>
+    <string>
+        <id>STR_CONSUME</id>
+        <value>cConsumir
+Sacrifica una unidad zerg para obtener 50 de energía</value>
+    </string>
+    <string>
+        <id>STR_KERRIGAN_CONSUME</id>
+        <value>nConsumir
+Sacrifica una unidad zerg para obtener 50 de energía</value>
+    </string>
+    <string>
+        <id>STR_ENSNARE</id>
+        <value>xAtrapar
+Cubre de una sustancia pegajosa a las unidades de una zona, lo que reduce un 50 % su velocidad de movimiento y aumenta un 25 % sus tiempos de recarga
+(redondeado hacia abajo; dura 600 fotogramas)</value>
+    </string>
+    <string>
+        <id>STR_BURROW_REQ</id>
+        <value>Enterrarse:
+Evolucionar en el criadero</value>
+    </string>
+    <string>
+        <id>STR_INFEST_REQ</id>
+        <value>Infestar:
+Evolucionar el en nido de la reina</value>
+    </string>
+    <string>
+        <id>STR_INFBROOD_REQ</id>
+        <value>Engendrar crías:
+Evolucionar en el nido de la reina
+No se puede usar si controlas más de 64 crías</value>
+    </string>
+    <string>
+        <id>STR_PLAGUE_REQ</id>
+        <value>Enjambre tétrico:
+Evolucionar en el túmulo del corruptor</value>
+    </string>
+    <string>
+        <id>STR_PARASITE_REQ</id>
+        <value>Parásito:
+Evolucionar en el nido de la reina</value>
+    </string>
+    <string>
+        <id>STR_BLOODBOIL_REQ</id>
+        <value>Plaga:
+Evolucionar en el túmulo del corruptor</value>
+    </string>
+    <string>
+        <id>STR_CONSUME_REQ</id>
+        <value>Consumir:
+Evolucionar en el túmulo del corruptor</value>
+    </string>
+    <string>
+        <id>STR_ENSNARE_REQ</id>
+        <value>Atrapar:
+Evolucionar en el nido de la reina</value>
+    </string>
+    <string>
+        <id>STR_PSISTORM_TECH</id>
+        <value>Tormenta psiónica</value>
+    </string>
+    <string>
+        <id>STR_HALLUCINATION_TECH</id>
+        <value>Alucinación</value>
+    </string>
+    <string>
+        <id>STR_RECALL_TECH</id>
+        <value>Llamada</value>
+    </string>
+    <string>
+        <id>STR_STASIS_TECH</id>
+        <value>Campo de estasis</value>
+    </string>
+    <string>
+        <id>STR_ARCHON_TECH</id>
+        <value>Invocar arconte</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_PSISTORM</id>
+        <value>pDesarrollar tormenta psiónica
+(habilidad del templario)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_HALLUCINATION</id>
+        <value>lDesarrollar alucinación
+(habilidad del templario)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_RECALL</id>
+        <value>dDesarrollar llamada
+(habilidad del árbitro)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_STASIS</id>
+        <value>sDesarrollar campo de estasis
+(habilidad del árbitro)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_SUMMON_ARCHON</id>
+        <value>aDesarrollar invocar arconte
+(habilidad del templario)</value>
+    </string>
+    <string>
+        <id>STR_PSISTORM</id>
+        <value>oTormenta psiónica
+Inflige hasta 135 de daño de área a lo largo del tiempo
+(9 cada 7 fotogramas; dura 120 fotogramas)</value>
+    </string>
+    <string>
+        <id>STR_HALLUCINATION</id>
+        <value>lAlucinación
+Crea dos alucinaciones frágiles de la unidad objetivo</value>
+    </string>
+    <string>
+        <id>STR_RECALL</id>
+        <value>lLlamada
+Tras un breve retraso, trae junto al lanzador a las unidades de una zona</value>
+    </string>
+    <string>
+        <id>STR_STASIS</id>
+        <value>sCampo de estasis
+Tras un breve retraso, congela en el tiempo a las unidades de una zona;
+dura 1056 fotogramas</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_ARCHON</id>
+        <value>aInvocar arconte</value>
+    </string>
+    <string>
+        <id>STR_PSISTORM_REQ</id>
+        <value>Tormenta psiónica:
+Desarrollar en los archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_HALLUC_REQ</id>
+        <value>Alucinación:
+Desarrollar en los archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_RECALL_REQ</id>
+        <value>Llamada:
+Desarrollar en el tribunal del árbitro</value>
+    </string>
+    <string>
+        <id>STR_STASIS_REQ</id>
+        <value>Campo de estasis:
+Desarrollar en el tribunal del árbitro</value>
+    </string>
+    <string>
+        <id>STR_ARCHON0_REQ</id>
+        <value>Invocar arconte:
+Investigar en los archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_ARCHON1_REQ</id>
+        <value>Invocar arconte:
+Selecciona 2 o más templarios</value>
+    </string>
+    <string>
+        <id>STR_T_ARMOR</id>
+        <value>Armadura de infantería terran</value>
+    </string>
+    <string>
+        <id>STR_T_VEHICLE_PLATING</id>
+        <value>Chapado de vehículos terran</value>
+    </string>
+    <string>
+        <id>STR_T_SHIP_PLATING</id>
+        <value>Chapado de naves terran</value>
+    </string>
+    <string>
+        <id>STR_Z_CARAPACE</id>
+        <value>Caparazón zerg</value>
+    </string>
+    <string>
+        <id>STR_Z_PLATING</id>
+        <value>Caparazón de las unidades voladoras zerg</value>
+    </string>
+    <string>
+        <id>STR_P_ARMOR</id>
+        <value>Blindaje protoss</value>
+    </string>
+    <string>
+        <id>STR_P_PLATING</id>
+        <value>Chapado protoss</value>
+    </string>
+    <string>
+        <id>STR_T_MAN_GUNS</id>
+        <value>Armamento de infantería terran</value>
+    </string>
+    <string>
+        <id>STR_T_VEHICLE_GUNS</id>
+        <value>Armamento de vehículos terran</value>
+    </string>
+    <string>
+        <id>STR_T_SHIP_GUNS</id>
+        <value>Armamento de naves terran</value>
+    </string>
+    <string>
+        <id>STR_Z_MELEE_ATTACKS</id>
+        <value>Ataque cuerpo a cuerpo zerg</value>
+    </string>
+    <string>
+        <id>STR_Z_MISSILE_ATTACKS</id>
+        <value>Ataque a distancia zerg</value>
+    </string>
+    <string>
+        <id>STR_Z_FLYER_ATTACKS</id>
+        <value>Ataque de las unidades voladoras zerg</value>
+    </string>
+    <string>
+        <id>STR_P_GND_WEAPONS</id>
+        <value>Armas terrestres protoss</value>
+    </string>
+    <string>
+        <id>STR_P_AIR_WEAPONS</id>
+        <value>Armas aéreas protoss</value>
+    </string>
+    <string>
+        <id>STR_P_SHIELDS</id>
+        <value>Escudos de plasma</value>
+    </string>
+    <string>
+        <id>STR_MARINE_GUN_RANGE</id>
+        <value>Proyectiles U-238</value>
+    </string>
+    <string>
+        <id>STR_VULTURE_SPEED</id>
+        <value>Propulsores de iones</value>
+    </string>
+    <string>
+        <id>STR_WRAITH_WEAPON</id>
+        <value>Catalizador dragón</value>
+    </string>
+    <string>
+        <id>STR_VESSEL_ENERGY</id>
+        <value>Reactor titán</value>
+    </string>
+    <string>
+        <id>STR_GHOST_SIGHT</id>
+        <value>Implantes oculares</value>
+    </string>
+    <string>
+        <id>STR_GHOST_ENERGY</id>
+        <value>Reactor Moebius</value>
+    </string>
+    <string>
+        <id>STR_WRAITH_ENERGY</id>
+        <value>Reactor apolo</value>
+    </string>
+    <string>
+        <id>STR_CRUISER_ENERGY</id>
+        <value>Reactor colossus</value>
+    </string>
+    <string>
+        <id>STR_OVERLORD_TRANSPORT</id>
+        <value>Bolsas ventrales</value>
+    </string>
+    <string>
+        <id>STR_OVERLORD_SIGHT</id>
+        <value>Antenas</value>
+    </string>
+    <string>
+        <id>STR_OVERLORD_SPEED</id>
+        <value>Caparazón neumatizado</value>
+    </string>
+    <string>
+        <id>STR_ZERGLING_SPEED</id>
+        <value>Optimización metabólica</value>
+    </string>
+    <string>
+        <id>STR_ZERGLING_ATTACK_SPEED</id>
+        <value>Glándulas suprarrenales</value>
+    </string>
+    <string>
+        <id>STR_HYDRALISK_SPEED</id>
+        <value>Aumento muscular</value>
+    </string>
+    <string>
+        <id>STR_HYDRALISK_ATTACK_RANGE</id>
+        <value>Espinas estriadas</value>
+    </string>
+    <string>
+        <id>STR_QUEEN_ENERGY</id>
+        <value>Meiosis de gametos</value>
+    </string>
+    <string>
+        <id>STR_DEFILER_ENERGY</id>
+        <value>Nodo metasináptico</value>
+    </string>
+    <string>
+        <id>STR_DRAGOON_ATTACK_RANGE</id>
+        <value>Carga de singularidad</value>
+    </string>
+    <string>
+        <id>STR_ZEALOT_SPEED</id>
+        <value>Mejora de piernas</value>
+    </string>
+    <string>
+        <id>STR_SCARAB_DAMAGE</id>
+        <value>Daño de alfazaques, sondas y avispones</value>
+    </string>
+    <string>
+        <id>STR_REAVER_CAPACITY</id>
+        <value>Capacidad del conceptor</value>
+    </string>
+    <string>
+        <id>STR_SHUTTLE_SPEED</id>
+        <value>Impulsión gravitacional</value>
+    </string>
+    <string>
+        <id>STR_OBSERVER_SIGHT</id>
+        <value>Equipo detector</value>
+    </string>
+    <string>
+        <id>STR_OBSERVER_SPEED</id>
+        <value>Aceleradores gravitacionales</value>
+    </string>
+    <string>
+        <id>STR_TEMPLAR_ENERGY</id>
+        <value>Amuleto Khaydarin</value>
+    </string>
+    <string>
+        <id>STR_SCOUT_SIGHT</id>
+        <value>Sensores apicales</value>
+    </string>
+    <string>
+        <id>STR_SCOUT_SPEED</id>
+        <value>Propulsores gravitacionales</value>
+    </string>
+    <string>
+        <id>STR_CARRIER_CAPACITY</id>
+        <value>Capacidad del portanaves</value>
+    </string>
+    <string>
+        <id>STR_ARBITER_ENERGY</id>
+        <value>Núcleo Khaydarin</value>
+    </string>
+    <string>
+        <id>STR_UP_T_ARMOR</id>
+        <value>dMejorar armadura de infantería</value>
+    </string>
+    <string>
+        <id>STR_UP_T_VEHICLE_PLATING</id>
+        <value>pMejorar chapado de vehículos</value>
+    </string>
+    <string>
+        <id>STR_UP_T_SHIP_PLATING</id>
+        <value>vMejorar chapado de naves</value>
+    </string>
+    <string>
+        <id>STR_UP_Z_CARAPACE</id>
+        <value>cEvolucionar caparazón</value>
+    </string>
+    <string>
+        <id>STR_UP_Z_PLATING</id>
+        <value>cEvolucionar caparazón y regeneración de las unidades voladoras</value>
+    </string>
+    <string>
+        <id>STR_UP_P_ARMOR</id>
+        <value>bMejorar blindaje de unidades terrestres</value>
+    </string>
+    <string>
+        <id>STR_UP_P_PLATING</id>
+        <value>bMejorar blindaje</value>
+    </string>
+    <string>
+        <id>STR_UP_T_MAN_GUNS</id>
+        <value>aMejorar armamento de infantería</value>
+    </string>
+    <string>
+        <id>STR_UP_T_VEHICLE_GUNS</id>
+        <value>aMejorar armamento de vehículos</value>
+    </string>
+    <string>
+        <id>STR_UP_T_SHIP_GUNS</id>
+        <value>nMejorar armamento de naves</value>
+    </string>
+    <string>
+        <id>STR_UP_Z_MELEE_ATTACKS</id>
+        <value>qMejorar ataque cuerpo a cuerpo</value>
+    </string>
+    <string>
+        <id>STR_UP_Z_MISSILE_ATTACKS</id>
+        <value>tMejorar ataque a distancia</value>
+    </string>
+    <string>
+        <id>STR_UP_Z_FLYER_ATTACKS</id>
+        <value>tMejorar ataque de las unidades voladoras</value>
+    </string>
+    <string>
+        <id>STR_UP_P_GND_WEAPONS</id>
+        <value>aMejorar armas terrestres</value>
+    </string>
+    <string>
+        <id>STR_UP_P_AIR_WEAPONS</id>
+        <value>aMejorar armas aéreas</value>
+    </string>
+    <string>
+        <id>STR_UP_P_SHIELDS</id>
+        <value>eMejorar escudos de plasma</value>
+    </string>
+    <string>
+        <id>STR_UP_MARINE_GUN_RANGE</id>
+        <value>uInvestigar proyectiles U-238
+(aumenta el alcance del ataque de los soldados)</value>
+    </string>
+    <string>
+        <id>STR_UP_VULTURE_SPEED</id>
+        <value>iInvestigar propulsores de iones
+(mayor velocidad de movimiento del buitre y del escorpión)</value>
+    </string>
+    <string>
+        <id>STR_UP_WRAITH_WEAPON</id>
+        <value>dInvestigar catalizador dragón
+(aumenta en +130 el daño del cañón yamato)</value>
+    </string>
+    <string>
+        <id>STR_UP_VESSEL_ENERGY</id>
+        <value>tInvestigar reactor titán
+(+50 de energía para la nave científica)</value>
+    </string>
+    <string>
+        <id>STR_UP_GHOST_SIGHT</id>
+        <value>oInvestigar implantes oculares
+(aumenta el rango de visión y el alcance de ataque del francotirador, y el daño explosivo de la munición del fantasma)</value>
+    </string>
+    <string>
+        <id>STR_UP_GHOST_ENERGY</id>
+        <value>mInvestigar reactor moebius
+(+50 a la energía al fantasma)</value>
+    </string>
+    <string>
+        <id>STR_UP_WRAITH_ENERGY</id>
+        <value>aInvestigar reactor apolo
+(+50 a la energía del espectro)</value>
+    </string>
+    <string>
+        <id>STR_UP_CRUISER_ENERGY</id>
+        <value>cInvestigar reactor Colossus
+(+50 a la energía del crucero de batalla)</value>
+    </string>
+    <string>
+        <id>STR_UP_OVERLORD_TRANSPORT</id>
+        <value>vEvolucionar bolsas ventrales
+(capacidad de transporte para el superamo)</value>
+    </string>
+    <string>
+        <id>STR_UP_OVERLORD_SIGHT</id>
+        <value>aEvolucionar antenas
+(aumenta el rango de visión del superamo)</value>
+    </string>
+    <string>
+        <id>STR_UP_OVERLORD_SPEED</id>
+        <value>nEvolucionar caparazón neumatizado
+(aumenta el movimiento del superamo)</value>
+    </string>
+    <string>
+        <id>STR_UP_ZERGLING_SPEED</id>
+        <value>mDesarrollar optimización metabólica
+(mayor velocidad de movimiento del zergling)</value>
+    </string>
+    <string>
+        <id>STR_UP_ZERGLING_ATTACK_SPEED</id>
+        <value>aEvolucionar glándulas suprarrenales
+(mayor velocidad de ataque del zergling)</value>
+    </string>
+    <string>
+        <id>STR_UP_HYDRALISK_SPEED</id>
+        <value>uEvolucionar aumento muscular
+(mayor velocidad de movimiento del hidralisco)</value>
+    </string>
+    <string>
+        <id>STR_UP_HYDRALISK_ATTACK_RANGE</id>
+        <value>pEvolucionar púas estriadas
+(aumenta el alcance del ataque del hidralisco)</value>
+    </string>
+    <string>
+        <id>STR_UP_QUEEN_ENERGY</id>
+        <value>gDesarrollar meiosis de gametos
+(aumenta la capacidad y la regeneración de energía de la reina)</value>
+    </string>
+    <string>
+        <id>STR_UP_DEFILER_ENERGY</id>
+        <value>mEvolucionar nodo metasináptico
+(aumenta la capacidad de energía del corruptor)</value>
+    </string>
+    <string>
+        <id>STR_UP_DRAGOON_ATTACK_RANGE</id>
+        <value>sDesarrollar carga de singularidad
+(aumenta el alcance del ataque del dragón y la velocidad de ataque del renacido)</value>
+    </string>
+    <string>
+        <id>STR_UP_ZEALOT_SPEED</id>
+        <value>pDesarrollar mejora de piernas
+(mayor velocidad de movimiento del fanático)</value>
+    </string>
+    <string>
+        <id>STR_UP_SCARAB_DAMAGE</id>
+        <value>sMejorar el daño de las unidades robóticas
+(aumenta el daño de las sondas, los avispones y los conceptores)</value>
+    </string>
+    <string>
+        <id>STR_UP_REAVER_CAPACITY</id>
+        <value>cAumentar capacidad del conceptor
+(+5 al máximo de alfazaques)</value>
+    </string>
+    <string>
+        <id>STR_UP_SHUTTLE_SPEED</id>
+        <value>gDesarrollar impulsión gravitacional
+(mayor velocidad de movimiento de las lanzaderas)</value>
+    </string>
+    <string>
+        <id>STR_UP_OBSERVER_SIGHT</id>
+        <value>eDesarrollar equipo de detección
+(aumenta el rango de visión del observador)</value>
+    </string>
+    <string>
+        <id>STR_UP_OBSERVER_SPEED</id>
+        <value>gDesarrollar acelerador gravitacional
+(mayor velocidad de movimiento del observador)</value>
+    </string>
+    <string>
+        <id>STR_UP_TEMPLAR_ENERGY</id>
+        <value>kDesarrollar amuleto Khaydarin
+(+50 a la energía del templario, +3 al daño del templario)</value>
+    </string>
+    <string>
+        <id>STR_UP_SCOUT_SIGHT</id>
+        <value>aDesarrollar sensores apicales
+(aumenta el rango de visión y la velocidad de ataque del explorador)</value>
+    </string>
+    <string>
+        <id>STR_UP_SCOUT_SPEED</id>
+        <value>gDesarrollar propulsores gravitacionales
+(mayor velocidad de movimiento del explorador)</value>
+    </string>
+    <string>
+        <id>STR_UP_CARRIER_CAPACITY</id>
+        <value>tAumentar capacidad del portanaves
+(+4 al máximo de interceptores)</value>
+    </string>
+    <string>
+        <id>STR_UP_ARBITER_ENERGY</id>
+        <value>kDesarrollar núcleo Khaydarin
+(+50 a la energía del árbitro, +1 al daño del árbitro)</value>
+    </string>
+    <string>
+        <id>STR_UP_TARMOR_REQ</id>
+        <value>Armadura de infantería nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_TARMOR_REQ_1</id>
+        <value>Armadura de infantería nivel 2:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TARMOR_REQ_2</id>
+        <value>Armadura de infantería nivel 3:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TMANGUNS_REQ</id>
+        <value>Armamento de infantería nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_TMANGUNS_REQ_1</id>
+        <value>Armamento de infantería nivel 2:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TMANGUNS_REQ_2</id>
+        <value>Armamento de infantería nivel 3:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TVEHICLEGUNS_REQ</id>
+        <value>Armamento de vehículos nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_TVEHICLEGUNS_REQ_1</id>
+        <value>Armamento de vehículos nivel 2:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TVEHICLEGUNS_REQ_2</id>
+        <value>Armamento de vehículos nivel 3:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TVEHICLEPLATING_REQ</id>
+        <value>Chapado de vehículos nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_TVEHICLEPLATING_REQ_1</id>
+        <value>Chapado de vehículos nivel 2:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TVEHICLEPLATING_REQ_2</id>
+        <value>Chapado de vehículos nivel 3:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TSHIPGUNS_REQ</id>
+        <value>Armamento de naves nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_TSHIPGUNS_REQ_1</id>
+        <value>Armamento de naves nivel 2:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TSHIPGUNS_REQ_2</id>
+        <value>Armamento de naves nivel 3:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TSHIPPLATING_REQ</id>
+        <value>Chapado de nave nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_TSHIPPLATING_REQ_1</id>
+        <value>Chapado de nave nivel 2:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_TSHIPPLATING_REQ_2</id>
+        <value>Chapado de nave nivel 3:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_UP_ZMELEE_REQ</id>
+        <value>Ataque cuerpo a cuerpo nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_ZMELEE_REQ_1</id>
+        <value>Ataque cuerpo a cuerpo nivel 2:
+Requiere guarida</value>
+    </string>
+    <string>
+        <id>STR_UP_ZMELEE_REQ_2</id>
+        <value>Ataque cuerpo a cuerpo nivel 3:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_UP_ZMISSILE_REQ</id>
+        <value>Ataque a distancia nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_ZMISSILE_REQ_1</id>
+        <value>Ataque a distancia nivel 2:
+Requiere guarida</value>
+    </string>
+    <string>
+        <id>STR_UP_ZMISSILE_REQ_2</id>
+        <value>Ataque a distancia nivel 3:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_UP_ZARMOR_REQ</id>
+        <value>Caparazón nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_ZARMOR_REQ_1</id>
+        <value>Caparazón nivel 2:
+Requiere guarida</value>
+    </string>
+    <string>
+        <id>STR_UP_ZARMOR_REQ_2</id>
+        <value>Caparazón nivel 3:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_UP_ZFLYERATTACKS_REQ</id>
+        <value>Ataque de las unidades voladoras nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_ZFLYERATTACKS_REQ_1</id>
+        <value>Ataque de unidades voladoras nivel 2:
+Requiere guarida</value>
+    </string>
+    <string>
+        <id>STR_UP_ZFLYERATTACKS_REQ_2</id>
+        <value>Ataque de unidades voladoras nivel 3:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_UP_ZCARAPACE_REQ</id>
+        <value>Caparazón de las unidades voladoras nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_ZCARAPACE_REQ_1</id>
+        <value>Caparazón de unidades voladoras nivel 2:
+Requiere guarida</value>
+    </string>
+    <string>
+        <id>STR_UP_ZCARAPACE_REQ_2</id>
+        <value>Caparazón de unidades voladoras nivel 3:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_UP_ZERGLINGATTACKSPEED_REQ</id>
+        <value>Glándulas suprarrenales:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_UP_PGNDWEAPONS_REQ</id>
+        <value>Armas terrestres nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_PGNDWEAPONS_REQ_1</id>
+        <value>Armas terrestres nivel 2:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_UP_PGNDWEAPONS_REQ_2</id>
+        <value>Armas terrestres nivel 3:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_UP_PAIRWEAPONS_REQ</id>
+        <value>Armas aéreas nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_PAIRWEAPONS_REQ_1</id>
+        <value>Armas aéreas nivel 2:
+Requiere baliza de flota</value>
+    </string>
+    <string>
+        <id>STR_UP_PAIRWEAPONS_REQ_2</id>
+        <value>Armas aéreas nivel 3:
+Requiere baliza de flota</value>
+    </string>
+    <string>
+        <id>STR_UP_PGNDARMOR_REQ</id>
+        <value>Blindaje terrestre nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_PGNDARMOR_REQ_1</id>
+        <value>Armadura terrestre nivel 2:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_UP_PGNDARMOR_REQ_2</id>
+        <value>Armadura terrestre nivel 3:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_UP_PAIRARMOR_REQ</id>
+        <value>Blindaje nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_PAIRARMOR_REQ_1</id>
+        <value>Blindaje nivel 2:
+Requiere baliza de flota</value>
+    </string>
+    <string>
+        <id>STR_UP_PAIRARMOR_REQ_2</id>
+        <value>Blindaje nivel 3:
+Requiere baliza de flota</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ</id>
+        <value>Escudos nivel 1:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_1</id>
+        <value>Escudos nivel 2:
+Requiere núcleo cibernético o arsenal</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_2</id>
+        <value>Escudos nivel 3:
+Requiere núcleo cibernético o arsenal</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_3</id>
+        <value>Recluta</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_4</id>
+        <value>Soldado raso</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_5</id>
+        <value>Soldado de Primera</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_6</id>
+        <value>Cabo</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_7</id>
+        <value>Especialista</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_8</id>
+        <value>Sargento</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_9</id>
+        <value>Sargento Primero</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_10</id>
+        <value>Sargento Maestro</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_11</id>
+        <value>Oficial Técnico</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_12</id>
+        <value>Capitán</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_13</id>
+        <value>Mayor</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_14</id>
+        <value>Comandante de Brigada</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_15</id>
+        <value>Sargento de Primera</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_16</id>
+        <value>Sargento Mayor</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_17</id>
+        <value>Coronel</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_18</id>
+        <value>Comodoro</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_19</id>
+        <value>Esclavo infestado</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_20</id>
+        <value>Teniente</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_21</id>
+        <value>General</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_22</id>
+        <value>Capitán Raynor</value>
+    </string>
+    <string>
+        <id>STR_UP_PSHIELDS_REQ_23</id>
+        <value>General Duke</value>
+    </string>
+    <string>
+        <id>STR_HERO_BC_RANK</id>
+        <value>Almirante</value>
+    </string>
+    <string>
+        <id>STR_GANTRITHOR_RANK</id>
+        <value>Cultista</value>
+    </string>
+    <string>
+        <id>STR_INTERCEPTOR</id>
+        <value>Interceptores</value>
+    </string>
+    <string>
+        <id>STR_ESCAPE</id>
+        <value>ESC</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_ZERGLING</id>
+        <value>zMetamorfosear en zergling
+(cepa de acechador rabioso)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_HYDRALISK</id>
+        <value>hMetamorfosear en hidralisco
+(cepa guerrera polivalente)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_ULTRALISK</id>
+        <value>uMetamorfosear en ultralisco
+(cepa de mole quitinosa)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_DRONE</id>
+        <value>oMetamorfosear en zángano
+(cepa obrera)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_OVERLORD</id>
+        <value>sMetamorfosear en superamo
+(unidad de suministros, detector y transporte básico)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_MUTALID</id>
+        <value>mMetamorfosear en mutalisco
+(cepa voladora ágil y polivalente)</value>
+    </string>
+    <string>
+        <id>STR_GUARDIAN_ASPECT</id>
+        <value>gEvolución en guardián
+(cepa de asedio contra tierra)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_QUEEN</id>
+        <value>rMetamorfosear en reina
+(cepa lanzadora de apoyo)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_DEFILER</id>
+        <value>cMetamorfosear en corruptor
+(cepa lanzadora de control de zona)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_AVENGER</id>
+        <value>tMetamorfosear en hostigador
+(cepa antiaérea suicida)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_INFESTED</id>
+        <value>tAdiestrar terran infestado
+(unidad suicida contra tierra que explota al morir)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_MARINE</id>
+        <value>sAdiestrar soldado
+(infantería básica polivalente)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_GHOST</id>
+        <value>fAdiestrar fantasma
+(infantería especialista que puede volverse invisible y lanzar ataques nucleares)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_FIREBAT</id>
+        <value>mAdiestrar murciélago de fuego
+(infantería blindada que acaba rápidamente con unidades pequeñas en combate cuerpo a cuerpo)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_VULTURE</id>
+        <value>bConstruir buitre
+(vehículo de incursión rápido que puede colocar minas)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_GOLIATH</id>
+        <value>gConstruir goliat
+(meca polivalente)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_TANK</id>
+        <value>tConstruir tanque de asedio
+(vehículo de asedio frágil)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_SCV</id>
+        <value>vConstruir VCE
+(unidad obrera básica)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_WRAITH</id>
+        <value>eConstruir espectro
+(caza ágil y polivalente que puede volverse invisible)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_VESSEL</id>
+        <value>cConstruir nave científica
+(lanzadora especialista frágil)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_DROPSHIP</id>
+        <value>vConstruir nave de evacuación
+(nave de transporte básica)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_BCRUISER</id>
+        <value>rConstruir crucero de batalla
+(acorazado lento y enorme de apoyo en combate)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_NUKE</id>
+        <value>nArmar silo nuclear
+(al explotar inflige 500 de daño o 2/3 de la vida máxima, lo que sea mayor)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_OBSERVER</id>
+        <value>oConstruir observador
+(detector robótico invisible)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_PROBE</id>
+        <value>sConstruir sonda
+(obrera robótica básica)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_ZEALOT</id>
+        <value>fInvocar fanático
+(infantería robusta cuerpo a cuerpo; cuenta como khalai y como nerazim)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_DRAGOON</id>
+        <value>dInvocar dragón
+(guerrero polivalente a distancia de los khalai)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_TEMPLAR</id>
+        <value>tInvocar alto templario
+(lanzador de apoyo khalai; puede fusionarse en arcontes)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_SHUTTLE</id>
+        <value>lConstruir lanzadera
+(transporte robótico básico)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_SCOUT</id>
+        <value>eInvocar explorador
+(nave de combate pesada khalai)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_ARBITER</id>
+        <value>aInvocar árbitro
+(lanzador de apoyo khalai avanzado que oculta a las unidades cercanas y regenera sus propios escudos y energía al atacar)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_CARRIER</id>
+        <value>tInvocar portanaves
+(enormes naves khalai que pueden apoyar batallas planetarias con cazas robóticos fabricados en serie)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_INTERCEPTOR</id>
+        <value>iConstruir interceptor
+(pequeño caza robótico)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_REAVER</id>
+        <value>cConstruir conceptor
+(artillería robótica lenta sobre orugas)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_SCARAB</id>
+        <value>zConstruir alfazaque
+(munición robótica explosiva con sistema anticolisión)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_N_BIKER</id>
+        <value>mContratar mercenario motero</value>
+    </string>
+    <string>
+        <id>STR_MAKE_N_GUNSHIP</id>
+        <value>vContratar nave de mercenarios</value>
+    </string>
+    <string>
+        <id>STR_MAKE_N_RAIDER</id>
+        <value>aContratar Asaltante</value>
+    </string>
+    <string>
+        <id>STR_BLD_HATCHERY</id>
+        <value>cMutar en criadero
+(produce larvas capaces de metamorfosearse en distintas cepas zerg)</value>
+    </string>
+    <string>
+        <id>STR_BLD_CREEP_COLONY</id>
+        <value>bMutar en colonia de biomateria
+(se metamorfosea en estructuras defensivas. Se puede colocar fuera de la biomateria.)</value>
+    </string>
+    <string>
+        <id>STR_BLD_ZEXTRACTOR</id>
+        <value>eMutar en extractor
+(estructura de extracción de vespeno)</value>
+    </string>
+    <string>
+        <id>STR_BLD_SPAWNING</id>
+        <value>rMutar en reserva de reproducción
+(permite metamorfosear zerglings a partir de larvas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_EVO_CHAMBER</id>
+        <value>mMutar en cámara de evolución
+(contiene las evoluciones zerg terrestres)</value>
+    </string>
+    <string>
+        <id>STR_BLD_HYDRA_DEN</id>
+        <value>gMutar en guarida del hidralisco
+(permite metamorfosear hidraliscos a partir de larvas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_NYDUS</id>
+        <value>rMutar en red nydus
+(red de desplazamiento subterráneo zerg)</value>
+    </string>
+    <string>
+        <id>STR_BLD_SPIRE</id>
+        <value>eMutar en espiral
+(permite metamorfosear hostigadores y mutaliscos a partir de larvas. Contiene las evoluciones de las unidades voladoras.)</value>
+    </string>
+    <string>
+        <id>STR_BLD_NEST</id>
+        <value>nMutar en nido de la reina
+(permite metamorfosear reinas a partir de larvas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_ULTRA_CAVERN</id>
+        <value>uMutar en caverna del ultralisco
+(permite metamorfosear ultraliscos a partir de larvas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_DEFILER_MOUND</id>
+        <value>tMutar en túmulo del corruptor
+(permite metamorfosear corruptores a partir de larvas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_LAIR</id>
+        <value>gMutar en guarida
+(permite a los zerg metamorfosear estructuras avanzadas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_HIVE</id>
+        <value>cMutar en colmena
+(permite a los zerg metamorfosear estructuras más avanzadas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_GREATERSPIRE</id>
+        <value>eMutar en espiral mayor
+(permite que los mutaliscos se metamorfoseen en devoradores y guardianes)</value>
+    </string>
+    <string>
+        <id>STR_BLD_SPORE_COLONY</id>
+        <value>sMutar en colonia de esporas
+(estructura defensiva antiaérea)</value>
+    </string>
+    <string>
+        <id>STR_BLD_SUNKEN_COLONY</id>
+        <value>hMutar en colonia hundida
+(estructura defensiva contra tierra)</value>
+    </string>
+    <string>
+        <id>STR_NYDUS_EXIT</id>
+        <value>nColocar salida de la red nydus</value>
+    </string>
+    <string>
+        <id>STR_BLD_NEXUS</id>
+        <value>nInvocar nexo
+(estructura que invoca sondas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_PYLON</id>
+        <value>pInvocar pilón
+(proporciona suministros y energía a los edificios cercanos)</value>
+    </string>
+    <string>
+        <id>STR_BLD_ASSIMILATOR</id>
+        <value>aInvocar asimilador
+(estructura de extracción de vespeno)</value>
+    </string>
+    <string>
+        <id>STR_BLD_GATEWAY</id>
+        <value>sInvocar acceso
+(estructura que invoca la infantería protoss)</value>
+    </string>
+    <string>
+        <id>STR_BLD_FORGE</id>
+        <value>fInvocar forja
+(estructura que mejora las armas y la protección de la infantería protoss)</value>
+    </string>
+    <string>
+        <id>STR_BLD_PHOTON</id>
+        <value>cInvocar cañón de fotones
+(estructura defensiva versátil)</value>
+    </string>
+    <string>
+        <id>STR_BLD_CYBER_CORE</id>
+        <value>oInvocar núcleo cibernético
+(estructura que mejora el blindaje y las armas aéreas protoss)</value>
+    </string>
+    <string>
+        <id>STR_BLD_SHIELDBATT</id>
+        <value>bInvocar batería de escudo
+(estructura que puede restaurar los escudos de las unidades cercanas. Es más eficaz cerca de varios pilones.)</value>
+    </string>
+    <string>
+        <id>STR_BLD_ROBOTICS</id>
+        <value>rInvocar instalación robótica
+(estructura que invoca unidades robóticas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_OBSERVATORY</id>
+        <value>oInvocar observatorio
+(permite invocar observadores)</value>
+    </string>
+    <string>
+        <id>STR_BLD_CITADEL</id>
+        <value>cInvocar ciudadela de Adun
+(permite mejorar las unidades khalai y los fanáticos)</value>
+    </string>
+    <string>
+        <id>STR_BLD_ARCHIVES</id>
+        <value>tInvocar archivos templarios
+(permite invocar templarios)</value>
+    </string>
+    <string>
+        <id>STR_BLD_STARGATE</id>
+        <value>pInvocar puerto estelar
+(estructura que invoca las naves protoss)</value>
+    </string>
+    <string>
+        <id>STR_BLD_FLEET_BEACON</id>
+        <value>fInvocar baliza de flota
+(permite invocar portanaves)</value>
+    </string>
+    <string>
+        <id>STR_BLD_TRIBUNAL</id>
+        <value>aInvocar tribunal del árbitro
+(permite invocar árbitros)</value>
+    </string>
+    <string>
+        <id>STR_BLD_ROBOTICS_BAY</id>
+        <value>bInvocar bahía de apoyo robótico
+(permite mejorar las unidades robóticas e invocar conceptores)</value>
+    </string>
+    <string>
+        <id>STR_BLD_TCOMMANDCTR</id>
+        <value>cConstruir centro de mando
+(construye VCE; admite un acoplamiento)</value>
+    </string>
+    <string>
+        <id>STR_BLD_DEPOT</id>
+        <value>dConstruir depósito de suministros
+(estructura de suministros reciclable)</value>
+    </string>
+    <string>
+        <id>STR_BLD_REFINERY</id>
+        <value>rConstruir refinería
+(permite extraer vespeno)</value>
+    </string>
+    <string>
+        <id>STR_BLD_BARRACKS</id>
+        <value>bConstruir barracón
+(adiestra unidades de infantería)</value>
+    </string>
+    <string>
+        <id>STR_BLD_ENGINEERING</id>
+        <value>iConstruir bahía de ingeniería
+(investiga mejoras de infantería)</value>
+    </string>
+    <string>
+        <id>STR_BLD_TURRET</id>
+        <value>tConstruir torreta de misiles
+(estructura defensiva antiaérea)</value>
+    </string>
+    <string>
+        <id>STR_BLD_ACADEMY</id>
+        <value>mConstruir academia
+(investiga tecnología avanzada de infantería)</value>
+    </string>
+    <string>
+        <id>STR_BLD_PILLBOX</id>
+        <value>uConstruir búnker
+(alberga y protege hasta 4 unidades de infantería)</value>
+    </string>
+    <string>
+        <id>STR_BLD_FACTORY</id>
+        <value>fConstruir fábrica
+(ensambla vehículos)</value>
+    </string>
+    <string>
+        <id>STR_BLD_TSTARPORT</id>
+        <value>pConstruir puerto estelar
+(ensambla naves estelares)</value>
+    </string>
+    <string>
+        <id>STR_BLD_SCIENCE_FAC</id>
+        <value>iConstruir instalaciones científicas
+(investiga tecnología avanzada)</value>
+    </string>
+    <string>
+        <id>STR_BLD_ARMORY</id>
+        <value>aConstruir arsenal
+(investiga mejoras de vehículos y naves)</value>
+    </string>
+    <string>
+        <id>STR_BLD_COMSAT</id>
+        <value>cConstruir estación de telecomunicaciones
+(permite revelar brevemente zonas lejanas y unidades invisibles)</value>
+    </string>
+    <string>
+        <id>STR_BLD_SILO</id>
+        <value>nConstruir silo nuclear
+(puede almacenar misiles nucleares para los fantasmas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_DOCKS</id>
+        <value>cConstruir torre de control
+(contiene los componentes necesarios para construir naves avanzadas)</value>
+    </string>
+    <string>
+        <id>STR_BLD_COVERT_OPS</id>
+        <value>sConstruir instalación de operaciones secretas
+(contiene los componentes necesarios para adiestrar francotiradores)</value>
+    </string>
+    <string>
+        <id>STR_BLD_PHYSICS</id>
+        <value>lConstruir laboratorio de física
+(contiene los componentes necesarios para construir acorazados)</value>
+    </string>
+    <string>
+        <id>STR_BLD_MACHINE</id>
+        <value>qConstruir taller de maquinaria
+(contiene los componentes necesarios para construir vehículos avanzados)</value>
+    </string>
+    <string>
+        <id>STR_MOVE</id>
+        <value>mMover</value>
+    </string>
+    <string>
+        <id>STR_STOP</id>
+        <value>pParar</value>
+    </string>
+    <string>
+        <id>STR_ATTACK</id>
+        <value>aAtacar</value>
+    </string>
+    <string>
+        <id>STR_PATROL</id>
+        <value>rPatrullar</value>
+    </string>
+    <string>
+        <id>STR_HOLD</id>
+        <value>tMantener posición</value>
+    </string>
+    <string>
+        <id>STR_WAYPOINTS</id>
+        <value>rPuntos de ruta</value>
+    </string>
+    <string>
+        <id>STR_LAND</id>
+        <value>zAterrizar</value>
+    </string>
+    <string>
+        <id>STR_LIFTOFF</id>
+        <value>dDespegar</value>
+    </string>
+    <string>
+        <id>STR_RALLYPOINT</id>
+        <value>pPunto de reunión</value>
+    </string>
+    <string>
+        <id>STR_RECHARGE</id>
+        <value>rRecargar escudos</value>
+    </string>
+    <string>
+        <id>STR_SELECT_LARVA</id>
+        <value>sSeleccionar larva</value>
+    </string>
+    <string>
+        <id>STR_GATHER</id>
+        <value>oRecolectar</value>
+    </string>
+    <string>
+        <id>STR_RETURN</id>
+        <value>dDevolver carga</value>
+    </string>
+    <string>
+        <id>STR_REPAIR</id>
+        <value>rReparar</value>
+    </string>
+    <string>
+        <id>STR_BUILD</id>
+        <value>cConstruir estructura</value>
+    </string>
+    <string>
+        <id>STR_BLD_ADVANCED</id>
+        <value>vConstruir estructura avanzada</value>
+    </string>
+    <string>
+        <id>STR_MUTATE</id>
+        <value>bMutación básica</value>
+    </string>
+    <string>
+        <id>STR_MUTATE_ADV</id>
+        <value>vMutación avanzada</value>
+    </string>
+    <string>
+        <id>STR_MORPH_ADV</id>
+        <value>vMetamorfosis avanzada</value>
+    </string>
+    <string>
+        <id>STR_PICKUP</id>
+        <value>cCargar</value>
+    </string>
+    <string>
+        <id>STR_UNLOAD</id>
+        <value>dDescargar</value>
+    </string>
+    <string>
+        <id>STR_NUKESTRIKE</id>
+        <value>nAtaque nuclear</value>
+    </string>
+    <string>
+        <id>STR_PLACE_COP</id>
+        <value>sSituar COP</value>
+    </string>
+    <string>
+        <id>STR_CANCELESC</id>
+        <value>ESC - Cancelar</value>
+    </string>
+    <string>
+        <id>STR_CANCEL</id>
+        <value>ESC - Cancelar</value>
+    </string>
+    <string>
+        <id>STR_CANCELCONSTRUCTION</id>
+        <value>ESC - Cancelar construcción</value>
+    </string>
+    <string>
+        <id>STR_CANCELUNIT</id>
+        <value>ESC - Cancelar entrenamiento de unidad</value>
+    </string>
+    <string>
+        <id>STR_CANCELUPGRADE</id>
+        <value>ESC - Cancelar mejora</value>
+    </string>
+    <string>
+        <id>STR_CANCELRESEARCH</id>
+        <value>ESC - Cancelar investigación</value>
+    </string>
+    <string>
+        <id>STR_CANCELLAST</id>
+        <value>ESC - Cancelar última</value>
+    </string>
+    <string>
+        <id>STR_CANCELADDON</id>
+        <value>ESC - Cancelar anexo</value>
+    </string>
+    <string>
+        <id>STR_EGGREVERT</id>
+        <value>ESC - Cancelar metamorfosis</value>
+    </string>
+    <string>
+        <id>STR_DRONEREVERT</id>
+        <value>ESC - Cancelar mutación</value>
+    </string>
+    <string>
+        <id>STR_DRONECANCELINFESTATION</id>
+        <value>ESC - Cancelar infestación</value>
+    </string>
+    <string>
+        <id>STR_CANCELBLDGMORPH</id>
+        <value>ESC - Cancelar mutación</value>
+    </string>
+    <string>
+        <id>STR_CANCELNUKESTRIKE</id>
+        <value>ESC - Cancelar ataque nuclear</value>
+    </string>
+    <string>
+        <id>STR_HALT_CONSTRUCTION</id>
+        <value>ESC - Detener construcción</value>
+    </string>
+    <string>
+        <id>STR_GHOST_REQ</id>
+        <value>Fantasma:
+Requiere academia y
+laboratorio de ciencia con
+centro de operaciones
+secretas acoplado</value>
+    </string>
+    <string>
+        <id>STR_FIREBAT_REQ</id>
+        <value>Murciélago de fuego:
+Requiere academia</value>
+    </string>
+    <string>
+        <id>STR_GOLIATH_REQ</id>
+        <value>Goliat:
+Requiere arsenal</value>
+    </string>
+    <string>
+        <id>STR_TANK_REQ</id>
+        <value>Tanque de asedio:
+Requiere taller de maquinaria acoplado</value>
+    </string>
+    <string>
+        <id>STR_VESSEL_REQ</id>
+        <value>Nave científica:
+Requiere torre de control acoplada e
+ instalaciones científicas</value>
+    </string>
+    <string>
+        <id>STR_DROPSHIP_REQ</id>
+        <value>Nave de evacuación:
+Requiere torre de control acoplada</value>
+    </string>
+    <string>
+        <id>STR_BCRUISER_REQ</id>
+        <value>Crucero de batalla:
+Requiere torre de control acoplada e
+instalaciones científicas con
+laboratorio de física acoplado</value>
+    </string>
+    <string>
+        <id>STR_COMSAT_REQ</id>
+        <value>Estación de telecomunicaciones:
+Requiere academia</value>
+    </string>
+    <string>
+        <id>STR_SILO_REQ</id>
+        <value>Silo nuclear:
+Requiere instalaciones científicas con
+centro de operaciones secretas acoplado</value>
+    </string>
+    <string>
+        <id>STR_BARRACKS_REQ</id>
+        <value>Barracas:
+Requiere centro de mando</value>
+    </string>
+    <string>
+        <id>STR_ACADEMY_REQ</id>
+        <value>Academia:
+Requiere barracón</value>
+    </string>
+    <string>
+        <id>STR_FACTORY_REQ</id>
+        <value>Fábrica:
+Requiere barracón</value>
+    </string>
+    <string>
+        <id>STR_STARPORT_REQ</id>
+        <value>Puerto estelar:
+Requiere fábrica</value>
+    </string>
+    <string>
+        <id>STR_SCIENCE_FAC_REQ</id>
+        <value>Instalaciones científicas:
+Requiere puerto estelar</value>
+    </string>
+    <string>
+        <id>STR_ENGINEERING_REQ</id>
+        <value>Bahía de ingeniería:
+Requiere centro de mando</value>
+    </string>
+    <string>
+        <id>STR_ARMORY_REQ</id>
+        <value>Arsenal:
+Requiere fábrica</value>
+    </string>
+    <string>
+        <id>STR_TURRET_REQ</id>
+        <value>Torreta de misiles:
+Requiere bahía de ingeniería</value>
+    </string>
+    <string>
+        <id>STR_PILLBOX_REQ</id>
+        <value>Búnker:
+Requiere barracón</value>
+    </string>
+    <string>
+        <id>STR_DRAGOON_REQ</id>
+        <value>Dragón:
+Requiere núcleo cibernético</value>
+    </string>
+    <string>
+        <id>STR_TEMPLAR_REQ</id>
+        <value>Templario:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_ARBITER_REQ</id>
+        <value>Árbitro:
+Requiere tribunal del árbitro</value>
+    </string>
+    <string>
+        <id>STR_CARRIER_REQ</id>
+        <value>Portanaves:
+Requiere baliza de flota</value>
+    </string>
+    <string>
+        <id>STR_REAVER_REQ</id>
+        <value>Conceptor:
+Requiere bahía de apoyo robótico</value>
+    </string>
+    <string>
+        <id>STR_OBSERVER_REQ</id>
+        <value>Observador:
+Requiere observatorio</value>
+    </string>
+    <string>
+        <id>STR_GATEWAY_REQ</id>
+        <value>Acceso:
+Requiere nexo</value>
+    </string>
+    <string>
+        <id>STR_FORGE_REQ</id>
+        <value>Fragua:
+Requiere nexo</value>
+    </string>
+    <string>
+        <id>STR_PHOTONBATT_REQ</id>
+        <value>Cañón de fotones:
+Requiere forja</value>
+    </string>
+    <string>
+        <id>STR_SHIELDBATT_REQ</id>
+        <value>Batería de escudo:
+Requiere acceso</value>
+    </string>
+    <string>
+        <id>STR_CYBER_CORE_REQ</id>
+        <value>Núcleo cibernético:
+Requiere acceso</value>
+    </string>
+    <string>
+        <id>STR_ROBOTICS_REQ</id>
+        <value>Instalación robótica:
+Requiere núcleo cibernético</value>
+    </string>
+    <string>
+        <id>STR_STARGATE_REQ</id>
+        <value>Puerto estelar:
+Requiere núcleo cibernético</value>
+    </string>
+    <string>
+        <id>STR_CITADEL_REQ</id>
+        <value>Ciudadela de Adun:
+Requiere núcleo cibernético</value>
+    </string>
+    <string>
+        <id>STR_OBSERVATORY_REQ</id>
+        <value>Observatorio:
+Requiere instalación robótica</value>
+    </string>
+    <string>
+        <id>STR_ROBOTICS_BAY_REQ</id>
+        <value>Bahía de apoyo robótico:
+Requiere instalación robótica</value>
+    </string>
+    <string>
+        <id>STR_FLEET_BEACON_REQ</id>
+        <value>Baliza de flota:
+Requiere puerto estelar</value>
+    </string>
+    <string>
+        <id>STR_ARCHIVES_REQ</id>
+        <value>Archivos templarios:
+Requiere ciudadela de Adun</value>
+    </string>
+    <string>
+        <id>STR_TRIBUNAL_REQ</id>
+        <value>Tribunal del árbitro:
+Requiere puerto estelar y
+archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_ZERGLING_REQ</id>
+        <value>Zerglings:
+Requiere reserva de reproducción</value>
+    </string>
+    <string>
+        <id>STR_HYDRALISK_REQ</id>
+        <value>Hidralisco:
+Requiere guarida del hidralisco</value>
+    </string>
+    <string>
+        <id>STR_ULTRALISK_REQ</id>
+        <value>Ultralisco:
+Requiere caverna del ultralisco</value>
+    </string>
+    <string>
+        <id>STR_MUTALID_REQ</id>
+        <value>Mutalisco:
+Requiere espiral</value>
+    </string>
+    <string>
+        <id>STR_GUARDIAN_REQ</id>
+        <value>Evolución en guardián:
+Requiere espiral mayor</value>
+    </string>
+    <string>
+        <id>STR_QUEEN_REQ</id>
+        <value>Reina:
+Requiere nido de la reina</value>
+    </string>
+    <string>
+        <id>STR_DEFILER_REQ</id>
+        <value>Corruptor:
+Requiere túmulo del corruptor</value>
+    </string>
+    <string>
+        <id>STR_AVENGER_REQ</id>
+        <value>Hostigador:
+Requiere espiral</value>
+    </string>
+    <string>
+        <id>STR_LAIR_REQ</id>
+        <value>Guarida:
+Requiere reserva de reproducción</value>
+    </string>
+    <string>
+        <id>STR_HIVE_REQ</id>
+        <value>Colmena:
+Requiere nido de la reina</value>
+    </string>
+    <string>
+        <id>STR_NYDUS_REQ</id>
+        <value>Red nydus:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_HYDRA_DEN_REQ</id>
+        <value>Guarida del hidralisco:
+Requiere reserva de reproducción</value>
+    </string>
+    <string>
+        <id>STR_SPIRE_REQ</id>
+        <value>Espiral:
+Requiere guarida</value>
+    </string>
+    <string>
+        <id>STR_GREATERSPIRE_REQ</id>
+        <value>Espiral mayor:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_NEST_REQ</id>
+        <value>Nido de la reina:
+Requiere guarida</value>
+    </string>
+    <string>
+        <id>STR_EVO_CHAMBER_REQ</id>
+        <value>Cámara de evolución:
+Requiere criadero</value>
+    </string>
+    <string>
+        <id>STR_ULTRA_CAVERN_REQ</id>
+        <value>Caverna del ultralisco:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_DEFILER_MOUND_REQ</id>
+        <value>Túmulo del corruptor:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>STR_SPAWNING_REQ</id>
+        <value>Reserva de reproducción:
+Requiere criadero</value>
+    </string>
+    <string>
+        <id>STR_SPORE_REQ</id>
+        <value>Colonia de esporas:
+Requiere cámara de evolución</value>
+    </string>
+    <string>
+        <id>STR_SUNKEN_REQ</id>
+        <value>Colonia hundida:
+Requiere reserva de reproducción</value>
+    </string>
+    <string>
+        <id>STR_CARRIERATTACK_REQ</id>
+        <value>Ataque del portanaves:
+Construir Interceptores</value>
+    </string>
+    <string>
+        <id>STR_REAVERATTACK_REQ</id>
+        <value>Ataque del conceptor:
+Construir alfazaque</value>
+    </string>
+    <string>
+        <id>STR_NUKE_REQ</id>
+        <value>Ataque nuclear:
+Requiere silo nuclear armado</value>
+    </string>
+    <string>
+        <id>STR_NOT_IMPLEMENTED</id>
+        <value>No se ha implementado</value>
+    </string>
+    <string>
+        <id>STR_MARK</id>
+        <value>marca</value>
+    </string>
+    <string>
+        <id>STR_KILLS_LBL</id>
+        <value>Muertes:</value>
+    </string>
+    <string>
+        <id>STR_UPGRADING_LBL</id>
+        <value>Evolucionando</value>
+    </string>
+    <string>
+        <id>STR_UPGRADING_LBL_1</id>
+        <value>Investigando mejora</value>
+    </string>
+    <string>
+        <id>STR_UPGRADING_LBL_2</id>
+        <value>Investigando mejora</value>
+    </string>
+    <string>
+        <id>STR_RESEARCHING_LBL</id>
+        <value>Evolucionando</value>
+    </string>
+    <string>
+        <id>STR_RESEARCHING_LBL_1</id>
+        <value>Investigando</value>
+    </string>
+    <string>
+        <id>STR_RESEARCHING_LBL_2</id>
+        <value>En desarrollo</value>
+    </string>
+    <string>
+        <id>STR_BUILDING_LBL</id>
+        <value>Metamorfoseándose</value>
+    </string>
+    <string>
+        <id>STR_BUILDING_LBL_1</id>
+        <value>Construyendo</value>
+    </string>
+    <string>
+        <id>STR_BUILDING_LBL_2</id>
+        <value>Invocando</value>
+    </string>
+    <string>
+        <id>STR_BUILDING2_LBL</id>
+        <value>Metamorfoseándose</value>
+    </string>
+    <string>
+        <id>STR_BUILDING2_LBL_1</id>
+        <value>Construyendo</value>
+    </string>
+    <string>
+        <id>STR_BUILDING2_LBL_2</id>
+        <value>Construyendo</value>
+    </string>
+    <string>
+        <id>STR_DAMAGE_LBL</id>
+        <value>Daño:</value>
+    </string>
+    <string>
+        <id>STR_ARMOR_LBL</id>
+        <value>Blindaje/armadura:</value>
+    </string>
+    <string>
+        <id>STR_SHIELD_LBL</id>
+        <value>Escudos:</value>
+    </string>
+    <string>
+        <id>STR_MINING_DELAY_LBL</id>
+        <value>Retraso minero:</value>
+    </string>
+    <string>
+        <id>STR_PRODUCTION_LBL</id>
+        <value>Producción </value>
+    </string>
+    <string>
+        <id>STR_UNIT_PTR</id>
+        <value>Unidad Ptr:</value>
+    </string>
+    <string>
+        <id>STR_CURR_ORDER</id>
+        <value>Orden actual:</value>
+    </string>
+    <string>
+        <id>STR_DELAY_ORDER</id>
+        <value>Siguiente orden:</value>
+    </string>
+    <string>
+        <id>STR_PERCENT</id>
+        <value>% completado</value>
+    </string>
+    <string>
+        <id>STR_ORDER_LBL</id>
+        <value>Orden:</value>
+    </string>
+    <string>
+        <id>STR_ADDINGON_LBL</id>
+        <value>Mutando</value>
+    </string>
+    <string>
+        <id>STR_ADDINGON_LBL_1</id>
+        <value>Construyendo</value>
+    </string>
+    <string>
+        <id>STR_ADDINGON_LBL_2</id>
+        <value>Abriendo falla de distorsión</value>
+    </string>
+    <string>
+        <id>STR_SUMMONING_LBL</id>
+        <value>Invocando</value>
+    </string>
+    <string>
+        <id>STR_INTERCEPTORS_LBL</id>
+        <value>Interceptores</value>
+    </string>
+    <string>
+        <id>STR_SCARABS_LBL</id>
+        <value>Alfazaques</value>
+    </string>
+    <string>
+        <id>STR_NUKES_LBL</id>
+        <value>Bombas nucleares</value>
+    </string>
+    <string>
+        <id>STR_MINES_LBL</id>
+        <value>Minas araña</value>
+    </string>
+    <string>
+        <id>STR_NEXTLVL</id>
+        <value>Nivel siguiente:</value>
+    </string>
+    <string>
+        <id>STR_MINERALS_LBL</id>
+        <value>Minerales:</value>
+    </string>
+    <string>
+        <id>STR_GASES_LBL</id>
+        <value>Gas vespeno:</value>
+    </string>
+    <string>
+        <id>STR_DEPLETED</id>
+        <value>Agotado</value>
+    </string>
+    <string>
+        <id>STR_CONSTRUCTION</id>
+        <value>Mutando</value>
+    </string>
+    <string>
+        <id>STR_CONSTRUCTION_1</id>
+        <value>Construyendo</value>
+    </string>
+    <string>
+        <id>STR_CONSTRUCTION_2</id>
+        <value>Abriendo falla de distorsión</value>
+    </string>
+    <string>
+        <id>STR_CANCEL_UNIT_s</id>
+        <value>Cancelar metamorfosis (%s)</value>
+    </string>
+    <string>
+        <id>STR_CANCEL_UNIT_s_1</id>
+        <value>Cancelar construcción (%s)</value>
+    </string>
+    <string>
+        <id>STR_CANCEL_UNIT_s_2</id>
+        <value>Cancelar invocación (%s)</value>
+    </string>
+    <string>
+        <id>STR_CANCEL_UPGRADE</id>
+        <value>Cancelar mejora</value>
+    </string>
+    <string>
+        <id>STR_CANCEL_RESEARCH</id>
+        <value>Cancelar investigación</value>
+    </string>
+    <string>
+        <id>STR_CANCEL_MORPH</id>
+        <value>Cancelar metamorfosis</value>
+    </string>
+    <string>
+        <id>STR_UNLOAD_UNIT_s</id>
+        <value>Descargar unidad (%s)</value>
+    </string>
+    <string>
+        <id>STR_MULTISELECT_HELP</id>
+        <value>Clic: Seleccionar unidad
+Mayús.+Clic: Deseleccionar unidad
+Ctrl+Clic: Seleccionar tipo de unidad</value>
+    </string>
+    <string>
+        <id>STR_SHOW_TERRAIN</id>
+        <value>Mostrar terreno en el minimapa (Tab)</value>
+    </string>
+    <string>
+        <id>STR_HIDE_TERRAIN</id>
+        <value>Ocultar terreno en el minimapa (Tab)</value>
+    </string>
+    <string>
+        <id>STR_DIPLOMACY</id>
+        <value>Diplomacia</value>
+    </string>
+    <string>
+        <id>STR_MESSAGING</id>
+        <value>Mensajes</value>
+    </string>
+    <string>
+        <id>STR_GAMEMENU_HELP</id>
+        <value>Menú Juego (F10)</value>
+    </string>
+    <string>
+        <id>STR_UNI_FOOD_PROVIDED</id>
+        <value>Control generado:</value>
+    </string>
+    <string>
+        <id>STR_UNI_FOOD_PROVIDED_1</id>
+        <value>Suministros generados:</value>
+    </string>
+    <string>
+        <id>STR_UNI_FOOD_PROVIDED_2</id>
+        <value>Poder psiónico generado:</value>
+    </string>
+    <string>
+        <id>STR_FOOD_PROVIDED</id>
+        <value>Control total:</value>
+    </string>
+    <string>
+        <id>STR_FOOD_PROVIDED_1</id>
+        <value>Suministros totales:</value>
+    </string>
+    <string>
+        <id>STR_FOOD_PROVIDED_2</id>
+        <value>Poder psiónico total:</value>
+    </string>
+    <string>
+        <id>STR_FOOD_USED</id>
+        <value>Control usado:</value>
+    </string>
+    <string>
+        <id>STR_FOOD_USED_1</id>
+        <value>Suministros usados:</value>
+    </string>
+    <string>
+        <id>STR_FOOD_USED_2</id>
+        <value>Poder psiónico usado:</value>
+    </string>
+    <string>
+        <id>STR_FOOD_MAX</id>
+        <value>Control máximo:</value>
+    </string>
+    <string>
+        <id>STR_FOOD_MAX_1</id>
+        <value>Suministros máx:</value>
+    </string>
+    <string>
+        <id>STR_FOOD_MAX_2</id>
+        <value>Poder psiónico máx:</value>
+    </string>
+    <string>
+        <id>STR_PARASITE_LBL</id>
+        <value>Parásito detectado</value>
+    </string>
+    <string>
+        <id>STR_DISABLED_LBL</id>
+        <value>Desactivado</value>
+    </string>
+    <string>
+        <id>STR_DISABLED_LBL_1</id>
+        <value>Desactivado</value>
+    </string>
+    <string>
+        <id>STR_DISABLED_LBL_2</id>
+        <value>Sin potencia</value>
+    </string>
+    <string>
+        <id>STR_DETECTOR_LBL</id>
+        <value>Detector</value>
+    </string>
+    <string>
+        <id>STR_HALLUCINATION_LBL</id>
+        <value>Alucinación</value>
+    </string>
+    <string>
+        <id>STR_LB_LABEL</id>
+        <value>Unidades</value>
+    </string>
+    <string>
+        <id>STR_LB_LABEL_1</id>
+        <value>Unidades</value>
+    </string>
+    <string>
+        <id>STR_LB_LABEL_2</id>
+        <value>Recursos</value>
+    </string>
+    <string>
+        <id>STR_LB_LABEL_3</id>
+        <value>Muertes</value>
+    </string>
+    <string>
+        <id>STR_LB_LABEL_4</id>
+        <value>Puntuación</value>
+    </string>
+    <string>
+        <id>STR_LB_DELTA_LABEL</id>
+        <value>Unidades que conseguir</value>
+    </string>
+    <string>
+        <id>STR_LB_DELTA_LABEL_1</id>
+        <value>Unidades que conseguir</value>
+    </string>
+    <string>
+        <id>STR_LB_DELTA_LABEL_2</id>
+        <value>Recursos que conseguir</value>
+    </string>
+    <string>
+        <id>STR_LB_DELTA_LABEL_3</id>
+        <value>Muertes que conseguir</value>
+    </string>
+    <string>
+        <id>STR_LB_DELTA_LABEL_4</id>
+        <value>Puntuación que conseguir</value>
+    </string>
+    <string>
+        <id>STR_RETURN_ERR</id>
+        <value>No hay lugar donde volver... Es imposible volver.</value>
+    </string>
+    <string>
+        <id>STR_NEED_FOOD_ERR</id>
+        <value>Demasiados esbirros... Necesitas más superamos.</value>
+    </string>
+    <string>
+        <id>STR_NEED_FOOD_ERR_1</id>
+        <value>No hay suficientes suministros... Construye más depósitos de suministros.</value>
+    </string>
+    <string>
+        <id>STR_NEED_FOOD_ERR_2</id>
+        <value>No hay suficiente poder psiónico... Construye más pilones.</value>
+    </string>
+    <string>
+        <id>STR_FOOD_LIMIT_ERR</id>
+        <value>Límite de esbirros superado.</value>
+    </string>
+    <string>
+        <id>STR_FOOD_LIMIT_ERR_1</id>
+        <value>Límite de suministros superado.</value>
+    </string>
+    <string>
+        <id>STR_FOOD_LIMIT_ERR_2</id>
+        <value>Límite de poder psiónico superado.</value>
+    </string>
+    <string>
+        <id>STR_NEED_MINERALS_ERR</id>
+        <value>No hay suficientes minerales... Extrae más.</value>
+    </string>
+    <string>
+        <id>STR_NEED_GASES_ERR</id>
+        <value>Gas vespeno insuficiente... Recolecta más.</value>
+    </string>
+    <string>
+        <id>STR_RESOURCES_TOO_CLOSE_ERR</id>
+        <value>No puedes construir al lado de minerales o géiseres.</value>
+    </string>
+    <string>
+        <id>STR_INVISIBLE_UNIT_ERR</id>
+        <value>Una unidad no detectada está en el camino.</value>
+    </string>
+    <string>
+        <id>STR_BOUNDS_ERR</id>
+        <value>No puedes construir fuera del mapa.</value>
+    </string>
+    <string>
+        <id>STR_COP_ERR</id>
+        <value>No puedes construir cerca del borde del mapa.</value>
+    </string>
+    <string>
+        <id>STR_NO_BUILD_ERR</id>
+        <value>No puedes construir ahí.</value>
+    </string>
+    <string>
+        <id>STR_EXPLORE_ERR</id>
+        <value>Antes debes explorar el área.</value>
+    </string>
+    <string>
+        <id>STR_FOGGED_ERR</id>
+        <value>Ahora deberías poder ver la ubicación.</value>
+    </string>
+    <string>
+        <id>STR_REFINERY_ERR</id>
+        <value>No se ha podido construir ahí. Encuentra un géiser de vespeno sobre el que construir.</value>
+    </string>
+    <string>
+        <id>STR_NEEDS_CREEP_ERR</id>
+        <value>Debes construir sobre biomateria.</value>
+    </string>
+    <string>
+        <id>STR_PYLON_TOO_FAR_ERR</id>
+        <value>Debes construir cerca de un pilón.</value>
+    </string>
+    <string>
+        <id>STR_CANT_REACH_ERR</id>
+        <value>Imposible llegar a la ubicación de construcción.</value>
+    </string>
+    <string>
+        <id>STR_CANT_LAND_ERR</id>
+        <value>No puedes aterrizar ahí.</value>
+    </string>
+    <string>
+        <id>STR_NEED_MANA_ERR</id>
+        <value>No hay suficiente energía.</value>
+    </string>
+    <string>
+        <id>STR_NEED_MANA_ERR_1</id>
+        <value>No hay suficiente energía.</value>
+    </string>
+    <string>
+        <id>STR_NEED_MANA_ERR_2</id>
+        <value>No hay suficiente energía.</value>
+    </string>
+    <string>
+        <id>STR_HARVEST_ERR</id>
+        <value>Nada para recolectar. Encuentra una mina o un géiser de vespeno.</value>
+    </string>
+    <string>
+        <id>STR_HARVEST_ERR_1</id>
+        <value>Nada para recolectar. Encuentra una mina o construye una refinería sobre un géiser de vespeno.</value>
+    </string>
+    <string>
+        <id>STR_HARVEST_ERR_2</id>
+        <value>Nada para recolectar. Encuentra una mina o construye un asimilador sobre un géiser de vespeno.</value>
+    </string>
+    <string>
+        <id>STR_INFEST_ERR</id>
+        <value>Solo puede marcar como objetivo a un centro de mando terran seriamente dañado.</value>
+    </string>
+    <string>
+        <id>STR_MAX_WAYPOINTS_ERR</id>
+        <value>Lista de puntos de trayectoria llena.</value>
+    </string>
+    <string>
+        <id>STR_MAX_ORDERS_ERR</id>
+        <value>Imposible añadir orden.</value>
+    </string>
+    <string>
+        <id>STR_ORDERS_LOW_SUPPLY_ERR</id>
+        <value>No hay órdenes, tu última orden no fue procesada.</value>
+    </string>
+    <string>
+        <id>STR_STIMPACK_ERR</id>
+        <value>No queda suficiente vida.</value>
+    </string>
+    <string>
+        <id>STR_DEPLETED_ERR</id>
+        <value>Géiser de vespeno agotado.</value>
+    </string>
+    <string>
+        <id>STR_CANT_TARGET</id>
+        <value>Objetivo no válido.</value>
+    </string>
+    <string>
+        <id>STR_CANT_TARGET_BLDG</id>
+        <value>Esta estructura es un objetivo no válido.</value>
+    </string>
+    <string>
+        <id>STR_CANT_TARGET_GRND</id>
+        <value>Solo puede marcar como objetivo a unidades.</value>
+    </string>
+    <string>
+        <id>STR_CANNOT_ATTACK_ERR</id>
+        <value>Imposible atacar objetivo.</value>
+    </string>
+    <string>
+        <id>STR_DMATRIX_ERR</id>
+        <value>Objetivo no válido.</value>
+    </string>
+    <string>
+        <id>STR_LOCKDOWN_ERR</id>
+        <value>Solo puede marcar como objetivo a unidades mecánicas.</value>
+    </string>
+    <string>
+        <id>STR_IRRADIATE_ERR</id>
+        <value>Objetivo no válido.</value>
+    </string>
+    <string>
+        <id>STR_REPAIR_ERR</id>
+        <value>Solo puede marcar como objetivo a unidades mecánicas dañadas o edificios completamente dañados.</value>
+    </string>
+    <string>
+        <id>STR_REPAIR2_ERR</id>
+        <value>Solo puede marcar como objetivo a unidades terran.</value>
+    </string>
+    <string>
+        <id>STR_PARASITE_ERR</id>
+        <value>Objetivo no válido.</value>
+    </string>
+    <string>
+        <id>STR_BROODLING_ERR</id>
+        <value>Solo puede marcar como objetivo a unidades terrestres biológicas.</value>
+    </string>
+    <string>
+        <id>STR_MINES_ERR</id>
+        <value>Solo puede marcar como objetivo una parcela de terreno.</value>
+    </string>
+    <string>
+        <id>STR_OUT_OF_RANGE_ERR</id>
+        <value>Objetivo fuera de rango.</value>
+    </string>
+    <string>
+        <id>STR_TOO_CLOSE_ERR</id>
+        <value>El objetivo está demasiado cerca.</value>
+    </string>
+    <string>
+        <id>STR_FERRY1_ERR</id>
+        <value>Solo puedes recoger tus propias unidades terrestres.</value>
+    </string>
+    <string>
+        <id>STR_FERRY2_ERR</id>
+        <value>No hay espacio para la unidad.</value>
+    </string>
+    <string>
+        <id>STR_HARVEST1_ERR</id>
+        <value>Debe recolectarse de un campo de minerales o de un géiser de vespeno.</value>
+    </string>
+    <string>
+        <id>STR_HARVEST2_ERR</id>
+        <value>Primero, metamorfosea un extractor ahí.</value>
+    </string>
+    <string>
+        <id>STR_HARVEST2_ERR_1</id>
+        <value>Primero construye una refinería ahí.</value>
+    </string>
+    <string>
+        <id>STR_HARVEST2_ERR_2</id>
+        <value>Primero construye un asimilador ahí.</value>
+    </string>
+    <string>
+        <id>STR_HARVEST3_ERR</id>
+        <value>Solo puedes recolectar gas de tu géiser.</value>
+    </string>
+    <string>
+        <id>STR_CONSUME_ERR</id>
+        <value>Objetivo no válido.</value>
+    </string>
+    <string>
+        <id>STR_PLAGUE_ERR</id>
+        <value>Objetivo no válido.</value>
+    </string>
+    <string>
+        <id>STR_HALLUCINATION_ERR</id>
+        <value>Objetivo no válido.</value>
+    </string>
+    <string>
+        <id>STR_STASISED_ERR</id>
+        <value>No puedes seleccionar a las unidades en estasis.</value>
+    </string>
+    <string>
+        <id>STR_MINE_TARGET_UNIT</id>
+        <value>Solo puede marcar como objetivo a unidades terrestres que no floten.</value>
+    </string>
+    <string>
+        <id>STR_MINE_TARGET_GRND</id>
+        <value>Solo puede marcar como objetivo terreno transitable.</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DIE</id>
+        <value>Morir</value>
+    </string>
+    <string>
+        <id>STR_ORDER_FIZZLE</id>
+        <value>Apagarse</value>
+    </string>
+    <string>
+        <id>STR_ORDER_STOP</id>
+        <value>Detener</value>
+    </string>
+    <string>
+        <id>STR_ORDER_GUARD</id>
+        <value>Montar guardia</value>
+    </string>
+    <string>
+        <id>STR_ORDER_GUARD_PLAY</id>
+        <value>Guardia del jugador</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TURRET_GUARD</id>
+        <value>Guardia de torreta</value>
+    </string>
+    <string>
+        <id>STR_ORDER_GUARD_BUNKER</id>
+        <value>Guardia de búnker</value>
+    </string>
+    <string>
+        <id>STR_ORDER_IGNORE</id>
+        <value>Ignorar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CARRIER_IGNORE</id>
+        <value>Ignorar portanaves</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CARRIER_STOP</id>
+        <value>Detener portanaves</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TRILOBYTE_STOP</id>
+        <value>Detener conceptor</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ATTACK</id>
+        <value>Atacar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ATTACK_UNIT</id>
+        <value>Atacar unidad</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ATTACK_FIXED_RNGE</id>
+        <value>Atacar a distancia fija</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MOVE_ATTACK_UNIT</id>
+        <value>Unidad con mover-atacar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ATTACK_TILE</id>
+        <value>Atacar casilla</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ATTACK_HOVER</id>
+        <value>Flotar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ATTACK_MOVE</id>
+        <value>Atacar-mover</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ATTACK_MOVE_EP</id>
+        <value>EP de atacar-mover</value>
+    </string>
+    <string>
+        <id>STR_ORDER_HARASS_MOVE_EP</id>
+        <value>Movimiento de acoso</value>
+    </string>
+    <string>
+        <id>STR_ORDER_AI_PATROL</id>
+        <value>Patrulla con IA</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TOWER</id>
+        <value>Torre</value>
+    </string>
+    <string>
+        <id>STR_ORDER_VULTURE_MINE</id>
+        <value>Mina buitre</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CARRIER_ATTACK</id>
+        <value>Ataque de portanaves</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CARRIER_ATTACK_MOVE</id>
+        <value>Movimiento de ataque de portanaves</value>
+    </string>
+    <string>
+        <id>STR_ORDER_STAY_IN_RANGE</id>
+        <value>Mantenerse al alcance</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TURRET_ATTACK</id>
+        <value>Ataque de torreta</value>
+    </string>
+    <string>
+        <id>STR_ORDER_NOTHING</id>
+        <value>Nada</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DRONE_START_BUILD</id>
+        <value>Empezar a construir zángano</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DRONE_BUILD</id>
+        <value>Construir zángano</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DRONE_ATTACK_UNIT</id>
+        <value>Ataque de zángano a unidad</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DRONE_INFEST</id>
+        <value>Infestar mina</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BUILD</id>
+        <value>Construir</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BUILDPROTOSS</id>
+        <value>Construir protoss</value>
+    </string>
+    <string>
+        <id>STR_ORDER_PYLON_BUILD</id>
+        <value>Construir pilón</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CONSTRUCT_BLDG</id>
+        <value>Construir edificio</value>
+    </string>
+    <string>
+        <id>STR_ORDER_REPAIR</id>
+        <value>Reparar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_PLACE_ADDON</id>
+        <value>Colocar anexo</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BUILD_ADDON</id>
+        <value>Construir anexo</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TRAIN</id>
+        <value>Entrenar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ZERG_BIRTH</id>
+        <value>Nacimiento de zerg</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MORPH</id>
+        <value>Metamorfosis</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ZERG_BLDG_MORPH</id>
+        <value>Metamorfosear en edificio zerg</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BUILDSELF</id>
+        <value>Autoconstruir</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BUILDSELFZERG</id>
+        <value>Autoconstruir zerg</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ENTER_NYDUS</id>
+        <value>Entrar en la red nydus</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BUILDSELFPROTOSS</id>
+        <value>Autoconstruir protoss</value>
+    </string>
+    <string>
+        <id>STR_ORDER_FOLLOW</id>
+        <value>Seguir</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CARRIER</id>
+        <value>Portanaves</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CARRIER_FIGHT</id>
+        <value>Combate de portanaves</value>
+    </string>
+    <string>
+        <id>STR_ORDER_REAVER</id>
+        <value>Conceptor</value>
+    </string>
+    <string>
+        <id>STR_ORDER_REAVER_ATTACK</id>
+        <value>Ataque de conceptor</value>
+    </string>
+    <string>
+        <id>STR_ORDER_REAVER_FIGHT</id>
+        <value>Lucha de conceptor</value>
+    </string>
+    <string>
+        <id>STR_ORDER_REAVER_HOLD</id>
+        <value>Mantener conceptor</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TRAIN_FIGHTER</id>
+        <value>Entrenar caza</value>
+    </string>
+    <string>
+        <id>STR_ORDER_STRAFE_UNIT</id>
+        <value>Ametrallar unidad</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TRILOBYTER</id>
+        <value>Alfazaque</value>
+    </string>
+    <string>
+        <id>STR_ORDER_RETURN</id>
+        <value>Regresar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DRONE_LAND</id>
+        <value>Posar zángano</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BLDG_LAND</id>
+        <value>Posar edificio</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BLDG_LIFT_OFF</id>
+        <value>Despegar edificio</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DRONE_LIFT_OFF</id>
+        <value>Despegar zángano</value>
+    </string>
+    <string>
+        <id>STR_ORDER_LIFT_OFF</id>
+        <value>Despegar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_RESEARCH_TECH</id>
+        <value>Investigar tecnología</value>
+    </string>
+    <string>
+        <id>STR_ORDER_UPGRADE</id>
+        <value>Mejorar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_LARVA</id>
+        <value>Larva</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SPAWN_LARVA</id>
+        <value>Engendrar larva</value>
+    </string>
+    <string>
+        <id>STR_ORDER_HARVEST</id>
+        <value>Recolectar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_HARVEST_GAS</id>
+        <value>Recolectar gas</value>
+    </string>
+    <string>
+        <id>STR_ORDER_RETURN_GAS</id>
+        <value>Devolver gas</value>
+    </string>
+    <string>
+        <id>STR_ORDER_HARVEST_MINERALS</id>
+        <value>Recolectar minerales</value>
+    </string>
+    <string>
+        <id>STR_ORDER_RETURN_MINERALS</id>
+        <value>Devolver minerales</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ENTER_TRANSPORT</id>
+        <value>Entrar en transporte</value>
+    </string>
+    <string>
+        <id>STR_ORDER_PICK_UP</id>
+        <value>Recoger</value>
+    </string>
+    <string>
+        <id>STR_ORDER_POWERUP</id>
+        <value>Bonus</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SIEGEMODE</id>
+        <value>Modo asedio</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TANKMODE</id>
+        <value>Modo tanque</value>
+    </string>
+    <string>
+        <id>STR_ORDER_WATCHTARGET</id>
+        <value>Vigilar objetivo</value>
+    </string>
+    <string>
+        <id>STR_ORDER_INIT_SPREAD_CREEP</id>
+        <value>Iniciar crecimiento de biomateria</value>
+    </string>
+    <string>
+        <id>STR_ORDER_STOP_SPREAD_CREEP</id>
+        <value>Detener crecimiento de biomateria</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SPREAD_CREEP</id>
+        <value>Extender biomateria</value>
+    </string>
+    <string>
+        <id>STR_ORDER_GUARDIANASPECT</id>
+        <value>Evolución en guardián</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SUMMON_ARCHON</id>
+        <value>Invocando arconte</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SUMMON_COMPLETE</id>
+        <value>Completando llamada a arconte</value>
+    </string>
+    <string>
+        <id>STR_ORDER_HOLDPOS</id>
+        <value>Mantener posición</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CLOAK</id>
+        <value>Activar invisibilidad</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DECLOAK</id>
+        <value>Desactivar invisibilidad</value>
+    </string>
+    <string>
+        <id>STR_ORDER_UNLOAD</id>
+        <value>Descargar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MOVE_UNLOAD</id>
+        <value>Mover-descargar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_YAMATO</id>
+        <value>Disparar cañón yamato</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MAGNAPULSE</id>
+        <value>Pulso magna</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BURROW</id>
+        <value>Enterrarse</value>
+    </string>
+    <string>
+        <id>STR_ORDER_BURROWED</id>
+        <value>Enterrado</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DEBURROW</id>
+        <value>Desenterrarse</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CAST_PARASITE</id>
+        <value>Lanzar parásito</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SUMMON_BROODLINGS</id>
+        <value>Llamar a crías</value>
+    </string>
+    <string>
+        <id>STR_ORDER_EMP_SHOCKWAVE</id>
+        <value>Onda de choque EMP</value>
+    </string>
+    <string>
+        <id>STR_ORDER_LOCKDOWN</id>
+        <value>Bloqueo</value>
+    </string>
+    <string>
+        <id>STR_ORDER_NUKE_WAIT</id>
+        <value>Demorar armas nucleares</value>
+    </string>
+    <string>
+        <id>STR_ORDER_NUKE_TRAIN</id>
+        <value>Apuntar armas nucleares</value>
+    </string>
+    <string>
+        <id>STR_ORDER_NUKE_LAUNCH</id>
+        <value>Lanzar armas nucleares</value>
+    </string>
+    <string>
+        <id>STR_ORDER_NUKE_PAINT</id>
+        <value>Pintura nuclear</value>
+    </string>
+    <string>
+        <id>STR_ORDER_NUKE_UNIT</id>
+        <value>Unidad nuclear</value>
+    </string>
+    <string>
+        <id>STR_ORDER_NUKE_GROUND</id>
+        <value>Terreno nuclear</value>
+    </string>
+    <string>
+        <id>STR_ORDER_NUKE_TRACK</id>
+        <value>Rastrear armas nucleares</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ARBITER</id>
+        <value>Inicializando árbitro</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CLOAK_NEIGHBORS</id>
+        <value>Haciendo invisibles a las unidades cercanas</value>
+    </string>
+    <string>
+        <id>STR_ORDER_PLACE_MINE</id>
+        <value>Colocar mina</value>
+    </string>
+    <string>
+        <id>STR_ORDER_RCLICK</id>
+        <value>Acción con el botón derecho</value>
+    </string>
+    <string>
+        <id>STR_ORDER_LCLICK</id>
+        <value>Acción con clic izquierdo</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SAP_UNIT</id>
+        <value>Minar unidad</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SAP_LOC</id>
+        <value>Minar posición</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TELEPORT</id>
+        <value>Teletransportar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_TELEPORT_LOC</id>
+        <value>Teletransportar a posición</value>
+    </string>
+    <string>
+        <id>STR_ORDER_PLACE_SCANNER</id>
+        <value>Colocar escáner</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SCANNER</id>
+        <value>Escáner</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DEF_MAT</id>
+        <value>Matriz defensiva</value>
+    </string>
+    <string>
+        <id>STR_ORDER_UNDO_FLYER</id>
+        <value>Restaurar colisión</value>
+    </string>
+    <string>
+        <id>STR_ORDER_UNDO_TRANSPARENT_WORKER</id>
+        <value>Reiniciar colisión</value>
+    </string>
+    <string>
+        <id>STR_ORDER_PATROL</id>
+        <value>Patrullar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_COMP_AI</id>
+        <value>IA del ordenador</value>
+    </string>
+    <string>
+        <id>STR_ORDER_GUARD_POST</id>
+        <value>Puesto de guardia</value>
+    </string>
+    <string>
+        <id>STR_ORDER_RESCUE_PASSIVE</id>
+        <value>Rescate pasivo</value>
+    </string>
+    <string>
+        <id>STR_ORDER_NEUTRAL</id>
+        <value>Neutral</value>
+    </string>
+    <string>
+        <id>STR_ORDER_COMP_RETURN</id>
+        <value>Devolver ordenador</value>
+    </string>
+    <string>
+        <id>STR_ORDER_JUICE_INIT</id>
+        <value>Iniciando proveedor de poder psiónico</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SELF_DESTRUCT</id>
+        <value>Autodestrucción</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DECAY_CREEP</id>
+        <value>Biomateria putrefacta</value>
+    </string>
+    <string>
+        <id>STR_ORDER_RECHARGE</id>
+        <value>Recargar escudos</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SHIELD_BATTERY</id>
+        <value>Batería de escudo</value>
+    </string>
+    <string>
+        <id>STR_ORDER_RALLY_POINT</id>
+        <value>Punto de reunión</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CTF_COP_INIT</id>
+        <value>Iniciando círculo de Captura la bandera</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CTF_COP</id>
+        <value>Círculo de Captura la bandera</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CRITTER</id>
+        <value>Criatura</value>
+    </string>
+    <string>
+        <id>STR_ORDER_HIDDEN_GUN</id>
+        <value>Arma oculta</value>
+    </string>
+    <string>
+        <id>STR_ORDER_OPEN_DOOR</id>
+        <value>Abrir puerta</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CLOSE_DOOR</id>
+        <value>Cerrar puerta</value>
+    </string>
+    <string>
+        <id>STR_ORDER_HIDE_TRAP</id>
+        <value>Ocultar trampa</value>
+    </string>
+    <string>
+        <id>STR_ORDER_REVEAL_TRAP</id>
+        <value>Revelar trampa</value>
+    </string>
+    <string>
+        <id>STR_ORDER_ENABLE_DOODAD</id>
+        <value>Activar objeto</value>
+    </string>
+    <string>
+        <id>STR_ORDER_DISABLE_DOODAD</id>
+        <value>Deshabilitar adorno</value>
+    </string>
+    <string>
+        <id>STR_ORDER_PROTOSS_WARP_IN</id>
+        <value>Invocar</value>
+    </string>
+    <string>
+        <id>STR_ORDER_HIDESUICIDE</id>
+        <value>Ocultarse y suicidarse</value>
+    </string>
+    <string>
+        <id>STR_ORDER_FATAL</id>
+        <value>Fatal</value>
+    </string>
+    <string>
+        <id>STR_NUKE_DETECT</id>
+        <value>Ataque nuclear detectado.</value>
+    </string>
+    <string>
+        <id>AI_CUSTOM_TERRAN</id>
+        <value>Nivel Personal terran</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_LO</id>
+        <value>Campaña terran fácil</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_MED</id>
+        <value>Campaña terran media</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_HI</id>
+        <value>Campaña terran difícil</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_AREA</id>
+        <value>Área de ciudad, campaña terran</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_3</id>
+        <value>Terran 3 - Ciudad zerg</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_5</id>
+        <value>Terran 5 - Ciudad principal terran</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_5H</id>
+        <value>Terran 5 - Ciudad agrícola terran</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_6</id>
+        <value>Terran 6 - Ataque aéreo zerg</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_6B</id>
+        <value>Terran 6 - Ataque terrestre zerg</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_6C</id>
+        <value>Terran 6 - Ciudad de apoyo zerg</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_7</id>
+        <value>Terran 7 - Ciudad zerg inferior</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_7S</id>
+        <value>Terran 7 - Ciudad zerg derecha</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_7M</id>
+        <value>Terran 7 - Ciudad zerg intermedia</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_8</id>
+        <value>Terran 8 - Ciudad Confederada</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_9L</id>
+        <value>Terran 9 - Ataque ligero</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_9H</id>
+        <value>Terran 9 - Ataque pesado</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_10</id>
+        <value>Terran 10 - Ciudades confederadas</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_11Z</id>
+        <value>Terran 11 - Ciudad zerg</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_11PS</id>
+        <value>Terran 11 - Ciudad protoss inferior</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_11P</id>
+        <value>Terran 11 - Ciudad protoss superior</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_12N</id>
+        <value>Terran 12 - Ciudad Nuclear</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_12P</id>
+        <value>Terran 12 - Ciudad del fénix</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_12T</id>
+        <value>aConstruir Panzer del DUT
+(vehículo de apoyo robusto y de disparo lento)</value>
+    </string>
+    <string>
+        <id>AI_CUSTOM_PROTOSS</id>
+        <value>vInvocar avispón
+(unidad voladora robótica ligera y polivalente que ignora la armadura)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_LO</id>
+        <value>Avispón:
+Requiere puerto estelar</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_MED</id>
+        <value>Panzer del DUT:
+Requiere taller de maquinaria acoplado</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_HI</id>
+        <value>Kukulza:
+Requiere espiral</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_AREA</id>
+        <value>aMetamorfosear en Kukulza
+(poderosa cepa de mutalisco con un gusano glaive potenciado)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_1</id>
+        <value>Renacido:
+Requiere núcleo cibernético
+y ciudadela de Adun</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_2</id>
+        <value>eInvocar renacido
+(guerrero templario tétrico resucitado, oculto en las sombras, con un poderoso ataque cuerpo a cuerpo)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_3</id>
+        <value>Todesritter del DUT:
+Requiere arsenal</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_3R</id>
+        <value>eConstruir Todesritter del DUT
+(meca pesado y lento que puede usar cohetes caronte)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_3G</id>
+        <value>sConstruir escorpión del DUT
+(vehículo de incursión de disparo lento que puede colocar minas)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_4</id>
+        <value>Soldado EMP del DUT:
+Requiere academia</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_4B</id>
+        <value>Phantom del DUT:
+Requiere academia e instalación de operaciones secretas</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_5I</id>
+        <value>aAdiestrar legionario de acero del DUT
+(infantería pesada implacable)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_5B</id>
+        <value>tAdiestrar Phantom del DUT
+(francotirador de élite que puede volverse invisible, pero no puede usar armas nucleares)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_6</id>
+        <value>eAdiestrar soldado EMP del DUT
+(infantería de primera línea que libera una onda EMP al morir)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_7</id>
+        <value>Valhalla del DUT:
+Requiere instalaciones científicas
+y torre de control acoplada</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_7B</id>
+        <value>sConstruir Skywing del DUT
+(caza ligero lanzacohetes que puede usar cohetes caronte; detector)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_7S</id>
+        <value>aConstruir Valhalla del DUT
+(nave capital experimental)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_8</id>
+        <value>Catalizador dragón:
+Requiere investigar el cañón yamato</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_8B</id>
+        <value>kxxExtensión del Enjambre
+Cuando está enterrado y con la energía al máximo, el engendrador pare 4 crías que buscan enemigos en direcciones aleatorias, a cambio de 10 de energía.</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_8D</id>
+        <value>Engendrador:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_9</id>
+        <value>eParir engendrador
+(cepa lenta capaz de criar crías)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_9W</id>
+        <value>Protoss 9 - zerg Aire</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_9Y</id>
+        <value>Protoss 9 - Hechizo zerg</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_10</id>
+        <value>Protoss 10 - Mini-Ciudades</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_10C</id>
+        <value>Protoss 10 - Dominar Mini-Ciudad</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_10O</id>
+        <value>Protoss 10 - Defensores de Supermente</value>
+    </string>
+    <string>
+        <id>AI_CUSTOM_ZERG</id>
+        <value>Nivel Personal zerg</value>
+    </string>
+    <string>
+        <id>AI_ZERG_LO</id>
+        <value>Campaña zerg fácil</value>
+    </string>
+    <string>
+        <id>AI_ZERG_MED</id>
+        <value>Campaña zerg media</value>
+    </string>
+    <string>
+        <id>AI_ZERG_HI</id>
+        <value>Campaña zerg difícil</value>
+    </string>
+    <string>
+        <id>AI_ZERG_AREA</id>
+        <value>Ciudad de Área Campaña zerg</value>
+    </string>
+    <string>
+        <id>AI_ZERG_1</id>
+        <value>Zerg 1 - Ciudad terran</value>
+    </string>
+    <string>
+        <id>AI_ZERG_2</id>
+        <value>Khalai</value>
+    </string>
+    <string>
+        <id>AI_ZERG_3</id>
+        <value>Robótica</value>
+    </string>
+    <string>
+        <id>AI_ZERG_4</id>
+        <value>Nerazim</value>
+    </string>
+    <string>
+        <id>AI_ZERG_4S</id>
+        <value>Khalai / Nerazim</value>
+    </string>
+    <string>
+        <id>AI_ZERG_5</id>
+        <value>Zerg 5 - Incompleto</value>
+    </string>
+    <string>
+        <id>AI_ZERG_6</id>
+        <value>Zerg 6 - Ciudad protoss</value>
+    </string>
+    <string>
+        <id>AI_ZERG_7G</id>
+        <value>Zerg 7 - Ciudad Tierra</value>
+    </string>
+    <string>
+        <id>AI_ZERG_7A</id>
+        <value>Zerg 7 - Ciudad Aire</value>
+    </string>
+    <string>
+        <id>AI_ZERG_7S</id>
+        <value>Zerg 7 - Ciudad de apoyo</value>
+    </string>
+    <string>
+        <id>AI_ZERG_8S</id>
+        <value>Zerg 8 - Ciudad del explorador</value>
+    </string>
+    <string>
+        <id>AI_ZERG_8T</id>
+        <value>Zerg 8 - Ciudad de los templarios</value>
+    </string>
+    <string>
+        <id>AI_ZERG_9</id>
+        <value>Zerg 9 - protoss azul</value>
+    </string>
+    <string>
+        <id>AI_ZERG_9YL</id>
+        <value>Zerg 9 - protoss izquierdo amarillo</value>
+    </string>
+    <string>
+        <id>AI_ZERG_9YR</id>
+        <value>Zerg 9 - protoss derecho amarillo</value>
+    </string>
+    <string>
+        <id>AI_ZERG_9OL</id>
+        <value>Zerg 9 - protoss izquierdo naranja</value>
+    </string>
+    <string>
+        <id>AI_ZERG_9OR</id>
+        <value>Zerg 9 - protoss derecho naranja</value>
+    </string>
+    <string>
+        <id>AI_ZERG_10TL</id>
+        <value>kxxTransductores de cristal
+Los árbitros regeneran una pequeña cantidad de escudos y energía al atacar</value>
+    </string>
+    <string>
+        <id>AI_ZERG_10TR</id>
+        <value>kxxPuntería precisa
+Los láseres de selección de objetivo del Skywing infligen 4+1 de daño normal y se benefician de las mejoras de armas de vehículos</value>
+    </string>
+    <string>
+        <id>AI_ZERG_10YL</id>
+        <value>kxxDescarga de neutrones
+Los renacidos infligen 45+3 de daño explosivo a un solo objetivo al atacar a unidades en cuerpo a cuerpo
+Los renacidos recuperan 8 de escudo cada vez que usan la descarga de neutrones</value>
+    </string>
+    <string>
+        <id>AI_ZERG_10YR</id>
+        <value>kxxRegeneración reactiva
+Las colonias hundidas se regeneran al doble de ritmo que los demás edificios zerg cuando se ha investigado la reparación de tejidos</value>
+    </string>
+    <string>
+        <id>AI_ZERG_10R</id>
+        <value>kxxSiempre golpea dos veces
+Los ataques del Valhalla se benefician de las mejoras de escudos de plasma, recuperan parte de su daño como escudos e infligen el daño en dos golpes</value>
+    </string>
+    <string>
+        <id>AI_DEFAULT_STAGING</id>
+        <value>kxxCarga retardada
+Las balas de los fantasmas infligen 3 de daño verdadero adicional poco después de atravesar a sus objetivos.
+Investigar los implantes oculares permite a los fantasmas detectar puntos débiles en la armadura de sus objetivos (+2 de daño)</value>
+    </string>
+    <string>
+        <id>AI_SUICIDE_MISSION</id>
+        <value>kxxMunición HEAT
+Los ataques del Panzer infligen 28+2 de daño normal adicional a su objetivo principal
+Los Panzer pueden beneficiarse de una mejora que activa sus escudos y les hace atacar un 20 % más rápido con los escudos al máximo</value>
+    </string>
+    <string>
+        <id>AI_SUICIDE_RANDOM</id>
+        <value>kxxCampeón impío
+Los Todesritter atacan más rápido cuanto más tiempo siguen atacando objetivos terrestres, y disparan sin parar mientras avanzan hacia su objetivo</value>
+    </string>
+    <string>
+        <id>AI_DECLARE_ENEMY</id>
+        <value>kxxDestino
+Los soldados EMP explotan al morir y agotan los escudos y la energía de las unidades cercanas</value>
+    </string>
+    <string>
+        <id>AI_DECLARE_ALLY</id>
+        <value>kxxLanzacohetes
+Esta unidad puede usar cohetes caronte una vez desbloqueados con la cohetería avanzada</value>
+    </string>
+    <string>
+        <id>AI_MOVE_TEMPLAR</id>
+        <value>kxxCrecimiento volátil
+Los cazadores asesinos regeneran rápidamente sus tejidos y escupen ráfagas de gotas de ácido</value>
+    </string>
+    <string>
+        <id>AI_BECOME_RESCUE</id>
+        <value>kxxReparación sombría
+Zeratul puede usar las energías del vacío para reparar los tejidos y los blindajes de los guerreros cercanos</value>
+    </string>
+    <string>
+        <id>AI_ENTER_A_BUNKER</id>
+        <value>kxxForjado en llamas
+Fénix puede adaptarse a distintas condiciones de combate usando armas diferentes según la distancia, e inspira a las unidades cercanas para que ataquen más rápido</value>
+    </string>
+    <string>
+        <id>AI_VALUE_THIS_AREA</id>
+        <value>kxxMiedo
+Esta unidad aterroriza a algunos enemigos cercanos y ralentiza su velocidad de ataque</value>
+    </string>
+    <string>
+        <id>AI_CLEAR_COMBAT</id>
+        <value>kxxDesencadenado
+Todas las inhabilitaciones y ralentizaciones duran la mitad en esta unidad</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_1</id>
+        <value>Atrapar:
+Investigar en el centro de operaciones secretas</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_2</id>
+        <value>aInvestigar atrapar
+(habilidad del Phantom)</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_3</id>
+        <value>Alucinación:
+Investigar en las instalaciones científicas</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_4</id>
+        <value>lInvestigar alucinación
+(habilidad del Valhalla)</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_5</id>
+        <value>Tormenta psiónica:
+Desarrollar en las instalaciones científicas</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_1_LOC</id>
+        <value>oInvestigar tormenta psiónica
+(habilidad del Valhalla)</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_2_LOC</id>
+        <value>aReciclar
+(DESTRUYE INMEDIATAMENTE esta unidad y devuelve el 25 % de su coste en minerales)</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_3_LOC</id>
+        <value>Debug Script 3 (posición)</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_4_LOC</id>
+        <value>Debug Script 4 (posición)</value>
+    </string>
+    <string>
+        <id>AI_DEBUG_5_LOC</id>
+        <value>Debug Script 5 (posición)</value>
+    </string>
+    <string>
+        <id>DDS_BAD_BLDG</id>
+        <value>Estructura</value>
+    </string>
+    <string>
+        <id>DDS_BAD_BLDG2CONC</id>
+        <value>Muro de estructura</value>
+    </string>
+    <string>
+        <id>DDS_BAD_CLIFF</id>
+        <value>Acantilado</value>
+    </string>
+    <string>
+        <id>DDS_BAD_HIDIRT</id>
+        <value>Tierra alta</value>
+    </string>
+    <string>
+        <id>DDS_BAD_LOGRASS</id>
+        <value>Hierba</value>
+    </string>
+    <string>
+        <id>DDS_BAD_HIGRASS</id>
+        <value>Hierba alta</value>
+    </string>
+    <string>
+        <id>DDS_BAD_LODIRT</id>
+        <value>Tierra</value>
+    </string>
+    <string>
+        <id>DDS_BAD_RUBBLE</id>
+        <value>Terreno rocoso</value>
+    </string>
+    <string>
+        <id>DDS_BAD_CONCRETE</id>
+        <value>Asfalto</value>
+    </string>
+    <string>
+        <id>DDS_BAD_WATER</id>
+        <value>Agua</value>
+    </string>
+    <string>
+        <id>DDS_BAD_WATERCLF</id>
+        <value>Acantilado costero</value>
+    </string>
+    <string>
+        <id>DDS_JUNG_JUNGLE</id>
+        <value>Jungla</value>
+    </string>
+    <string>
+        <id>DDS_HIGH_JUNGLE</id>
+        <value>Jungla alta</value>
+    </string>
+    <string>
+        <id>DDS_JUNG_RUINS</id>
+        <value>Ruinas</value>
+    </string>
+    <string>
+        <id>DDS_HIGH_RUINS</id>
+        <value>Ruinas altas</value>
+    </string>
+    <string>
+        <id>DDS_JUNG_BLDG2JUNG</id>
+        <value>Muro de templo</value>
+    </string>
+    <string>
+        <id>DDS_HIGH_BLDG2JUNG</id>
+        <value>Muro de templo alto</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDDARK</id>
+        <value>Plataforma sombría</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDHIGHBLD</id>
+        <value>Chapado alto</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDLOWBLD</id>
+        <value>Chapado</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDLOWNBLD</id>
+        <value>Plataforma</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDPLATCLIF</id>
+        <value>Muro de plataforma</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDPLATPIT</id>
+        <value>Plataforma baja</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDPLATPITCLIFF</id>
+        <value>Muro de plataforma baja</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDRUSTYEDGE</id>
+        <value>Muro de foso oxidado</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDRUSTYPIT</id>
+        <value>Foso oxidado</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_DDSOLARPANEL</id>
+        <value>Cubierta de panel solar</value>
+    </string>
+    <string>
+        <id>DDS_ASH_DDLOWASH</id>
+        <value>Tierra</value>
+    </string>
+    <string>
+        <id>DDS_ASH_DDHIGHASH</id>
+        <value>Tierra alta</value>
+    </string>
+    <string>
+        <id>DDS_ASH_DDROCKS</id>
+        <value>Esquisto</value>
+    </string>
+    <string>
+        <id>DDS_ASH_HIGHCLIFF</id>
+        <value>Acantilado</value>
+    </string>
+    <string>
+        <id>DDS_INSTALL_DDCLEAN</id>
+        <value>Suelo</value>
+    </string>
+    <string>
+        <id>DDS_INSTALL_DDCLEAN2ROOF</id>
+        <value>Muro</value>
+    </string>
+    <string>
+        <id>DDS_INSTALL_DDDIRT</id>
+        <value>Subestructura</value>
+    </string>
+    <string>
+        <id>DDS_INSTALL_DDDIRT2CLEAN</id>
+        <value>Muro de subestructura</value>
+    </string>
+    <string>
+        <id>DDS_INSTALL_DDWALK</id>
+        <value>Chapado</value>
+    </string>
+    <string>
+        <id>DDS_BAD_BRIDGE</id>
+        <value>Puentes</value>
+    </string>
+    <string>
+        <id>DDS_JUNGLE_BRIDGES</id>
+        <value>Puentes</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_WALKWAY</id>
+        <value>Rampas de pasarela elevada</value>
+    </string>
+    <string>
+        <id>DDS_PLAT_BRIDGES</id>
+        <value>Puentes</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_WATER</id>
+        <value>Alquitrán</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_WATERCLIFF</id>
+        <value>Acantilado de alquitrán</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_HARDPAN</id>
+        <value>Tierra</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_DRIEDMUD</id>
+        <value>Barro seco</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_SANDDUNES</id>
+        <value>Dunas de arena</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_ROCKYGROUND</id>
+        <value>Terreno rocoso</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_RUINS</id>
+        <value>Riscos</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_SANDYSUNKEN</id>
+        <value>Pozo de arena</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_RESOURCE</id>
+        <value>Recinto</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_HIGHDIRT</id>
+        <value>Tierra alta</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_HIGHSANDDUNES</id>
+        <value>Dunas de arena altas</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_HIGHRUINS</id>
+        <value>Riscos altos</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_HIGHSANDSUNKEN</id>
+        <value>Pozo de arena alto</value>
+    </string>
+    <string>
+        <id>DDS_DESERT_HIGHRESOURCE</id>
+        <value>Recinto alto</value>
+    </string>
+    <string>
+        <id>DDS_ICE_WATER</id>
+        <value>Agua</value>
+    </string>
+    <string>
+        <id>DDS_ICE_SNOW</id>
+        <value>Nieve</value>
+    </string>
+    <string>
+        <id>DDS_ICE_MUD</id>
+        <value>Montículos de nieve dura</value>
+    </string>
+    <string>
+        <id>DDS_ICE_ROUGHSNOW</id>
+        <value>Tierra</value>
+    </string>
+    <string>
+        <id>DDS_ICE_ROCKYSNOW</id>
+        <value>Terreno rocoso con nieve</value>
+    </string>
+    <string>
+        <id>DDS_ICE_SNOWYRUINS</id>
+        <value>Hierba</value>
+    </string>
+    <string>
+        <id>DDS_ICE_SUNKENICE</id>
+        <value>Hielo</value>
+    </string>
+    <string>
+        <id>DDS_ICE_OUTPOST</id>
+        <value>Puesto avanzado</value>
+    </string>
+    <string>
+        <id>DDS_ICE_HIGHSNOW</id>
+        <value>Nieve alta</value>
+    </string>
+    <string>
+        <id>DDS_ICE_HIGHROUGHSNOW</id>
+        <value>Tierra alta</value>
+    </string>
+    <string>
+        <id>DDS_ICE_HIGHSNOWYRUINS</id>
+        <value>Hierba alta</value>
+    </string>
+    <string>
+        <id>DDS_ICE_HIGHSUNKENICE</id>
+        <value>Hielo alto</value>
+    </string>
+    <string>
+        <id>DDS_ICE_HIGHOUTPOST</id>
+        <value>Puesto avanzado alto</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_WATER</id>
+        <value>Agua</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_DIRT</id>
+        <value>Tierra</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_MUD</id>
+        <value>Barro</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_CRACKEDICE</id>
+        <value>Roca aplastada</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_CREVICE</id>
+        <value>Grietas</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_ANCIENTRUINS</id>
+        <value>Losas</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_SUNKENGROUND</id>
+        <value>Terreno hundido</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_COMPOUND</id>
+        <value>Basílica</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_HIGHDIRT</id>
+        <value>Tierra alta</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_HIGHCRACKEDICE</id>
+        <value>Roca aplastada alta</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_HIGHANCIENTRUINS</id>
+        <value>Losas altas</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_HIGHSUNKENGROUND</id>
+        <value>Terreno hundido alto</value>
+    </string>
+    <string>
+        <id>DDS_TWILIGHT_HIGHCOMPOUND</id>
+        <value>Basílica alta</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_SUPER</id>
+        <value>Feroz Campaña terran</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_SUPER</id>
+        <value>Feroz Campaña protoss</value>
+    </string>
+    <string>
+        <id>AI_ZERG_SUPER</id>
+        <value>Feroz Campaña zerg</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_ED1</id>
+        <value>Terran 1 - Electronic Distribution</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_ED2</id>
+        <value>Terran 2 - Electronic Distribution</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_ED3</id>
+        <value>Terran 3 - Electronic Distribution</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_SW1</id>
+        <value>Terran 1 - Shareware</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_SW2</id>
+        <value>Terran 2 - Shareware</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_SW3</id>
+        <value>Terran 3 - Shareware</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_SW4</id>
+        <value>Terran 4 - Shareware</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_SW5</id>
+        <value>Terran 5 - Shareware</value>
+    </string>
+    <string>
+        <id>STR_STORM_MISSILE</id>
+        <value>Cohetes halo</value>
+    </string>
+    <string>
+        <id>STR_DEVOURER_PUKE</id>
+        <value>Ácido corrosivo</value>
+    </string>
+    <string>
+        <id>STR_LURKER_SPINES</id>
+        <value>Espinas subterráneas</value>
+    </string>
+    <string>
+        <id>STR_CORSAIR_LASER</id>
+        <value>Bengala de neutrones</value>
+    </string>
+    <string>
+        <id>STR_MIND_CONTROL</id>
+        <value>Control mental</value>
+    </string>
+    <string>
+        <id>STR_HEAL_TECH</id>
+        <value>Sanación</value>
+    </string>
+    <string>
+        <id>STR_CURE_TECH</id>
+        <value>Restauración</value>
+    </string>
+    <string>
+        <id>STR_MYOPIA_TECH</id>
+        <value>Bengala óptica</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_CURE</id>
+        <value>eInvestigar restauración
+(habilidad de la médico)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_MYOPIA</id>
+        <value>iInvestigar bengala óptica
+(habilidad de la médico)</value>
+    </string>
+    <string>
+        <id>STR_HEAL</id>
+        <value>aSanar
+Cura 2 de vida por cada punto de energía a la unidad orgánica afectada</value>
+    </string>
+    <string>
+        <id>STR_CURE</id>
+        <value>eRestauración
+Elimina todos los efectos negativos de la unidad objetivo</value>
+    </string>
+    <string>
+        <id>STR_MYOPIA</id>
+        <value>iBengala óptica
+Reduce a 1 el rango de visión de las unidades objetivo y les impide detectar</value>
+    </string>
+    <string>
+        <id>STR_CURE_REQ</id>
+        <value>Restauración:
+Investigar en la academia</value>
+    </string>
+    <string>
+        <id>STR_MYOPIA_REQ</id>
+        <value>Bengala óptica:
+Investigar en academia</value>
+    </string>
+    <string>
+        <id>STR_LURKERASPECT</id>
+        <value>Evolución en merodeador</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_LURKERASPECT</id>
+        <value>mEvolucionar merodeador
+(habilidad del hidralisco)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_LURKERASPECT_REQ</id>
+        <value>Evolución en merodeador:
+Requiere guarida</value>
+    </string>
+    <string>
+        <id>STR_DISRUPTOR_TECH</id>
+        <value>Red de disrupción</value>
+    </string>
+    <string>
+        <id>STR_MINDCONTROL_TECH</id>
+        <value>Control mental</value>
+    </string>
+    <string>
+        <id>STR_SUMMON_DARCHON_TECH</id>
+        <value>Fusionar en arconte tétrico</value>
+    </string>
+    <string>
+        <id>STR_PSYFEEDBACK_TECH</id>
+        <value>Retroalimentación</value>
+    </string>
+    <string>
+        <id>STR_PARALIZE</id>
+        <value>Vórtice</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_DISRUPTOR</id>
+        <value>dDesarrollar red de disrupción
+(habilidad del corsario)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_MINDCONTROL</id>
+        <value>oDesarrollar control mental
+(habilidad del arconte tétrico)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_PSYFEEDBACK</id>
+        <value>oDesarrollar retroalimentación
+(habilidad del arconte tétrico)</value>
+    </string>
+    <string>
+        <id>STR_RSRCH_PARALIZE</id>
+        <value>rDesarrollar vórtice
+(habilidad del arconte tétrico)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_DARCHON</id>
+        <value>sFusionar en arconte tétrico</value>
+    </string>
+    <string>
+        <id>STR_DISRUPTOR</id>
+        <value>dRed de disrupción
+Crea en el suelo una zona que inutiliza las armas</value>
+    </string>
+    <string>
+        <id>STR_MINDCONTROL</id>
+        <value>cControl mental
+Domina a la unidad objetivo para que luche por ti</value>
+    </string>
+    <string>
+        <id>STR_PSYFEEDBACK</id>
+        <value>eRetroalimentación
+Descarga al lanzador objetivo: le quita toda la energía y le inflige ese mismo daño</value>
+    </string>
+    <string>
+        <id>STR_USEPARALIZE</id>
+        <value>vVórtice
+Incapacita a las unidades orgánicas de una zona durante 176 fotogramas</value>
+    </string>
+    <string>
+        <id>STR_DISRUPTOR_REQ</id>
+        <value>Red de disrupción:
+Desarrollar en baliza de flota</value>
+    </string>
+    <string>
+        <id>STR_MINDCONTROL_REQ</id>
+        <value>Control mental:
+Investigar en archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_DARCHON0_REQ</id>
+        <value>Fusionar en arconte tétrico:
+Investigar en los archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_DARCHON1_REQ</id>
+        <value>Invocación del arconte tétrico:
+Selecciona 2 o más templarios tétricos</value>
+    </string>
+    <string>
+        <id>STR_PSYFEEDBACK_REQ</id>
+        <value>Retroalimentación:
+Sin requisitos</value>
+    </string>
+    <string>
+        <id>STR_PARALIZE_REQ</id>
+        <value>Vórtice:
+Desarrollar en archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_MEDIC_ENERGY</id>
+        <value>Reactor caduceo</value>
+    </string>
+    <string>
+        <id>STR_MISSILE_BOOST</id>
+        <value>Cohetería avanzada</value>
+    </string>
+    <string>
+        <id>STR_ULTRA_SPEED</id>
+        <value>Síntesis anabolizante</value>
+    </string>
+    <string>
+        <id>STR_ULTRA_ARMOR</id>
+        <value>Coraza quitinosa</value>
+    </string>
+    <string>
+        <id>STR_CORSAIR_ENERGY</id>
+        <value>Joya de argus</value>
+    </string>
+    <string>
+        <id>STR_DARCHON_ENERGY</id>
+        <value>Talismán de argus</value>
+    </string>
+    <string>
+        <id>STR_UP_MEDIC_ENERGY</id>
+        <value>dInvestigar reactor caduceo
+(los médicos se regeneran rápidamente por debajo de 25 de energía; limita su energía máxima a 100)</value>
+    </string>
+    <string>
+        <id>STR_UP_T_MISSILE_BOOST</id>
+        <value>cInvestigar cohetería avanzada
+(potencia a las unidades que usan cohetes)</value>
+    </string>
+    <string>
+        <id>STR_UP_Z_ULTRA_SPEED</id>
+        <value>sEvolucionar síntesis anabolizante
+(mayor velocidad de movimiento del ultralisco
+mayor regeneración del ultralisco sobre biomateria)</value>
+    </string>
+    <string>
+        <id>STR_UP_Z_ULTRA_ARMOR</id>
+        <value>cEvolucionar coraza quitinosa
+(aumenta la armadura del ultralisco)</value>
+    </string>
+    <string>
+        <id>STR_UP_CORSAIR_ENERGY</id>
+        <value>jDesarrollar joya de argus
+(+50 a la energía del corsario)</value>
+    </string>
+    <string>
+        <id>STR_UP_DARCHON_ENERGY</id>
+        <value>tDesarrollar talismán argus
+(+50 a la energía máxima del arconte tétrico
+regeneración de vida y maná para los nerazim
+menor regeneración de escudos para los khalai)</value>
+    </string>
+    <string>
+        <id>STR_UP_T_MISSILE_BOOST_REQ</id>
+        <value>Investigar batería de cohetes caronte:
+Requiere arsenal</value>
+    </string>
+    <string>
+        <id>STR_DEVOURER_ASPECT</id>
+        <value>dEvolución en devorador
+(cepa de apoyo antiaéreo)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_Z_LURKER</id>
+        <value>oMetamorfosear en merodeador
+(cepa de emboscada)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_MEDIC</id>
+        <value>cAdiestrar médico
+(lanzador sanitario de apoyo)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_T_FRIGATE</id>
+        <value>iConstruir valkiria
+(fragata antiaérea de control de zona)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_CORSAIR</id>
+        <value>oInvocar corsario
+(caza antiaéreo de negación de zona)</value>
+    </string>
+    <string>
+        <id>STR_MAKE_P_DTEMPLAR</id>
+        <value>rInvocar templario tétrico
+(guerrero nerazim invisible)</value>
+    </string>
+    <string>
+        <id>STR_MEDIC_REQ</id>
+        <value>Médico del DUT:
+Requiere academia</value>
+    </string>
+    <string>
+        <id>STR_FRIGATE_REQ</id>
+        <value>Valkiria del DUT:
+   Requiere torre de control acoplada
+   y arsenal</value>
+    </string>
+    <string>
+        <id>STR_DTEMPLAR_REQ</id>
+        <value>Templario tétrico:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>STR_DEVOURER_REQ</id>
+        <value>Evolución en devorador:
+Requiere espiral mayor</value>
+    </string>
+    <string>
+        <id>STR_LURKER_REQ</id>
+        <value>Evolución en merodeador:
+Evolucionar en guarida del hidralisco</value>
+    </string>
+    <string>
+        <id>STR_MYOPIA_LBL</id>
+        <value>Cegado</value>
+    </string>
+    <string>
+        <id>STR_CRUNCHY_DAMAGE</id>
+        <value>Esporas con ácido</value>
+    </string>
+    <string>
+        <id>STR_MISSILESTORM_LBL</id>
+        <value>por cohete</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK</id>
+        <value>Recluta</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_1</id>
+        <value>Soldado raso</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_2</id>
+        <value>Soldado de Primera</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_3</id>
+        <value>Primer Oficial</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_4</id>
+        <value>Cabo</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_5</id>
+        <value>Especialista</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_6</id>
+        <value>Sargento</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_7</id>
+        <value>Sargento de Primera</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_8</id>
+        <value>Sargento Maestro</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_9</id>
+        <value>Oficial Técnico</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_10</id>
+        <value>Capitán</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_11</id>
+        <value>Mayor</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_12</id>
+        <value>Sargento Primero</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_13</id>
+        <value>Sargento Mayor</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_14</id>
+        <value>Coronel</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_15</id>
+        <value>Comodoro</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_16</id>
+        <value>Comandante de Brigada</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_17</id>
+        <value>Esclavo infestado</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_18</id>
+        <value>Teniente General</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_19</id>
+        <value>General</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_20</id>
+        <value>Capitán Raynor</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_21</id>
+        <value>General Duke</value>
+    </string>
+    <string>
+        <id>STR_FIRST_TERRAN_RANK_22</id>
+        <value>Almirante</value>
+    </string>
+    <string>
+        <id>STR_HEAL_ERR</id>
+        <value>Solo puede marcar como objetivo a unidades terrestres biológicas que estén heridas.</value>
+    </string>
+    <string>
+        <id>STR_MINDCONTROL_ERR</id>
+        <value>Objetivo no válido.</value>
+    </string>
+    <string>
+        <id>STR_MINDCONTROL_TARGET_ERR</id>
+        <value>Solo puede marcar como objetivo a unidades enemigas.</value>
+    </string>
+    <string>
+        <id>STR_PARALIZE_ERR</id>
+        <value>Solo puede marcar como objetivo a unidades no mecánicas.</value>
+    </string>
+    <string>
+        <id>STR_MYOPIA_ERR</id>
+        <value>Imposible apuntar a estructura.</value>
+    </string>
+    <string>
+        <id>STR_PSYFEEDBACK_ERR</id>
+        <value>Solo puede marcar como objetivo a unidades con energía.</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MEDIC</id>
+        <value>Médico</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MEDIC_HEAL</id>
+        <value>Sanación médica</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MEDIC_CURE</id>
+        <value>Restauración</value>
+    </string>
+    <string>
+        <id>STR_ORDER_CAST_DISRUPTOR</id>
+        <value>Lanzar red de disrupción</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MINDCONTROL</id>
+        <value>Lanzar control mental</value>
+    </string>
+    <string>
+        <id>STR_ORDER_SUMMON_DARCHON</id>
+        <value>Invocando arconte tétrico</value>
+    </string>
+    <string>
+        <id>STR_ORDER_PSYFEEDBACK</id>
+        <value>Lanzar retroalimentación</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MYOPIA</id>
+        <value>Lanzar bengala óptica</value>
+    </string>
+    <string>
+        <id>STR_ORDER_PARALIZE</id>
+        <value>Lanzar onda de choque</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MEDIC_HEALMOVE</id>
+        <value>Curar-mover</value>
+    </string>
+    <string>
+        <id>STR_ORDER_MEDIC_HOLDPOS</id>
+        <value>Mantenimiento de posición de médico</value>
+    </string>
+    <string>
+        <id>STR_ORDER_JUNK_YARD_DOG</id>
+        <value>Perro del basurero</value>
+    </string>
+    <string>
+        <id>AI_CUSTOM_TERRANX</id>
+        <value>Expansión Nivel Personalizado terran</value>
+    </string>
+    <string>
+        <id>AI_CUSTOM_PROTOSSX</id>
+        <value>Expansión Nivel Personalizado protoss</value>
+    </string>
+    <string>
+        <id>AI_CUSTOM_ZERGX</id>
+        <value>Expansión Nivel Personalizado zerg</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B1A</id>
+        <value>DO NOT CHANGE - MTL Color upgrade for Taar</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B1B</id>
+        <value>Brood Wars protoss 1 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B1C</id>
+        <value>Brood Wars protoss 1 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B1D</id>
+        <value>Brood Wars protoss 1 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B1E</id>
+        <value>Brood Wars protoss 1 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B1F</id>
+        <value>Brood Wars protoss 1 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B2A</id>
+        <value>Brood Wars protoss 2 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B2B</id>
+        <value>Brood Wars protoss 2 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B2C</id>
+        <value>Brood Wars protoss 2 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B2D</id>
+        <value>Brood Wars protoss 2 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B2E</id>
+        <value>Brood Wars protoss 2 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B2F</id>
+        <value>Brood Wars protoss 2 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B3A</id>
+        <value>Brood Wars protoss 3 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B3B</id>
+        <value>Brood Wars protoss 3 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B3C</id>
+        <value>Brood Wars protoss 3 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B3D</id>
+        <value>Brood Wars protoss 3 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B3E</id>
+        <value>Brood Wars protoss 3 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B3F</id>
+        <value>Brood Wars protoss 3 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B4A</id>
+        <value>Brood Wars protoss 4 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B4B</id>
+        <value>Brood Wars protoss 4 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B4C</id>
+        <value>Brood Wars protoss 4 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B4D</id>
+        <value>Brood Wars protoss 4 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B4E</id>
+        <value>Brood Wars protoss 4 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B4F</id>
+        <value>Brood Wars protoss 4 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B5A</id>
+        <value>Brood Wars protoss 5 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B5B</id>
+        <value>Brood Wars protoss 5 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B5C</id>
+        <value>Brood Wars protoss 5 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B5D</id>
+        <value>Brood Wars protoss 5 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B5E</id>
+        <value>Brood Wars protoss 5 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B5F</id>
+        <value>Brood Wars protoss 5 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B6A</id>
+        <value>Brood Wars protoss 6 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B6B</id>
+        <value>Brood Wars protoss 6 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B6C</id>
+        <value>Brood Wars protoss 6 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B6D</id>
+        <value>Brood Wars protoss 6 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B6E</id>
+        <value>Brood Wars protoss 6 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B6F</id>
+        <value>Brood Wars protoss 6 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B7A</id>
+        <value>Brood Wars protoss 7 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B7B</id>
+        <value>Brood Wars protoss 7 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B7C</id>
+        <value>Sobrecarga de plasma</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B7D</id>
+        <value>Bilis viscosa</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B7E</id>
+        <value>Reflejos asesinos</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B7F</id>
+        <value>Regalo de despedida</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B8A</id>
+        <value>Láser de selección de objetivo</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B8B</id>
+        <value>Lanza mental psíquica</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B8C</id>
+        <value>Piel poliorgánica</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B8D</id>
+        <value>Rayo de desintegración</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B8E</id>
+        <value>Penacho de plasma</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_B8F</id>
+        <value>Guadaña biológica</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B1A</id>
+        <value>Descarga de plasma</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B1B</id>
+        <value>Saco de mucosidad</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B1C</id>
+        <value>Feto explosivo</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B1D</id>
+        <value>Brood Wars terran 1 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B1E</id>
+        <value>Brood Wars terran 1 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B1F</id>
+        <value>Brood Wars terran 1 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B2A</id>
+        <value>Brood Wars terran 2 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B2B</id>
+        <value>Brood Wars terran 2 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B2C</id>
+        <value>Brood Wars terran 2 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B2D</id>
+        <value>Brood Wars terran 2 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B2E</id>
+        <value>Brood Wars terran 2 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B2F</id>
+        <value>Brood Wars terran 2 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B3A</id>
+        <value>Brood Wars terran 3 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B3B</id>
+        <value>Brood Wars terran 3 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B3C</id>
+        <value>Brood Wars terran 3 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B3D</id>
+        <value>Brood Wars terran 3 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B3E</id>
+        <value>Brood Wars terran 3 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B3F</id>
+        <value>Brood Wars terran 3 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B4A</id>
+        <value>Brood Wars terran 4 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B4B</id>
+        <value>Brood Wars terran 4 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B4C</id>
+        <value>Brood Wars terran 4 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B4D</id>
+        <value>Brood Wars terran 4 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B4E</id>
+        <value>Brood Wars terran 4 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B4F</id>
+        <value>Brood Wars terran 4 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B5A</id>
+        <value>Brood Wars terran 5 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B5B</id>
+        <value>Brood Wars terran 5 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B5C</id>
+        <value>Brood Wars terran 5 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B5D</id>
+        <value>Brood Wars terran 5 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B5E</id>
+        <value>Brood Wars terran 5 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B5F</id>
+        <value>Brood Wars terran 5 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B6A</id>
+        <value>Brood Wars terran 6 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B6B</id>
+        <value>Brood Wars terran 6 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B6C</id>
+        <value>Brood Wars terran 6 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B6D</id>
+        <value>Brood Wars terran 6 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B6E</id>
+        <value>Brood Wars terran 6 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B6F</id>
+        <value>Brood Wars terran 6 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B7A</id>
+        <value>Brood Wars terran 7 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B7B</id>
+        <value>vInvocar Venganza de Ulrezaj [V]
+(guerrero cuerpo a cuerpo; un cultista sacrificial que explota al morir)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B7C</id>
+        <value>sInvocar Sombra de Ulrezaj [S]
+(asesino cuerpo a cuerpo, eficaz contra objetivos con escudos)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B7D</id>
+        <value>pInvocar Puño de Ulrezaj [P]
+(ágil caza de apoyo aéreo cercano)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B7E</id>
+        <value>iInvocar Ira de Ulrezaj [I]
+(potente nave de apoyo que restaura los escudos de las unidades aliadas)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B7F</id>
+        <value>mInvocar Mente de Ulrezaj [M]
+(nave especialista capaz de usar poderosas habilidades que retuercen la mente)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B8A</id>
+        <value>nInvocar Nube de Ulrezaj [N]
+(caza estelar maniobrable aire-aire)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B8B</id>
+        <value>hConstruir Horror de Ulrezaj [H]
+(retorcida máquina de asedio capaz de teletransportarse y regenerarse)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B8C</id>
+        <value>rInvocar Resurgido de Ulrezaj [R]
+(potente caminante equipado con armamento polivalente de área)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B8D</id>
+        <value>mInvocar Mano de Ulrezaj [M]
+(lanzador mente maestra que quema la energía de los especialistas enemigos cercanos)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B8E</id>
+        <value>gInvocar Garra Negra de Ulrezaj [G]
+(potente nave capital armada con armamento pesado y diversas habilidades destructivas)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_B8F</id>
+        <value>Sombra de Ulrezaj:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B1A</id>
+        <value>Ira de Ulrezaj:
+Requiere baliza de flota</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B1B</id>
+        <value>Mente de Ulrezaj:
+Requiere tribunal del árbitro</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B1C</id>
+        <value>Horror de Ulrezaj:
+Requiere bahía de apoyo robótico</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B1D</id>
+        <value>Resurgido de Ulrezaj:
+Requiere núcleo cibernético</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B1E</id>
+        <value>Mano de Ulrezaj:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B1F</id>
+        <value>Garra Negra de Ulrezaj:
+Requiere baliza de flota
+Solo se puede desplegar una Garra Negra a la vez</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B2A</id>
+        <value>Baterías de misiles antimateria</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B2B</id>
+        <value>eDesarrollar onda de choque EMP [E]
+(habilidad de la Ira de Ulrezaj)</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B2C</id>
+        <value>Onda de choque EMP:
+Desarrollar en la baliza de flota</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B2D</id>
+        <value>kxxEl último mandamiento
+Este guerrero lleva condensadores de energía que detonan cuando recibe una herida mortal y causan 45(+3) de daño explosivo en área.</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B2E</id>
+        <value>kxxAsalto implacable
+Los Horrores llevan un dispositivo de salto de corto alcance que les permite cambiar rápidamente de posición de tiro.</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B2F</id>
+        <value>kxxLo mejor de ambos mundos
+Gracias a la tecnología EMP terran, las Sombras infligen 50 de daño adicional a los escudos de plasma con cada ataque.</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B3A</id>
+        <value>kxxSin tregua
+Los portanaves de clase "Ira" alojan una unidad portátil de baterías de escudo que restaura rápidamente los escudos de los aliados cercanos.</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B3B</id>
+        <value>kxxFaro de la descomposición
+El odio de Ulrezaj emana de esta unidad y desgarra la carne de los psiónicos cercanos, quemando su energía en una amplia zona.</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B3C</id>
+        <value>kxxSobrecarga de singularidad
+La carga de singularidad confiere efectos especiales a los Resurgidos: en el nivel 1 obtienen más alcance y disparan dos balas adicionales. En el nivel 2 lanzan además una potente bomba de área que inflige 13(+1) de daño explosivo.</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B3D</id>
+        <value>Brood Wars zerg 3 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B3E</id>
+        <value>Brood Wars zerg 3 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B3F</id>
+        <value>Brood Wars zerg 3 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B4A</id>
+        <value>Brood Wars zerg 4 - Ciudad A</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B4B</id>
+        <value>Brood Wars zerg 4 - Ciudad B</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B4C</id>
+        <value>Brood Wars zerg 4 - Ciudad C</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B4D</id>
+        <value>Brood Wars zerg 4 - Ciudad D</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B4E</id>
+        <value>Brood Wars zerg 4 - Ciudad E</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B4F</id>
+        <value>Brood Wars zerg 4 - Ciudad F</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B5A</id>
+        <value>Inyectores de combustible presurizados</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B5B</id>
+        <value>iInvestigar inyectores de combustible presurizados
+(mayor alcance del murciélago de fuego)</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B5C</id>
+        <value>Campos de fuerza antiescombros</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B5D</id>
+        <value>Las mejoras del portanaves Cumbre son excluyentes.</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B5E</id>
+        <value>Unidad de energía</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B5F</id>
+        <value>Unidad de energía:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B6A</id>
+        <value>Aceleración de la matriz de distorsión</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B6B</id>
+        <value>Aceleración de la matriz de distorsión:
+Requiere tribunal del árbitro</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B6C</id>
+        <value>Poder dorado</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B6D</id>
+        <value>Poder dorado:
+Requiere bahía de apoyo robótico</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B6E</id>
+        <value>Legado de Shelak</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B6F</id>
+        <value>Legado de Shelak</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B7A</id>
+        <value>Legado de Shelak</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B7B</id>
+        <value>gEvolucionar garras preparadas
+(los zerglings infligen más daño y se curan en su primer ataque tras desenterrarse.</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B7C</id>
+        <value>Garras preparadas</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B7D</id>
+        <value>Garras preparadas:
+Requiere guarida
+y enterrarse</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B7E</id>
+        <value>aEvolucionar ácido vírico
+(los hostigadores ahora explotan en área, pero infligen daño contundente.)</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B7F</id>
+        <value>Ácido vírico</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B8A</id>
+        <value>Ácido vírico:
+Requiere gran espiral</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B8B</id>
+        <value>fInvestigar frenos ultragenerativos
+(cuando los Panzer se mueven, generan a su alrededor un escudo temporal.)</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B8C</id>
+        <value>Frenos ultragenerativos</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B8D</id>
+        <value>Frenos ultragenerativos:
+Requiere puerto estelar</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B8E</id>
+        <value>pInvestigar baterías de polonio
+(los soldados EMP atacan más rápido, pero quedan irradiados tras atacar)</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B8F</id>
+        <value>Baterías de polonio</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B9A</id>
+        <value>Baterías de polonio:
+Requiere fábrica</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B9B</id>
+        <value>aEvolucionar maestría ósea
+(las nuevas crías no caducan, con un máximo de 64 crías.
+Las crías se mueven más rápido sobre biomateria)</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B9C</id>
+        <value>Maestría ósea</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B9D</id>
+        <value>Maestría ósea:
+Requiere engendrar crías
+y colmena</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B9E</id>
+        <value>eInvestigar propulsores trueno
+(los soldados EMP se mueven más rápido y embisten al atacar a unidades cercanas)</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B9F</id>
+        <value>Propulsores trueno</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B10A</id>
+        <value>Propulsores trueno:
+Requiere academia</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B10B</id>
+        <value>gInvestigar Gotterdammerung
+(activa la regeneración de escudos de los Panzer
+los Panzer disparan un 20 % más rápido con los escudos al máximo)</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B10C</id>
+        <value>Gotterdammerung</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B10D</id>
+        <value>Gotterdammerung:
+Requiere taller de maquinaria</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B10E</id>
+        <value>Investigar batería de cohetes caronte:
+Requiere arsenal</value>
+    </string>
+    <string>
+        <id>AI_ZERG_B10F</id>
+        <value>Investigar batería de cohetes caronte:
+Requiere arsenal</value>
+    </string>
+    <string>
+        <id>AI_ZERG_LOX</id>
+        <value>Espinas laterales:
+Requiere investigar la evolución en merodeador y colmena</value>
+    </string>
+    <string>
+        <id>AI_ZERG_MEDX</id>
+        <value>eEvolucionar espinas laterales
+(los merodeadores se mueven y se entierran más rápido)</value>
+    </string>
+    <string>
+        <id>AI_ZERG_HIX</id>
+        <value>Bionanitos</value>
+    </string>
+    <string>
+        <id>AI_ZERG_AREAX</id>
+        <value>Bionanitos:
+Requiere paquetes de estimulantes</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_LOX</id>
+        <value>bInvestigar bionanitos
+(los nanitos reparan y curan a las unidades cercanas a las naves científicas a costa de ralentizar la regeneración de energía
+Varios campos de nanitos interfieren entre sí y dañan a otras naves)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_MEDX</id>
+         <value>Núcleos cristalinos</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_HIX</id>
+         <value>Núcleos cristalinos:
+Requiere archivos templarios</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_AREAX</id>
+         <value>rDesarrollar núcleos cristalinos
+(mayor velocidad de movimiento de las unidades robóticas; los lanzadores no pueden obtener ni conservar energía)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_LOX</id>
+        <value>Reparación de tejidos</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_MEDX</id>
+        <value>Uno con el Khala</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_HIX</id>
+        <value>oDesarrollar Uno con el Khala
+(las unidades khalai restauran los escudos de las unidades khalai cercanas tras atacar;
+menor regeneración de escudos nerazim y menor velocidad de movimiento de los robots de combate)</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_AREAX</id>
+        <value>Expansión Campaña terran Ciudad de Area</value>
+    </string>
+    <string>
+        <id>AI_TERRAN_SUPERX</id>
+        <value>rEvolucionar reparación de tejidos
+(las unidades y colonias sobre biomateria regeneran vida más rápido
+bonificación doble para las unidades enterradas)</value>
+    </string>
+    <string>
+        <id>AI_PROTOSS_SUPERX</id>
+        <value>Blindaje Staballoy</value>
+    </string>
+    <string>
+        <id>AI_ZERG_SUPERX</id>
+        <value>aInvestigar blindaje Staballoy
+(regeneración de las unidades mecánicas)</value>
+    </string>
+    <string>
+        <id>AI_SET_COMMAND_TARGET</id>
+        <value>Hospitales de campaña</value>
+    </string>
+    <string>
+        <id>AI_SET_UNIT_PATROL</id>
+        <value>dInvestigar hospitales de campaña
+(aura de regeneración biológica para los barracones)</value>
+    </string>
+    <string>
+        <id>AI_ENTER_TRANSPORTSTR</id>
+        <value>Reabsorción ácida</value>
+    </string>
+    <string>
+        <id>AI_EXIT_TRANSPORTSTR</id>
+        <value>Reabsorción ácida:
+Requiere colmena</value>
+    </string>
+    <string>
+        <id>AI_SHAREVISION_0</id>
+        <value>aEvolucionar reabsorción ácida
+(ataque más rápido del hidralisco)</value>
+    </string>
+    <string>
+        <id>AI_SHAREVISION_1</id>
+        <value>Voracidad</value>
+    </string>
+    <string>
+        <id>AI_SHAREVISION_2</id>
+        <value>Voracidad:
+Requiere túmulo del corruptor</value>
+    </string>
+    <string>
+        <id>AI_SHAREVISION_3</id>
+        <value>oEvolucionar voracidad
+(los ultraliscos se curan al atacar, y más sobre biomateria)</value>
+    </string>
+    <string>
+        <id>AI_SHAREVISION_4</id>
+        <value>Panacea</value>
+    </string>
+    <string>
+        <id>AI_SHAREVISION_5</id>
+        <value>Panacea:
+Requiere investigar paquetes de estimulantes</value>
+    </string>
+    <string>
+        <id>AI_SHAREVISION_6</id>
+        <value>nInvestigar panacea
+(las unidades estimuladas regeneran vida mientras dura el efecto, según sus mejoras de armadura de infantería)</value>
+    </string>
+    <string>
+        <id>AI_SHAREVISION_7</id>
+        <value>Mecánica avanzada</value>
+    </string>
+    <string>
+        <id>AI_UNSHAREVISION_0</id>
+        <value>Mecánica avanzada:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>AI_UNSHAREVISION_1</id>
+        <value>cInvestigar mecánica avanzada
+(los buitres atacan más rápido, los goliats se mueven más rápido y los tanques de asedio se despliegan más rápido)</value>
+    </string>
+    <string>
+        <id>AI_UNSHAREVISION_2</id>
+        <value>Protocolos de seguridad</value>
+    </string>
+    <string>
+        <id>AI_UNSHAREVISION_3</id>
+         <value>aInvestigar protocolos de seguridad
+(el Phantom, el escorpión, el soldado EMP, el Skywing y el Todesritter regeneran escudos más rápido)</value>
+    </string>
+    <string>
+        <id>AI_UNSHAREVISION_4</id>
+        <value>Simbiosis parasitaria</value>
+    </string>
+    <string>
+        <id>AI_UNSHAREVISION_5</id>
+        <value>pEvolucionar simbiosis parasitaria
+(los devoradores generan un hostigador al morir)</value>
+    </string>
+    <string>
+        <id>AI_UNSHAREVISION_6</id>
+        <value>Sobreaceleración</value>
+    </string>
+    <string>
+        <id>AI_UNSHAREVISION_7</id>
+        <value>Sobreaceleración:
+Requiere instalaciones científicas</value>
+    </string>
+    <string>
+        <id>AI_NUKE_HERESTR</id>
+        <value>oInvestigar sobreaceleración
+(los espectros consumen energía al atacar y atacan más rápido por encima de 25 de energía)</value>
+    </string>
+    <string>
+        <id>AI_HARASS_HERESTR</id>
+        <value>Acoso IA aquí</value>
+    </string>
+    <string>
+        <id>AI_STR_JUNK_YARD_DOG</id>
+        <value>Espinas laterales</value>
+    </string>
+    <string>
+        <id>STR_VIEWPLAYERS</id>
+        <value>Ver jugadores</value>
+    </string>
+    <string>
+        <id>STR_PLAYBACK_HELP_SPEEDUP</id>
+        <value>uAumentar velocidad</value>
+    </string>
+    <string>
+        <id>STR_PLAYBACK_HELP_PLAY</id>
+        <value>pReproducir</value>
+    </string>
+    <string>
+        <id>STR_PLAYBACK_HELP_PAUSE</id>
+        <value>pPausar</value>
+    </string>
+    <string>
+        <id>STR_PLAYBACK_HELP_SLOWDOWN</id>
+        <value>dRedcir velocidad</value>
+    </string>
+    <string>
+        <id>STR_REPLAY_PROGRESS</id>
+        <value>Progreso</value>
+    </string>
+    <string>
+        <id>STR_REPLAY_PAUSED</id>
+        <value>En pausa</value>
+    </string>
+    <string>
+        <id>STR_UNLIMITED</id>
+        <value>Ilimitado</value>
+    </string>
+    <string>
+        <id>STR_REPLAY_SEEKING</id>
+        <value>Buscando: %s</value>
+    </string>
+    <string>
+        <id>STR_APM_COL_PLAYER</id>
+        <value>Jugador</value>
+    </string>
+    <string>
+        <id>STR_APM_COL_APM</id>
+        <value>APM</value>
+    </string>
+    <string>
+        <id>STR_APM_COL_EPM</id>
+        <value>EPM</value>
+    </string>
+		<string>
+        <id>FIRST_UNIT_STRING-261</id>
+        <value>Taar Atril</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-262</id>
+        <value>Jim Raynor</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-263</id>
+        <value>Norad II</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-264</id>
+        <value>Crucero de batalla confederado</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-265</id>
+        <value>Leviatán</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-266</id>
+        <value>Graff Zeppelin</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-267</id>
+        <value>Bismarck</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-268</id>
+        <value>Stalingrad</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-269</id>
+        <value>Cría zerg</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-270</id>
+        <value>Kerrigan infestada</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-271</id>
+        <value>Kerrigan infestada</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-272</id>
+        <value>Zeratul</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-273</id>
+        <value>Taar Xenowort</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-274</id>
+        <value>Tanque de asedio infestado</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-275</id>
+        <value>Buitre infestado</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-276</id>
+        <value>Goliat infestado</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-277</id>
+        <value>Engendrador zerg</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-278</id>
+        <value>Kenji Yamamoto</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-279</id>
+        <value>Taar Sy-Demon</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-280</id>
+        <value>Taar Gray</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-281</id>
+        <value>Taar Ortu</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-282</id>
+        <value>Artanis</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-283</id>
+        <value>Taar Saucer</value>
+    </string>
+	<string>
+        <id>FIRST_UNIT_STRING-284</id>
+        <value>Taar Gorrem</value>
+    </string>
+	<string>
+        <id>ARMOR_TYPE_1</id>
+        <value>Pequeño</value>
+    </string>
+	<string>
+        <id>ARMOR_TYPE_2</id>
+        <value>Mediano</value>
+    </string>
+	<string>
+        <id>ARMOR_TYPE_3</id>
+        <value>Grande</value>
+    </string>
+	<string>
+        <id>DAMAGE_TYPE_1</id>
+        <value>Explosivo</value>
+    </string>
+	<string>
+        <id>DAMAGE_TYPE_2</id>
+        <value>Conmoción</value>
+    </string>
+	<string>
+        <id>DAMAGE_TYPE_3</id>
+        <value>Normal</value>
+    </string>
+	<string>
+        <id>DAMAGE_TYPE_4</id>
+        <value>Ignora la armadura</value>
+    </string>
+</strings>
