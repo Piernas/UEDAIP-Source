@@ -9,11 +9,11 @@
 </FONTCOLOR glue\palpa\tfont.pcx>
 
 </SCREENLEFT>
-UED CAMPAIGN: THE IRON FIST
+CAMPAÑA DEL DUT: EL PUÑO DE HIERRO
 
-Since the conflict began in the Koprulu sector, the ruling council of the United Earth Directorate has closely monitored its wayward Terran colonies. Having witnessed the steady advancement of the Zerg infestation and the maneuverings of the Protoss throughout the Colonies, the ruling council has finally agreed to take control over the war-torn sector. 
+Desde los inicios del conflicto en el sector Koprulu, el consejo de gobierno del Directorio de la Unión Terrestre ha seguido de cerca los movimientos de las colonias terran rebeldes. Tras observar la creciente infestación zerg y el avance de los protoss en varias de ellas, el consejo de gobierno ha decidido volver a hacerse con el control del sector antes de que el asunto se les vaya de las manos. 
 
-Learning that a new Zerg Overmind has manifested itself upon the planet Char, the UED has sent its greatest Admiral, Gerard DuGalle, to capture the creature. As Captain of the UED fleet under DuGalle, your objective will be to storm the Terran Dominion and depose of its dictator, Emperor Mengsk I.
+Al descubrir la existencia de una nueva Supermente zerg en el planeta Char, el DUT ha decidido enviar a su mejor almirante, Gerard DuGalle, para que capture a la criatura. Como capitán de la flota del DUT y subordinado de DuGalle, tu misión es adentrarte en el Dominio terran y derrocar a su dictador, el emperador Mengsk I.
 </PAGE>
 
 </COMMENT #############################################################>
@@ -22,7 +22,7 @@ Learning that a new Zerg Overmind has manifested itself upon the planet Char, th
 </FONTCOLOR glue\palpbx\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"FIRST STRIKE" 
+"PRIMER ATAQUE" 
 
-UED Flagship Aleksander, High Orbit over the planet Braxis; Outlying Dominion stronghold
+Aleksander, buque insignia del DUT, órbita alta de Braxis (fortificación periférica del Dominio)
 </PAGE>
