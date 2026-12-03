@@ -1,27 +1,27 @@
 <strings>
     <string>
         <id>histTERRAN_0</id>
-        <value>Tutorial: Boot Camp</value>
+        <value>Tutorial: Campamento de entrenamiento</value>
     </string>
     <string>
         <id>histTERRAN_1</id>
-        <value>1. Wasteland</value>
+        <value>1. Las tierras áridas</value>
     </string>
     <string>
         <id>histTERRAN_2</id>
-        <value>2. Backwater Station</value>
+        <value>2. Estación Backwater</value>
     </string>
     <string>
         <id>histTERRAN_3</id>
-        <value>3. Desperate Alliance</value>
+        <value>3. Una alianza desesperada</value>
     </string>
     <string>
         <id>histTERRAN_4</id>
-        <value>4. The Jacobs Installation</value>
+        <value>4. La instalación Jacobs</value>
     </string>
     <string>
         <id>histTERRAN_5</id>
-        <value>5. Revolution</value>
+        <value>5. Revolución</value>
     </string>
     <string>
         <id>histTERRAN_6</id>
@@ -29,11 +29,11 @@
     </string>
     <string>
         <id>histTERRAN_7</id>
-        <value>7. The Trump Card</value>
+        <value>7. Un as en la manga</value>
     </string>
     <string>
         <id>histTERRAN_8</id>
-        <value>9. The Big Push</value>
+        <value>9. La gran acometida</value>
     </string>
     <string>
         <id>histTERRAN_9</id>
@@ -41,147 +41,147 @@
     </string>
     <string>
         <id>histTERRAN_10</id>
-        <value>12. The Hammer Falls</value>
+        <value>12. Sentencia</value>
     </string>
     <string>
         <id>histTFLIC_1</id>
-        <value>Cinematic: Wasteland Patrol</value>
+        <value>Cinemática: Patrulla por las tierras áridas</value>
     </string>
     <string>
         <id>histTFLIC_2</id>
-        <value>Cinematic: The Downing of Norad II</value>
+        <value>Cinemática: La destrucción del Norad II</value>
     </string>
     <string>
         <id>histTFLIC_3</id>
-        <value>Cinematic: Open Rebellion</value>
+        <value>Cinemática: Rebelión abierta</value>
     </string>
     <string>
         <id>histTFLIC_4</id>
-        <value>Cinematic: The Inauguration</value>
+        <value>Cinemática: La inauguración</value>
     </string>
     <string>
         <id>histTFLIC_5</id>
-        <value>8. Biting the Bullet</value>
+        <value>8. Un trago amargo</value>
     </string>
     <string>
         <id>histPROTOSS_1</id>
-        <value>1. First Strike</value>
+        <value>1. Primer ataque</value>
     </string>
     <string>
         <id>histPROTOSS_2</id>
-        <value>2. Into the Flames</value>
+        <value>2. Fuego purificador</value>
     </string>
     <string>
         <id>histPROTOSS_3</id>
-        <value>3. Higher Ground</value>
+        <value>3. Terreno elevado</value>
     </string>
     <string>
         <id>histPROTOSS_4</id>
-        <value>4. The Hunt for Tassadar</value>
+        <value>4. La persecución de Tassadar</value>
     </string>
     <string>
         <id>histPROTOSS_5</id>
-        <value>5. Choosing Sides</value>
+        <value>5. Escoger bando</value>
     </string>
     <string>
         <id>histPROTOSS_6</id>
-        <value>6. Into the Darkness  (SD or No RTL)</value>
+        <value>6. Oscuridad  (SD o sin RTL)</value>
     </string>
     <string>
         <id>histPROTOSS_7</id>
-        <value>7. Homeland</value>
+        <value>7. Hogar</value>
     </string>
     <string>
         <id>histPROTOSS_8</id>
-        <value>8. The Trial of Tassadar</value>
+        <value>8. El juicio de Tassadar</value>
     </string>
     <string>
         <id>histPROTOSS_9</id>
-        <value>9. Shadow Hunters</value>
+        <value>9. Cazadores de las sombras</value>
     </string>
     <string>
         <id>histPROTOSS_10</id>
-        <value>10. Eye of the Storm</value>
+        <value>10. En el ojo del huracán</value>
     </string>
     <string>
         <id>histPFLIC_1</id>
-        <value>Cinematic: The Fall of Fenix</value>
+        <value>Cinemática: La caída de Fénix</value>
     </string>
     <string>
         <id>histPFLIC_2</id>
-        <value>Cinematic: The Ambush</value>
+        <value>Cinemática: La emboscada</value>
     </string>
     <string>
         <id>histPFLIC_3</id>
-        <value>Cinematic: The Return to Aiur</value>
+        <value>Cinemática: Regreso a Aiur</value>
     </string>
     <string>
         <id>histPFLIC_4</id>
-        <value>Cinematic: The Death of the Overmind</value>
+        <value>Cinemática: El fin de la Supermente</value>
     </string>
     <string>
         <id>histPFLIC_5</id>
-        <value>10. Operation: Silent Scream</value>
+        <value>10. Operación: Grito silencioso</value>
     </string>
     <string>
         <id>histZERG_1</id>
-        <value>1. Among the Ruins</value>
+        <value>1. Entre las ruinas</value>
     </string>
     <string>
         <id>histZERG_2</id>
-        <value>2. Egression</value>
+        <value>2. Egresión</value>
     </string>
     <string>
         <id>histZERG_3</id>
-        <value>3. The New Dominion</value>
+        <value>3. El nuevo Dominio</value>
     </string>
     <string>
         <id>histZERG_4</id>
-        <value>4. Agent of the Swarm</value>
+        <value>4. Asimilada por el Enjambre</value>
     </string>
     <string>
         <id>histZERG_5</id>
-        <value>5. The Amerigo</value>
+        <value>5. La Amerigo</value>
     </string>
     <string>
         <id>histZERG_6</id>
-        <value>6. The Dark Templar</value>
+        <value>6. El templario tétrico</value>
     </string>
     <string>
         <id>histZERG_7</id>
-        <value>7. The Culling</value>
+        <value>7. Sacrificio</value>
     </string>
     <string>
         <id>histZERG_8</id>
-        <value>8. Eye for an Eye</value>
+        <value>8. Ojo por ojo</value>
     </string>
     <string>
         <id>histZERG_9</id>
-        <value>9. The Invasion of Aiur</value>
+        <value>9. La invasión de Aiur</value>
     </string>
     <string>
         <id>histZERG_10</id>
-        <value>10. Full Circle</value>
+        <value>10. El broche de oro</value>
     </string>
     <string>
         <id>histZFLIC_1</id>
-        <value>Cinematic: The Dream</value>
+        <value>Cinemática: El sueño</value>
     </string>
     <string>
         <id>histZFLIC_2</id>
-        <value>Cinematic: Battle on the Amerigo</value>
+        <value>Cinemática: Batalla en la Amerigo</value>
     </string>
     <string>
         <id>histZFLIC_3</id>
-        <value>Cinematic: The Warp</value>
+        <value>Cinemática: El portal</value>
     </string>
     <string>
         <id>histZFLIC_4</id>
-        <value>Cinematic: The Invasion of Aiur</value>
+        <value>Cinemática: La invasión de Aiur</value>
     </string>
     <string>
         <id>histZFLIC_5</id>
-        <value>6. Into the Darkness  (RTL Enabled)</value>
+        <value>6. Oscuridad  (RTL activado)</value>
     </string>
     <string>
         <id>histTERRAN_ED0</id>
@@ -225,111 +225,111 @@
     </string>
     <string>
         <id>histEXPPROTOSS_1</id>
-        <value>1. Escape from Aiur</value>
+        <value>1. Huida de Aiur</value>
     </string>
     <string>
         <id>histEXPPROTOSS_2</id>
-        <value>2. Dunes of Shakuras</value>
+        <value>2. Las dunas de Shakuras</value>
     </string>
     <string>
         <id>histEXPPROTOSS_3</id>
-        <value>3. Legacy of the Xel'Naga</value>
+        <value>3. El legado de los Xel'Naga</value>
     </string>
     <string>
         <id>histEXPPROTOSS_4</id>
-        <value>4. The Quest for Uraj</value>
+        <value>4. La búsqueda del cristal Uraj</value>
     </string>
     <string>
         <id>histEXPPROTOSS_5</id>
-        <value>5. The Battle of Braxis</value>
+        <value>5. La batalla de Braxis</value>
     </string>
     <string>
         <id>histEXPPROTOSS_6</id>
-        <value>6. Return to Char</value>
+        <value>6. Regreso a Char</value>
     </string>
     <string>
         <id>histEXPPROTOSS_7</id>
-        <value>7. The Insurgent</value>
+        <value>7. El insurgente</value>
     </string>
     <string>
         <id>histEXPPROTOSS_8</id>
-        <value>8. Countdown</value>
+        <value>8. Cuenta atrás</value>
     </string>
     <string>
         <id>histEXPTERRAN_1</id>
-        <value>1. First Strike</value>
+        <value>1. Primer ataque</value>
     </string>
     <string>
         <id>histEXPTERRAN_2</id>
-        <value>2. The Dylarian Shipyards</value>
+        <value>2. Los astilleros de Dylarian</value>
     </string>
     <string>
         <id>histEXPTERRAN_3</id>
-        <value>3. Ruins of Tarsonis</value>
+        <value>3. Las ruinas de Tarsonis</value>
     </string>
     <string>
         <id>histEXPTERRAN_4</id>
-        <value>4. Assault on Korhal</value>
+        <value>4. Asalto a Korhal</value>
     </string>
     <string>
         <id>histEXPTERRAN_5a</id>
-        <value>5a. Emperor's Fall (Ground Zero)</value>
+        <value>5a. La caída del Emperador (Zona cero)</value>
     </string>
     <string>
         <id>histEXPTERRAN_5b</id>
-        <value>5b. Emperor's Fall (Birds of War)</value>
+        <value>5b. La caída del Emperador (Aves de guerra)</value>
     </string>
     <string>
         <id>histEXPTERRAN_6</id>
-        <value>6. Emperor's Flight</value>
+        <value>6. La huida del Emperador</value>
     </string>
     <string>
         <id>histEXPTERRAN_7</id>
-        <value>7. Patriot's Blood</value>
+        <value>7. La sangre de un patriota</value>
     </string>
     <string>
         <id>histEXPTERRAN_8</id>
-        <value>8. To Chain the Beast</value>
+        <value>8. Encadenar a la bestia</value>
     </string>
     <string>
         <id>histEXPZERG_1</id>
-        <value>1. Vile Disruption</value>
+        <value>1. Disrupción infame</value>
     </string>
     <string>
         <id>histEXPZERG_2</id>
-        <value>2. Reign of Fire</value>
+        <value>2. El imperio de las llamas</value>
     </string>
     <string>
         <id>histEXPZERG_3</id>
-        <value>3. The Kel-Morian Combine</value>
+        <value>3. La Asociación Kel-Morian</value>
     </string>
     <string>
         <id>histEXPZERG_4</id>
-        <value>4. The Liberation of Korhal</value>
+        <value>4. La liberación de Korhal</value>
     </string>
     <string>
         <id>histEXPZERG_5</id>
-        <value>5. True Colors</value>
+        <value>5. Traición</value>
     </string>
     <string>
         <id>histEXPZERG_6</id>
-        <value>6. Fury of the Swarm</value>
+        <value>6. La furia del Enjambre</value>
     </string>
     <string>
         <id>histEXPZERG_7</id>
-        <value>7. Drawing of the Web</value>
+        <value>7. El secuestro</value>
     </string>
     <string>
         <id>histEXPZERG_8</id>
-        <value>8. To Slay the Beast</value>
+        <value>8. Matar a la bestia</value>
     </string>
     <string>
         <id>histEXPZERG_9</id>
-        <value>9. The Reckoning</value>
+        <value>9. El juicio final</value>
     </string>
     <string>
         <id>histEXPZERG_B</id>
-        <value>9a. Dark Origin</value>
+        <value>9a. El origen de algo oscuro</value>
     </string>
     <string>
         <id>histEXPZERG_10</id>
@@ -337,14 +337,14 @@
     </string>
     <string>
         <id>histEXPZFLIC_1</id>
-        <value>Cinematic: The Ascension</value>
+        <value>Cinemática: La ascensión</value>
     </string>
     <string>
         <id>histEXPPFLIC_1</id>
-        <value>Cinematic: Fury of the Xel'Naga</value>
+        <value>Cinemática: La furia de los Xel'Naga</value>
     </string>
     <string>
         <id>histEXPTFLIC_1</id>
-        <value>Cinematic: UED Victory Report</value>
+        <value>Cinemática: Informe de victoria del DUT</value>
     </string>
 </strings>

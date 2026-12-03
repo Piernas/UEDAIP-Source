@@ -7,13 +7,13 @@
 </FONTCOLOR glue\palta\tfont.pcx>
 
 </SCREENLEFT>
-TERRAN CAMPAIGN: REBEL YELL
+CAMPAÑA TERRAN: REBELIÓN
 
-In the decade since the end of the Guild Wars, the oppressive Terran Confederacy has stood unchallenged in its supremacy over colonized space.
+En la década que ha transcurrido desde la Guerra de los Gremios, la tiránica Confederación terran ha mantenido una supremacía continuada a lo largo y ancho del universo colonizado.
 
-All of that changed four days ago when a large alien fleet emerged from warp-space and laid waste to the unsuspecting Confederate colony of Chau Sara.
+Pero todo cambió cuando, hace cuatro días, una inmensa flota alienígena apareció tras un salto hiperespacial y destruyó la desprevenida colonia confederada de Chau Sara.
 
-The Confederacy, fearing that the alien fleet's next target will be the colony of Mar Sara, has sent you to intervene. Acting as Magistrate, you are to safeguard the colonists and keep their state of panic from escalating any further.
+La Confederación, temiéndose que el siguiente objetivo de los alienígenas fuese la colonia del planeta Mar Sara, te ha enviado allí para que intervengas. Como Magistrado, debes proteger a los colonos y contener el creciente pánico para evitar el caos generalizado.
 </PAGE>
 
 
@@ -24,8 +24,8 @@ The Confederacy, fearing that the alien fleet's next target will be the colony o
 </FONTCOLOR glue\palta\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"WASTELAND"
+"LAS TIERRAS ÁRIDAS"
 
-Office of the Colonial Magistrate
-Mar Sara Colony
+Despacho del Magistrado colonial
+Colonia de Mar Sara
 </PAGE>

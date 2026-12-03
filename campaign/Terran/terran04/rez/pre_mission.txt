@@ -8,9 +8,9 @@
 </FONTCOLOR glue\palta\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"THE JACOBS INSTALLATION"
+"LA INSTALACIÓN JACOBS"
 
-Office of the former Colonial Magistrate
-Mar Sara Colony
-Three hours after colonial evacuation
+Despacho del antiguo Magistrado colonial
+Colonia de Mar Sara
+Tres horas después de evacuar la colonia
 </PAGE>

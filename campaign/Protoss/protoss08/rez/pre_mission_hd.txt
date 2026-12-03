@@ -3,13 +3,13 @@
 </DISPLAYTIME 0>
 </VIDEO interstitials\PT3010.webm>
 </TEXTBOX>
-Tassadar was taken into Judicator custody and sentenced to stand trial for his crimes against the Conclave, all the while his forces surrender en masse, no longer capable of bearing the suffering of their own former comrades vividly felt through their innate psionic connection. 
+Tassadar quedó bajo la custodia de los judicators y fue llevado a juicio por sus crímenes contra el Cónclave, mientras sus fuerzas se rendían en masa, incapaces de seguir soportando el sufrimiento de sus antiguos camaradas, que sentían con toda viveza a través de su conexión psiónica innata. 
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\PT3020.webm>
 </TEXTBOX>
-With a small band of rebels still loyal to Tassadar's cause, Fenix and Raynor have managed to evade capture by the Conclave's agents. The Dark Templar silently slip away in the chaos...
+Con un pequeño grupo de rebeldes aún leales a la causa de Tassadar, Fénix y Raynor han logrado escapar de los agentes del Cónclave. Los templarios tétricos se escabullen en silencio aprovechando el caos...
 </PAGE>
 
 </DISPLAYTIME 0>
@@ -23,8 +23,8 @@ With a small band of rebels still loyal to Tassadar's cause, Fenix and Raynor ha
 </FONTCOLOR glue\palpc\tfont.pcx>
 	
 </SCREENLOWERLEFT>
-"THE TRIAL OF TASSADAR"
+"EL JUICIO DE TASSADAR"
 
-Protoss Command Ship Gantrithor
-Holding orbit over the planet Aiur
+Gantrithor, nave de mando de los protoss
+Órbita del planeta Aiur
 </PAGE>

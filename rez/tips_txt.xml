@@ -1,411 +1,411 @@
 <strings>
     <string>
         <id>STR_TIP_TUT1</id>
-        <value>Click on NEXT TIP to cycle through all available tips. You can activate this help menu at any time by clicking on the MENU button and choosing HELP.</value>
+        <value>Pulsa PISTA SIGUIENTE para pasar por todas las pistas disponibles. Puedes reactivar este panel de ayuda en cualquier momento abriendo el MENÚ y pulsando AYUDA.</value>
     </string>
     <string>
         <id>STR_TIP_T1</id>
-        <value>In UEDAIP Vanilla, balance is intentionally different from Brood Wars - this part of the mod attempts to explore how each race could've looked just before they've met and developed more efficient weapons.</value>
+        <value>En UEDAIP Vanilla, el equilibrio es intencionadamente distinto al de Brood War: esta parte del mod intenta explorar cómo podría haber sido cada raza justo antes de conocerse y desarrollar armas más eficaces.</value>
     </string>
     <string>
         <id>STR_TIP_G1</id>
-        <value>To toggle subtitles on or off, go to MENU. Under OPTIONS, select SOUND and click on the box marked TOGGLE SUBTITLES.</value>
+        <value>Para activar y desactivar los subtítulos, ve a MENÚ. En OPCIONES, elige SONIDO y marca la casilla SUBTÍTULOS ACTIVADOS.</value>
     </string>
     <string>
         <id>STR_TIP_T2</id>
-        <value>Some maps will read saved data from an earlier map. This may let you gain some extra units, upgrades, or influence one of your opponents in some way.</value>
+        <value>Algunos mapas leen datos guardados de un mapa anterior. Esto puede darte unidades o mejoras adicionales, o influir de algún modo en alguno de tus rivales.</value>
     </string>
     <string>
         <id>STR_TIP_G2</id>
-        <value>Most commands in the game have hot keys.  These keys are denoted by the highlighted letter in the text of the command button.</value>
+        <value>Existen atajos para la mayoría de las órdenes que se pueden dar en el juego. Son las letras resaltadas de cada comando.</value>
     </string>
     <string>
         <id>STR_TIP_G3</id>
-        <value>To restart a mission, choose END MISSION from the menu.</value>
+        <value>Para reiniciar una misión, elige FINALIZAR MISIÓN en el MENÚ.</value>
     </string>
     <string>
         <id>STR_TIP_G4</id>
-        <value>Mission objectives may be viewed at any time by choosing MISSION OBJECTIVES from the menu.</value>
+        <value>Puedes ver los objetivos de la misión en cualquier momento seleccionando OBJETIVOS DE MISIÓN en el MENÚ.</value>
     </string>
     <string>
         <id>STR_TIP_T3</id>
-        <value>Enemies in UEDAIP will often expand if allowed to, and benefit from the extra resources that they can gather. Be careful to not let enemy production get out of hand.</value>
+        <value>En UEDAIP, los enemigos suelen expandirse si se lo permites, y se benefician de los recursos adicionales que pueden recolectar. Ten cuidado de que la producción enemiga no se te vaya de las manos.</value>
     </string>
     <string>
         <id>STR_TIP_G5</id>
-        <value>Terran Vultures can lay Spider Mines: select a Vulture unit, then select the MINE button and designate an area of ground as the target.</value>
+        <value>Los buitres terran pueden colocar minas araña: selecciona una unidad buitre, pincha en MINA y designa una zona del terreno como objetivo.</value>
     </string>
     <string>
         <id>STR_TIP_Ga</id>
-        <value>Queue up to five units at the same time by selecting a building, then clicking on the button of the unit you wish to queue.</value>
+        <value>Programa la producción de hasta cinco unidades pulsando sobre el icono de la unidad en el edificio correspondiente.</value>
     </string>
     <string>
         <id>STR_TIP_T4</id>
-        <value>Ghosts deal two types of damage per attack and receive further damage bonuses from Ocular Implants.</value>
+        <value>Los fantasmas infligen dos tipos de daño por ataque y reciben bonificaciones de daño adicionales gracias a los implantes oculares.</value>
     </string>
     <string>
         <id>STR_TIP_G6</id>
-        <value>In some missions, you must return specific units to a particular location, designated by a glowing Command Point Marker, called a \"Beacon.\"</value>
+        <value>En algunas misiones debes llevar unidades concretas a un lugar determinado, señalado por un marcador de punto de mando luminoso llamado \"baliza\".</value>
     </string>
     <string>
         <id>STR_TIP_G7</id>
-        <value>When building a Terran Command Center, Protoss Nexus, or Zerg Hatchery, try to place it as close to resources as possible.</value>
+        <value>Cuando construyas un centro de mando terran, un nexo protoss o un criadero zerg, intenta colocarlos lo más cerca posible de los recursos.</value>
     </string>
     <string>
         <id>STR_TIP_T5</id>
-        <value>Your enemies may sometimes only develop certain tech if they're allowed to get a new base.</value>
+        <value>A veces tus enemigos solo desarrollarán ciertas tecnologías si les permites establecer una base nueva.</value>
     </string>
     <string>
         <id>STR_TIP_G8</id>
-        <value>Cancel any unit in a queue by clicking on its icon in the construction \"pipeline\" display.</value>
+        <value>Cancela cualquier unidad de una cola pulsando en su icono en la ventana de construcción.</value>
     </string>
     <string>
         <id>STR_TIP_G9</id>
-        <value>Toggle the terrain information on and off in the Mini Map by pressing \\4TAB\\1.</value>
+        <value>Activa o desactiva la información del terreno en el minimapa pulsando \\4TAB\\1.</value>
     </string>
     <string>
         <id>STR_TIP_T6</id>
-        <value>Sometimes, you may need to focus on the objectives instead of spreading your forces too thin.</value>
+        <value>A veces tendrás que centrarte en los objetivos en lugar de dispersar demasiado tus fuerzas.</value>
     </string>
     <string>
         <id>STR_TIP_G10</id>
-        <value>Toggle the Mini Map between Team Color Identification and Friend-or-Foe recognition modes by pressing \\4SHIFT+TAB\\1.</value>
+        <value>Alterna el minimapa entre los modos de identificación por color de equipo y de reconocimiento de amigo o enemigo pulsando \\4MAYÚS+TAB\\1.</value>
     </string>
     <string>
         <id>STR_TIP_G11</id>
-        <value>When using the MOVE command, your units will ignore enemy units as they travel to their destination.  In this way, you can also use the MOVE command to retreat.</value>
+        <value>Cuando utilices la orden MOVER, tus unidades ignorarán a las unidades enemigas mientras viajan a su destino. También puedes utilizar la orden MOVER para retirarte.</value>
     </string>
     <string>
         <id>STR_TIP_T7</id>
-        <value>Your enemy may sometimes try to bypass your defences or catch you off-guard with drops. Be mindful of enemy transports.</value>
+        <value>A veces el enemigo intentará esquivar tus defensas o pillarte desprevenido con desembarcos. Vigila los transportes enemigos.</value>
     </string>
     <string>
         <id>STR_TIP_G12</id>
-        <value>Move your units with the ATTACK command when you wish them to engage enemy forces along the way.</value>
+        <value>Mueve tus unidades con la orden ATACAR cuando quieras que ataquen a las unidades enemigas que encuentren en el camino.</value>
     </string>
     <string>
         <id>STR_TIP_G13</id>
-        <value>You can adjust the sound, music, and speech in the SOUND menu.</value>
+        <value>Puedes ajustar el sonido, la música y los diálogos en el menú SONIDO.</value>
     </string>
     <string>
         <id>STR_TIP_T8</id>
-        <value>Lift-off can be used to not only secure expansions early, but also bring production structures to islands that need reinforcement.</value>
+        <value>El despegue sirve no solo para asegurar expansiones pronto, sino también para llevar edificios de producción a islas que necesitan refuerzos.</value>
     </string>
     <string>
         <id>STR_TIP_G14</id>
-        <value>You can adjust the game speed, mouse speed, and other speed settings in the SPEED menu.</value>
+        <value>Puedes configurar la velocidad de juego, la del ratón y otros ajustes en el menú VELOCIDAD.</value>
     </string>
     <string>
         <id>STR_TIP_G15</id>
-        <value>In single player games, you can speed up or slow down the game by pressing the \\4+\\1 or \\4-\\1 keys.</value>
+        <value>En las partidas de un jugador puedes acelerar o ralentizar el juego pulsando las teclas \\4+\\1 o \\4-\\1.</value>
     </string>
     <string>
         <id>STR_TIP_T9</id>
-        <value>In UEDAIP Vanilla, Yamato Cannons are cheaper to cast and deal splash damage around their main target.</value>
+        <value>En UEDAIP Vanilla, los cañones yamato cuestan menos de lanzar e infligen daño en área alrededor de su objetivo principal.</value>
     </string>
     <string>
         <id>STR_TIP_G16</id>
-        <value>Deselect an individual unit from a group by holding down the \\4SHIFT\\1 key while selecting that unit.</value>
+        <value>Quita una unidad concreta de un grupo manteniendo pulsada la tecla \\4MAYÚS\\1 mientras la seleccionas.</value>
     </string>
     <string>
         <id>STR_TIP_G17</id>
-        <value>To single out a unit from within a group, either select the individual unit, or select that unit's wireframe from the status display.</value>
+        <value>Para seleccionar a una unidad de dentro de un grupo, pincha en ella o selecciona su icono en la pantalla de estado.</value>
     </string>
     <string>
         <id>STR_TIP_T10</id>
-        <value>The more overwhelming the army, the less severe the losses. Make sure you're not just throwing your units into a meatgrinder - it's better to wait for some four tanks that could do some damage, instead of suiciding two of them into enemy fortifications.</value>
+        <value>Cuanto más abrumador sea el ejército, menos graves serán las bajas. Asegúrate de no lanzar tus unidades a una picadora de carne: es mejor esperar a tener cuatro tanques que puedan hacer algo de daño que suicidar dos de ellos contra las fortificaciones enemigas.</value>
     </string>
     <string>
         <id>STR_TIP_G18</id>
-        <value>Load units into a transport using the MOVE command. The transport will automatically move to meet the units.</value>
+        <value>Carga unidades en un vehículo con la orden MOVER. El vehículo se desplazará automáticamente hasta las unidades.</value>
     </string>
     <string>
         <id>STR_TIP_G19</id>
-        <value>Unload units from a transport by clicking the UNLOAD ALL button and selecting an unloading area. Unload an individual unit by clicking on its wireframe.</value>
+        <value>Descarga las unidades de un vehículo pulsando el botón DESCARGAR y seleccionando una zona de descarga. Descarga una unidad pulsando su icono.</value>
     </string>
     <string>
         <id>STR_TIP_Z1</id>
-        <value>The Protoss get better and better at dealing with large groups of enemies over time. Try to swarm them early, or establish good map control to deny them effective Tier 3 unit usage.</value>
+        <value>Los protoss son cada vez mejores contra grandes grupos de enemigos con el paso del tiempo. Intenta abrumarlos pronto con enjambres o consigue un buen control del mapa para impedirles usar con eficacia las unidades de nivel 3.</value>
     </string>
     <string>
         <id>STR_TIP_G20</id>
-        <value>You can designate targets for your commands (MOVE, ATTACK, GATHER, etc.) using the Mini Map.  In this way, you can send units to distant locations without having to scroll the Main Screen.</value>
+        <value>Puedes designar objetivos para tus órdenes (MOVER, ATACAR, RECOGER, etc.) en el minimapa. Así podrás enviar unidades a ubicaciones distantes sin tener que desplazar la pantalla principal.</value>
     </string>
     <string>
         <id>STR_TIP_G21</id>
-        <value>Click and drag in the Mini Map to rapidly scroll your view in the main screen.</value>
+        <value>Pulsa y arrastra el cursor en el minimapa para desplazar rápidamente tu campo de visión en la pantalla principal.</value>
     </string>
     <string>
         <id>STR_TIP_Z2</id>
-        <value>The Ion Cannon will fire over all units flying over open space. Its projectile has a significant delay at long ranges, but is absolutely devastating if it hits.</value>
+        <value>El cañón de iones disparará sobre todas las unidades que sobrevuelen terreno despejado. Su proyectil tarda bastante en llegar a larga distancia, pero es absolutamente devastador si impacta.</value>
     </string>
     <string>
         <id>STR_TIP_G22</id>
-        <value>To select a unit's previous group, hold down the \\4ALT\\1 key while selecting that unit.</value>
+        <value>Para seleccionar el grupo anterior de una unidad, mantén pulsada la tecla \\4ALT\\1 mientras la seleccionas.</value>
     </string>
     <string>
         <id>STR_TIP_G23</id>
-        <value>SAVE your game frequently. If you find yourself in a desperate situation, you can go back and LOAD your game before you got into this whole mess.</value>
+        <value>GUARDA la partida con frecuencia. Así, si te ves en una situación desesperada, podrás CARGAR una partida anterior al momento en que te metiste en líos.</value>
     </string>
     <string>
         <id>STR_TIP_Z3</id>
-        <value>All Zerg buildings, except the Hatchery, Creep Colony and Extractor, must be constructed on creep. Creep can be created by building a Hatchery or a Creep Colony.</value>
+        <value>Todos los edificios zerg, excepto el criadero, la colonia de biomateria y el extractor, deben construirse sobre biomateria. La biomateria se obtiene al construir un criadero o una colonia de biomateria.</value>
     </string>
     <string>
         <id>STR_TIP_G24</id>
-        <value>Use the Campaign Editor, found on the Main Menu, to build your own maps and edit unit variables.</value>
+        <value>Utiliza el EDITOR DE CAMPAÑA del MENÚ PRINCIPAL, para crear tus propios mapas y editar los parámetros de las unidades.</value>
     </string>
     <string>
         <id>STR_TIP_G25</id>
-        <value>You can turn off unit responses in the SOUND menu.</value>
+        <value>En el menú SONIDO puedes desactivar las respuestas de las unidades.</value>
     </string>
     <string>
         <id>STR_TIP_Z4</id>
-        <value>Daggoth's Tiamat Brood has access to powerful Sunken Colonies and Hunter Killers, that regenerate their health with incredible speed.</value>
+        <value>La Prole Tiamat de Daggoth dispone de potentes colonias hundidas y cazadores asesinos que regeneran su vida con una velocidad increíble.</value>
     </string>
     <string>
         <id>STR_TIP_G26</id>
-        <value>The \\4SHIFT\\1 key allows you to chain together multiple commands. Hold down the SHIFT key while issuing commands; the unit will finish each task before proceeding to the next.</value>
+        <value>La tecla \\4MAYÚS\\1 te permite encadenar varias órdenes. Mantén pulsada MAYÚS mientras das las órdenes; la unidad terminará cada tarea antes de pasar a la siguiente.</value>
     </string>
     <string>
         <id>STR_TIP_G27</id>
-        <value>You can use the PATROL command to setup a patrol route for your units.  While in patrol mode your units will attack any enemy units that they see.</value>
+        <value>Puedes usar la orden PATRULLAR para crear una ruta de patrulla para tus unidades. Mientras las unidades estén de patrulla, atacarán a cualquier enemigo que vean.</value>
     </string>
     <string>
         <id>STR_TIP_Z5</id>
-        <value>The Baelrog Brood receives resources from sacrifices, as well as from killing enemy units. Make sure to keep it well-fed, or else it may want to take a bite of your Brood by force.</value>
+        <value>La Prole Baelrog recibe recursos de los sacrificios, además de por matar unidades enemigas. Asegúrate de mantenerla bien alimentada, o querrá darle un bocado a tu prole por la fuerza.</value>
     </string>
     <string>
         <id>STR_TIP_G28</id>
-        <value>Stationary combat units are assumed to be on guard: if they see an enemy unit they will automatically engage it.</value>
+        <value>Cuando las unidades de combate están paradas, permanecen en guardia. Si ven a alguna unidad enemiga, la atacarán de forma automática.</value>
     </string>
     <string>
         <id>STR_TIP_G29</id>
-        <value>Using the HOLD POSITION command, units will remain stationary, even if attacked, and attack enemy units within their range.</value>
+        <value>Al usar MANTENER POSICIÓN, las unidades permanecerán estacionarias aunque estén bajo ataque. Además, atacarán a cualquier unidad enemiga que entre dentro de su alcance.</value>
     </string>
     <string>
         <id>STR_TIP_Z6</id>
-        <value>Groups of enemies that are hostile to eachother can fight eachother without your intervention. Don't be surprised if the map state changes a bit without your knowledge!</value>
+        <value>Los grupos de enemigos hostiles entre sí pueden luchar entre ellos sin tu intervención. ¡No te sorprendas si el estado del mapa cambia un poco sin que lo sepas!</value>
     </string>
     <string>
         <id>STR_TIP_G30</id>
-        <value>You can setup convoys by selecting your escorts and telling them to MOVE onto the unit you want escorted.  They will then follow the designated unit.</value>
+        <value>Puedes configurar escoltas seleccionando un grupo de unidades y pinchando sobre la unidad a la que quieras que escolten con la orden MOVER. Así, seguirán a la unidad designada.</value>
     </string>
     <string>
         <id>STR_TIP_G31</id>
-        <value>To send messages to your opponent during multiplayer games, press \\4Enter\\1, type in your message and press \\4Enter\\1 again.</value>
+        <value>Para enviar mensajes a tu rival en las partidas multijugador, pulsa \\4Intro\\1, escribe el mensaje y vuelve a pulsar \\4Intro\\1.</value>
     </string>
     <string>
         <id>STR_TIP_Z7</id>
-        <value>If you're struggling, don't be afraid to SAVE. Use ALT+S to quickly SAVE a mission and ALT+L to quickly LOAD a mission.</value>
+        <value>Si estás en apuros, no tengas miedo de GUARDAR. Usa ALT+S para GUARDAR una misión rápidamente y ALT+L para CARGAR una misión rápidamente.</value>
     </string>
     <string>
         <id>STR_TIP_G32</id>
-        <value>You can form alliances during a multiplayer game using the DIPLOMACY button on the Command Console.</value>
+        <value>Con el botón DIPLOMACIA de la consola de mando podrás formar alianzas durante las partidas multijugador.</value>
     </string>
     <string>
         <id>STR_TIP_G33</id>
-        <value>During multiplayer games, allies achieve a shared victory only if all surviving allies have selected ALLIED VICTORY from the DIPLOMACY MENU.</value>
+        <value>Durante las partidas multijugador, todos los aliados supervivientes compartirán una victoria si han seleccionado VICTORIA ALIADA en el menú DIPLOMACIA.</value>
     </string>
     <string>
         <id>STR_TIP_Z8</id>
-        <value>Kerrigan is a very powerful hero that can kill groups of units on her own, but even she can fall without support. Make sure to keep track of where she is, and how healthy she is!</value>
+        <value>Kerrigan es un héroe muy poderoso capaz de acabar sola con grupos de unidades, pero incluso ella puede caer sin apoyo. ¡Vigila siempre dónde está y cuánta vida le queda!</value>
     </string>
     <string>
         <id>STR_TIP_G34</id>
-        <value>In a multiplayer game, allies can share their fog of war information once all members of the alliance select SHARE VISION from the DIPLOMACY MENU.</value>
+        <value>En las partidas multijugador, todos los aliados compartirán su visibilidad sobre la niebla de guerra si seleccionan VISIÓN en el menú DIPLOMACIA.</value>
     </string>
     <string>
         <id>STR_TIP_G35</id>
-        <value>Pressing \\4CTRL-S\\1 will toggle the sound on or off.  \\4CTRL-M\\1 will toggle the music on or off.</value>
+        <value>Pulsar \\4CTRL-S\\1 activa o desactiva el sonido.  \\4CTRL-M\\1 activa o desactiva la música.</value>
     </string>
     <string>
         <id>STR_TIP_Z9</id>
-        <value>Offense is the best defense. Exploit gaps in enemy defense to take out enemy bases before they can hit you with their full might.</value>
+        <value>La mejor defensa es un buen ataque. Aprovecha los huecos en la defensa enemiga para destruir las bases enemigas antes de que puedan golpearte con toda su fuerza.</value>
     </string>
     <string>
         <id>STR_TIP_G36</id>
-        <value>To surrender during a campaign or multiplayer game, use the SURRENDER button in the OPTIONS menu.</value>
+        <value>Para rendirte durante una campaña o una partida multijugador, usa el botón RENDIRSE del menú OPCIONES.</value>
     </string>
     <string>
         <id>STR_TIP_Z10</id>
-        <value>Some Dark Templar may try to run straight past your units, or even use Shuttles to escape. Make sure to maintain good vision of each exit.</value>
+        <value>Algunos templarios tétricos pueden intentar pasar corriendo junto a tus unidades, o incluso usar lanzaderas para escapar. Asegúrate de mantener buena visión de cada salida.</value>
     </string>
     <string>
         <id>STR_TIP_G37</id>
-        <value>Keep the path between the Command Center and available resources clear.  Obstacles slow the rate at which resources can be returned.</value>
+        <value>Mantén despejado el camino entre el centro de mando y los recursos. Los obstáculos reducen la velocidad de recolección de los recursos.</value>
     </string>
     <string>
         <id>STR_TIP_P1</id>
-        <value>The Shelak Tribe has powerful High Templar that can use Psionic Storms to make their fellow warriors more powerful.</value>
+        <value>La tribu Shelak cuenta con poderosos altos templarios que pueden usar tormentas psiónicas para potenciar a sus compañeros de armas.</value>
     </string>
     <string>
         <id>STR_TIP_G38</id>
-        <value>To save your current position on the map, press \\4Shift-F2\\1. To recall that position at any time, press \\4F2\\1. You can save up to three views using keys F2-F4 in this manner.</value>
+        <value>Para guardar tu posición actual en el mapa, pulsa \\4Mayús-F2\\1. Para volver a ella en cualquier momento, pulsa \\4F2\\1. Así puedes guardar hasta tres vistas con las teclas F2 a F4.</value>
     </string>
     <string>
         <id>STR_TIP_P2</id>
-        <value>In some missions, you may have an increased supply cap. Use it to keep some defensive troops even while attacking - the time they afford you may come in clutch.</value>
+        <value>En algunas misiones puede que tengas un límite de suministros ampliado. Aprovéchalo para mantener algunas tropas defensivas incluso mientras atacas: el tiempo que te den puede resultar decisivo.</value>
     </string>
     <string>
         <id>STR_TIP_G39</id>
-        <value>Different units are designed to work together and support each other. Combinations are more effective than a force composed of a single unit type.</value>
+        <value>Las unidades de diferente tipo están diseñadas para trabajar juntas y apoyarse mutuamente. Combinar unidades diferentes será más eficaz que usar unidades de un solo tipo.</value>
     </string>
     <string>
         <id>STR_TIP_P3</id>
-        <value>Be mindful of ambushes! The insidious Zerg may try to get some troops behind you as you move around the map.</value>
+        <value>¡Cuidado con las emboscadas! Los insidiosos zerg pueden intentar colocar tropas a tu espalda mientras te mueves por el mapa.</value>
     </string>
     <string>
         <id>STR_TIP_G40</id>
-        <value>Hold down \\4CTRL\\1 while selecting a unit to select all units of the same type within your view.</value>
+        <value>Mantén pulsada \\4CTRL\\1 mientras seleccionas una unidad para seleccionar todas las unidades del mismo tipo que haya en pantalla.</value>
     </string>
     <string>
         <id>STR_TIP_P4</id>
-        <value>Enemy Zerg can use Nydus Canals to produce units. Destroying them is an extra way to slow down enemy production in some maps.</value>
+        <value>Los zerg enemigos pueden usar redes nydus para producir unidades. Destruirlas es una forma adicional de frenar la producción enemiga en algunos mapas.</value>
     </string>
     <string>
         <id>STR_TIP_G41</id>
-        <value>Double-click a unit to select all units of the same type within your view.</value>
+        <value>Pulsa dos veces una unidad para seleccionar a todas las unidades del mismo tipo dentro de tu campo de visión.</value>
     </string>
     <string>
         <id>STR_TIP_P5</id>
-        <value>Specific enemies will have specific ways in which they try to defeat you. Keep in mind what Broods, Squadrons or Tribes you're up against.</value>
+        <value>Cada enemigo intentará derrotarte a su manera. Ten presente contra qué Proles, escuadrones o tribus te enfrentas.</value>
     </string>
     <string>
         <id>STR_TIP_G42</id>
-        <value>Pressing the space bar will center the screen on the location of your last transmission.</value>
+        <value>Pulsa la barra espaciadora para centrar la pantalla en la ubicación de tu última transmisión.</value>
     </string>
     <string>
         <id>STR_TIP_P6</id>
-        <value>When controlling multiple races, remember that upgrading them both may stretch you thin on resources.</value>
+        <value>Cuando controles varias razas, recuerda que mejorarlas a las dos puede dejarte corto de recursos.</value>
     </string>
     <string>
         <id>STR_TIP_G43</id>
-        <value>To save your currently selected group of units, press \\4CTRL-1\\1. To recall that group at any time, press \\0041\\1. You can save up to ten groups using keys 1 through 0 in this manner. This also works for buildings.</value>
+        <value>Para guardar el grupo de unidades seleccionado, pulsa \\4CTRL-1\\1. Para recuperarlo en cualquier momento, pulsa \\0041\\1. Así puedes guardar hasta diez grupos con las teclas del 1 al 0. También funciona con edificios.</value>
     </string>
     <string>
         <id>STR_TIP_P7</id>
-        <value>Destroying any of the abandoned Terran installations throughout the map will put you on Duke's radar - as far as he can spare anything that's not fighting the Zerg, anyway.</value>
+        <value>Destruir cualquiera de las instalaciones terran abandonadas repartidas por el mapa te pondrá en el radar de Duke, en la medida en que pueda dedicar algo que no esté luchando contra los zerg.</value>
     </string>
     <string>
         <id>STR_TIP_G44</id>
-        <value>In a multiplayer game, pressing \\4SHIFT-ENTER\\1 sends your message to all players.</value>
+        <value>En una partida multijugador, pulsar \\4MAYÚS-INTRO\\1 envía el mensaje a todos los jugadores.</value>
     </string>
     <string>
         <id>STR_TIP_P8</id>
-        <value>Infested Terrans in this installation are not quite as deadly as the ones you've met before. Nonetheless, don't be afraid to SAVE! Use ALT+S to quickly SAVE a mission and ALT+L to quickly LOAD a mission.</value>
+        <value>Los terran infestados de esta instalación no son tan letales como los que has encontrado antes. Aun así, ¡no tengas miedo de GUARDAR! Usa ALT+S para GUARDAR una misión rápidamente y ALT+L para CARGAR una misión rápidamente.</value>
     </string>
     <string>
         <id>STR_TIP_G45</id>
-        <value>In a multiplayer game, pressing \\4CTRL-ENTER\\1 sends a message that is exclusive to your allies.</value>
+        <value>En una partida multijugador, pulsar \\4CTRL-INTRO\\1 envía un mensaje solo a tus aliados.</value>
     </string>
     <string>
         <id>STR_TIP_P9</id>
-        <value>Infested Terrans in this installation are not quite as deadly as the ones you've met before. Nonetheless, don't be afraid to SAVE! Use ALT+S to quickly SAVE a mission and ALT+L to quickly LOAD a mission.</value>
+        <value>Los terran infestados de esta instalación no son tan letales como los que has encontrado antes. Aun así, ¡no tengas miedo de GUARDAR! Usa ALT+S para GUARDAR una misión rápidamente y ALT+L para CARGAR una misión rápidamente.</value>
     </string>
     <string>
         <id>STR_TIP_G46</id>
-        <value>Units caught in an Arbiter's Stasis Field can neither attack nor be attacked for the duration of the spell.</value>
+        <value>Las unidades atrapadas en el campo de estasis de un árbitro no podrán atacar ni ser atacadas mientras este dure.</value>
     </string>
     <string>
         <id>STR_TIP_P10</id>
-        <value>Your allies can help, but they are not strong enough to win on their own. Consider them as a way to save your own resources and supply.</value>
+        <value>Tus aliados pueden ayudar, pero no son lo bastante fuertes para ganar por sí solos. Considéralos una forma de ahorrar tus propios recursos y suministros.</value>
     </string>
     <string>
         <id>STR_TIP_G47</id>
-        <value>In Greed and Slaughter Mutiplayer games, a leaderboard displays the current leader. Press \\4CTRL-R\\1 to toggle between displaying the leader, and displaying all players.</value>
+        <value>En las partidas multijugador de Codicia y Matanza, un marcador muestra quién va en cabeza. Pulsa \\4CTRL-R\\1 para alternar entre mostrar al líder y mostrar a todos los jugadores.</value>
     </string>
     <string>
         <id>STR_TIP_XP1</id>
-        <value>Arbiters are expensive and replacing them clogs up enemy production. Try focusing them down with speedy units whenever you can.</value>
+        <value>Los árbitros son caros y reponerlos satura la producción enemiga. Intenta eliminarlos con unidades veloces siempre que puedas.</value>
     </string>
     <string>
         <id>STR_TIP_XP2</id>
-        <value>Enemy casters will try to disrupt your armies whenever possible. Sometimes spreading out your units may be the only possible course.</value>
+        <value>Los lanzadores enemigos intentarán desbaratar tus ejércitos siempre que puedan. A veces dispersar tus unidades puede ser la única opción.</value>
     </string>
     <string>
         <id>STR_TIP_XP3</id>
-        <value>The Overmind will defend fiercely, use special Zerg strains, and react with large groups of units even to small attack forces. Don't waste your warrior's lives on attacks that aren't decisive.</value>
+        <value>La Supermente defenderá con fiereza, usará cepas zerg especiales y responderá con grandes grupos de unidades incluso ante pequeñas fuerzas de ataque. No malgastes la vida de tus guerreros en ataques que no sean decisivos.</value>
     </string>
     <string>
         <id>STR_TIP_XP4</id>
-        <value>Protoss Reavers can be used to effectively defend your base and to quickly destroy enemy towns. Keep them protected by other units, since they are slow and vulnerable.</value>
+        <value>Los conceptores protoss pueden usarse para defender la base o para realizar destructivas incursiones en la base enemiga; pero escóltalos por protección, ya que son lentos y bastante vulnerables.</value>
     </string>
     <string>
         <id>STR_TIP_XP5</id>
-        <value>Select a unit and press the \\4H\\1 key to have the unit hold-ground, which will prevent it from wandering into enemy territory.</value>
+        <value>Selecciona una unidad y presiona la tecla \\4T\\1 para que mantenga su posición. Esto evitará que se aventure en terreno enemigo.</value>
     </string>
     <string>
         <id>STR_TIP_XP6</id>
-        <value>Expand and establish new bases early in the game. Having a constant supply of minerals and gas is essential to victory.</value>
+        <value>No te demores en establecer bases y expandirte. Hacerse con un suministro constante de minerales y gas vespeno es esencial para alcanzar la victoria.</value>
     </string>
     <string>
         <id>STR_TIP_XP7</id>
-        <value>Merge Dark Templar to create Dark Archons. Select two Dark Templars and press the DARK ARCHON MELD button to create a Dark Archon. Dark Archons have the ability to MIND CONTROL enemy units.</value>
+        <value>Fusiona dos templarios tétricos para crear un arconte tétrico. Selecciona a los templarios y pincha en FUSIONAR EN ARCONTE TÉTRICO. Los arcontes tétricos tienen la capacidad de ejercer control mental sobre las unidades enemigas.</value>
     </string>
     <string>
         <id>STR_TIP_XP8</id>
-        <value>Photon Cannons can fire at both ground and air targets, making them ideal for defending your base or other locations.</value>
+        <value>Los cañones de fotones pueden atacar tanto a unidades terrestres como aéreas, lo cual los convierte en la defensa ideal para bases y otras ubicaciones.</value>
     </string>
     <string>
         <id>STR_TIP_XT1</id>
-        <value>All Zerg buildings, except the Hatchery, Creep Colony and Extractor, must be constructed on creep. Creep can be created by building a Hatchery or a Creep Colony.</value>
+        <value>Todos los edificios zerg, excepto el criadero, la colonia de biomateria y el extractor, deben construirse sobre biomateria. La biomateria se obtiene al construir un criadero o una colonia de biomateria.</value>
     </string>
     <string>
         <id>STR_TIP_XT2</id>
-        <value>Medics automatically HEAL nearby organic units. Mix Medics together with your Marines or Firebats to increase their life expectancy.</value>
+        <value>Las médicos sanan de forma automática a las unidades biológicas heridas. Manda médicos con tus soldados o murciélagos de fuego para aumentar su esperanza de vida.</value>
     </string>
     <string>
         <id>STR_TIP_XT3</id>
-        <value>Use Comsat to spot for your Siege Tanks. Build a Comsat Station at your Command Center and use the SENSOR SWEEP to reveal high ground and other hidden terrain you wish your tanks to attack.</value>
+        <value>Usa la estación de telecomunicaciones para ubicar tus tanques de asedio. Constrúyela en el centro de mando y luego usa su BARRIDO DE ESCÁNER para detectar terrenos ocultos o elevaciones que te interese que ataquen los tanques.</value>
     </string>
     <string>
         <id>STR_TIP_XT4</id>
-        <value>Use the Medic RESTORATION ability to remove the effects of LOCKDOWN and other abnormal effects from your units.</value>
+        <value>Usa la RESTAURACIÓN de las médicos para eliminar efectos incapacitantes de otras unidades, como los BLOQUEOS.</value>
     </string>
     <string>
         <id>STR_TIP_XT5a</id>
-        <value>Build Missile Towers to detect enemy Ghosts and to stop Nuclear Missile attacks. You can stop the attack by killing the Ghost before the missile lands.</value>
+        <value>Construye torretas de misiles para detectar a los fantasmas del enemigo y evitar sus ataques nucleares. Puedes impedir el ataque matando al fantasma antes de que caiga el misil.</value>
     </string>
     <string>
         <id>STR_TIP_XT5b</id>
-        <value>Use the Ghost LOCKDOWN ability to stop Battlecruisers and other mechanical enemy troops.</value>
+        <value>Usa la habilidad BLOQUEO de los fantasmas para detener a los cruceros de batalla y otras unidades mecánicas del enemigo.</value>
     </string>
     <string>
         <id>STR_TIP_XT6</id>
-        <value>Valkyrie Frigates have splash damage and are very effective at destroying masses of enemy air units.</value>
+        <value>Las fragatas valkiria infligen daño esparcido. Son muy útiles para destruir grandes aglomeraciones de unidades aéreas enemigas.</value>
     </string>
     <string>
         <id>STR_TIP_XT8</id>
-        <value>Block entrances to your bases with Bunkers and Supply Depots to slow down invading enemy units.</value>
+        <value>Bloquea las entradas a tu base plantando búnkeres y depósitos de suministros para detener el avance del enemigo.</value>
     </string>
     <string>
         <id>STR_TIP_XZ1</id>
-        <value>Be mindful of ambushes! The Zerg may try to get some troops behind you as you move around the map.</value>
+        <value>¡Cuidado con las emboscadas! Los zerg pueden intentar colocar tropas a tu espalda mientras te mueves por el mapa.</value>
     </string>
     <string>
         <id>STR_TIP_XZ3</id>
-        <value>Queens have the ability to INFEST a severely damaged Terran Command Center. Once infested, the Command Center is now a Zerg structure capable of building Infested Terrans that explode when attacking.</value>
+        <value>Las reinas zerg pueden INFESTAR los centros de mando terran que hayan sido dañados. Una vez infestados, estos se convierten en estructuras zerg que pueden producir terran infestados, que explotan cuando atacan.</value>
     </string>
     <string>
         <id>STR_TIP_XZ4</id>
-        <value>Use multiple Hatcheries to build a large number of forces quickly.</value>
+        <value>Usa varios criaderos al mismo tiempo para aumentar tus fuerzas de forma rápida.</value>
     </string>
     <string>
         <id>STR_TIP_XZ5</id>
-        <value>Use Overlords to spot hidden Spider Mines and cloaked units.</value>
+        <value>Usa a los superamos para detectar minas araña escondidas y unidades invisibles.</value>
     </string>
     <string>
         <id>STR_TIP_XZ6</id>
-        <value>You can build Nydus Canals on enemy Zerg Creep. This is a quick way to transport your forces for an attack.</value>
+        <value>Puedes construir redes nydus sobre biomateria zerg. Las redes nydus son un medio de transporte ideal para lanzar ataques sorpresa.</value>
     </string>
     <string>
         <id>STR_TIP_XZ7</id>
-        <value>Upgrade your Ultralisks for faster movement and tougher armor.</value>
+        <value>Evoluciona a tus ultraliscos para que obtengan una mayor velocidad de movimiento y mejor armadura.</value>
     </string>
     <string>
         <id>STR_TIP_XZ8</id>
-        <value>Use the Devourer's Acid Spore attack to slow down an enemy unit's rate of fire and reduce its armor. The effect is cumulative, and is best combined with other attacking forces.</value>
+        <value>Usa las esporas con ácido del devorador para ralentizar la velocidad de disparo de las unidades enemigas y reducir su armadura o blindaje. El efecto se acumula y puede beneficiarse de la combinación con los ataques de otras unidades.</value>
     </string>
     <string>
         <id>STR_LAST_TIP</id>

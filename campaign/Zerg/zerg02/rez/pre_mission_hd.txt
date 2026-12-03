@@ -8,7 +8,7 @@
 </FONTCOLOR glue\palza\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"EGRESSION"
+"EGRESIÓN"
 
-Terran Capitol World Tarsonis
+Tarsonis, planeta capital terran
 </PAGE>

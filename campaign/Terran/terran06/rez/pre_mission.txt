@@ -10,6 +10,6 @@
 </SCREENLOWERLEFT>
 "NORAD II"
 
-Secret Staging Area
-Antiga Prime Colony
+Área secreta
+Colonia de Antiga Prime
 </PAGE>

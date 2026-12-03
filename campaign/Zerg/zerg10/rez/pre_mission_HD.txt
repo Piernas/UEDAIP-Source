@@ -8,9 +8,9 @@
 </FONTCOLOR glue\palzc\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"FULL CIRCLE"
+"EL BROCHE DE ORO"
 
-Zerg Swarm
-High orbit over
-Protoss Homeworld of Aiur
+Enjambre zerg
+Órbita alta de
+Aiur, hogar de los protoss
 </PAGE>

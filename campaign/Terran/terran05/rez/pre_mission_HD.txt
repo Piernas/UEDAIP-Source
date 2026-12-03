@@ -3,21 +3,21 @@
 </DISPLAYTIME 0>
 </VIDEO interstitials\TR2010.webm>
 </TEXTBOX>
-In the wake of the chaos resulting from the Zerg invasion, The Sons of Korhal escaped with the stolen data discs.
+En el caos que siguió a la invasión zerg, los Hijos de Korhal consiguieron escapar con los discos de datos robados.
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\TR2020.webm>
 </TEXTBOX>
-Fleeing to the border colony of Antiga Prime, Arcturus' group now plans its next crucial moves against the Confederacy.
+Tras huir a la colonia fronteriza de Antiga Prime, Arcturus y sus seguidores ahora planean su próximo movimiento contra la Confederación.
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\TR2030.webm>
 </TEXTBOX>
-Thirteen hours after the evacuation of Mar Sara, Protoss warships took up orbit around the colony and unleashed a massive planetary bombardment.
+Trece horas después de evacuar Mar Sara, las naves de guerra protoss aparecieron en la órbita del planeta colonial y efectuaron un bombardeo a gran escala.
 
-All life upon the surface was extinguished.
+Toda vida en la superficie del planeta quedó extinguida.
 </PAGE>
 
 </DISPLAYTIME 0>
@@ -30,8 +30,8 @@ All life upon the surface was extinguished.
 </FONTCOLOR glue\paltb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"REVOLUTION"
+"REVOLUCIÓN"
 
-Secret Staging Area
-Second moon of Antiga Prime
+Área secreta
+Segunda luna de Antiga Prime
 </PAGE>

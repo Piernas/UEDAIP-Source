@@ -3,21 +3,21 @@
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG1010.webm>
 </TEXTBOX>
-ZERG CAMPAIGN: OVERMIND
+CAMPAÑA ZERG: LA SUPERMENTE
 
-The Swarms have crushed the meager human resistance and laid waste to nine of the thirteen Terran worlds. 
+El Enjambre aplastó a la exigua resistencia humana y destruyó nueve de los trece planetas terran. 
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG1020.webm>
 </TEXTBOX>
-Shortly after the fall of the Terran capitol world of Tarsonis, the main Protoss fleet abandoned the Terran Sector. 
+Poco después de la caída del planeta capital Tarsonis, la flota principal de los protoss abandonó el sector terran. 
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG1030.webm>
 </TEXTBOX>
-Now, efforts continue on Tarsonis to weed out the remaining Protoss forces.
+Ahora, todos los esfuerzos se concentran en erradicar a las fuerzas protoss que aún merodean por Tarsonis.
 </PAGE>
 
 </DISPLAYTIME 0>
@@ -30,7 +30,7 @@ Now, efforts continue on Tarsonis to weed out the remaining Protoss forces.
 </FONTCOLOR glue\palza\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"AMONG THE RUINS"
+"ENTRE LAS RUINAS"
 
-Confederate Capitol World Tarsonis
+Tarsonis, planeta capital de la Confederación
 </PAGE>

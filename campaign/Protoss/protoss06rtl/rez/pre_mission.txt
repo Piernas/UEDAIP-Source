@@ -8,8 +8,8 @@
 </FONTCOLOR glue\palpb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"INTO THE DARKNESS"
+"OSCURIDAD"
 
-Protoss Command Ship Gantrithor
-Low orbit over the planet Char
+Gantrithor, nave de mando de los protoss
+Órbita baja del planeta Char
 </PAGE>

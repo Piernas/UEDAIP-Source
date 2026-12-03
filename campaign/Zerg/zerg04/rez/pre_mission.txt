@@ -8,8 +8,8 @@
 </FONTCOLOR glue\palzb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"AGENT OF THE SWARM"
+"ASIMILADA POR EL ENJAMBRE"
 
-Primary Hive Cluster
-Planet Char
+Colmenas principales
+Planeta Char
 </PAGE>

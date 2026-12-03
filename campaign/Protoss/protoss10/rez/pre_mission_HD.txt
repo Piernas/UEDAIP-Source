@@ -8,8 +8,8 @@
 </FONTCOLOR glue\palpc\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"EYE OF THE STORM"
+"EN EL OJO DEL HURACÁN"
 
-Protoss Fleet drifting over the ashen
-impact zone left by the Overmind 
+Flota protoss a la deriva sobre
+la zona de impacto calcinada dejada por la Supermente 
 </PAGE>

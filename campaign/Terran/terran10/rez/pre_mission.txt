@@ -8,9 +8,9 @@
 </FONTCOLOR glue\paltc\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"OPERATION: SILENT SCREAM"
+"OPERACION: GRITO SILENCIOSO"
 
-Command Ship Hyperion
-Holding close orbit over
-Confederate Capitol World Tarsonis
+Nave de mando Hyperion
+Órbita de
+Tarsonis, planeta capital de la Confederación
 </PAGE>

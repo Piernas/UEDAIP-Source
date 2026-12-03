@@ -7,8 +7,8 @@
 </FONTCOLOR glue\palzb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"EYE FOR AN EYE"
+"OJO POR OJO"
 
-Primary Hive Cluster
-Planet Char
+Colmenas principales
+Planeta Char
 </PAGE>

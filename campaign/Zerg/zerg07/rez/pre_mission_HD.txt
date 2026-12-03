@@ -8,9 +8,9 @@
 </FONTCOLOR glue\palzb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"THE CULLING"
+"SACRIFICIO"
 
-Primary Hive Cluster
-Planet Char
-One hour later
+Colmenas principales
+Planeta Char
+Una hora después
 </PAGE>

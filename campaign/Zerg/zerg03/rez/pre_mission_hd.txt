@@ -3,13 +3,13 @@
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG2010.webm>
 </TEXTBOX>
-With the Protoss forces beaten and scattered, the Overmind's Broods return to their remote, inhospitable homeworld of Char...
+Con las fuerzas protoss derrotadas y dispersas, las proles de la Supermente regresan a Char, su remoto e inhóspito mundo natal...
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG2020.webm>
 </TEXTBOX>
-... unaware of the fact that they're being closely followed.
+... sin saber que alguien les sigue muy de cerca.
 </PAGE>
 
 </DISPLAYTIME 0>
@@ -24,8 +24,8 @@ With the Protoss forces beaten and scattered, the Overmind's Broods return to th
 </FONTCOLOR glue\palzb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"THE NEW DOMINION"
+"EL NUEVO DOMINIO"
 
-Primary Hive Cluster
-Planet Char
+Colmenas principales
+Planeta Char
 </PAGE>

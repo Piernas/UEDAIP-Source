@@ -8,8 +8,8 @@
 </FONTCOLOR glue\palpa\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"HIGHER GROUND"
+"TERRENO ELEVADO"
 
-Citadel of the Executor
-Two hours later
+Ciudadela del Ejecutor
+Dos horas más tarde
 </PAGE>

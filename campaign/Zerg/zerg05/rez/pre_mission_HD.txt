@@ -3,13 +3,13 @@
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG3010.webm>
 </TEXTBOX>
-Kerrigan, the newest and most powerful agent of the Overmind, has arisen from her embryonic Chrysalis, but her formidable powers are still not fully functional.
+Kerrigan, la nueva y poderosa adquisición de la Supermente, por fin ha emergido de su crisálida; pero aún no ha desarrollado todo su potencial.
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG3020.webm>
 </TEXTBOX>
-Kerrigan must now seek to unravel the Ghost conditioning that keeps her powers in check. Once done, she will lead the Overmind's minions to complete domination over the unsuspecting Protoss.
+Ahora Kerrigan debe intentar deshacerse del condicionamiento mental de fantasma que refrena el desarrollo de sus poderes. Una vez lo consiga, liderará a los esbirros de la Supermente y hará que la dominación zerg sobre los protoss se convierta en una realidad.
 </PAGE>
 
 </DISPLAYTIME 0>
@@ -22,8 +22,8 @@ Kerrigan must now seek to unravel the Ghost conditioning that keeps her powers i
 </FONTCOLOR glue\palzb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"THE AMERIGO"
+"LA AMERIGO"
 
-Primary Hive Cluster
-Planet Char
+Colmenas principales
+Planeta Char
 </PAGE>

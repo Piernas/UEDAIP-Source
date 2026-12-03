@@ -8,9 +8,9 @@
 </FONTCOLOR glue\paltc\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"THE HAMMER FALLS"
+"SENTENCIA"
 
-Command Ship Hyperion
-Holding perimeter orbit over
-Confederate Capitol World Tarsonis
+Nave de mando Hyperion
+Órbita exterior de
+Tarsonis, planeta capital de la Confederación
 </PAGE>

@@ -8,8 +8,8 @@
 </FONTCOLOR glue\palta\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"BACKWATER STATION"
+"ESTACIÓN BACKWATER"
 
-Office of the Colonial Magistrate
-Mar Sara Colony
+Despacho del Magistrado colonial
+Colonia de Mar Sara
 </PAGE>

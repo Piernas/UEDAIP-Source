@@ -6,7 +6,7 @@
 </FONTCOLOR glue\palta\tfont.pcx>
 
 </SCREENLEFT>
-The Zerg, lured by the Psi Emitter's signal, descended upon the unsuspecting Confederate forces and annihilated them.
+Atraídos por la señal del emisor psiónico, los zerg cayeron sobre las desprevenidas fuerzas de la Confederación y las aniquilaron.
 
 </PAGE>
 
@@ -20,8 +20,8 @@ The Zerg, lured by the Psi Emitter's signal, descended upon the unsuspecting Con
 </FONTCOLOR glue\paltb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"BITING THE BULLET"
+"UN TRAGO AMARGO"
 
-Secret Staging Area
-Antiga Prime Colony
+Área secreta
+Colonia de Antiga Prime
 </PAGE>

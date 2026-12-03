@@ -8,8 +8,8 @@
 </FONTCOLOR glue\palpc\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"SHADOW HUNTERS"
+"CAZADORES DE LAS SOMBRAS"
 
-Protoss Command Ship Gantrithor
-Low orbit over the planet Aiur
+Gantrithor, nave de mando de los protoss
+Órbita baja del planeta Aiur
 </PAGE>

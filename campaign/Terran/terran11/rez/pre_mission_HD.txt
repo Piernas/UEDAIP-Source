@@ -3,13 +3,13 @@
 </DISPLAYTIME 0>
 </VIDEO interstitials\TR4010.webm>
 </TEXTBOX>
-Like a beacon, the combined power of the Psi Emitters reached out to the far corners of the Terran Sector, luring billions of Zerg to the capitol world of Tarsonis. 
+El poder combinado de los emisores psiónicos atrajo hasta Tarsonis a miles de millones de zerg desde los rincones más recónditos del sector terran, como si de un faro en la tormenta se tratase.
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\TR4020.webm>
 </TEXTBOX>
-The Zerg, overrunning the Confederacy's best defences, proceeded to lay waste to Tarsonis' major cities and industrial centers.
+Los zerg, superando con creces las defensas de la Confederación, arrasaron las principales ciudades y centros industriales del planeta capital.
 </PAGE>
 
 </DISPLAYTIME 0>
@@ -25,7 +25,7 @@ The Zerg, overrunning the Confederacy's best defences, proceeded to lay waste to
 </SCREENLOWERLEFT>
 "NEW GETTYSBURG"
 
-Command Ship Hyperion
-Holding close orbit over
-Confederate Capitol World Tarsonis
+Nave de mando Hyperion
+Órbita de
+Tarsonis, planeta capital de la Confederación
 </PAGE>

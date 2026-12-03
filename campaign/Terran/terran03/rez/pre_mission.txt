@@ -8,8 +8,8 @@
 </FONTCOLOR glue\palta\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"DESPERATE ALLIANCE"
+"UNA ALIANZA DESESPERADA"
 
-Office of the Colonial Magistrate
-Mar Sara Colony
+Despacho del Magistrado colonial
+Colonia de Mar Sara
 </PAGE>

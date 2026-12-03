@@ -3,19 +3,19 @@
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG4010.webm>
 </TEXTBOX>
-Tassadar and the Dark Templar Zeratul survived Kerrigan's vicious attacks, but their Templar armies have been decimated. 
+Tassadar y el templario tétrico Zeratul han sobrevivido al implacable ataque de Kerrigan, pero sus fuerzas han sido diezmadas.
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG4020.webm>
 </TEXTBOX>
-Kerrigan, left behind to hunt down and eradicate the remaining Protoss warriors, begins to scour the burning wastelands of Char for her elusive prey.
+Kerrigan, que se ha quedado atrás para acabar con lo que resta de la armada protoss, ha comenzado a rastrear las tierras áridas de Char en busca de su esquiva presa.
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG4030.webm>
 </TEXTBOX>
-Meanwhile, the entirety of the extended Zerg Swarm teleported through space-time and began its long awaited invasion of the hated Protoss Homeworld of Aiur.
+Mientras tanto, el nuevo Enjambre unificado se ha teletransportado a través del espacio-tiempo y ha comenzado la invasión de Aiur, el planeta hogar de los protoss.
 </PAGE>
 
 </DISPLAYTIME 0>
@@ -28,9 +28,9 @@ Meanwhile, the entirety of the extended Zerg Swarm teleported through space-time
 </FONTCOLOR glue\palzc\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"THE INVASION OF AIUR"
+"LA INVASIÓN DE AIUR"
 
-Zerg Swarm
-High orbit over
-Protoss Homeworld of Aiur
+Enjambre zerg
+Órbita alta de
+Aiur, hogar de los protoss
 </PAGE>

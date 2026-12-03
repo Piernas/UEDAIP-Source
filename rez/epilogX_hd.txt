@@ -3,27 +3,27 @@
 </DISPLAYTIME 0>
 </VIDEO interstitials\PT4010.webm>
 </TEXTBOX>
-EPILOGUE
+EPÍLOGO
 
-As the chaotic, swirling energies subsided, a heavy silence settled over the battlefields of Aiur. Due to Tassadar's noble sacrifice, the Overmind was now dead and the Zerg Swarms were scattered and broken. But as the heroes surveyed their once glorious homeland, 
+Las caóticas energías cósmicas dejaron tras de sí un silencio abrumador, que cubrió cual manto los campos de batalla de Aiur. Gracias al noble sacrificio de Tassadar, la Supermente había dejado de existir y los distintos linajes zerg se habían dispersado. Pero Aiur ya no era más que un montón de ruinas humeantes, 
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\PT4020.webm>
 </TEXTBOX>
-they realized that their victory had cost them all but their lives. Aiur was left nothing more than a smoldering ruin. Those few Protoss who survived the final battle could only wonder what the future would hold for their race.
+y, al contemplar la devastación, nuestros héroes fueron más conscientes que nunca del precio que habían tenido que pagar por alzarse con la victoria. Los pocos supervivientes protoss de la última batalla no pudieron evitar preguntarse qué destino depararía la fortuna a su maltrecha raza...
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\PT4030.webm>
 </TEXTBOX>
-And far away, on the distant planet Char, Kerrigan, the self-styled Queen of Blades...
+Y lejos, muy lejos, en el remoto planeta Char, la autodenominada Reina de Espadas Kerrigan
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\PT4040.webm>
 </TEXTBOX>
-knew that the time of her ascension was at hand.
+supo que la hora de su ascensión estaba a punto de llegar.
 </PAGE>
 
 </DISPLAYTIME 0>

@@ -8,9 +8,9 @@
 </FONTCOLOR glue\palpb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"CHOOSING SIDES"
+"ESCOGER BANDO"
 
-Protoss Command Ship Gantrithor
-Low orbit over the planet Char
-One hour later
+Gantrithor, nave de mando de los protoss
+Órbita baja del planeta Char
+Una hora después
 </PAGE>

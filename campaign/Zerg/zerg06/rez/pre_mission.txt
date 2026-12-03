@@ -8,8 +8,8 @@
 </FONTCOLOR glue\palzb\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"THE DARK TEMPLAR"
+"EL TEMPLARIO TÉTRICO"
 
-Primary Hive Cluster
-Planet Char
+Colmenas principales
+Planeta Char
 </PAGE>

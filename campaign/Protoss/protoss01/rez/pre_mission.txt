@@ -8,11 +8,11 @@
 </FONTCOLOR glue\palpa\tfont.pcx>
 
 </SCREENLEFT>
-PROTOSS CAMPAIGN: THE FALL
+CAMPAÑA PROTOSS: EL OCASO
 
-The Zerg Overmind has succeeded in invading the Protoss Homeworld of Aiur and has embedded itself into the crust of the planet.
+La Supermente zerg ha conseguido invadir el hogar de los protoss, el planeta Aiur, y ha arraigado en su superficie.
 
-Now, as the agents of the sinister Overmind spread chaos and destruction across the face of Aiur, the stalwart Protoss defenders prepare themselves for the coming onslaught.
+Mientras los esbirros de la Supermente siembran el caos y la destrucción sobre la faz de Aiur, los aguerridos guerreros protoss se preparan para afrontar la carnicería que se avecina.
 </PAGE>
 
 </COMMENT #############################################################>
@@ -21,8 +21,8 @@ Now, as the agents of the sinister Overmind spread chaos and destruction across 
 </FONTCOLOR glue\palpa\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"FIRST STRIKE"
+"PRIMER ATAQUE"
 
-Citadel of the new Protoss Executor
-Two days after the Zerg invasion
+Ciudadela del nuevo Ejecutor protoss
+Dos días después de la invasión zerg
 </PAGE>

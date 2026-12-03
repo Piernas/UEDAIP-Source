@@ -3,22 +3,22 @@
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG1010.webm>
 </TEXTBOX>
-ZERG CAMPAIGN: OVERMIND
+CAMPAÑA ZERG: LA SUPERMENTE
 
-Zerg Swarms crushed meager human resistance and laid waste to nine of the thirteen Terran worlds. 
+El Enjambre aplastó a la exigua resistencia humana y destruyó nueve de los trece planetas terran. 
 
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG1020.webm>
 </TEXTBOX>
-During the assault upon the Terran capitol world of Tarsonis, the Protoss who have chased the Swarm across the Terran sector have finally met their match. They failed to engage the main force of the Zerg and are being forced to withdraw, with the hope of regrouping somewhere at the edge of the star system. 
+Durante el asalto a Tarsonis, el planeta capital terran, los protoss que habían perseguido al Enjambre por todo el sector terran se han topado por fin con un rival a su altura. No lograron enfrentarse al grueso de las fuerzas zerg y se ven obligados a retirarse con la esperanza de reagruparse en algún punto del límite del sistema estelar. 
 </PAGE>
 
 </DISPLAYTIME 0>
 </VIDEO interstitials\ZG1030.webm>
 </TEXTBOX>
-As several Cerebrates weed out the remaining Terran forces, the remainder of Swarm's Broods prepares to move onto the next stage of their master's plan.
+Mientras varios cerebrados acaban con las últimas fuerzas terran, el resto de las proles del Enjambre se prepara para pasar a la siguiente fase del plan de su amo.
 </PAGE>
 
 </DISPLAYTIME 0>
@@ -31,7 +31,7 @@ As several Cerebrates weed out the remaining Terran forces, the remainder of Swa
 </FONTCOLOR glue\palza\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"AMONG THE RUINS"
+"ENTRE LAS RUINAS"
 
-Terran Capitol World Tarsonis
+Tarsonis, planeta capital terran
 </PAGE>

@@ -8,8 +8,8 @@
 </FONTCOLOR glue\palpc\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"HOMELAND"
+"HOGAR"
 
-Protoss Command Ship Gantrithor
-Holding Orbit over the planet Aiur
+Gantrithor, nave de mando de los protoss
+Órbita de Aiur
 </PAGE>
