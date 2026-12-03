@@ -1,0 +1,26 @@
+</COMMENT epilogue for Starcraft>
+</FADESPEED 100>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 25000>
+</BACKGROUND glue\palta\Blank.pcx>
+</FONTCOLOR glue\palta\tfont.pcx>
+
+</SCREENLEFT>
+EPÍLOGO
+
+Las caóticas energías cósmicas dejaron tras de sí un silencio abrumador, que cubrió cual manto los campos de batalla de Aiur. Gracias al noble sacrificio de Tassadar, la Supermente había dejado de existir y los distintos linajes zerg se habían dispersado. Pero Aiur ya no era más que un montón de ruinas humeantes, y, al contemplar la devastación, nuestros héroes fueron más conscientes que nunca del precio que habían tenido que pagar por alzarse con la victoria. Los pocos supervivientes protoss de la última batalla no pudieron evitar preguntarse qué destino depararía la fortuna a su maltrecha raza...
+</PAGE>
+
+
+</COMMENT #############################################################>
+</DISPLAYTIME 15000>
+</COMMENT change background to identical background just to force fade>
+</BACKGROUND glue\palta\Blank.pcx>
+</FONTCOLOR glue\palta\tfont.pcx>
+Y lejos, muy lejos, en el remoto planeta Char, la autodenominada Reina de Espadas Kerrigan supo que la hora de su ascensión estaba
+a punto de llegar.
+</PAGE>
+
+
+

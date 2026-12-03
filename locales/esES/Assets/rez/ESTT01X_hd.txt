@@ -1,0 +1,36 @@
+</COMMENT Establishing Shot for Zerg Level 1>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\ZG1010.webm>
+</TEXTBOX>
+CAMPAÑA ZERG: LA SUPERMENTE
+
+El Enjambre aplastó a la exigua resistencia humana y destruyó nueve de los trece planetas terran. 
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\ZG1020.webm>
+</TEXTBOX>
+Poco después de la caída del planeta capital Tarsonis, la flota principal de los protoss abandonó el sector terran. 
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\ZG1030.webm>
+</TEXTBOX>
+Ahora, todos los esfuerzos se concentran en erradicar a las fuerzas protoss que aún merodean por Tarsonis.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEOAUTOPROCEED interstitials\ZG1035.webm>
+</PAGE>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 5000>
+</BACKGROUND glue\palza\ZergA.pcx>
+</FONTCOLOR glue\palza\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"ENTRE LAS RUINAS"
+
+Tarsonis, planeta capital de la Confederación
+</PAGE>

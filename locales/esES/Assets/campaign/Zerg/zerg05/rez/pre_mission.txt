@@ -1,0 +1,27 @@
+</COMMENT Establishing Shot for Zerg Level 5>
+
+</FADESPEED 100>
+</DISPLAYTIME 24000>
+
+</COMMENT #############################################################>
+</BACKGROUND glue\palza\Blank.pcx>
+</FONTCOLOR glue\palza\tfont.pcx>
+
+</SCREENLEFT>
+Kerrigan, la nueva y poderosa adquisición de la Supermente, por fin ha emergido de su crisálida; pero aún no ha desarrollado todo su potencial.
+
+Ahora Kerrigan debe intentar deshacerse del condicionamiento mental de fantasma que refrena el desarrollo de sus poderes. Una vez lo consiga, liderará a los esbirros de la Supermente y hará que la dominación zerg sobre los protoss se convierta en una realidad.
+</PAGE>
+
+
+</COMMENT #############################################################>
+</DISPLAYTIME 5000>
+</BACKGROUND glue\palzb\ZergB.pcx>
+</FONTCOLOR glue\palzb\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"LA AMERIGO"
+
+Colmenas principales
+Planeta Char
+</PAGE>

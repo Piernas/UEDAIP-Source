@@ -1,0 +1,31 @@
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR3010.webm>
+</TEXTBOX>
+Atraídos por la señal del emisor psiónico, los zerg cayeron sobre las desprevenidas fuerzas de la Confederación y las aniquilaron.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR3020.webm>
+</TEXTBOX>
+Una vez más, la flota protoss, bajo el mando del alto templario Tassadar, detectó a los zerg y se dirigió de inmediato hacia el planeta...
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEOAUTOPROCEED interstitials\TR3025.webm>
+</PAGE>
+
+</COMMENT Establishing Shot for Terran Level 8>
+
+</FADESPEED 100>
+</DISPLAYTIME 5000>
+
+</COMMENT #############################################################>
+</BACKGROUND glue\paltb\TerranB.pcx>
+</FONTCOLOR glue\paltb\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"UN TRAGO AMARGO"
+
+Área secreta
+Colonia de Antiga Prime
+</PAGE>

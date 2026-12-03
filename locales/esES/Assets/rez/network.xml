@@ -1,0 +1,723 @@
+<strings>
+    <string>
+        <id>strDELETE_ERR_s</id>
+        <value>Se ha producido un error al borrar la partida '%s'</value>
+    </string>
+    <string>
+        <id>strREPLACE_ERR_s</id>
+        <value>Se ha producido un error al reemplazar la partida '%s'</value>
+    </string>
+    <string>
+        <id>strCONFIRM_REPLACE_s</id>
+        <value>¿Sobreescribir la partida '%s'?</value>
+    </string>
+    <string>
+        <id>strCONFIRM_DELETE_s</id>
+        <value>¿Borrar la partida '%s'?</value>
+    </string>
+    <string>
+        <id>strSAVE_TOO_MANY_ERR</id>
+        <value>No puedes guardar más archivos.</value>
+    </string>
+    <string>
+        <id>strRESERVED_FILENAME</id>
+        <value>Este nombre de archivo está reservado. Por favor, escoge otro nombre.</value>
+    </string>
+    <string>
+        <id>strZERG</id>
+        <value>Zerg</value>
+    </string>
+    <string>
+        <id>strTERRAN</id>
+        <value>Terran</value>
+    </string>
+    <string>
+        <id>strPROTOSS</id>
+        <value>Protoss</value>
+    </string>
+    <string>
+        <id>strRANDOM</id>
+        <value>Aleatorio</value>
+    </string>
+    <string>
+        <id>strCOMPUTER</id>
+        <value>IA</value>
+    </string>
+    <string>
+        <id>strHOURS</id>
+        <value>horas</value>
+    </string>
+    <string>
+        <id>strHOUR</id>
+        <value>hora</value>
+    </string>
+    <string>
+        <id>strMINUTES</id>
+        <value>minutos</value>
+    </string>
+    <string>
+        <id>strMINUTE</id>
+        <value>minuto</value>
+    </string>
+    <string>
+        <id>strCONTINUEWARNING</id>
+        <value>Misión completada. La partida continuará con los activadores de mapa desactivados.</value>
+    </string>
+    <string>
+        <id>strBADFILECHARS</id>
+        <value>*\/:&gt;&lt;|&amp;+^?"</value>
+    </string>
+    <string>
+        <id>errCANTPLACE_sdd</id>
+        <value>AVISO: ¡Unidad imposible de ubicar! (%s) (%d,%d)</value>
+    </string>
+    <string>
+        <id>strTEAM1</id>
+        <value>Equipo 1</value>
+    </string>
+    <string>
+        <id>strTEAM2</id>
+        <value>Equipo 2</value>
+    </string>
+    <string>
+        <id>strTEAM3</id>
+        <value>Equipo 3</value>
+    </string>
+    <string>
+        <id>strTEAM4</id>
+        <value>Equipo 4</value>
+    </string>
+    <string>
+        <id>strFORCE1</id>
+        <value>Fuerza 1</value>
+    </string>
+    <string>
+        <id>strFORCE2</id>
+        <value>Fuerza 2</value>
+    </string>
+    <string>
+        <id>strFORCE3</id>
+        <value>Fuerza 3</value>
+    </string>
+    <string>
+        <id>strFORCE4</id>
+        <value>Fuerza 4</value>
+    </string>
+    <string>
+        <id>strOBSERVER</id>
+        <value>Observador</value>
+    </string>
+    <string>
+        <id>strOBSERVERS</id>
+        <value>Observadores</value>
+    </string>
+    <string>
+        <id>strNATION_TERRAN_0</id>
+        <value>Dominio terran</value>
+    </string>
+    <string>
+        <id>strNATION_TERRAN_1</id>
+        <value>Asaltantes de Raynor</value>
+    </string>
+    <string>
+        <id>strNATION_TERRAN_2</id>
+        <value>Guardia de élite</value>
+    </string>
+    <string>
+        <id>strNATION_TERRAN_3</id>
+        <value>Resistencia de Antiga</value>
+    </string>
+    <string>
+        <id>strNATION_TERRAN_4</id>
+        <value>Escuadrón Delta</value>
+    </string>
+    <string>
+        <id>strNATION_TERRAN_5</id>
+        <value>Escuadrón Omega</value>
+    </string>
+    <string>
+        <id>strNATION_TERRAN_6</id>
+        <value>Escuadrón Alfa</value>
+    </string>
+    <string>
+        <id>strNATION_TERRAN_7</id>
+        <value>Escuadrón Epsilon</value>
+    </string>
+    <string>
+        <id>strNATION_ZERG_0</id>
+        <value>Prole Tiamat</value>
+    </string>
+    <string>
+        <id>strNATION_ZERG_1</id>
+        <value>Prole Surtur</value>
+    </string>
+    <string>
+        <id>strNATION_ZERG_2</id>
+        <value>Prole Fenris</value>
+    </string>
+    <string>
+        <id>strNATION_ZERG_3</id>
+        <value>Prole Jormungand</value>
+    </string>
+    <string>
+        <id>strNATION_ZERG_4</id>
+        <value>Prole Garm</value>
+    </string>
+    <string>
+        <id>strNATION_ZERG_5</id>
+        <value>Prole Gréndel</value>
+    </string>
+    <string>
+        <id>strNATION_ZERG_6</id>
+        <value>Prole Baelrog</value>
+    </string>
+    <string>
+        <id>strNATION_ZERG_7</id>
+        <value>Prole Leviatán</value>
+    </string>
+    <string>
+        <id>strNATION_PROTOSS_0</id>
+        <value>Tribu Ara</value>
+    </string>
+    <string>
+        <id>strNATION_PROTOSS_1</id>
+        <value>Fuerza expedicionaria</value>
+    </string>
+    <string>
+        <id>strNATION_PROTOSS_2</id>
+        <value>Tribu Akilae</value>
+    </string>
+    <string>
+        <id>strNATION_PROTOSS_3</id>
+        <value>Tribu Furinax</value>
+    </string>
+    <string>
+        <id>strNATION_PROTOSS_4</id>
+        <value>Tribu Auriga</value>
+    </string>
+    <string>
+        <id>strNATION_PROTOSS_5</id>
+        <value>Tribu Venatir</value>
+    </string>
+    <string>
+        <id>strNATION_PROTOSS_6</id>
+        <value>Tribu Shelak</value>
+    </string>
+    <string>
+        <id>strNATION_PROTOSS_7</id>
+        <value>Tribu Velari</value>
+    </string>
+    <string>
+        <id>strELIMINATED_s</id>
+        <value>%s ha sido eliminado.</value>
+    </string>
+    <string>
+        <id>strELIMINATED_d</id>
+        <value>El jugador %d ha sido eliminado.</value>
+    </string>
+    <string>
+        <id>strLEFTGAME</id>
+        <value>El jugador %s ha abandona la partida.</value>
+    </string>
+    <string>
+        <id>strDROPPED</id>
+        <value>El jugador %s ha sido desconectado.</value>
+    </string>
+    <string>
+        <id>strPAUSED_sd</id>
+        <value>%s ha pausado la partida (quedan %d pausas disponibles).</value>
+    </string>
+    <string>
+        <id>strRESUMED_s</id>
+        <value>%s ha retomado la partida.</value>
+    </string>
+    <string>
+        <id>strMSGSENT</id>
+        <value>* Mensaje enviado *</value>
+    </string>
+    <string>
+        <id>strEXITBLOCKED</id>
+        <value>La salida del edificio está bloqueda.</value>
+    </string>
+    <string>
+        <id>strMAXUNITS</id>
+        <value>No puedes crear más unidades.</value>
+    </string>
+    <string>
+        <id>strCANTCREATE</id>
+        <value>No se ha podido crear la unidad.</value>
+    </string>
+    <string>
+        <id>strTARGET</id>
+        <value>Seleccionar objetivo</value>
+    </string>
+    <string>
+        <id>strLOCATION</id>
+        <value>Seleccionar emplazamiento</value>
+    </string>
+    <string>
+        <id>strCHEATON</id>
+        <value>Trucos activados</value>
+    </string>
+    <string>
+        <id>strCHEATOFF</id>
+        <value>Trucos desactivados</value>
+    </string>
+    <string>
+        <id>strNEW_OBSERVER_REMOTE</id>
+        <value>%s está jugando ahora como observador.</value>
+    </string>
+    <string>
+        <id>strNEW_OBSERVER_LOCAL</id>
+        <value>Estás jugando como observador.</value>
+    </string>
+    <string>
+        <id>strFIRSTLATENCY_s</id>
+        <value>La red de %s se ha ajustado para latencia baja.</value>
+    </string>
+    <string>
+        <id>strFIRSTLATENCY_s_1</id>
+        <value>La red de %s se ha ajustado para latencia alta.</value>
+    </string>
+    <string>
+        <id>strFIRSTLATENCY_s_2</id>
+        <value>La red de %s se ha ajustado para máxima latencia.</value>
+    </string>
+    <string>
+        <id>strDEFAULTNAME</id>
+        <value>Anónimo</value>
+    </string>
+    <string>
+        <id>strILLEGAL_TEAMS</id>
+        <value>Número de equipos incompatible.</value>
+    </string>
+    <string>
+        <id>strPLAYER_JOINED</id>
+        <value>%s se ha unido a la partida.</value>
+    </string>
+    <string>
+        <id>strPLAYER_LEFT</id>
+        <value>%s ha abandonado la partida.</value>
+    </string>
+    <string>
+        <id>strPLAYER_WAS_DROPPED</id>
+        <value>%s se ha desconectado de la partida.</value>
+    </string>
+    <string>
+        <id>strIGNORING_PLAYER</id>
+        <value>Ignorar mensajes de %s.</value>
+    </string>
+    <string>
+        <id>strUNIGNORING_PLAYER</id>
+        <value>Aceptar mensajes de %s.</value>
+    </string>
+    <string>
+        <id>strWHISPER_TO</id>
+        <value>&lt;Para: %s&gt;</value>
+    </string>
+    <string>
+        <id>strWHISPER_FROM</id>
+        <value>&lt;De: %s&gt;</value>
+    </string>
+    <string>
+        <id>strERROR_GENERAL_NETWORK</id>
+        <value>Se ha producido un error de red.</value>
+    </string>
+    <string>
+        <id>strERROR_STANDARD_SNP</id>
+        <value>Error al iniciar standard.snp. Por favor, reinstala StarCraft.</value>
+    </string>
+    <string>
+        <id>strERROR_INITIALIZE_PROVIDER</id>
+        <value>No se ha podido iniciar el proveedor red.</value>
+    </string>
+    <string>
+        <id>strERROR_INVALID_DEVICE</id>
+        <value>No se ha podido iniciar el dispositivo.</value>
+    </string>
+    <string>
+        <id>strERROR_INVALID_PROVIDER</id>
+        <value>Proveedor del sistema no válido.</value>
+    </string>
+    <string>
+        <id>strERROR_REGISTER_EVENTS</id>
+        <value>No se han podido registrar los eventos.</value>
+    </string>
+    <string>
+        <id>strERROR_INVALID_PLAYER</id>
+        <value>Jugador incompatible.</value>
+    </string>
+    <string>
+        <id>strERROR_INVALID_CHARACTER</id>
+        <value>Incompatible.</value>
+    </string>
+    <string>
+        <id>strERROR_JOINING_GAME</id>
+        <value>No has podido unirte a la partida.</value>
+    </string>
+    <string>
+        <id>strERROR_JOINING_GAME_FULL</id>
+        <value>No puedes unirte a la partida: no hay ranuras disponibles.</value>
+    </string>
+    <string>
+        <id>strERROR_JOINING_GAME_NOT_FOUND</id>
+        <value>No puedes unirte a la partida: no se encuentra la partida.</value>
+    </string>
+    <string>
+        <id>strERROR_JOINING_BAD_VERSION</id>
+        <value>No puedes unirte a la partida. La partida seleccionada es de una versión incompatible de StarCraft.</value>
+    </string>
+    <string>
+        <id>strERROR_SEND_MESSAGE</id>
+        <value>No se ha podido enviar el mensaje.</value>
+    </string>
+    <string>
+        <id>strERROR_CREATE_SINGLE</id>
+        <value>No se ha podido crear un juego para un solo jugador.</value>
+    </string>
+    <string>
+        <id>strERROR_INVALID_OPTIONS</id>
+        <value>Opciones de partida incompatibles.</value>
+    </string>
+    <string>
+        <id>strERROR_CREATE_MULTI</id>
+        <value>No se ha podido crear una partida de multijugador.</value>
+    </string>
+    <string>
+        <id>strERROR_NO_SAVE_FILE</id>
+        <value>No se ha encontrado el archivo de partida guardado.</value>
+    </string>
+    <string>
+        <id>strERROR_START_GAME_FAILED</id>
+        <value>Error al iniciar el juego.</value>
+    </string>
+    <string>
+        <id>strERROR_LOAD_MAP</id>
+        <value>Error al cargar el archivo del escenario.</value>
+    </string>
+    <string>
+        <id>strERROR_LOADING_SAVE_FILE</id>
+        <value>No se ha podido cargar la partida guardada.</value>
+    </string>
+    <string>
+        <id>strERROR_NO_SAVE_SCM</id>
+        <value>No se ha podido cargar el SCM asociado con el archivo guardado.</value>
+    </string>
+    <string>
+        <id>strERROR_FD_STARTUP</id>
+        <value>No se ha podido distribuir el mapa.</value>
+    </string>
+    <string>
+        <id>strERROR_SAVE</id>
+        <value>No se ha podido sobreescribir el archivo guardado.</value>
+    </string>
+    <string>
+        <id>strERROR_CAMPAIGN_OPTIONS</id>
+        <value>No se han podido cargar las opciones de la campaña. Por favor, reinstala StarCraft.</value>
+    </string>
+    <string>
+        <id>strERROR_SPAWN_CREATE_SINGLE</id>
+        <value>Se necesita la versión completa de StarCraft para jugar las campañas de un solo jugador.</value>
+    </string>
+    <string>
+        <id>strERROR_SPAWN_CREATE_MULTI</id>
+        <value>Se necesita la versión completa de StarCraft para crear una partida multijugador.</value>
+    </string>
+    <string>
+        <id>strERROR_SPAWN_JOIN_MULTI</id>
+        <value>Solo puedes participar en partidas creadas por el propietario del CD asociado a tu copia.</value>
+    </string>
+    <string>
+        <id>strERROR_CAMPAIGN_LINK</id>
+        <value>No se ha podido encontrar el mapa de la campaña especificado.</value>
+    </string>
+    <string>
+        <id>strERROR_NOT_SUPPORTED_EUD_MAP</id>
+        <value>Este mapa de EUD no es compatible. Informa sobre el mapa en los foros de StarCraft.</value>
+    </string>
+    <string>
+        <id>strERROR_NOT_SUPPORTED_AT_ALL_EUD_MAP</id>
+        <value>Lo sentimos, este mapa de EUD no es compatible con StarCraft Remastered.</value>
+    </string>
+    <string>
+        <id>strNET_UPGRADE_FAIL</id>
+        <value>Error al mejorar la red.</value>
+    </string>
+    <string>
+        <id>strSYNC_ERROR</id>
+        <value>ERROR DE SINCRONIZACIÓN.</value>
+    </string>
+    <string>
+        <id>strSAVING</id>
+        <value>Guardando partida...
+Nombre de archivo:</value>
+    </string>
+    <string>
+        <id>strSCREEN_CAPTURE_s</id>
+        <value>Captura guardada en el archivo '%s'.</value>
+    </string>
+    <string>
+        <id>strBNET_REPORT_PLAYER</id>
+        <value>%s era %s y jugó en lugar de %s
+</value>
+    </string>
+    <string>
+        <id>strBNET_REPORT_GAME</id>
+        <value>En el mapa "%s":
+</value>
+    </string>
+    <string>
+        <id>strBNET_REPORT_OVERVIEW</id>
+        <value>Puntuación total %u
+    %10u para %s
+    %10u para %s
+    %10u para %s
+</value>
+    </string>
+    <string>
+        <id>strBNET_REPORT_UNITS</id>
+        <value>Recuento de unidades %u
+    %10u unidades %s
+    %10u unidades %s
+    %10u unidades %s
+</value>
+    </string>
+    <string>
+        <id>strBNET_REPORT_INFRASTRUCTURE</id>
+        <value>Recuento de estructuras %u
+    %10u estructuras %s
+    %10u estructuras %s
+    %10u estructuras %s
+</value>
+    </string>
+    <string>
+        <id>strBNET_REPORT_RESOURCES</id>
+        <value>Recuento de recursos %u
+    %10u %s
+    %10u %s
+    %10u %s
+</value>
+    </string>
+    <string>
+        <id>strOBJ_MELEE</id>
+        <value>Destruir todos los edificios de un enemigo para eliminarlo.</value>
+    </string>
+    <string>
+        <id>strOBJ_GREED_2500</id>
+        <value>Acumular 2500 de mineral.
+Acumular 2500 gas.</value>
+    </string>
+    <string>
+        <id>strOBJ_GREED_5000</id>
+        <value>Acumular 5000 de mineral.
+Acumular 5000 gas.</value>
+    </string>
+    <string>
+        <id>strOBJ_GREED_7500</id>
+        <value>Acumular 7500 de mineral.
+Acumular 7500 gas.</value>
+    </string>
+    <string>
+        <id>strOBJ_GREED_10000</id>
+        <value>Acumular 10 000 de mineral.
+Acumular 10 000 gas.</value>
+    </string>
+    <string>
+        <id>strOBJ_SLAUGHTER</id>
+        <value>Conseguir el mayor número de muertes o destrucciones antes de que el tiempo se acabe.</value>
+    </string>
+    <string>
+        <id>strOBJ_CTF</id>
+        <value>Capturar una bandera del enemigo para eliminarlo.</value>
+    </string>
+    <string>
+        <id>strOBJ_SUDDENDEATH</id>
+        <value>Destruir cualquier cuartel general del enemigo para eliminarlo.</value>
+    </string>
+    <string>
+        <id>strCTF_TAKEN_s</id>
+        <value>¡Le han arrebatado la bandera a %s!</value>
+    </string>
+    <string>
+        <id>strCTF_TAKEN_s_1</id>
+        <value>¡Les han arrebatado la bandera a %s!</value>
+    </string>
+    <string>
+        <id>strCTF_RETURNED_s</id>
+        <value>La bandera de %s ha regresado a su base.</value>
+    </string>
+    <string>
+        <id>strCTF_RETURNED_s_1</id>
+        <value>La bandera de %s ha regresado a su base.</value>
+    </string>
+    <string>
+        <id>strCTF_CAPTURED_s</id>
+        <value>¡Han capturado la bandera de %s!</value>
+    </string>
+    <string>
+        <id>strCTF_CAPTURED_s_1</id>
+        <value>¡Han capturado la bandera de %s!</value>
+    </string>
+    <string>
+        <id>strVOICE_NOT_SETUP</id>
+        <value>Debes configurar el sistema para chat de voz antes de cambiar los ajustes. Para hacerlo, sal de StarCraft y ejecuta el asistente de configuración "STARVOX.exe".</value>
+    </string>
+    <string>
+        <id>strVOICE_MULTI_ONLY</id>
+        <value>La configuración del chat de voz solo puede cambiarse durante una partida del multijugador.</value>
+    </string>
+    <string>
+        <id>strVOICE_NODIRECTSOUND</id>
+        <value>El sistema no tiene DirectSound instalado. Inicia el programa de configuración que se suministra con StarCraft para instalar los controladores de DirectX.</value>
+    </string>
+    <string>
+        <id>strVOICE_VOXERRORFNF</id>
+        <value>El sistema no parece estar configurado para chat de voz. Por favor, reinstala StarCraft usando el programa de instalación del CD-ROM de StarCraft.</value>
+    </string>
+    <string>
+        <id>strVOICE_SNDALLOCATED</id>
+        <value>Otra aplicación está utilizando audio. Por favor, sal de la otra aplicación e intenta iniciar esta de nuevo.</value>
+    </string>
+    <string>
+        <id>strVOICE_VOXINTERNAL</id>
+        <value>Se ha producido un error al intentar iniciar las fuentes de voz: %s
+Error 0x%08x %s</value>
+    </string>
+    <string>
+        <id>strVOICE_CAPTUREINIT</id>
+        <value>Se ha producido un error al intentar iniciar la captura de voz: %s
+Error 0x%08x %s</value>
+    </string>
+    <string>
+        <id>strVOICE_SNDGENERIC</id>
+        <value>Se ha producido un error al intentar iniciar el sonido: %s
+Error 0x%08x %s</value>
+    </string>
+    <string>
+        <id>strVOICE_VOICEINIT</id>
+        <value>Se ha producido un error al intentar iniciar el playback de voz: %s
+Error 0x%08x %s</value>
+    </string>
+    <string>
+        <id>strMUSIC_ON_NETDRIVE</id>
+        <value>ERROR: No puede utilizarse música del almacenamiento en red.</value>
+    </string>
+    <string>
+        <id>strRACE_ERR_ZERG</id>
+        <value>Te recomendamos concluir la campaña terran antes de pasar a esta campaña.
+
+¿Deseas iniciar la campaña zerg de todas formas?</value>
+    </string>
+    <string>
+        <id>strRACE_ERR_PROTOSS</id>
+        <value>Te recomendamos concluir las campañas terran y zerg antes de pasar a esta campaña.
+
+¿Deseas iniciar la campaña protoss de todas formas?</value>
+    </string>
+    <string>
+        <id>strRACE_ERR_TERRAN_EXP</id>
+        <value>Ignora este error fijo en el código: esta es la rama vanilla y la campaña terran es la primera en orden.</value>
+    </string>
+    <string>
+        <id>strRACE_ERR_ZERG_EXP</id>
+        <value>Te recomendamos que completes la campaña terran antes de jugar esta campaña.
+
+¿Deseas jugar la campaña zerg de todas formas?</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_TERRAN_0</id>
+        <value>Dominio terran</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_TERRAN_1</id>
+        <value>Asaltantes de Raynor</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_TERRAN_2</id>
+        <value>Asociación Kel-Morian</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_TERRAN_3</id>
+        <value>Astillero de Adrestia</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_TERRAN_4</id>
+        <value>Resistencia confederada</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_TERRAN_5</id>
+        <value>Guarnición del Dominio</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_TERRAN_6</id>
+        <value>División Cronus</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_TERRAN_7</id>
+        <value>Guarnición del DUT</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_ZERG_0</id>
+        <value>Prole Tiamat</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_ZERG_1</id>
+        <value>Enjambre zerg</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_ZERG_2</id>
+        <value>Prole Keller</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_ZERG_3</id>
+        <value>Enjambre zerg</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_ZERG_4</id>
+        <value>Zerg renegados</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_ZERG_5</id>
+        <value>Zerg renegados</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_ZERG_6</id>
+        <value>Mano de Daggoth</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_ZERG_7</id>
+        <value>Prole Leviatán</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_PROTOSS_0</id>
+        <value>Templarios tétricos</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_PROTOSS_1</id>
+        <value>Flota de la Matriarca</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_PROTOSS_2</id>
+        <value>Remanentes khalai</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_PROTOSS_3</id>
+        <value>Remanentes khalai</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_PROTOSS_4</id>
+        <value>Templarios tétricos</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_PROTOSS_5</id>
+        <value>Remanentes khalai</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_PROTOSS_6</id>
+        <value>Remanentes khalai</value>
+    </string>
+    <string>
+        <id>strNATION_EXP_PROTOSS_7</id>
+        <value>Remanentes khalai</value>
+    </string>
+</strings>

@@ -1,0 +1,28 @@
+</COMMENT Establishing Shot for Zerg Level 9>
+
+</FADESPEED 100>
+</DISPLAYTIME 34000>
+
+</COMMENT #############################################################>
+</BACKGROUND glue\palza\Blank.pcx>
+</FONTCOLOR glue\palza\tfont.pcx>
+
+</SCREENLEFT>
+Tassadar y el templario tétrico Zeratul han sobrevivido al implacable ataque de Kerrigan, pero sus fuerzas han sido diezmadas. Kerrigan, que se ha quedado atrás para acabar con lo que resta de la armada protoss, ha comenzado a rastrear las tierras áridas de Char en busca de su esquiva presa.
+
+Mientras tanto, el nuevo Enjambre unificado se ha teletransportado a través del espacio-tiempo y ha comenzado la invasión de Aiur, el planeta hogar de los protoss.
+
+</PAGE>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 5000>
+</BACKGROUND glue\palzc\ZergC.pcx>
+</FONTCOLOR glue\palzc\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"LA INVASIÓN DE AIUR"
+
+Enjambre zerg
+Órbita alta de
+Aiur, hogar de los protoss
+</PAGE>

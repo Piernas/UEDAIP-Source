@@ -1,0 +1,31 @@
+</COMMENT Establishing Shot for Zerg Level 3>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\ZG2010.webm>
+</TEXTBOX>
+Con las fuerzas protoss derrotadas y dispersas, las proles de la Supermente regresan a Char, su remoto e inhóspito mundo natal...
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\ZG2020.webm>
+</TEXTBOX>
+... sin saber que alguien les sigue muy de cerca.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEOAUTOPROCEED interstitials\ZG2025.webm>
+
+</PAGE>
+
+
+</COMMENT #############################################################>
+</DISPLAYTIME 5000>
+</BACKGROUND glue\palzb\ZergB.pcx>
+</FONTCOLOR glue\palzb\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"EL NUEVO DOMINIO"
+
+Colmenas principales
+Planeta Char
+</PAGE>

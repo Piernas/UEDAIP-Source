@@ -1,0 +1,26 @@
+</COMMENT Establishing Shot for Protoss Level 8>
+
+</FADESPEED 100>
+</DISPLAYTIME 20000>
+
+</COMMENT #############################################################>
+</BACKGROUND glue\palpa\Blank.pcx>
+</FONTCOLOR glue\palpa\tfont.pcx>
+
+</SCREENLEFT>
+Tassadar quedó bajo la custodia de los judicators y fue llevado a juicio por sus crímenes contra el Cónclave, mientras sus fuerzas se rendían en masa, incapaces de seguir soportando el sufrimiento de sus antiguos camaradas, que sentían con toda viveza a través de su conexión psiónica innata. 
+
+Con un pequeño grupo de rebeldes aún leales a la causa de Tassadar, Fénix y Raynor han logrado escapar de los agentes del Cónclave. Los templarios tétricos se escabullen en silencio aprovechando el caos...
+</PAGE>
+
+</DISPLAYTIME 5000>
+</COMMENT #############################################################>
+</BACKGROUND glue\palpc\ProtossC.pcx>
+</FONTCOLOR glue\palpc\tfont.pcx>
+	
+</SCREENLOWERLEFT>
+"EL JUICIO DE TASSADAR"
+
+Gantrithor, nave de mando de los protoss
+Órbita del planeta Aiur
+</PAGE>

@@ -1,0 +1,37 @@
+</COMMENT Establishing Shot for Terran Level 5>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR2010.webm>
+</TEXTBOX>
+En el caos que siguió a la invasión zerg, los Hijos de Korhal consiguieron escapar con los discos de datos robados.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR2020.webm>
+</TEXTBOX>
+Tras huir a la colonia fronteriza de Antiga Prime, Arcturus y sus seguidores ahora planean su próximo movimiento contra la Confederación.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR2030.webm>
+</TEXTBOX>
+Trece horas después de evacuar Mar Sara, las naves de guerra protoss aparecieron en la órbita del planeta colonial y efectuaron un bombardeo a gran escala.
+
+Toda vida en la superficie del planeta quedó extinguida.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEOAUTOPROCEED interstitials\TR2035.webm>
+</PAGE>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 5000>
+</BACKGROUND glue\paltb\TerranB.pcx>
+</FONTCOLOR glue\paltb\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"REVOLUCIÓN"
+
+Área secreta
+Segunda luna de Antiga Prime
+</PAGE>

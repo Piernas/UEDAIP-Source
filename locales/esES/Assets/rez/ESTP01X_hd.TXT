@@ -1,0 +1,38 @@
+</COMMENT Establishing Shot for Terran Level 1>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR1010.webm>
+</TEXTBOX>
+CAMPAÑA TERRAN: REBELIÓN
+
+En la década que ha transcurrido desde la Guerra de los Gremios, la tiránica Confederación terran ha mantenido una supremacía continuada a lo largo y ancho del universo colonizado.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR1020.webm>
+</TEXTBOX>
+Pero todo cambió cuando, hace cuatro días, una inmensa flota alienígena apareció tras un salto hiperespacial y destruyó la desprevenida colonia confederada de Chau Sara.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\TR1030.webm>
+</TEXTBOX>
+La Confederación, temiéndose que el siguiente objetivo de los alienígenas fuese la colonia del planeta Mar Sara, te ha enviado allí para que intervengas. Como Magistrado, debes proteger a los colonos y contener el creciente pánico para evitar el caos generalizado.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEOAUTOPROCEED interstitials\TR1035.webm>
+</PAGE>
+
+</FADESPEED 100>
+</COMMENT #############################################################>
+</DISPLAYTIME 5000>
+</BACKGROUND glue\palta\TerranA.pcx>
+</FONTCOLOR glue\palta\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"LAS TIERRAS ÁRIDAS"
+
+Despacho del Magistrado colonial
+Colonia de Mar Sara
+</PAGE>

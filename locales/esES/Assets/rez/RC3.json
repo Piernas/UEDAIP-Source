@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gluGameMode-1",
+    "Key": "gluGameMode-1",
+    "Value": "n\\u0004U\\u0001NUSED"
+  },
+  {
+    "id": "gluGameMode-3",
+    "Key": "gluGameMode-3",
+    "Value": "u\\u0004U\\u0001EDAIP Starcraft"
+  },
+  {
+    "id": "gluGameMode-4",
+    "Key": "gluGameMode-4",
+    "Value": "v\\u0004V\\u0001olver"
+  },
+  {
+    "id": "gluCmpgn-3",
+    "Key": "gluCmpgn-3",
+    "Value": "p\\u0004P\\u0001rotoss\\n\\u0002El ocaso\\u0001"
+  },
+  {
+    "id": "gluCmpgn-4",
+    "Key": "gluCmpgn-4",
+    "Value": "t\\u0004T\\u0001erran\\n\\u0002Rebelión\\u0001"
+  },
+  {
+    "id": "gluCmpgn-5",
+    "Key": "gluCmpgn-5",
+    "Value": "z\\u0004Z\\u0001erg\\n\\u0002La Supermente\\u0001"
+  },
+  {
+    "id": "gluCmpgn-9",
+    "Key": "gluCmpgn-9",
+    "Value": "Campaña terran\\nincompleta"
+  },
+  {
+    "id": "gluExpCmpgn-9",
+    "Key": "gluExpCmpgn-9",
+    "Value": "Campaña protoss\\nincompleta"
+  }
+]

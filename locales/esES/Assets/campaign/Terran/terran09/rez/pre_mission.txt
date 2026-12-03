@@ -1,0 +1,12 @@
+</COMMENT #############################################################>
+</DISPLAYTIME 5000>
+</BACKGROUND glue\paltc\TerranC.pcx>
+</FONTCOLOR glue\paltc\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"LA GRAN ACOMETIDA"
+
+Nave de mando Hyperion
+Órbita exterior de
+Tarsonis, planeta capital de la Confederación
+</PAGE>

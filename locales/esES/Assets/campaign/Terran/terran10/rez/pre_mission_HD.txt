@@ -1,0 +1,16 @@
+</COMMENT Establishing Shot for Terran Level 10>
+
+</FADESPEED 100>
+</DISPLAYTIME 5000>
+
+</COMMENT #############################################################>
+</BACKGROUND glue\paltc\TerranC.pcx>
+</FONTCOLOR glue\paltc\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"OPERACION: GRITO SILENCIOSO"
+
+Nave de mando Hyperion
+Órbita de
+Tarsonis, planeta capital de la Confederación
+</PAGE>

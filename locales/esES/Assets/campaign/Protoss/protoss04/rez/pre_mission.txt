@@ -1,0 +1,28 @@
+</COMMENT Establishing Shot for Protoss Level 4>
+
+</FADESPEED 100>
+</DISPLAYTIME 45000>
+
+</COMMENT #############################################################>
+</BACKGROUND glue\palpa\Blank.pcx>
+</FONTCOLOR glue\palpa\tfont.pcx>
+
+</SCREENLEFT>
+La colmena zerg cercana a la provincia de Scion fue destruida, pero los protoss pagaron un alto precio por su victoria. Con cuatro cohortes del contingente del pretor Fénix diezmadas y el mismísimo Administrador de los templarios caído en combate, resulta cada vez más evidente que el orden de batalla templario es del todo insuficiente frente a la abrumadora superioridad numérica de una sola prole zerg.
+
+El Cónclave, que busca desesperadamente la forma de reforzar sus defensas y ganar un tiempo muy necesario, vuelve la vista hacia los enclaves imperiales más alejados; en particular, enseguida se decide que la flota de naves de guerra de Tassadar es más necesaria que nunca en Aiur. Al judicator Aldaris se le ordenó encontrar y arrestar al díscolo Tassadar y tomar el mando de su cuerpo expedicionario para traerlo de vuelta y defender el planeta natal del implacable embate de los zerg.
+
+En estos instantes, contando tan solo con una pequeña flota para protegerse, Aldaris y el Ejecutor se dirigen al llamado planeta de ceniza, Char, con la esperanza de dar con su esquiva presa.
+</PAGE>
+
+</DISPLAYTIME 5000>
+</COMMENT #############################################################>
+</BACKGROUND glue\palpb\ProtossB.pcx>
+</FONTCOLOR glue\palpb\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"LA PERSECUCIÓN DE TASSADAR"
+
+Tempest, nave de mando de los protoss
+Órbita de Char
+</PAGE>

@@ -1,0 +1,31 @@
+</COMMENT Establishing Shot for Protoss Level 1>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\PT1010.webm>
+</TEXTBOX>
+CAMPAÑA PROTOSS: EL OCASO
+
+La Supermente zerg ha conseguido invadir el hogar de los protoss, el planeta Aiur, y ha arraigado en su superficie.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEO interstitials\PT1020.webm>
+</TEXTBOX>
+Mientras los esbirros de la Supermente siembran el caos y la destrucción sobre la faz de Aiur, los aguerridos guerreros protoss se preparan para afrontar la carnicería que se avecina.
+</PAGE>
+
+</DISPLAYTIME 0>
+</VIDEOAUTOPROCEED interstitials\PT1025.webm>
+</PAGE>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 5000>
+</BACKGROUND glue\palpa\ProtossA.pcx>
+</FONTCOLOR glue\palpa\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"PRIMER ATAQUE"
+
+Ciudadela del nuevo Ejecutor protoss
+Dos días después de la invasión zerg
+</PAGE>

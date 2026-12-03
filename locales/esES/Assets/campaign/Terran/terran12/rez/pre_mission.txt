@@ -1,0 +1,16 @@
+</COMMENT Establishing Shot for Terran Level 12>
+
+</FADESPEED 100>
+</DISPLAYTIME 5000>
+
+</COMMENT #############################################################>
+</BACKGROUND glue\paltc\TerranC.pcx>
+</FONTCOLOR glue\paltc\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"SENTENCIA"
+
+Nave de mando Hyperion
+Órbita exterior de
+Tarsonis, planeta capital de la Confederación
+</PAGE>

@@ -1,0 +1,29 @@
+</COMMENT Establishing Shot for Terran Level 11>
+
+</FADESPEED 100>
+</DISPLAYTIME 22000>
+
+</COMMENT #############################################################>
+</BACKGROUND glue\palta\Blank.pcx>
+</FONTCOLOR glue\palta\tfont.pcx>
+
+</SCREENLEFT>
+El poder combinado de los emisores psiónicos atrajo hasta Tarsonis a miles de millones de zerg desde los rincones más recónditos del sector terran, como si de un faro en la tormenta se tratase.
+
+Los zerg, superando con creces las defensas de la Confederación, arrasaron las principales ciudades y centros industriales del planeta capital.
+</PAGE>
+
+
+</COMMENT #############################################################>
+</DISPLAYTIME 5000>
+
+</BACKGROUND glue\paltc\TerranC.pcx>
+</FONTCOLOR glue\paltc\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"NEW GETTYSBURG"
+
+Nave de mando Hyperion
+Órbita de
+Tarsonis, planeta capital de la Confederación
+</PAGE>
