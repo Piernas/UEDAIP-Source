@@ -1,0 +1,25 @@
+</COMMENT Establishing Shot for Zerg Level 9Bx -- bonus level>
+
+</FADESPEED 100>
+</DISPLAYTIME 35000>
+
+
+</COMMENT #############################################################>
+</BACKGROUND glue\palpa\Blank.pcx>
+</FONTCOLOR glue\palpa\tfont.pcx>
+
+</SCREENLEFT>
+
+
+Kerrigan permitió que Zeratul y sus hermanos abandonasen el planeta Char con vida, una merced no muy propia de ella. Los protoss, cansados y abatidos, han puesto rumbo a Shakuras con la esperanza de hallar a su camarada Artanis, así como a cualquier otro superviviente de la furia de Kerrigan...
+</PAGE>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 10000>
+</BACKGROUND glue\palzcx\XZergC.pcx>
+</FONTCOLOR glue\palzcx\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"EL ORIGEN DE ALGO OSCURO"
+
+</PAGE>
