@@ -91,6 +91,7 @@ upgrade 1 p_armor 30
 upgrade 1 p_plasma_shield 30
 tech recall 30
 build 11 probe 80
+multirun hard_only_finalatk
 wait 1000
 
 multirun templar_ensure
@@ -884,3 +885,25 @@ return
 :fromp1_reaver
 deaths 13 Set 2 100 1st_bank_attack
 return
+
+:hard_only_finalatk
+debug_name h_fatk
+#mass attack on Hard for pacifist -- don't do if pacifist is interrupted or we are not on Hard
+wait 1000
+
+upgrade_jump 13 AtMost 74 6 void_atk
+#print past_dif
+bw_kills 1 AtLeast 1 group_buildings void_atk
+#print past_kills
+deaths 6 Add 1 armory void_atk
+deaths 6 AtLeast 35 armory do_finalatk
+#print past_armor
+goto hard_only_finalatk
+ 
+:do_finalatk
+#print do_atk
+send_suicide 0
+stop
+
+:void_atk
+stop
