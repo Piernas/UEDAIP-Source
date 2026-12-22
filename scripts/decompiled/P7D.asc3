@@ -12,33 +12,46 @@ wait 1
 build 1 nexus 150
 build 1 probe 130
 build 15 probe 80
-player_need 1 gateway
-player_need 1 forge
-player_need 1 cybernetics_core
+build 1 gateway 80
+build 1 forge 80
+build 1 cybernetics_core 80
 multirun upgrades
 multirun defense
 max_force 600
-define_max 20 zealot
-define_max 30 dragoon
-define_max 15 scout
+define_max 8 zealot
+define_max 8 dragoon
+define_max 6 scout
 define_max 255 carrier
-define_max 2 arbiter
+define_max 1 arbiter
 define_max 3 high_templar
 define_max 255 archon
-define_max 8 reaver
+define_max 4 reaver
 define_max 5 shuttle
 define_max 5 observer
 define_max 30 probe
 define_max 16 hornet
 check_transports
-wait 1500
+wait 250
 
+upgrade_jump 13 AtMost 74 7 h_faster_expo
+wait 1250
+
+:h_faster_expo
+build 1 robotics_facility 80
 multirun help_us
 expand 1 support_town
-wait 3000
+upgrade_jump 13 AtMost 74 7 h_faster_expo2
+wait 1500
+
+:h_faster_expo2
+wait_rand 1250 1750
 
 expand 2 support_town
-
+build 1 stargate 80
+place_guard reaver 0
+place_guard hornet 1
+place_guard scout 2
+place_guard dragoon 0
 :expand_loop
 wait 15000
 
@@ -55,36 +68,17 @@ upgrade 1 p_air_weapon 30
 upgrade 1 p_plasma_shield 30
 upgrade 1 dragoon_range 30
 wait_build 1 robotics_support_bay
-wait_build 1 fleet_beacon
-upgrade 1 shuttle_speed 30
-upgrade 1 scarab_damage 30
-upgrade 1 scout_sight 30
+
+upgrade 1 robotics_speed 30
 wait 480
 
 wait_upgrades
 wait 10000
 
-upgrade 1 robotics_speed 30
-upgrade 1 scout_speed 30
+upgrade 1 shuttle_speed 30
 upgrade 2 p_plasma_shield 30
-upgrade 2 p_ground_weapon 30
-upgrade 2 p_air_weapon 30
-upgrade 2 p_armor 30
-upgrade 2 p_plating 30
 wait 480
 
-wait_upgrades
-wait 14000
-
-tech psionic_storm 30
-upgrade 3 p_plasma_shield 30
-upgrade 3 p_ground_weapon 30
-upgrade 3 p_air_weapon 30
-upgrade 3 p_armor 30
-upgrade 3 p_plating 30
-wait 480
-
-wait_upgrades
 :void
 stop
 
@@ -105,7 +99,6 @@ wait_buildstart 1 nexus
 multirun pylons
 wait_build 1 nexus
 multirun probes
-multirun advstg
 time_jump 12 early
 time_jump 19 earlymid
 time_jump 27 mid
@@ -133,12 +126,11 @@ attack_clear
 wait 3500
 
 train 1 scout
-train 1 reaver
 train 3 zealot
 train 4 hornet
 attack_add 4 hornet
 attack_add 1 scout
-attack_add 1 reaver
+call add_small_rea
 attack_add 3 zealot
 attack_prepare
 attack_do
@@ -147,10 +139,9 @@ wait 3000
 
 train 2 zealot
 train 3 dragoon
-train 2 reaver
 attack_add 2 zealot
 attack_add 3 dragoon
-attack_add 2 reaver
+call add_small_rea
 attack_prepare
 attack_do
 attack_clear
@@ -158,19 +149,17 @@ attack_clear
 wait 4500
 
 train 2 scout
-train 2 reaver
 train 6 hornet
 attack_add 6 hornet
 attack_add 2 scout
-attack_add 2 reaver
+call add_small_rea
 attack_prepare
 attack_do
 attack_clear
 wait 4500
 
-train 1 reaver
 train 6 dragoon
-attack_add 1 reaver
+call add_small_rea
 attack_add 6 dragoon
 attack_prepare
 attack_do
@@ -178,12 +167,11 @@ attack_clear
 :mid
 wait 3000
 
-train 3 reaver
 train 3 scout
 train 6 zealot
 train 4 hornet
 attack_add 4 hornet
-attack_add 3 reaver
+call add_mid_rea
 attack_add 3 scout
 attack_add 6 zealot
 attack_prepare
@@ -202,11 +190,10 @@ attack_clear
 :midlate
 wait 5750
 
-train 3 reaver
 train 3 scout
 train 4 hornet
 attack_add 4 hornet
-attack_add 3 reaver
+call add_mid_rea
 attack_add 3 scout
 attack_prepare
 attack_do
@@ -228,13 +215,12 @@ wait 5500
 
 :late
 train 3 scout
-train 1 arbiter
 train 2 reaver
 train 4 dragoon
 train 6 hornet
 attack_add 6 hornet
 attack_add 6 scout
-attack_add 1 arbiter
+call add_arb
 attack_add 2 reaver
 attack_add 4 dragoon
 attack_prepare
@@ -242,15 +228,14 @@ attack_do
 attack_clear
 wait 6000
 
-train 3 reaver
 train 2 scout
 train 1 arbiter
 train 6 zealot
 train 8 hornet
 attack_add 8 hornet
-attack_add 3 reaver
+call add_mid_rea
 attack_add 5 scout
-attack_add 1 arbiter
+call add_arb
 attack_add 6 zealot
 attack_prepare
 attack_do
@@ -258,11 +243,9 @@ attack_clear
 wait 16
 
 train 3 scout
-train 4 reaver
 train 4 hornet
 attack_add 4 hornet
 attack_add 3 scout
-attack_add 4 reaver
 goto support_loop
 
 :probes
@@ -283,6 +266,10 @@ wait_build 2 pylon
 build 2 photon_cannon 80
 wait_build 2 photon_cannon
 wait_build 1 nexus
+place_guard dragoon 1
+place_guard hornet 2
+place_guard zealot 0
+place_guard scout 1
 random_jump 85 exp_robotics
 random_jump 128 exp_starport
 build 1 gateway 80
@@ -290,15 +277,22 @@ build 3 pylon 80
 wait_build 3 pylon
 build 3 photon_cannon 80
 wait_build 3 photon_cannon
-player_need 2 gateway
-player_need 1 forge
-player_need 1 cybernetics_core
 player_need 1 stargate
-player_need 1 robotics_facility
-player_need 1 robotics_support_bay
-place_guard dragoon 1
-place_guard scout 2
-place_guard zealot 0
+wait 3000
+
+build 1 citadel_of_adun 80
+wait 3000
+
+upgrade 1 zealot_speed 30
+wait 6000
+
+build 1 templar_archives 80
+wait 4000
+
+upgrade 2 p_ground_weapon 30
+upgrade 2 p_armor 30
+build 1 arbiter_tribunal 80
+place_guard arbiter 0
 stop
 
 :exp_robotics
@@ -307,15 +301,15 @@ build 3 pylon 80
 wait_build 3 pylon
 build 3 photon_cannon 80
 wait_build 3 photon_cannon
-player_need 2 gateway
-player_need 1 forge
-player_need 1 cybernetics_core
-player_need 1 stargate
-player_need 1 robotics_facility
-player_need 1 robotics_support_bay
-place_guard dragoon 1
-place_guard scout 2
-place_guard zealot 0
+build 1 gateway 80
+wait 3000
+
+build 1 robotics_support_bay 80
+wait 3000
+
+upgrade 1 scarab_damage 30
+upgrade 1 reaver_capacity 30
+place_guard reaver 0
 stop
 
 :exp_starport
@@ -324,15 +318,17 @@ build 3 pylon 80
 wait_build 3 pylon
 build 3 photon_cannon 80
 wait_build 3 photon_cannon
-player_need 2 gateway
-player_need 1 forge
-player_need 1 cybernetics_core
-player_need 1 stargate
-player_need 1 robotics_facility
-player_need 1 robotics_support_bay
-place_guard dragoon 1
-place_guard scout 2
-place_guard zealot 0
+build 1 gateway 80
+wait 3000
+
+build 1 fleet_beacon 80
+wait 3000
+
+upgrade 2 p_plating 30
+upgrade 2 p_air_weapon 30
+upgrade 1 scout_sight 30
+upgrade 1 scout_speed 30
+place_guard scout 0
 stop
 
 :defense
@@ -340,6 +336,8 @@ wait 10000
 
 defensebuild_gg 1 zealot
 defenseuse_gg 1 zealot
+defensebuild_gg 1 hornet
+defenseuse_gg 1 hornet
 defensebuild_ag 1 dragoon
 defenseuse_ag 1 dragoon
 wait_build 1 stargate
@@ -347,23 +345,29 @@ defensebuild_aa 1 scout
 defenseuse_aa 1 scout
 defensebuild_ga 2 scout
 defenseuse_ga 2 scout
+defensebuild_aa 1 hornet
+defenseuse_aa 1 hornet
 wait_build 1 robotics_support_bay
 defensebuild_gg 1 reaver
 defenseuse_gg 1 reaver
-defensebuild_aa 1 hornet
-defenseuse_aa 1 hornet
-wait_build 1 fleet_beacon
+
 :defloop
 wait 1500
 
 goto defloop
 
-:advstg
-wait 300
+:add_arb
+notowns_jump arbiter_tribunal force_return
+attack_add 1 arbiter
+:force_return
+return
 
-notowns_jump stargate advstg
-player_need 1 fleet_beacon
-player_need 1 arbiter_tribunal
-stop
+:add_small_rea
+notowns_jump robotics_support_bay force_return
+attack_rand 1 2 reaver
+return
 
-
+:add_mid_rea
+notowns_jump robotics_support_bay force_return
+attack_rand 2 3 reaver
+return
