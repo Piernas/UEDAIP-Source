@@ -68,26 +68,28 @@ define_max 8 hornet
 define_max 9 dark_templar
 define_max 2 dark_archon
 define_max 24 probe
-defensebuild_gg 1 zealot
-defenseuse_gg 1 zealot
+defensebuild_gg 2 zealot
+defenseuse_gg 2 zealot
 defensebuild_gg 1 revenant
 defenseuse_gg 1 revenant
 defenseuse_gg 1 scout
 defenseuse_gg 1 revenant
+defensebuild_gg 1 dark_templar
+defenseuse_gg 1 dark_templar
 defensebuild_ag 1 hornet
 defenseuse_ag 1 hornet
 defensebuild_ag 1 revenant
 defenseuse_ag 1 revenant
 defenseuse_ag 1 scout
+defensebuild_ag 1 corsair
+defenseuse_ag 1 corsair
 defensebuild_ga 1 scout
 defenseuse_ga 1 scout
 defensebuild_aa 1 corsair
 defenseuse_aa 1 corsair
 idle_orders disablebuiltin 0 0 0 0 0 0 0
 max_force 700
-farms_timing
 check_transports
-under_attack 0
 wait 25
 
 multirun defense_panic
@@ -100,7 +102,7 @@ place_guard hornet 0
 wait_force 4 zealot
 upgrade 1 p_air_weapon 30
 attack_add 4 zealot
-target_expansion
+attack_prepare
 wait 500
 
 attack_do
@@ -127,7 +129,7 @@ wait_force 2 zealot
 attack_add 2 zealot
 attack_add 1 dark_templar
 attack_add 2 revenant
-target_expansion
+attack_prepare
 wait 500
 
 attack_do
@@ -149,15 +151,16 @@ idle_orders 181 0 0 corsair 188 zergling|hydralisk|lurker|ultralisk|sunken_colon
 set_attacks 3
 
 attack_add 3 scout
-target_expansion
+attack_prepare
 wait 300
 
 attack_do
 attack_clear
+upgrade 1 dragoon_range 30
 wait 545
 
 attack_add 4 revenant
-target_expansion
+attack_prepare
 wait 300
 
 attack_do
@@ -185,7 +188,7 @@ train 3 scout
 attack_add 3 zealot
 attack_add 2 revenant
 attack_add 3 scout
-target_expansion
+attack_prepare
 wait 500
 
 attack_do
@@ -212,11 +215,12 @@ attack_add 3 zealot
 attack_add 2 hornet
 attack_add 3 scout
 attack_add 1 corsair
-target_expansion
+attack_prepare
 wait 500
 
 attack_do
 attack_clear
+upgrade 2 dark_archon_mana 30
 upgrade 2 p_plating 30
 upgrade 3 p_plasma_shield 30
 idle_orders 186 160 1 dark_archon 512 group_men 80 incombat|count(AtLeast 2 60 14)|unitflags(organic)
@@ -231,7 +235,7 @@ attack_add 2 zealot
 attack_add 2 revenant
 attack_add 4 hornet
 attack_add 1 dark_archon
-target_expansion
+attack_prepare
 wait 500
 
 attack_do
@@ -239,7 +243,7 @@ attack_clear
 train 4 scout
 wait_train 4 scout
 attack_add 4 scout
-target_expansion
+attack_prepare
 wait 500
 
 attack_do
@@ -252,7 +256,7 @@ wait_force 4 zealot
 wait_force 4 revenant
 attack_add 4 revenant
 attack_add 4 zealot
-target_expansion
+attack_prepare
 wait 500
 
 attack_do
@@ -265,7 +269,7 @@ wait 733
 
 attack_add 4 scout
 attack_add 2 hornet
-target_expansion
+attack_prepare
 train 4 scout
 wait 500
 
@@ -276,7 +280,7 @@ wait 563
 
 attack_add 3 scout
 attack_add 2 dark_templar
-target_expansion
+attack_prepare
 wait 500
 
 attack_do
@@ -293,7 +297,7 @@ wait 735
 attack_add 2 hornet
 attack_add 4 revenant
 attack_add 2 scout
-target_expansion
+attack_prepare
 wait 500
 
 attack_do
