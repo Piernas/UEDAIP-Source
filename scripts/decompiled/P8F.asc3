@@ -65,7 +65,7 @@ define_max 5 corsair
 define_max 9 revenant
 define_max 1 carrier
 define_max 8 hornet
-define_max 9 dark_templar
+define_max 4 dark_templar
 define_max 2 dark_archon
 define_max 24 probe
 defensebuild_gg 2 zealot
