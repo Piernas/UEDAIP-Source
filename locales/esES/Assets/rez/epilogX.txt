@@ -1,0 +1,36 @@
+</COMMENT epilogue for Starcraft Expansion>
+</FADESPEED 100>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 30000>
+</BACKGROUND glue\palta\Blank.pcx>
+</FONTCOLOR glue\palta\tfont.pcx>
+
+</SCREENLEFT>
+EPÍLOGO
+
+Poco después de la derrota de DuGalle, el resto de la flota del DUT fue alcanzado y destruido por las fuerzas de Kerrigan. Aunque, según parece, se han avistado algunas naves dispersándose por el sector Koprulu, puede afirmarse con certeza que la invasión del DUT ha sido completamente aplastada; al menos, por ahora.
+
+Con su maltrecha flota derrotada y destrozada, Arcturus Mengsk huyó de vuelta a Korhal para lamerse las heridas y planificar la reconstrucción de su Dominio terran...
+</PAGE>
+
+
+</COMMENT #############################################################>
+</DISPLAYTIME 30000>
+</COMMENT change background to identical background just to force fade>
+</BACKGROUND glue\palta\Blank.pcx>
+</FONTCOLOR glue\palta\tfont.pcx>
+Artanis y los supervivientes protoss regresaron a Shakuras para iniciar la reconstrucción de su antigua y gloriosa civilización, jurando vengarse de los zerg...
+
+Zeratul y James Raynor se despidieron por última vez y tomaron caminos separados: el primero ocupó su lugar como nuevo líder del pueblo nerazim, mientras que el segundo busca refugio entre aquellos a quienes un día llamó enemigos...
+</PAGE>
+
+
+</COMMENT #############################################################>
+</DISPLAYTIME 35000>
+</COMMENT change background to identical background just to force fade>
+</BACKGROUND glue\palta\Blank.pcx>
+</FONTCOLOR glue\palta\tfont.pcx>
+Y sola, sobre una plataforma flotante que sobrevolaba el calcinado planeta Char, Sarah Kerrigan, la Reina de Espadas, se sentó a gobernar sobre las hambrientas proles. Sin poder librarse de la sensación de que una gran amenaza se cernía en el horizonte, Kerrigan solo pudo dirigir la mirada a la inmensidad del espacio, donde contempló un gran vacío. O quizá el reflejo de una victoria vacía y de las pruebas que aún estaban por venir...
+</PAGE>
+
