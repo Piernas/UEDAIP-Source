@@ -11,7 +11,7 @@
 </SCREENLEFT>
 
 
-Uncharacteristically true to her word, Kerrigan allowed Zeratul and a few of his brethren to leave the planet Char with their lives. These weary, battered Protoss set their course for the planet Shakuras with the hopes of finding their comrade Artanis and any other survivors of Kerrigan's wrath...
+Kerrigan permitió que Zeratul y sus hermanos abandonasen el planeta Char con vida, una merced no muy propia de ella. Los protoss, cansados y abatidos, han puesto rumbo a Shakuras con la esperanza de hallar a su camarada Artanis, así como a cualquier otro superviviente de la furia de Kerrigan...
 </PAGE>
 
 </COMMENT #############################################################>
@@ -20,6 +20,6 @@ Uncharacteristically true to her word, Kerrigan allowed Zeratul and a few of his
 </FONTCOLOR glue\palzcx\tfont.pcx>
 
 </SCREENLOWERLEFT>
-"DARK ORIGIN"
+"EL ORIGEN DE ALGO OSCURO"
 
 </PAGE>
