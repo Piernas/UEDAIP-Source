@@ -1,0 +1,29 @@
+</COMMENT Establishing Shot for Terran Level 1x>
+
+</FADESPEED 100>
+</DISPLAYTIME 50000>
+
+
+</COMMENT #############################################################>
+</BACKGROUND glue\palpa\Blank.pcx>
+</FONTCOLOR glue\palpa\tfont.pcx>
+
+</SCREENLEFT>
+CAMPAÑA DEL DUT: EL PUÑO DE HIERRO
+
+Durante muchísimo tiempo, los líderes terran habían sabido que su verdadero mundo natal, un lejano planeta llamado Tierra, seguía ahí fuera, y que nunca había dejado de vigilarlos. Sin embargo, visto en retrospectiva, nunca llegaron a darse cuenta de lo estrechamente vigilados que estaban.
+Cuando la noticia de la total destrucción de la Confederación terran a manos de los zerg y los protoss llegó al Directorio de la Unión Terrestre, se decidió que unas razas alienígenas con la capacidad y el deseo de arrasar mundos poblados enteros suponían una amenaza demasiado grande para la propia humanidad, y que había que ocuparse de ellas mientras aún fuera posible contener dicha amenaza.
+
+Tras una exhaustiva investigación sobre el conflicto del sector Koprulu y los bandos enfrentados, se ha desplegado una flota estratégica al mando del almirante Gerard DuGalle con el único objetivo de devolver las colonias terran al control directo del DUT, así como de erradicar la amenaza alienígena por todos los medios necesarios. Como capitán de la flota del DUT y subordinado de DuGalle, tu misión es dirigir la vanguardia de la invasión del DUT contra el antiguo espacio confederado. El régimen del emperador Mengsk debe ser aplastado sin piedad. El fracaso no es una opción.
+</PAGE>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 8000>
+</BACKGROUND glue\palpbx\XProtosB.pcx>
+</FONTCOLOR glue\palpbx\tfont.pcx>
+
+</SCREENLOWERLEFT>
+"PRIMER ATAQUE" 
+
+Aleksander, buque insignia del DUT, órbita alta de Braxis (fortificación periférica del Dominio)
+</PAGE>

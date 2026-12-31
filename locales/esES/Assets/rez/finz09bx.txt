@@ -1,0 +1,13 @@
+</COMMENT epilogue for Zerg9b bonus mission>
+</FADESPEED 100>
+
+</COMMENT #############################################################>
+</DISPLAYTIME 34000>
+</BACKGROUND glue\palta\Blank.pcx>
+</FONTCOLOR glue\palta\tfont.pcx>
+
+</SCREENLEFT>
+Con el inquietante conocimiento de esa extraña raza alienígena, Zeratul regresó a su nave y abandonó la luna oscura. Incapaz de explicar su desconcertante descubrimiento a sus compañeros, solo pudo quedarse sentado, temiendo por el futuro del universo...
+</PAGE>
+
+
